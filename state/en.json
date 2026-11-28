@@ -31145,9 +31145,10 @@
    "topics": []
   },
   "wikipedia:en:2026-11-25:4c9d1b7c1de0": {
-   "article_extract": "Disputes and clashes in Syria have continued following the fall of the Assad regime in December 2024, which many sources consider the end of the Syrian civil war. Numerous actors are involved, including clashes between the newly-formed Syrian caretaker government and later the Syrian transitional government led by the former emir of Hay'at Tahrir al-Sham (HTS) and incumbent president Ahmed al-Sharaa, Assad loyalists, Alawite groups, and Druze insurgents; clashes between elements of the Turkish-backed Syrian National Army (SNA) and the government on one side, and formerly the Kurdish-led Syrian Democratic Forces (SDF) on the other; as well as an Israeli invasion and occupation of the demilitarized buffer zone in southwestern Syria.",
-   "article_title": "Aftermath of the Syrian civil war",
+   "article_extract": "On 25 November 2026, a suicide bomber blew himself up riding on a motorcycle by a military checkpoint in Hasakah , Syria.",
+   "article_title": "2026 Hasakah attack",
    "articles": [
+    "2026 Hasakah attack",
     "Aftermath of the Syrian civil war",
     "Islamic State",
     "Suicide attack",
@@ -31159,18 +31160,18 @@
    "date": "2026-11-25",
    "date_source": "page_date",
    "first_seen": "2026-11-26T01:49:12Z",
-   "group_key": "pageid:81373641",
+   "group_key": "pageid:84910316",
    "guid": "wikipedia:en:2026-11-25:4c9d1b7c1de0",
    "html": "An <a href=\"https://en.wikipedia.org/wiki/Islamic_State\">Islamic State</a> <a href=\"https://en.wikipedia.org/wiki/Suicide_attack\">suicide bomber</a> blows himself up <a href=\"https://en.wikipedia.org/wiki/Car_bomb\">on a motorcycle</a> at a checkpoint in <a href=\"https://en.wikipedia.org/wiki/Hasakah\">Hasakah</a>, <a href=\"https://en.wikipedia.org/wiki/Syria\">Syria</a>, killing two security forces and wounding five more.",
-   "link": "https://en.wikipedia.org/wiki/Aftermath_of_the_Syrian_civil_war",
-   "main_title": "Aftermath of the Syrian civil war",
+   "link": "https://en.wikipedia.org/wiki/2026_Hasakah_attack",
+   "main_title": "2026 Hasakah attack",
    "order": 32,
    "page": "Portal:Current events/2026 November 25",
    "page_date": "2026-11-25",
-   "pageid": 81373641,
+   "pageid": 84910316,
    "pos": 2,
    "pub_date": "2026-11-25T00:00:00Z",
-   "qid": "Q140320823",
+   "qid": null,
    "sources": [
     {
      "name": "AA",
@@ -31179,7 +31180,24 @@
    ],
    "text": "An Islamic State suicide bomber blows himself up on a motorcycle at a checkpoint in Hasakah, Syria, killing two security forces and wounding five more.",
    "title": "An Islamic State suicide bomber blows himself up on a motorcycle at a checkpoint in Hasakah, Syria, killing two security forces and wounding five more.",
+   "topic_articles": [
+    {
+     "extract": "Disputes and clashes in Syria have continued following the fall of the Assad regime in December 2024, which many sources consider the end of the Syrian civil war. Numerous actors are involved, including clashes between the newly-formed Syrian caretaker government and later the Syrian transitional government led by the former emir of Hay'at Tahrir al-Sham (HTS) and incumbent president Ahmed al-Sharaa, Assad loyalists, Alawite groups, and Druze insurgents; clashes between elements of the Turkish-backed Syrian National Army (SNA) and the government on one side, and formerly the Kurdish-led Syrian Democratic Forces (SDF) on the other; as well as an Israeli invasion and occupation of the demilitarized buffer zone in southwestern Syria.",
+     "title": "Aftermath of the Syrian civil war",
+     "url": "https://en.wikipedia.org/wiki/Aftermath_of_the_Syrian_civil_war"
+    }
+   ],
    "topics": [
+    {
+     "label": "2026 Hasakah attack",
+     "links": [
+      {
+       "text": "2026 Hasakah attack",
+       "title": "2026 Hasakah attack"
+      }
+     ],
+     "title": "2026 Hasakah attack"
+    },
     {
      "label": "Aftermath of the Syrian civil war",
      "links": [
@@ -33751,5 +33769,5 @@
    "topics": []
   }
  },
- "updated": "2026-11-28T15:39:14Z"
+ "updated": "2026-11-28T16:37:09Z"
 }

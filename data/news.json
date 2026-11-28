@@ -2307,10 +2307,9 @@
   },
   {
    "article": {
-    "extract": "Disputes and clashes in Syria have continued following the fall of the Assad regime in December 2024, which many sources consider the end of the Syrian civil war. Numerous actors are involved, including clashes between the newly-formed Syrian caretaker government and later the Syrian transitional government led by the former emir of Hay'at Tahrir al-Sham (HTS) and incumbent president Ahmed al-Sharaa, Assad loyalists, Alawite groups, and Druze insurgents; clashes between elements of the Turkish-backed Syrian National Army (SNA) and the government on one side, and formerly the Kurdish-led Syrian Democratic Forces (SDF) on the other; as well as an Israeli invasion and occupation of the demilitarized buffer zone in southwestern Syria.",
-    "location": "Syria",
-    "title": "Aftermath of the Syrian civil war",
-    "url": "https://en.wikipedia.org/wiki/Aftermath_of_the_Syrian_civil_war"
+    "extract": "On 25 November 2026, a suicide bomber blew himself up riding on a motorcycle by a military checkpoint in Hasakah , Syria.",
+    "title": "2026 Hasakah attack",
+    "url": "https://en.wikipedia.org/wiki/2026_Hasakah_attack"
    },
    "categories": [
     "Armed conflicts and attacks"
@@ -2334,6 +2333,16 @@
      ],
      "topics": [
       {
+       "label": "2026 Hasakah attack",
+       "links": [
+        {
+         "label": "2026 Hasakah attack",
+         "url": "https://en.wikipedia.org/wiki/2026_Hasakah_attack"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Hasakah_attack"
+      },
+      {
        "label": "Aftermath of the Syrian civil war",
        "links": [
         {
@@ -2347,7 +2356,14 @@
     }
    ],
    "id": "2026-11-25-4c9d1b7c1de0",
-   "more_articles": [],
+   "more_articles": [
+    {
+     "extract": "Disputes and clashes in Syria have continued following the fall of the Assad regime in December 2024, which many sources consider the end of the Syrian civil war. Numerous actors are involved, including clashes between the newly-formed Syrian caretaker government and later the Syrian transitional government led by the former emir of Hay'at Tahrir al-Sham (HTS) and incumbent president Ahmed al-Sharaa, Assad loyalists, Alawite groups, and Druze insurgents; clashes between elements of the Turkish-backed Syrian National Army (SNA) and the government on one side, and formerly the Kurdish-led Syrian Democratic Forces (SDF) on the other; as well as an Israeli invasion and occupation of the demilitarized buffer zone in southwestern Syria.",
+     "location": "Syria",
+     "title": "Aftermath of the Syrian civil war",
+     "url": "https://en.wikipedia.org/wiki/Aftermath_of_the_Syrian_civil_war"
+    }
+   ],
    "pub_date": "2026-11-25T00:00:00Z",
    "title": "Aftermath of the Syrian civil war: An Islamic State suicide bomber blows himself up on a motorcycle at a checkpoint in Hasakah, Syria, killing two security forces and wounding five more."
   },
@@ -32521,5 +32537,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-11-28T15:39:14Z"
+ "updated": "2026-11-28T16:37:09Z"
 }
