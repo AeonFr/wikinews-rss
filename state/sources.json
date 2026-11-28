@@ -129,10 +129,20 @@
     "title": "Costa Rica News Deadly Bus Crash in Costa Rica Leaves Three Dead, 54 Injured 102926"
    }
   },
+  "https://apnews.com/article/afghanistan-school-explosion-843fe51fe82d739eab076b2fbd4d8eb0": {
+   "checked": "2026-11-28T23:44:20Z",
+   "error": "HTTP 403",
+   "fails": 1
+  },
   "https://apnews.com/article/africa-cup-final-afcon-senegal-morocco-cas-d3804e3923ec1b7e5ca846806e8d6040": {
    "checked": "2026-11-27T01:47:24Z",
    "error": "HTTP 403",
    "fails": 3
+  },
+  "https://apnews.com/article/albania-antigovernment-protest-rama-6f9308aae6e5919cdd8b921c1e1287e3": {
+   "checked": "2026-11-28T23:44:20Z",
+   "error": "HTTP 403",
+   "fails": 1
   },
   "https://apnews.com/article/ao3-fandom-archive-transformative-9e752c2cf91409434fcde7188140d066": {
    "checked": "2026-11-22T10:14:34Z",
@@ -423,6 +433,11 @@
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3
+  },
+  "https://apnews.com/article/pakistan-building-collapse-karachi-933e70b96f643eff9964b1001d6643e4": {
+   "checked": "2026-11-28T23:44:20Z",
+   "error": "HTTP 403",
+   "fails": 1
   },
   "https://apnews.com/article/pakistan-construction-building-collapse-karachi-3b1555a055cfee2e3299edde37c821b9": {
    "checked": "2026-11-28T15:39:14Z",
@@ -1320,6 +1335,11 @@
    "error": "HTTP 403",
    "fails": 3
   },
+  "https://sudantribune.com/article/321717": {
+   "checked": "2026-11-28T23:44:20Z",
+   "error": "HTTP 403",
+   "fails": 1
+  },
   "https://thefinancialexpress.com.bd/national/ex-al-mps-house-looted-set-on-fire-in-feni": {
    "checked": "2026-11-19T19:33:46Z",
    "preview": {
@@ -1530,6 +1550,11 @@
    "error": "no title",
    "fails": 3
   },
+  "https://www.aa.com.tr/en/middle-east/israeli-occupiers-shoot-3-palestinians-seize-homes-in-west-bank-attacks/4141726": {
+   "checked": "2026-11-28T23:44:20Z",
+   "error": "no title",
+   "fails": 1
+  },
   "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-50-houthi-military-targets-across-yemen/4139651": {
    "checked": "2026-11-28T15:39:14Z",
    "error": "no title",
@@ -1586,6 +1611,11 @@
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3
+  },
+  "https://www.afp.com/en/albanian-police-clash-anti-govt-protesters-tirana": {
+   "checked": "2026-11-28T23:44:20Z",
+   "error": "HTTP 403",
+   "fails": 1
   },
   "https://www.afp.com/en/australia-adopt-mandatory-ai-safeguards": {
    "checked": "2026-11-22T10:14:34Z",
@@ -1682,6 +1712,11 @@
    "error": "HTTP 403",
    "fails": 3
   },
+  "https://www.afp.com/en/four-myanmar-airstrikes-3-days-leave-scores-dead": {
+   "checked": "2026-11-28T23:44:20Z",
+   "error": "HTTP 403",
+   "fails": 1
+  },
   "https://www.afp.com/en/france-braces-protests-yellow-vests-urge-mass-disobedience": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
@@ -1757,6 +1792,11 @@
    "error": "HTTP 403",
    "fails": 3
   },
+  "https://www.afp.com/en/polls-close-china-critic-close-election-race-taipei-mayor": {
+   "checked": "2026-11-28T23:44:20Z",
+   "error": "HTTP 403",
+   "fails": 1
+  },
   "https://www.afp.com/en/portuguese-police-clash-housing-protesters-arrest-13": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
@@ -1796,6 +1836,11 @@
    "checked": "2026-11-25T18:12:36Z",
    "error": "HTTP 403",
    "fails": 3
+  },
+  "https://www.afp.com/en/un-backed-court-rejects-argentine-bid-halt-falklands-oil-project": {
+   "checked": "2026-11-28T23:44:20Z",
+   "error": "HTTP 403",
+   "fails": 1
   },
   "https://www.afp.com/en/us-army-detonates-toxic-explosives-iowa-despite-contamination-fears": {
    "checked": "2026-11-28T16:37:09Z",
@@ -2496,6 +2541,11 @@
    "error": "HTTP 403",
    "fails": 3
   },
+  "https://www.arabnews.com/world/paraguay-ex-minister-arrested-in-latest-bank-failure-fallout-3014318": {
+   "checked": "2026-11-28T23:44:20Z",
+   "error": "HTTP 403",
+   "fails": 1
+  },
   "https://www.arabnews.com/world/philippines-seizes-200-kg-of-methamphetamine-at-manila-port-3009754": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
@@ -3108,6 +3158,14 @@
     "title": "Scott Colom wins in Mississippi, Congress latest | CNN Politics"
    }
   },
+  "https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic": {
+   "checked": "2026-11-28T23:44:20Z",
+   "preview": {
+    "description": "Federal regulators shut down Indiana-based United Fidelity on Friday night, marking the biggest US bank failure since April 2024.",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2287379479.jpg?c=16x9&q=w_800,c_fill",
+    "title": "Federal regulators shut $6 billion Indiana lender in biggest bank failure in over two years | CNN Business"
+   }
+  },
   "https://www.cryptotimes.io/2026/10/29/kucoin-suspends-services-in-russia-and-belarus-with-immediate-effect/": {
    "checked": "2026-11-21T14:45:33Z",
    "preview": {
@@ -3323,6 +3381,15 @@
     "title": "New York Archdiocese to pay $800 million to survivors of sexual abuse"
    }
   },
+  "https://www.dw.com/en/taiwan-election-dpp-gains-ground-but-loses-taipei-race/a-80083086": {
+   "checked": "2026-11-28T23:44:20Z",
+   "preview": {
+    "description": "Taiwan's ruling DPP has made gains in local elections, winning nine of 22 local governments. But it failed to win Taipei, where incumbent KMT Mayor Chiang Wan-an defeated challenger Puma Shen.",
+    "image": "https://static.dw.com/image/80083246_6.jpg",
+    "site": "dw.com",
+    "title": "Taiwan election: DPP gains ground but loses Taipei race"
+   }
+  },
   "https://www.dw.com/en/typhoon-champi-taiwan/a-79748221": {
    "checked": "2026-11-21T23:26:18Z",
    "preview": {
@@ -3460,6 +3527,11 @@
     "title": "U.S. withdraws from FIFA U17 World Cup in Qatar over safety concerns"
    }
   },
+  "https://www.espn.com/soccer/story/_/id/50610452/marseille-levski-sofia-violence-uefa-europa-league": {
+   "checked": "2026-11-28T23:44:20Z",
+   "error": "no title",
+   "fails": 1
+  },
   "https://www.euronews.com/2026/10/24/thousands-protest-against-far-right-national-rally-congress-in-france": {
    "checked": "2026-11-21T23:26:18Z",
    "preview": {
@@ -3559,6 +3631,11 @@
    "checked": "2026-11-27T01:47:24Z",
    "error": "HTTP 403",
    "fails": 3
+  },
+  "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/libertadores-final-review": {
+   "checked": "2026-11-28T23:44:20Z",
+   "error": "no title",
+   "fails": 1
   },
   "https://www.firstpost.com/business/french-bank-hit-by-cyberattack-hackers-siphon-off-nearly-112-million-14058157.html": {
    "checked": "2026-11-22T23:39:34Z",
@@ -4026,9 +4103,13 @@
    }
   },
   "https://www.france24.com/en/live-news/20261127-majestic-malinin-breaks-short-programme-world-record": {
-   "checked": "2026-11-27T16:46:58Z",
-   "error": "HTTP 403",
-   "fails": 1
+   "checked": "2026-11-28T23:44:20Z",
+   "preview": {
+    "description": "American Ilia Malinin said skating without expectations had helped him break the short programme world record on Friday with a stunning score of 114.81.",
+    "image": "https://s.france24.com/media/display/0a99f0da-ea5d-11f1-b2d1-77d069279b82/w:1280/p:16x9/fa64acd0a9042496999251c6557e8950bb4b04f8.jpg",
+    "site": "France 24",
+    "title": "Majestic Malinin breaks short programme world record"
+   }
   },
   "https://www.france24.com/en/middle-east/20261026-iran-talks-mecca-pact-nations-war": {
    "checked": "2026-11-21T14:45:33Z",
@@ -4112,6 +4193,15 @@
     "title": "19 dead as Russian military aircraft crashes in Siberia"
    }
   },
+  "https://www.independent.co.uk/news/world/middle-east/doctors-without-borders-gaza-israel-b3093320.html": {
+   "checked": "2026-11-28T23:44:20Z",
+   "preview": {
+    "description": "The Israeli military stated on Saturday, without offering evidence, that it had killed two Hamas militants in Gaza City who were working as security guards at an MSF-operated clinic",
+    "image": "https://static.independent.co.uk/2026/11/28/21/2306725890..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+    "site": "The Independent",
+    "title": "Israeli strike kills 2 Doctors Without Borders staff at Gaza clinic sparking outrage"
+   }
+  },
   "https://www.infobae.com/colombia/2026/11/02/atentado-con-volqueta-bomba-en-planadas-tolima-deja-cuatro-muertos-en-balance-preliminar-entre-las-victimas-hay-una-bebe/?outputType=amp-type": {
    "checked": "2026-11-20T15:34:54Z",
    "preview": {
@@ -4157,6 +4247,15 @@
    "checked": "2026-11-28T01:29:16Z",
    "error": "HTTP 403",
    "fails": 3
+  },
+  "https://www.laprensa.hn/sucesos/honduras-ocho-muertos-varios-heridos-deja-brutal-accidente-bus-cuesta-la-virgen-ca-5-EB32777740": {
+   "checked": "2026-11-28T23:44:20Z",
+   "preview": {
+    "description": "Las personas heridas fueron atendidas por los cuerpos de socorro y trasladadas para recibir asistencia médica en el Hospital Santa Teresa de Comayagua",
+    "image": "https://www.laprensa.hn/binrepository/1600x1200/0c0/0d0/none/11004/RCMI/dia-del-estudiante-1600x-1200px_16260948_20261128101812.jpg",
+    "site": "www.laprensa.hn",
+    "title": "Nueve muertos y varios heridos deja brutal accidente de bus en la Cuesta de La Virgen, CA-5"
+   }
   },
   "https://www.laprensagrafica.com/elsalvador/dos-soldados-salvadorenos-muertos-en-haiti-tras-explosion-en-campamento-20261120-0033.html": {
    "checked": "2026-11-23T18:24:10Z",
@@ -6018,6 +6117,24 @@
     "image": "https://i.guim.co.uk/img/media/7bf9a341fba5dbbab43e28b309e86834e12fbee2/684_319_2063_1650/master/2063.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=b33440ba198f48682546026cae6b8d74",
     "site": "the Guardian",
     "title": "Crimea bridge has been attacked again, says Russian-installed governor"
+   }
+  },
+  "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike": {
+   "checked": "2026-11-28T23:44:20Z",
+   "preview": {
+    "description": "MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas",
+    "image": "https://i.guim.co.uk/img/media/2b407f70dc48284cb361ed01b3cabb77ccda0da2/516_0_6827_5464/master/6827.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8a11b2847946795d169bd98e55641922",
+    "site": "the Guardian",
+    "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says"
+   }
+  },
+  "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china": {
+   "checked": "2026-11-28T23:44:20Z",
+   "preview": {
+    "description": "DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing",
+    "image": "https://i.guim.co.uk/img/media/1f0eb7fd86d1d5b48750744f4d17758191b19de3/500_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c61e5197a2221e39697e1ed93a684329",
+    "site": "the Guardian",
+    "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade"
    }
   },
   "https://www.theguardian.com/world/2026/oct/21/israeli-military-detains-brad-lander-rabbis-west-bank-olive-harvest": {
