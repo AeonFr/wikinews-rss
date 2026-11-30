@@ -584,6 +584,11 @@
    "error": "HTTP 403",
    "fails": 3
   },
+  "https://apnews.com/article/sweden-government-4f34d81527cdd5419b84eca32bc09f17": {
+   "checked": "2026-11-30T19:26:35Z",
+   "error": "HTTP 403",
+   "fails": 1
+  },
   "https://apnews.com/article/taiwan-china-xi-jinping-comedian-huang-attacked-5de1ede690a3881d79f74624e81acf0c": {
    "checked": "2026-11-25T02:34:34Z",
    "error": "HTTP 403",
@@ -1087,6 +1092,34 @@
     "title": "7 killed as truck overturns onto parked vehicle in Pakistan's Punjab"
    }
   },
+  "https://english.news.cn/20261127/1c05a7727e44439083998fe1c325ab91/c.html": {
+   "checked": "2026-11-30T19:26:35Z",
+   "preview": {
+    "description": "11 family members killed in road accident in Pakistan's Punjab-",
+    "title": "11 family members killed in road accident in Pakistan's Punjab"
+   }
+  },
+  "https://english.news.cn/20261129/a3b12c3b98464219ad8c49a6529cb08c/c.html": {
+   "checked": "2026-11-30T19:26:35Z",
+   "preview": {
+    "description": "13 killed in road accident in E. India-",
+    "title": "13 killed in road accident in E. India"
+   }
+  },
+  "https://english.news.cn/20261130/4d19a88ef79b423cac86c23111931ebb/c.html": {
+   "checked": "2026-11-30T19:26:35Z",
+   "preview": {
+    "description": "26 killed, 12 injured in bus-dumper collision in India's Madhya Pradesh-",
+    "title": "26 killed, 12 injured in bus-dumper collision in India's Madhya Pradesh"
+   }
+  },
+  "https://english.news.cn/20261130/9ff22c13bd1644c2bc0e49259a894f7c/c.html": {
+   "checked": "2026-11-30T19:26:35Z",
+   "preview": {
+    "description": "22 killed, 14 injured as vehicle overturns in central Myanmar-",
+    "title": "22 killed, 14 injured as vehicle overturns in central Myanmar"
+   }
+  },
   "https://english.news.cn/africa/20261113/75a689cf03b845409fd909fec59f84ba/c.html": {
    "checked": "2026-11-19T19:33:46Z",
    "preview": {
@@ -1163,6 +1196,15 @@
     "image": "https://kotaku.com/app/uploads/2026/09/liara.jpg",
     "site": "Kotaku",
     "title": "EA To Shut Down BioWare And Cancel The Next Mass Effect Game - Kotaku"
+   }
+  },
+  "https://kyivindependent.com/autonomous-pro-russian-moldovan-region-elects-leader-open-to-eu-accession/": {
+   "checked": "2026-11-30T19:26:35Z",
+   "preview": {
+    "description": "Voters in the autonomous, pro-Russian Moldovan region of Gagauzia elected Alexandr Stoianoglo, a candidate open to Moldova's accession to the EU, in the run-off election on Nov. 29 over openly pro-Russian candidate Fiodor Gagauz.",
+    "image": "https://assets.kyivindependent.com/content/images/2024/11/GettyImages-2181968883.jpg",
+    "site": "The Kyiv Independent",
+    "title": "Autonomous, pro-Russian Moldovan region elects leader open to EU accession"
    }
   },
   "https://kyivindependent.com/novoshakhtinsk-oil-refinery-reportedly-burning-after-ukrainian-drone-attack/": {
@@ -1377,6 +1419,11 @@
    "error": "HTTP 403",
    "fails": 2
   },
+  "https://sudantribune.com/article/321812": {
+   "checked": "2026-11-30T19:26:35Z",
+   "error": "HTTP 403",
+   "fails": 1
+  },
   "https://thefinancialexpress.com.bd/national/ex-al-mps-house-looted-set-on-fire-in-feni": {
    "checked": "2026-11-19T19:33:46Z",
    "preview": {
@@ -1513,6 +1560,15 @@
     "title": "Mercedes Secures 2026 Constructors' Championship as Antonelli Makes F1 History"
    }
   },
+  "https://uk.news.yahoo.com/poundland-enters-administration-putting-4-124000493.html": {
+   "checked": "2026-11-30T19:26:35Z",
+   "preview": {
+    "description": "Poundland entered administration on November 25 after takeover talks failed, putting 11,000 jobs and four Cumbria stores at risk - see the full list.",
+    "image": "https://s.yimg.com/lo/mysterio/api/75d6a91ba43f4c16a4fac1d4e54128cb2023ce1ce7f78ebcdb3b7d55af655cb3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnews_and_star_893%2F8995e4aeca0538d5739d7c4a02881f54.jpg_up.jpg",
+    "site": "Yahoo News UK",
+    "title": "Poundland enters administration putting 4 Cumbria stores and 11,000 jobs at risk"
+   }
+  },
   "https://unb.com.bd/category/Bangladesh/bnp-al-activists-clash-repeatedly-in-pabnas-bera-several-injured/200931": {
    "checked": "2026-11-22T10:14:34Z",
    "preview": {
@@ -1581,9 +1637,9 @@
    "fails": 3
   },
   "https://www.aa.com.tr/en/asia-pacific/2-killed-several-injured-as-supporters-of-ousted-leader-hasina-clash-with-ruling-party-activists-in-bangladesh/4141933": {
-   "checked": "2026-11-29T15:40:17Z",
+   "checked": "2026-11-30T19:26:35Z",
    "error": "no title",
-   "fails": 1
+   "fails": 2
   },
   "https://www.aa.com.tr/en/europe/2-killed-as-storm-boelo-batters-uk-leaves-90-000-without-electricity/4100972": {
    "checked": "2026-11-23T18:24:10Z",
@@ -1651,6 +1707,11 @@
    "checked": "2026-11-25T02:34:34Z",
    "error": "HTTP 403",
    "fails": 3
+  },
+  "https://www.abs-cbn.com/news/nation/2026/11/30/duterte-pleads-not-guilty-at-start-of-icc-trial-1719": {
+   "checked": "2026-11-30T19:26:35Z",
+   "error": "HTTP 403",
+   "fails": 1
   },
   "https://www.abs-cbn.com/news/world/2026/10/25/explosions-heard-in-saudi-capital-as-airport-due-to-reopen-1753": {
    "checked": "2026-11-23T18:24:10Z",
@@ -1747,6 +1808,11 @@
    "error": "HTTP 403",
    "fails": 3
   },
+  "https://www.afp.com/en/dos-santos-and-russell-named-world-athletes-year": {
+   "checked": "2026-11-30T19:26:35Z",
+   "error": "HTTP 403",
+   "fails": 1
+  },
   "https://www.afp.com/en/egypt-prosecutors-announce-arrest-man-over-deadly-truck-disaster": {
    "checked": "2026-11-29T15:40:17Z",
    "error": "HTTP 403",
@@ -1788,9 +1854,9 @@
    "fails": 3
   },
   "https://www.afp.com/en/indonesia-calls-search-missing-miners": {
-   "checked": "2026-11-29T15:40:17Z",
+   "checked": "2026-11-30T19:26:35Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://www.afp.com/en/japans-yoshida-wins-first-lpga-tour-title-south-korea-win": {
    "checked": "2026-11-24T17:54:20Z",
@@ -1979,6 +2045,15 @@
     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1793551937.jpg?resize=1429%2C1080&quality=80",
     "site": "Al Jazeera",
     "title": "Bangladesh workers clash with police in protests over low pay"
+   }
+  },
+  "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar": {
+   "checked": "2026-11-30T19:26:35Z",
+   "preview": {
+    "description": "The Iranian government has printed money to plug budget holes, amid economic crisis.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2022/06/000_1AJ432.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Iran’s currency hits new grim milestone of 3 million rials to the dollar"
    }
   },
   "https://www.aljazeera.com/news/2026/10/21/how-qatar-turkiye-pakistan-and-indonesia-are-deepening-defence-ties": {
@@ -2386,6 +2461,15 @@
     "title": "US military says it disabled merchant ship trying to breach Iran blockade"
    }
   },
+  "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis": {
+   "checked": "2026-11-30T19:26:35Z",
+   "preview": {
+    "description": "Announcement comes as Houthi media report Saudi attack on Yemen's Ras Isa port.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/HYRYx8RWEAA3j9M-1795950585.jpeg?resize=1200%2C630",
+    "site": "Al Jazeera",
+    "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis"
+   }
+  },
   "https://www.aljazeera.com/news/2026/11/3/explosions-hit-irans-qeshm-island-as-us-media-report-us-strikes-in-hormuz": {
    "checked": "2026-11-20T15:34:54Z",
    "preview": {
@@ -2563,9 +2647,9 @@
    }
   },
   "https://www.arabnews.com/middle-east/somali-pirates-hijack-uae-ship-off-yemen-coast-security-officials-3014353": {
-   "checked": "2026-11-29T15:40:17Z",
+   "checked": "2026-11-30T19:26:35Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://www.arabnews.com/middle-east/sudan-detains-chairman-of-former-ruling-party-ahmed-haroun-two-party-officials-say-3010516": {
    "checked": "2026-11-22T10:14:34Z",
@@ -3319,9 +3403,9 @@
    "fails": 3
   },
   "https://www.dhakatribune.com/bangladesh/nation/426033/vehicles-vandalised-in-blockade-attempt-on": {
-   "checked": "2026-11-29T15:40:17Z",
+   "checked": "2026-11-30T19:26:35Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://www.dnaindia.com/india/report-cyclone-arnab-3-dead-houses-damaged-as-strong-winds-lash-andhra-pradesh-3223161": {
    "checked": "2026-11-21T14:45:33Z",
@@ -3819,6 +3903,15 @@
     "title": "Fresh French protests draw 146,000, says interior ministry, 500,000 say unions"
    }
   },
+  "https://www.france24.com/en/france/20261130-former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court": {
+   "checked": "2026-11-30T19:26:35Z",
+   "preview": {
+    "description": "Former French president Nicolas Sarkozy on Monday lost his appeal against a five-year prison sentence over alleged Libyan campaign financing, but remains free pending a final challenge to France’s highest…",
+    "image": "https://s.france24.com/media/display/116aceda-ece1-11f1-9ef4-1991d4929b54/w:1280/p:16x9/AP26331446611177.jpg",
+    "site": "France 24",
+    "title": "Former French president Sarkozy loses appeal against conspiracy conviction, will go to top court"
+   }
+  },
   "https://www.france24.com/en/live-news/20261022-canada-opens-free-trade-talks-with-turkey": {
    "checked": "2026-11-21T23:26:18Z",
    "preview": {
@@ -4225,9 +4318,9 @@
    }
   },
   "https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370?syn-25a6b1a6=1": {
-   "checked": "2026-11-29T15:40:17Z",
+   "checked": "2026-11-30T19:26:35Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://www.ft.com/content/88a0691a-6ce8-4c97-abf4-7aee0351fd51?syn-25a6b1a6=1": {
    "checked": "2026-11-29T15:40:17Z",
@@ -4250,6 +4343,15 @@
     "image": "https://images.gmanews.tv/webpics/2026/11/903953472_1690795466168273_2704272668629012318_n_2026_11_16_13_13_22.jpg",
     "site": "GMA News Online",
     "title": "PNP defends response to ASEAN Summit protests"
+   }
+  },
+  "https://www.haaretz.com/middle-east-news/iran/2026-11-22/ty-article/.premium/iran-announces-daily-power-cuts-amid-fuel-shortages-ahead-of-winter/000001a2-0349-d031-a7bb-1febcd9d0000": {
+   "checked": "2026-11-30T19:26:35Z",
+   "preview": {
+    "description": "Outages are set to begin Sunday, with critical facilities exempt; state television showed President Masoud Pezeshkian working in a darkened office as authorities prepared the public for winter shortages",
+    "image": "https://img.haarets.co.il/bs/000001a2-0349-d031-a7bb-1febcd9d0000/05/9b/73dbf54a4db5a3c2d275a2d44b8d/screenshot-2026-11-22-134048.png?precrop=490,285,x51,y0&width=1200&height=630&cmsprod",
+    "site": "Haaretz",
+    "title": "Iran announces daily power cuts amid fuel shortages ahead of winter"
    }
   },
   "https://www.heise.de/en/news/Node-js-fixes-its-own-and-inherited-security-vulnerabilities-11496143.html": {
@@ -4339,9 +4441,9 @@
    "fails": 3
   },
   "https://www.jornada.com.mx/noticia/2026/11/27/estados/enfrentamiento-en-mazatlan-sinaloa-dejo-a-cuatro-presuntos-sicarios-muertos": {
-   "checked": "2026-11-29T15:40:17Z",
+   "checked": "2026-11-30T19:26:35Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://www.jpost.com/israel-news/defense-news/article-912959": {
    "checked": "2026-11-21T14:45:33Z",
@@ -4621,9 +4723,9 @@
    "fails": 3
   },
   "https://www.newagebd.net/post/law-order/324473/petrol-bomb-hurled-at-residence-of-ma-malek-mp-in-sylhet": {
-   "checked": "2026-11-29T15:40:17Z",
+   "checked": "2026-11-30T19:26:35Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://www.newagebd.net/post/politics/322945/10-hurt-in-al-attack-after-nahids-london-reception-ncp": {
    "checked": "2026-11-22T10:14:34Z",
@@ -4857,6 +4959,15 @@
     "title": "Nearly 300 protesters arrested in Muntinlupa as ASEAN Summit opens"
    }
   },
+  "https://www.razonysaber.com/en/2026/world/spain-election-2026-november-29-results/": {
+   "checked": "2026-11-30T19:26:35Z",
+   "preview": {
+    "description": "The Popular Party and Vox have 184 seats between them in the provisional count. Feijóo and Abascal exchanged messages after the election and agreed to speak again.",
+    "image": "https://www.razonysaber.com/fotos/congreso-diputados-madrid-archivo-2023-456ac2e7.jpg",
+    "site": "Razón y Saber",
+    "title": "Spain election results: Pedro Sánchez resigns as Socialist Party leader"
+   }
+  },
   "https://www.reuters.com/business/aerospace-defense/france-malaysia-eye-defence-rare-earths-cooperation-during-macron-visit-kuala-2026-11-17/": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "disallowed by robots.txt",
@@ -5013,9 +5124,9 @@
    "fails": 3
   },
   "https://www.reuters.com/sustainability/boards-policy-regulation/united-fidelity-bank-shut-biggest-us-bank-failure-2-years-first-citizens-buys-2026-11-28/": {
-   "checked": "2026-11-29T15:40:17Z",
+   "checked": "2026-11-30T19:26:35Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/sustainability/cop/cop31-climate-talks-close-final-deal-says-summit-president-2026-11-21/": {
    "checked": "2026-11-26T17:01:50Z",
@@ -5108,9 +5219,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/americas/honduras-bus-crash-kills-least-9-injures-28-more-2026-11-29/": {
-   "checked": "2026-11-29T15:40:17Z",
+   "checked": "2026-11-30T19:26:35Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/americas/iran-designates-argentinas-navy-air-force-terrorist-organizations-2026-11-11/": {
    "checked": "2026-11-22T10:14:34Z",
@@ -5123,9 +5234,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/americas/mexico-files-complaint-with-us-over-dea-tip-line-alleged-drug-traffickers-2026-11-27/": {
-   "checked": "2026-11-29T15:40:17Z",
+   "checked": "2026-11-30T19:26:35Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/americas/paraguay-judge-orders-ex-president-pea-transferred-military-prison-2026-11-16/": {
    "checked": "2026-11-22T10:14:34Z",
@@ -5386,6 +5497,11 @@
    "checked": "2026-11-22T10:14:34Z",
    "error": "disallowed by robots.txt",
    "fails": 3
+  },
+  "https://www.reuters.com/world/moldovas-pro-russian-gagauzia-region-elects-new-leader-2026-11-29/": {
+   "checked": "2026-11-30T19:26:35Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
   },
   "https://www.reuters.com/world/policeman-kills-knife-attacker-outside-israels-embassy-serbia-2026-10-28/": {
    "checked": "2026-11-23T18:24:10Z",
@@ -5684,6 +5800,15 @@
     "description": "Weil in einer Kirche im Allgäu Kohlenmonoxid ausgetreten war, wurden 56 Menschen leicht bis mittelschwer verletzt. Grund könnte ein Heizgerät sein, dessen Abschaltvorrichtung nicht funktionierte.",
     "image": "https://cdn.prod.www.spiegel.de/images/57b981bf-5044-4e25-8fdc-ca4a7471d8c1_w1200_r1.778_fpx58_fpy42.jpg",
     "title": "Bad Grönenbach im Allgäu: Kohlenmonoxid-Austritt bei Gottesdienst – 56 Verletzte"
+   }
+  },
+  "https://www.spokesman.com/stories/2026/nov/26/iran-imposes-sweeping-austerity-measures-as-us-eco/": {
+   "checked": "2026-11-30T19:26:35Z",
+   "preview": {
+    "description": "Iran is rationing electricity and scaling back government subsidies on bread and gasoline as the country’s economy continues to suffer under rising U.S. economic pressure. Iranians say the deeply unpopular austerity measures are making life even harder, and analysts say they are an indication of how critical Iran’s economic crisis has become after nearly nine punishing months of war with the…",
+    "image": "https://thumb.spokesman.com/vVgvYYoxSTqCs3UQTGGx65bqAtY=/2400x1260/smart/filters:format(jpeg):fill(white)/media.spokesman.com/graphics/2020/08/sr_placeholder.png",
+    "site": "Spokesman.com",
+    "title": "Iran imposes sweeping austerity measures as U.S. economic pressure mounts"
    }
   },
   "https://www.straitstimes.com/asia/bangladesh-garment-makers-threaten-to-quit-wage-talks": {
@@ -6004,6 +6129,15 @@
     "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/dipu_moni.jpg",
     "site": "The Daily Star",
     "title": "Dipu Moni’s flat, Sujit Roy Nandi’s village home set on fire in Chandpur"
+   }
+  },
+  "https://www.thedailystar.net/news/crime-justice/news/ex-al-minister-murads-house-vandalised-set-ablaze-jamalpur-4336926": {
+   "checked": "2026-11-30T19:26:35Z",
+   "preview": {
+    "description": "Police denies claim that other neighbouring houses torched",
+    "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/Vandalised_MuradHome_Jamalpur_30Nov26.PNG",
+    "site": "The Daily Star",
+    "title": "Ex-AL minister Murad's Jamalpur house vandalised, set on fire"
    }
   },
   "https://www.thedailystar.net/news/crime-justice/news/former-al-mp-ahmad-hossains-house-torched-after-attack-jubo-dal-leader-netrokona-4335446": {
@@ -6428,6 +6562,15 @@
     "image": "https://img.turkiyetoday.com/images/2026/10/23/romania-rescues-9-from-black-sea-ship-after-drone-attack-3230869_20261023120600.jpg",
     "site": "Türkiye Today",
     "title": "Romania rescues 9 from Black Sea ship after drone attack - Türkiye Today"
+   }
+  },
+  "https://www.tvazteca.com/aztecanoticias/podria-ser-el-maniaco-william-fernando-alvarez-del-cartel-de-los-reyes-investigan-identidad-de-hombre-ejecutado-en-los-reyes-michoacan/": {
+   "checked": "2026-11-30T19:26:35Z",
+   "preview": {
+    "description": "Se reportó el hallazgo de cuerpos en un camino de Los Reyes, Michoacán; uno de ellos podría ser de “El Maníaco” del Cártel de los Reyes.",
+    "image": "https://tvazteca-tvazteca-prod.web.arc-cdn.net/resizer/v2/2FEYHMGN7ZETPBX32QT5KQRFSQ.png?smart=true&auth=3e85290413470b0ef4e509b6c0f3b591e1a37b6635649865c2679f4eec7ad43c&width=1200&height=630",
+    "site": "TV Azteca",
+    "title": "Podría ser “El Maníaco”, William Fernando Álvarez del Cártel de los Reyes: Investigan identidad de hombre ejecutado en Los Reyes, Michoacán"
    }
   },
   "https://www.tvcnews.tv/bandits-kill-two-teachers-abduct-13-in-zamfara-as-police-arrest-gunrunner-with-eight-ak-47-rifles/": {
