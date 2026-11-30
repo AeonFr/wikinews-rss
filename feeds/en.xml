@@ -6,11 +6,20 @@
     <description>News items from Wikipedia's Portal:Current events, one item per entry of the daily pages. Text from Wikipedia contributors, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). (history: https://en.wikipedia.org/w/index.php?title=Portal:Current_events&amp;action=history)</description>
     <language>en</language>
     <copyright>Text from Wikipedia contributors, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 15:40:17 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:25:36 GMT</lastBuildDate>
     <generator>wikipedia-noticias-rss</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
     <atom:link href="https://aeonfr.github.io/wikinews-rss/feeds/en.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The National Party wins a plurality of seats but the incumbent coalition government falls short of a majority in the New Zealand general election.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/topic-62fd50b4c838/</link>
+      <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/New_Zealand_National_Party"&gt;National Party&lt;/a&gt; &lt;i&gt;(leader &lt;a href="https://en.wikipedia.org/wiki/Christopher_Luxon"&gt;Christopher Luxon&lt;/a&gt; pictured)&lt;/i&gt; &lt;b&gt;&lt;a href="https://en.wikipedia.org/wiki/Results_of_the_2026_New_Zealand_general_election"&gt;wins&lt;/a&gt;&lt;/b&gt; a plurality of seats but the incumbent &lt;a href="https://en.wikipedia.org/wiki/Sixth_National_Government_of_New_Zealand"&gt;coalition government&lt;/a&gt; falls short of a majority in &lt;b&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_New_Zealand_general_election"&gt;the New Zealand general election&lt;/a&gt;&lt;/b&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events"&gt;Portal:Current events&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:topic:62fd50b4c838</guid>
+      <pubDate>Mon, 30 Nov 2026 00:25:36 GMT</pubDate>
+      <category>Topics in the news</category>
+    </item>
     <item>
       <title>Aftermath of the July Uprising: Border Guard Bangladesh deploys 120 platoons across Dhaka and six other districts, including 56 in Gopalganj, under instructions from the Ministry of Home Affairs to strengthen security and… / Awami League supporters attack a police station in Bera, Pabna District, Bangladesh, with spears and crude bombs and set a police motorcycle on fire, with police firing tear gas and rubber bullets to… / At least two people are killed and several others are injured in clashes between the Awami League and the Bangladesh Nationalist Party, with Shariatpur-1 MP Sayeed Ahmed Aslam present at the scene…</title>
       <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-29-f8566bd3fad6/</link>
@@ -33,28 +42,38 @@
       <media:content url="https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/bgb%20%281%29_0_0.jpg" medium="image" />
     </item>
     <item>
-      <title>2026 Spanish general election: Spaniards vote to elect the new members of the Congress of Deputies and the Senate in a snap election.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-29-98bcc2712153/</link>
-      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Spain"&gt;Spaniards&lt;/a&gt; vote to elect the new members of the &lt;a href="https://en.wikipedia.org/wiki/Congress_of_Deputies"&gt;Congress of Deputies&lt;/a&gt; and the &lt;a href="https://en.wikipedia.org/wiki/Senate_of_Spain"&gt;Senate&lt;/a&gt; in a snap election.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bbc.com/news/articles/cxvg29m9393do"&gt;BBC&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Spanish_general_election"&gt;2026 Spanish general election&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"&gt;Portal:Current events/2026 November 29&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_29&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-29:98bcc2712153</guid>
-      <pubDate>Sun, 29 Nov 2026 15:40:17 GMT</pubDate>
-      <category>Politics and elections</category>
-      <category>2026 Spanish general election</category>
-    </item>
-    <item>
       <title>2026 Swiss referendums: Swiss citizens vote on four ballot measures, deciding upon increases to the value-added tax for funding pensions, proposals to restrict fireworks to lower noise pollution, changes to taxes for…</title>
       <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-29-0c99b0c4f871/</link>
-      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Switzerland"&gt;Swiss&lt;/a&gt; citizens vote on four &lt;a href="https://en.wikipedia.org/wiki/Ballot_measures"&gt;ballot measures&lt;/a&gt;, deciding upon increases to the &lt;a href="https://en.wikipedia.org/wiki/Value-added_tax"&gt;value-added tax&lt;/a&gt; for funding &lt;a href="https://en.wikipedia.org/wiki/Pensions"&gt;pensions&lt;/a&gt;, proposals to restrict &lt;a href="https://en.wikipedia.org/wiki/Fireworks"&gt;fireworks&lt;/a&gt; to lower &lt;a href="https://en.wikipedia.org/wiki/Noise_pollution"&gt;noise pollution&lt;/a&gt;, changes to taxes for &lt;a href="https://en.wikipedia.org/wiki/Married_couples"&gt;married couples&lt;/a&gt;, and the potential easement of &lt;a href="https://en.wikipedia.org/wiki/Export_restrictions"&gt;export restrictions&lt;/a&gt; on weapons.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.msn.com/en-us/news/other/neutral-swiss-vote-on-easing-arms-export-rules/ar-AA2irqF8"&gt;AFP via MSN&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Switzerland"&gt;Swiss&lt;/a&gt; citizens vote on four &lt;a href="https://en.wikipedia.org/wiki/Ballot_measures"&gt;ballot measures&lt;/a&gt;, deciding upon increases to the &lt;a href="https://en.wikipedia.org/wiki/Value-added_tax"&gt;value-added tax&lt;/a&gt; for funding &lt;a href="https://en.wikipedia.org/wiki/Pensions"&gt;pensions&lt;/a&gt;, proposals to restrict &lt;a href="https://en.wikipedia.org/wiki/Fireworks"&gt;fireworks&lt;/a&gt; to lower &lt;a href="https://en.wikipedia.org/wiki/Noise_pollution"&gt;noise pollution&lt;/a&gt;, changes to taxes for &lt;a href="https://en.wikipedia.org/wiki/Married_couples"&gt;married couples&lt;/a&gt;, and the potential easement of &lt;a href="https://en.wikipedia.org/wiki/Export_restrictions"&gt;export restrictions&lt;/a&gt; on weapons. The firework initiative and the easement of export restrictions on weapons are accepted, while the value-added tax increase and joint taxation for married couples are rejected.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.msn.com/en-us/news/other/neutral-swiss-vote-on-easing-arms-export-rules/ar-AA2irqF8"&gt;AFP via MSN&lt;/a&gt;, &lt;a href="https://www.swissinfo.ch/eng/swiss-democracy/swiss-voters-agree-to-loosen-arms-export-rules/92443538"&gt;Swissinfo&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Swiss_referendums"&gt;2026 Swiss referendums&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"&gt;Portal:Current events/2026 November 29&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_29&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">wikipedia:en:2026-11-29:0c99b0c4f871</guid>
       <pubDate>Sun, 29 Nov 2026 15:40:17 GMT</pubDate>
       <category>Politics and elections</category>
       <category>2026 Swiss referendums</category>
+    </item>
+    <item>
+      <title>The death toll from the collapse of a six-storey building under construction in Baloch Colony, Karachi, Pakistan, rises to 16.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-29-0d9184516474/</link>
+      <description>&lt;p&gt;The death toll from the collapse of a six-storey building under construction in &lt;a href="https://en.wikipedia.org/wiki/Baloch_Colony"&gt;Baloch Colony&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Karachi"&gt;Karachi&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Pakistan"&gt;Pakistan&lt;/a&gt;, rises to 16.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://apnews.com/article/pakistan-karachi-building-collapse-death-toll-rises-0b6870d2da0b352655c3703afee02aab"&gt;AP&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"&gt;Portal:Current events/2026 November 29&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_29&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-11-29:0d9184516474</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Disasters and accidents</category>
+    </item>
+    <item>
+      <title>2026 Spanish general election: Spaniards vote to elect the new members of the Congress of Deputies and the Senate in a snap election.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-29-163170af39e2/</link>
+      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Spain"&gt;Spaniards&lt;/a&gt; vote to elect the new members of the &lt;a href="https://en.wikipedia.org/wiki/Congress_of_Deputies"&gt;Congress of Deputies&lt;/a&gt; and the &lt;a href="https://en.wikipedia.org/wiki/Senate_of_Spain"&gt;Senate&lt;/a&gt; in a snap election. Amid an historic turnout, preliminary counting indicates that the &lt;a href="https://en.wikipedia.org/wiki/Conservative"&gt;conservative&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/People%27s_Party_(Spain)"&gt;People's Party&lt;/a&gt;, led by &lt;a href="https://en.wikipedia.org/wiki/Leader_of_the_Opposition_(Spain)"&gt;opposition leader&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o"&gt;Alberto Núñez Feijóo&lt;/a&gt;, needs the support of &lt;a href="https://en.wikipedia.org/wiki/Santiago_Abascal"&gt;Santiago Abascal&lt;/a&gt;'s &lt;a href="https://en.wikipedia.org/wiki/Populist_right"&gt;populist right&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Vox_(political_party)"&gt;Vox&lt;/a&gt; in order to govern.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c"&gt;AP&lt;/a&gt;, &lt;a href="https://www.bbc.com/news/articles/cxvg29m9393do"&gt;BBC&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Spanish_general_election"&gt;2026 Spanish general election&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"&gt;Portal:Current events/2026 November 29&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_29&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-11-29:163170af39e2</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Politics and elections</category>
+      <category>2026 Spanish general election</category>
     </item>
     <item>
       <title>Attacks on health facilities during the Gaza war, Attacks on humanitarian workers: Médecins Sans Frontières (MSF) reports that an Israeli drone strike killed two of its security guards at a clinic in Gaza City.</title>
@@ -173,16 +192,16 @@
       <media:content url="https://live-production.wcms.abc-cdn.net.au/665aba88ba07e2f414029979af3a12b7?impolicy=wcms_watermark_news&amp;cropH=2813&amp;cropW=5000&amp;xPos=0&amp;yPos=260&amp;width=862&amp;height=485&amp;imformat=generic" medium="image" />
     </item>
     <item>
-      <title>Piracy off the coast of Somalia: Six gunmen from Somalia that were hiding among refugees in Yemen hijack Panama-flagged merchant vessel Marsa Virgo off Balhaf, Yemen.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-28-8d97fb87ff22/</link>
-      <description>&lt;p&gt;Six gunmen from &lt;a href="https://en.wikipedia.org/wiki/Somalia"&gt;Somalia&lt;/a&gt; that were hiding among refugees in &lt;a href="https://en.wikipedia.org/wiki/Yemen"&gt;Yemen&lt;/a&gt; hijack &lt;a href="https://en.wikipedia.org/wiki/Panama"&gt;Panama&lt;/a&gt;-&lt;a href="https://en.wikipedia.org/wiki/Flag_state"&gt;flagged&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Merchant_vessel"&gt;merchant vessel&lt;/a&gt; &lt;i&gt;Marsa Virgo&lt;/i&gt; off &lt;a href="https://en.wikipedia.org/wiki/Balhaf"&gt;Balhaf&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Yemen"&gt;Yemen&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.arabnews.com/middle-east/somali-pirates-hijack-uae-ship-off-yemen-coast-security-officials-3014353"&gt;AFP via Arab News&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Piracy_off_the_coast_of_Somalia"&gt;Piracy off the coast of Somalia&lt;/a&gt;&lt;/p&gt;
+      <title>2024–2026 Georgian protests: Tens of thousands rally in Georgia's capital of Tbilisi to mark the second anniversary of the Georgian Dream government halting its European Union accession bid—a move that sparked continuous…</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-28-07cf9582e596/</link>
+      <description>&lt;p&gt;Tens of thousands rally in Georgia's capital of &lt;a href="https://en.wikipedia.org/wiki/Tbilisi"&gt;Tbilisi&lt;/a&gt; to mark the second anniversary of the &lt;a href="https://en.wikipedia.org/wiki/Georgian_Dream"&gt;Georgian Dream&lt;/a&gt; government halting its &lt;a href="https://en.wikipedia.org/wiki/European_Union"&gt;European Union&lt;/a&gt; accession bid—a move that sparked continuous anti-government demonstrations and an escalating state crackdown.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path"&gt;Euronews&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2024%E2%80%932026_Georgian_protests"&gt;2024–2026 Georgian protests&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28"&gt;Portal:Current events/2026 November 28&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_28&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-28:8d97fb87ff22</guid>
+      <guid isPermaLink="false">wikipedia:en:2026-11-28:07cf9582e596</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Armed conflicts and attacks</category>
-      <category>Piracy off the coast of Somalia</category>
+      <category>Politics and elections</category>
+      <category>2024–2026 Georgian protests</category>
     </item>
     <item>
       <title>Aftermath of the July Uprising: Crowds vandalise and burn the homes of former Awami League MPs Habibur Rahman Habib and Ahmad Hossain in Dakshin Surma, Sylhet District, and Purbadhala, Netrokona District, Bangladesh. / In Dakshin Surma, Sylhet District unidentified attackers hurl a petrol bomb onto the roof of BNP MP MA Malek's (Sylhet-3) residence. / Several people are injured in clashes between the Awami League and the Bangladesh Nationalist Party in Mollahat Upazila, Bagerhat District, with police firing sound grenades to disperse them. / … (+1 more)</title>
@@ -203,6 +222,18 @@
       <category>Armed conflicts and attacks</category>
       <category>Aftermath of the July Uprising</category>
       <media:content url="https://media.prothomalo.com/prothomalo-english%2F2026-11-28%2F4hvdp2mh%2Fkamalbazar.avif?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;overlay=&amp;overlay_position=bottom&amp;overlay_width_pct=1" medium="image" />
+    </item>
+    <item>
+      <title>Piracy off the coast of Somalia: Six gunmen from Somalia that were hiding among refugees in Yemen hijack the Panama-flagged, United Arab Emirates-operated merchant vessel Marsa Virgo off Balhaf, Yemen.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-28-8d97fb87ff22/</link>
+      <description>&lt;p&gt;Six gunmen from &lt;a href="https://en.wikipedia.org/wiki/Somalia"&gt;Somalia&lt;/a&gt; that were hiding among refugees in &lt;a href="https://en.wikipedia.org/wiki/Yemen"&gt;Yemen&lt;/a&gt; hijack the &lt;a href="https://en.wikipedia.org/wiki/Panama"&gt;Panama&lt;/a&gt;-&lt;a href="https://en.wikipedia.org/wiki/Flag_state"&gt;flagged&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/United_Arab_Emirates"&gt;United Arab Emirates&lt;/a&gt;-operated &lt;a href="https://en.wikipedia.org/wiki/Merchant_vessel"&gt;merchant vessel&lt;/a&gt; &lt;i&gt;Marsa Virgo&lt;/i&gt; off &lt;a href="https://en.wikipedia.org/wiki/Balhaf"&gt;Balhaf&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Yemen"&gt;Yemen&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.arabnews.com/middle-east/somali-pirates-hijack-uae-ship-off-yemen-coast-security-officials-3014353"&gt;AFP via Arab News&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Piracy_off_the_coast_of_Somalia"&gt;Piracy off the coast of Somalia&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28"&gt;Portal:Current events/2026 November 28&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_28&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-11-28:8d97fb87ff22</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Armed conflicts and attacks</category>
+      <category>Piracy off the coast of Somalia</category>
     </item>
     <item>
       <title>Explosives belonging to mining companies explode at a depot in Asadabad, Kunar Province, Afghanistan, killing ten students and wounding 110 more people at a nearby school.</title>
@@ -299,11 +330,11 @@
       <category>Mexican drug war</category>
     </item>
     <item>
-      <title>Eight peruvian soldiers died and one was injuried after the crash of a military helicopter in a rural area of Departamento de Ayacucho,Peru.</title>
+      <title>Eight Peruvian soldiers die and one is injured after the crash of a military helicopter in a rural area of Ayacucho Department, Peru.</title>
       <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-27-0b44b7cb0c9d/</link>
-      <description>&lt;p&gt;&lt;a href="https://www.dw.com/es/ocho-militares-mueren-y-solo-uno-sobrevive-al-desplomarse-de-un-helic%C3%B3ptero-de-la-fuerza-a%C3%A9rea-en-per%C3%BA/a-80083254"&gt;&lt;img src="https://static.dw.com/image/68956046_6.jpg" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: Deutche Welle&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;Eight &lt;a href="https://en.wikipedia.org/wiki/Peruvian_Army"&gt;peruvian soldiers&lt;/a&gt; died and one was injuried after the crash of a military helicopter in a rural area of &lt;a href="https://en.wikipedia.org/w/index.php?title=Departamento_de_Ayacucho&amp;amp;action=edit&amp;amp;redlink=1"&gt;Departamento de Ayacucho&lt;/a&gt;,&lt;a href="https://en.wikipedia.org/wiki/Peru"&gt;Peru&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.dw.com/es/ocho-militares-mueren-y-solo-uno-sobrevive-al-desplomarse-de-un-helic%C3%B3ptero-de-la-fuerza-a%C3%A9rea-en-per%C3%BA/a-80083254"&gt;Deutche Welle&lt;/a&gt;&lt;/p&gt;
+      <description>&lt;p&gt;&lt;a href="https://www.dw.com/es/ocho-militares-mueren-y-solo-uno-sobrevive-al-desplomarse-de-un-helic%C3%B3ptero-de-la-fuerza-a%C3%A9rea-en-per%C3%BA/a-80083254"&gt;&lt;img src="https://static.dw.com/image/68956046_6.jpg" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: Deutsche Welle in Spanish&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;Eight &lt;a href="https://en.wikipedia.org/wiki/Peruvian_Army"&gt;Peruvian soldiers&lt;/a&gt; die and one is injured after the crash of a military helicopter in a rural area of &lt;a href="https://en.wikipedia.org/wiki/Department_of_Ayacucho"&gt;Ayacucho Department&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Peru"&gt;Peru&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.dw.com/es/ocho-militares-mueren-y-solo-uno-sobrevive-al-desplomarse-de-un-helic%C3%B3ptero-de-la-fuerza-a%C3%A9rea-en-per%C3%BA/a-80083254"&gt;Deutsche Welle in Spanish&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_27"&gt;Portal:Current events/2026 November 27&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_27&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">wikipedia:en:2026-11-27:0b44b7cb0c9d</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
@@ -323,9 +354,9 @@
       <category>Blue Nile campaign</category>
     </item>
     <item>
-      <title>The death toll from the collapse of an under construction building in Karachi, Sindh, Pakistan, increases to eight with at least ten others still missing.</title>
+      <title>The death toll from the collapse of an under-construction building in Karachi, Sindh, Pakistan, increases to eight, with at least ten others still missing.</title>
       <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-27-b4bbb8df4baa/</link>
-      <description>&lt;p&gt;The death toll from the collapse of an under construction building in &lt;a href="https://en.wikipedia.org/wiki/Karachi"&gt;Karachi&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Sindh"&gt;Sindh&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Pakistan"&gt;Pakistan&lt;/a&gt;, increases to eight with at least ten others still missing.&lt;/p&gt;
+      <description>&lt;p&gt;The death toll from the collapse of an under-construction building in &lt;a href="https://en.wikipedia.org/wiki/Karachi"&gt;Karachi&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Sindh"&gt;Sindh&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Pakistan"&gt;Pakistan&lt;/a&gt;, increases to eight, with at least ten others still missing.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://apnews.com/article/pakistan-building-collapse-karachi-933e70b96f643eff9964b1001d6643e4"&gt;AP&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_27"&gt;Portal:Current events/2026 November 27&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_27&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">wikipedia:en:2026-11-27:b4bbb8df4baa</guid>
@@ -432,15 +463,6 @@
       <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Nvidia"&gt;Nvidia&lt;/a&gt; reinstates &lt;b&gt;&lt;a href="https://en.wikipedia.org/wiki/Jensen_Huang"&gt;Jensen Huang&lt;/a&gt;&lt;/b&gt; as CEO after &lt;b&gt;&lt;a href="https://en.wikipedia.org/wiki/Jensen_Huang_scandal"&gt;a scandal&lt;/a&gt;&lt;/b&gt; in which he was allegedly targeted by a Chinese spy and had extramarital affairs.&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events"&gt;Portal:Current events&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">wikipedia:en:topic:d5d2e5634180</guid>
-      <pubDate>Thu, 26 Nov 2026 17:01:50 GMT</pubDate>
-      <category>Topics in the news</category>
-    </item>
-    <item>
-      <title>Mathematician Levent Alpöge, working with the AI model Claude, announces a formal proof of the Riemann hypothesis.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/topic-3c99926685d3/</link>
-      <description>&lt;p&gt;Mathematician &lt;a href="https://en.wikipedia.org/wiki/Levent_Alp%C3%B6ge"&gt;Levent Alpöge&lt;/a&gt;, working with the AI model &lt;a href="https://en.wikipedia.org/wiki/Claude_(AI)"&gt;Claude&lt;/a&gt;, announces &lt;a href="https://en.wikipedia.org/wiki/Alp%C3%B6ge%27s_proof_of_the_Riemann_hypothesis"&gt;a formal proof&lt;/a&gt; of the &lt;b&gt;&lt;a href="https://en.wikipedia.org/wiki/Riemann_hypothesis"&gt;Riemann hypothesis&lt;/a&gt;&lt;/b&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events"&gt;Portal:Current events&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:topic:3c99926685d3</guid>
       <pubDate>Thu, 26 Nov 2026 17:01:50 GMT</pubDate>
       <category>Topics in the news</category>
     </item>
@@ -600,30 +622,6 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
       <category>Politics and elections</category>
       <category>2026 Serbian presidential election</category>
-    </item>
-    <item>
-      <title>Anti-corruption campaign under Xi Jinping: At least 18 golf courses across China announce closures, including ten in Beijing, with many citing government orders following earlier restrictions on golf associated with paramount leader Xi…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-26-6eb4c225eb6a/</link>
-      <description>&lt;p&gt;At least 18 &lt;a href="https://en.wikipedia.org/wiki/Golf_in_China"&gt;golf courses&lt;/a&gt; across &lt;a href="https://en.wikipedia.org/wiki/China"&gt;China&lt;/a&gt; announce closures, including ten in &lt;a href="https://en.wikipedia.org/wiki/Beijing"&gt;Beijing&lt;/a&gt;, with many citing &lt;a href="https://en.wikipedia.org/wiki/State_Council_of_China"&gt;government&lt;/a&gt; orders following earlier restrictions on golf associated with &lt;a href="https://en.wikipedia.org/wiki/Paramount_leader"&gt;paramount leader&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Xi_Jinping"&gt;Xi Jinping&lt;/a&gt;'s anti-&lt;a href="https://en.wikipedia.org/wiki/Corruption_in_China"&gt;corruption&lt;/a&gt; campaign.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.france24.com/en/live-news/20261126-china-shuts-down-golf-courses-in-apparent-new-clampdown"&gt;AFP via France 24&lt;/a&gt;, &lt;a href="https://www.telegraph.co.uk/world-news/2026/11/26/china-golf-courses-ccp-western-elites-xi-jinping-corruption/"&gt;The Daily Telegraph&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Anti-corruption_campaign_under_Xi_Jinping"&gt;Anti-corruption campaign under Xi Jinping&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_26"&gt;Portal:Current events/2026 November 26&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_26&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-26:6eb4c225eb6a</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Politics and elections</category>
-      <category>Anti-corruption campaign under Xi Jinping</category>
-    </item>
-    <item>
-      <title>Next Guinea-Bissau general election: The Bissau-Guinean military government postpones presidential and legislative elections from December 2026 to November 2028, citing inadequate resources and logistical preparations, delaying its…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-26-40925f2fefa6/</link>
-      <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/Guinea-Bissau"&gt;Bissau-Guinean&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/High_Military_Command_for_the_Restoration_of_National_Security_and_Public_Order"&gt;military government&lt;/a&gt; postpones &lt;a href="https://en.wikipedia.org/wiki/President_of_Guinea-Bissau"&gt;presidential&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/National_People%27s_Assembly_(Guinea-Bissau)"&gt;legislative&lt;/a&gt; elections from December 2026 to November 2028, citing inadequate resources and logistical preparations, delaying its transition to civilian rule following the &lt;a href="https://en.wikipedia.org/wiki/2025_Guinea-Bissau_coup_d%27%C3%A9tat"&gt;November 2025 coup&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.reuters.com/world/africa/guinea-bissau-delays-elections-extending-military-led-transition-year-after-coup-2026-11-26/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Next_Guinea-Bissau_general_election"&gt;Next Guinea-Bissau general election&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_26"&gt;Portal:Current events/2026 November 26&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_26&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-26:40925f2fefa6</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Politics and elections</category>
-      <category>Next Guinea-Bissau general election</category>
     </item>
   </channel>
 </rss>

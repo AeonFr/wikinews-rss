@@ -130,9 +130,9 @@
    }
   },
   "https://apnews.com/article/afghanistan-school-explosion-843fe51fe82d739eab076b2fbd4d8eb0": {
-   "checked": "2026-11-28T23:44:20Z",
+   "checked": "2026-11-30T00:25:36Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://apnews.com/article/africa-cup-final-afcon-senegal-morocco-cas-d3804e3923ec1b7e5ca846806e8d6040": {
    "checked": "2026-11-27T01:47:24Z",
@@ -140,9 +140,9 @@
    "fails": 3
   },
   "https://apnews.com/article/albania-antigovernment-protest-rama-6f9308aae6e5919cdd8b921c1e1287e3": {
-   "checked": "2026-11-28T23:44:20Z",
+   "checked": "2026-11-30T00:25:36Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://apnews.com/article/ao3-fandom-archive-transformative-9e752c2cf91409434fcde7188140d066": {
    "checked": "2026-11-22T10:14:34Z",
@@ -435,14 +435,19 @@
    "fails": 3
   },
   "https://apnews.com/article/pakistan-building-collapse-karachi-933e70b96f643eff9964b1001d6643e4": {
-   "checked": "2026-11-28T23:44:20Z",
+   "checked": "2026-11-30T00:25:36Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://apnews.com/article/pakistan-construction-building-collapse-karachi-3b1555a055cfee2e3299edde37c821b9": {
    "checked": "2026-11-29T15:40:17Z",
    "error": "HTTP 403",
    "fails": 3
+  },
+  "https://apnews.com/article/pakistan-karachi-building-collapse-death-toll-rises-0b6870d2da0b352655c3703afee02aab": {
+   "checked": "2026-11-30T00:25:36Z",
+   "error": "HTTP 403",
+   "fails": 1
   },
   "https://apnews.com/article/pakistan-militants-attack-kohat-afghanistan-police-ttp-260c8876601c767a4111b17fa9dd255c": {
    "checked": "2026-11-22T10:14:34Z",
@@ -563,6 +568,11 @@
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
    "fails": 3
+  },
+  "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c": {
+   "checked": "2026-11-30T00:25:36Z",
+   "error": "HTTP 403",
+   "fails": 1
   },
   "https://apnews.com/article/spain-police-killed-explosive-e16086184fbee0e74f9e4b8e9992e075": {
    "checked": "2026-11-22T10:14:34Z",
@@ -1363,9 +1373,9 @@
    "fails": 3
   },
   "https://sudantribune.com/article/321717": {
-   "checked": "2026-11-28T23:44:20Z",
+   "checked": "2026-11-30T00:25:36Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://thefinancialexpress.com.bd/national/ex-al-mps-house-looted-set-on-fire-in-feni": {
    "checked": "2026-11-19T19:33:46Z",
@@ -1591,9 +1601,9 @@
    "fails": 3
   },
   "https://www.aa.com.tr/en/middle-east/israeli-occupiers-shoot-3-palestinians-seize-homes-in-west-bank-attacks/4141726": {
-   "checked": "2026-11-28T23:44:20Z",
+   "checked": "2026-11-30T00:25:36Z",
    "error": "no title",
-   "fails": 1
+   "fails": 2
   },
   "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-50-houthi-military-targets-across-yemen/4139651": {
    "checked": "2026-11-29T15:40:17Z",
@@ -1653,9 +1663,9 @@
    "fails": 3
   },
   "https://www.afp.com/en/albanian-police-clash-anti-govt-protesters-tirana": {
-   "checked": "2026-11-28T23:44:20Z",
+   "checked": "2026-11-30T00:25:36Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://www.afp.com/en/australia-adopt-mandatory-ai-safeguards": {
    "checked": "2026-11-22T10:14:34Z",
@@ -1753,9 +1763,9 @@
    "fails": 3
   },
   "https://www.afp.com/en/four-myanmar-airstrikes-3-days-leave-scores-dead": {
-   "checked": "2026-11-28T23:44:20Z",
+   "checked": "2026-11-30T00:25:36Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://www.afp.com/en/france-braces-protests-yellow-vests-urge-mass-disobedience": {
    "checked": "2026-11-22T23:39:34Z",
@@ -1833,9 +1843,9 @@
    "fails": 3
   },
   "https://www.afp.com/en/polls-close-china-critic-close-election-race-taipei-mayor": {
-   "checked": "2026-11-28T23:44:20Z",
+   "checked": "2026-11-30T00:25:36Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://www.afp.com/en/portuguese-police-clash-housing-protesters-arrest-13": {
    "checked": "2026-11-23T18:24:10Z",
@@ -1878,9 +1888,9 @@
    "fails": 3
   },
   "https://www.afp.com/en/un-backed-court-rejects-argentine-bid-halt-falklands-oil-project": {
-   "checked": "2026-11-28T23:44:20Z",
+   "checked": "2026-11-30T00:25:36Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://www.afp.com/en/us-army-detonates-toxic-explosives-iowa-despite-contamination-fears": {
    "checked": "2026-11-28T16:37:09Z",
@@ -2587,9 +2597,9 @@
    "fails": 3
   },
   "https://www.arabnews.com/world/paraguay-ex-minister-arrested-in-latest-bank-failure-fallout-3014318": {
-   "checked": "2026-11-28T23:44:20Z",
+   "checked": "2026-11-30T00:25:36Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://www.arabnews.com/world/philippines-seizes-200-kg-of-methamphetamine-at-manila-port-3009754": {
    "checked": "2026-11-22T23:39:34Z",
@@ -2607,9 +2617,9 @@
    "fails": 3
   },
   "https://www.axios.com/2026/11/25/macys-thanksgiving-parade-2026-balloons-weather": {
-   "checked": "2026-11-28T16:37:09Z",
+   "checked": "2026-11-30T00:25:36Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://www.axios.com/local/san-antonio/2026/11/04/texas-governor-race-results-hinojosa-abbott": {
    "checked": "2026-11-22T23:39:34Z",
@@ -3530,9 +3540,9 @@
    "fails": 3
   },
   "https://www.eluniversal.com.mx/mundo/presidente-de-colombia-acusa-a-disidentes-de-las-farc-de-atentado-que-devasto-villavicencio-ataque-ensombrece-aniversario-de-paz/": {
-   "checked": "2026-11-28T16:37:09Z",
+   "checked": "2026-11-30T00:25:36Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.engadget.com/2301941/binance-hacked-for-estimated-6-3-billion-in-record-crypto-theft/": {
    "checked": "2026-11-21T14:45:33Z",
@@ -3604,9 +3614,9 @@
    }
   },
   "https://www.espn.com/soccer/story/_/id/50610452/marseille-levski-sofia-violence-uefa-europa-league": {
-   "checked": "2026-11-28T23:44:20Z",
+   "checked": "2026-11-30T00:25:36Z",
    "error": "no title",
-   "fails": 1
+   "fails": 2
   },
   "https://www.euronews.com/2026/10/24/thousands-protest-against-far-right-national-rally-congress-in-france": {
    "checked": "2026-11-21T23:26:18Z",
@@ -3689,6 +3699,15 @@
     "title": "Former Costa Concordia captain released from prison on probation"
    }
   },
+  "https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path": {
+   "checked": "2026-11-30T00:25:36Z",
+   "preview": {
+    "description": "The demonstration marks two years since the Georgian government suspended EU accession efforts, triggering a wave of anti-government protests that have been met with an increasingly severe crackdown. #EuropeNews",
+    "image": "https://images.euronews.com/articles/stories/10/01/27/06/1200x675_cmsv2_4c715ca4-7279-51bb-96fe-410fd9ec8536-10012706.jpg",
+    "site": "euronews",
+    "title": "Tens of thousands rally in Georgia to demand return to EU path"
+   }
+  },
   "https://www.excelsior.com.mx/nacional/abaten-lider-cartel-nuevo-imperio-eu-acuso-proteger-capo-exatleta": {
    "checked": "2026-11-20T15:34:54Z",
    "preview": {
@@ -3709,9 +3728,9 @@
    "fails": 3
   },
   "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/libertadores-final-review": {
-   "checked": "2026-11-28T23:44:20Z",
+   "checked": "2026-11-30T00:25:36Z",
    "error": "no title",
-   "fails": 1
+   "fails": 2
   },
   "https://www.firstpost.com/business/french-bank-hit-by-cyberattack-hackers-siphon-off-nearly-112-million-14058157.html": {
    "checked": "2026-11-22T23:39:34Z",
@@ -5049,9 +5068,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/africa/suspected-militants-kill-least-30-nigerias-niger-state-residents-say-2026-11-25/": {
-   "checked": "2026-11-28T16:37:09Z",
+   "checked": "2026-11-30T00:25:36Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/africa/us-imposes-sanctions-rwandas-ministry-defense-2026-10-28/": {
    "checked": "2026-11-23T18:24:10Z",
@@ -5710,6 +5729,15 @@
     "image": "https://www.stvincenttimes.com/wp-content/uploads/2026/11/886732093_1861121748667045_8319016949773276721_n.jpeg",
     "site": "St Vincent Times",
     "title": "Mitchell's NDC wins 14 of 15 seats in Grenada election"
+   }
+  },
+  "https://www.swissinfo.ch/eng/swiss-democracy/swiss-voters-agree-to-loosen-arms-export-rules/92443538": {
+   "checked": "2026-11-30T00:25:36Z",
+   "preview": {
+    "description": "A proposal to loosen the law on war materiel was successful on Sunday, while a VAT hike to fund pension payments was rejected by voters.",
+    "image": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/11/keystone-highres-165010115.jpg?ver=76647227&fit=1200,820",
+    "site": "SWI swissinfo.ch",
+    "title": "Swiss voters agree to loosen arms export rules"
    }
   },
   "https://www.swissinfo.ch/eng/swiss-politics/zurich-and-basel-protests-turn-violent/92308905": {

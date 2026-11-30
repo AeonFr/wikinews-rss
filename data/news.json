@@ -7,6 +7,36 @@
  "stories": [
   {
    "article": {
+    "extract": "This article summarises results of the 7 November 2026 New Zealand general election, including both party vote and electorate vote outcomes.",
+    "title": "Results of the 2026 New Zealand general election",
+    "url": "https://en.wikipedia.org/wiki/Results_of_the_2026_New_Zealand_general_election"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-62fd50b4c838",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/New_Zealand_National_Party\">National Party</a> <i>(leader <a href=\"https://en.wikipedia.org/wiki/Christopher_Luxon\">Christopher Luxon</a> pictured)</i> <b><a href=\"https://en.wikipedia.org/wiki/Results_of_the_2026_New_Zealand_general_election\">wins</a></b> a plurality of seats but the incumbent <a href=\"https://en.wikipedia.org/wiki/Sixth_National_Government_of_New_Zealand\">coalition government</a> falls short of a majority in <b><a href=\"https://en.wikipedia.org/wiki/2026_New_Zealand_general_election\">the New Zealand general election</a></b>.",
+     "id": "topic-62fd50b4c838",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-62fd50b4c838",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-11-30T00:25:36Z",
+   "title": "The National Party wins a plurality of seats but the incumbent coalition government falls short of a majority in the New Zealand general election."
+  },
+  {
+   "article": {
     "extract": "Significant political, constitutional, and social changes in Bangladesh followed the July Uprising of 2024 and the resignation of Prime Minister Sheikh Hasina. The uprising was initially sparked by widespread public protests and calls for reform, led to major changes in Bangladesh's political landscape.",
     "location": "Bangladesh (with spillovers in India)",
     "title": "Aftermath of the July Uprising",
@@ -123,7 +153,7 @@
    },
    "more_articles": [
     {
-     "extract": "A series of labour demonstrations organized by workers in the ready-made garment industry have taken place in Bangladesh, demanding an increase in the sector's minimum monthly wage from ৳12,500 (US$100) to ৳30,000 (US$240). Began in August 2026, the protests escalated in late-October and early-November 2026 in the industrial areas of Ashulia, Gazipur and Dhaka.",
+     "extract": "A series of labour demonstrations organized by workers in the ready-made garment industry have taken place in Bangladesh, demanding an increase in the sector's minimum monthly wage from ৳12,500 (US$100) to ৳30,000 (US$240). The protests began in August 2026, and escalated in late-October and early-November 2026 in the industrial areas of Ashulia, Gazipur and Dhaka.",
      "location": "Greater Dhaka, Bangladesh",
      "title": "2026 Bangladesh garment workers protests",
      "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_garment_workers_protests"
@@ -134,25 +164,113 @@
   },
   {
    "article": {
-    "extract": "A general election is currently being held in Spain on 29 November 2026 to elect the members of the 16th Cortes Generales under the Spanish Constitution of 1978. All 350 seats in the Congress of Deputies will be up for election, as well as 209 of 267 seats in the Senate.",
-    "title": "2026 Spanish general election",
-    "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
+    "extract": "Several referendums were held in Switzerland during 2026, with national votes on 8 March, 14 June, 27 September and one planned for 29 November.",
+    "title": "2026 Swiss referendums",
+    "url": "https://en.wikipedia.org/wiki/2026_Swiss_referendums"
    },
    "categories": [
     "Politics and elections"
    ],
-   "group": "2026-11-29-98bcc2712153",
+   "group": "2026-11-29-0c99b0c4f871",
    "headlines": [
     {
      "category": "Politics and elections",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Spain\">Spaniards</a> vote to elect the new members of the <a href=\"https://en.wikipedia.org/wiki/Congress_of_Deputies\">Congress of Deputies</a> and the <a href=\"https://en.wikipedia.org/wiki/Senate_of_Spain\">Senate</a> in a snap election.",
-     "id": "2026-11-29-98bcc2712153",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Switzerland\">Swiss</a> citizens vote on four <a href=\"https://en.wikipedia.org/wiki/Ballot_measures\">ballot measures</a>, deciding upon increases to the <a href=\"https://en.wikipedia.org/wiki/Value-added_tax\">value-added tax</a> for funding <a href=\"https://en.wikipedia.org/wiki/Pensions\">pensions</a>, proposals to restrict <a href=\"https://en.wikipedia.org/wiki/Fireworks\">fireworks</a> to lower <a href=\"https://en.wikipedia.org/wiki/Noise_pollution\">noise pollution</a>, changes to taxes for <a href=\"https://en.wikipedia.org/wiki/Married_couples\">married couples</a>, and the potential easement of <a href=\"https://en.wikipedia.org/wiki/Export_restrictions\">export restrictions</a> on weapons. The firework initiative and the easement of export restrictions on weapons are accepted, while the value-added tax increase and joint taxation for married couples are rejected.",
+     "id": "2026-11-29-0c99b0c4f871",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_29&action=history",
       "title": "Portal:Current events/2026 November 29",
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"
      },
      "sources": [
+      {
+       "name": "AFP via MSN",
+       "url": "https://www.msn.com/en-us/news/other/neutral-swiss-vote-on-easing-arms-export-rules/ar-AA2irqF8"
+      },
+      {
+       "name": "Swissinfo",
+       "url": "https://www.swissinfo.ch/eng/swiss-democracy/swiss-voters-agree-to-loosen-arms-export-rules/92443538"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Swiss referendums",
+       "links": [
+        {
+         "label": "2026 Swiss referendums",
+         "url": "https://en.wikipedia.org/wiki/2026_Swiss_referendums"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Swiss_referendums"
+      }
+     ]
+    }
+   ],
+   "id": "2026-11-29-0c99b0c4f871",
+   "image": {
+    "link": "https://www.swissinfo.ch/eng/swiss-democracy/swiss-voters-agree-to-loosen-arms-export-rules/92443538",
+    "source": "Swissinfo",
+    "url": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/11/keystone-highres-165010115.jpg?ver=76647227&fit=1200,820"
+   },
+   "more_articles": [],
+   "pub_date": "2026-11-29T15:40:17Z",
+   "title": "2026 Swiss referendums: Swiss citizens vote on four ballot measures, deciding upon increases to the value-added tax for funding pensions, proposals to restrict fireworks to lower noise pollution, changes to taxes for…"
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-11-29-0d9184516474",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "The death toll from the collapse of a six-storey building under construction in <a href=\"https://en.wikipedia.org/wiki/Baloch_Colony\">Baloch Colony</a>, <a href=\"https://en.wikipedia.org/wiki/Karachi\">Karachi</a>, <a href=\"https://en.wikipedia.org/wiki/Pakistan\">Pakistan</a>, rises to 16.",
+     "id": "2026-11-29-0d9184516474",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_29&action=history",
+      "title": "Portal:Current events/2026 November 29",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/pakistan-karachi-building-collapse-death-toll-rises-0b6870d2da0b352655c3703afee02aab"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-11-29-0d9184516474",
+   "more_articles": [],
+   "pub_date": "2026-11-29T00:00:00Z",
+   "title": "The death toll from the collapse of a six-storey building under construction in Baloch Colony, Karachi, Pakistan, rises to 16."
+  },
+  {
+   "article": {
+    "extract": "A general election was held in Spain on 29 November 2026 to elect the members of the 16th Cortes Generales under the Spanish Constitution of 1978. All 350 seats in the Congress of Deputies will be up for election, as well as 209 of 267 seats in the Senate.",
+    "title": "2026 Spanish general election",
+    "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
+   },
+   "categories": [
+    "Politics and elections"
+   ],
+   "group": "2026-11-29-163170af39e2",
+   "headlines": [
+    {
+     "category": "Politics and elections",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Spain\">Spaniards</a> vote to elect the new members of the <a href=\"https://en.wikipedia.org/wiki/Congress_of_Deputies\">Congress of Deputies</a> and the <a href=\"https://en.wikipedia.org/wiki/Senate_of_Spain\">Senate</a> in a snap election. Amid an historic turnout, preliminary counting indicates that the <a href=\"https://en.wikipedia.org/wiki/Conservative\">conservative</a> <a href=\"https://en.wikipedia.org/wiki/People%27s_Party_(Spain)\">People's Party</a>, led by <a href=\"https://en.wikipedia.org/wiki/Leader_of_the_Opposition_(Spain)\">opposition leader</a> <a href=\"https://en.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o\">Alberto Núñez Feijóo</a>, needs the support of <a href=\"https://en.wikipedia.org/wiki/Santiago_Abascal\">Santiago Abascal</a>'s <a href=\"https://en.wikipedia.org/wiki/Populist_right\">populist right</a> <a href=\"https://en.wikipedia.org/wiki/Vox_(political_party)\">Vox</a> in order to govern.",
+     "id": "2026-11-29-163170af39e2",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_29&action=history",
+      "title": "Portal:Current events/2026 November 29",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c"
+      },
       {
        "name": "BBC",
        "url": "https://www.bbc.com/news/articles/cxvg29m9393do"
@@ -172,60 +290,15 @@
      ]
     }
    ],
-   "id": "2026-11-29-98bcc2712153",
+   "id": "2026-11-29-163170af39e2",
    "image": {
     "link": "https://www.bbc.com/news/articles/cxvg29m9393do",
     "source": "BBC",
     "url": "https://ichef.bbci.co.uk/news/1024/branded_news/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg"
    },
    "more_articles": [],
-   "pub_date": "2026-11-29T15:40:17Z",
+   "pub_date": "2026-11-29T00:00:00Z",
    "title": "2026 Spanish general election: Spaniards vote to elect the new members of the Congress of Deputies and the Senate in a snap election."
-  },
-  {
-   "article": {
-    "extract": "Several referendums were held in Switzerland during 2026, with national votes on 8 March, 14 June, 27 September and one planned for 29 November.",
-    "title": "2026 Swiss referendums",
-    "url": "https://en.wikipedia.org/wiki/2026_Swiss_referendums"
-   },
-   "categories": [
-    "Politics and elections"
-   ],
-   "group": "2026-11-29-0c99b0c4f871",
-   "headlines": [
-    {
-     "category": "Politics and elections",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Switzerland\">Swiss</a> citizens vote on four <a href=\"https://en.wikipedia.org/wiki/Ballot_measures\">ballot measures</a>, deciding upon increases to the <a href=\"https://en.wikipedia.org/wiki/Value-added_tax\">value-added tax</a> for funding <a href=\"https://en.wikipedia.org/wiki/Pensions\">pensions</a>, proposals to restrict <a href=\"https://en.wikipedia.org/wiki/Fireworks\">fireworks</a> to lower <a href=\"https://en.wikipedia.org/wiki/Noise_pollution\">noise pollution</a>, changes to taxes for <a href=\"https://en.wikipedia.org/wiki/Married_couples\">married couples</a>, and the potential easement of <a href=\"https://en.wikipedia.org/wiki/Export_restrictions\">export restrictions</a> on weapons.",
-     "id": "2026-11-29-0c99b0c4f871",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_29&action=history",
-      "title": "Portal:Current events/2026 November 29",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"
-     },
-     "sources": [
-      {
-       "name": "AFP via MSN",
-       "url": "https://www.msn.com/en-us/news/other/neutral-swiss-vote-on-easing-arms-export-rules/ar-AA2irqF8"
-      }
-     ],
-     "topics": [
-      {
-       "label": "2026 Swiss referendums",
-       "links": [
-        {
-         "label": "2026 Swiss referendums",
-         "url": "https://en.wikipedia.org/wiki/2026_Swiss_referendums"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/2026_Swiss_referendums"
-      }
-     ]
-    }
-   ],
-   "id": "2026-11-29-0c99b0c4f871",
-   "more_articles": [],
-   "pub_date": "2026-11-29T15:40:17Z",
-   "title": "2026 Swiss referendums: Swiss citizens vote on four ballot measures, deciding upon increases to the value-added tax for funding pensions, proposals to restrict fireworks to lower noise pollution, changes to taxes for…"
   },
   {
    "article": {
@@ -764,7 +837,7 @@
    "id": "2026-11-28-94d2fa6622e6",
    "more_articles": [
     {
-     "extract": "The 2026 Copa Libertadores final was the decisive match of the 2026 Copa Libertadores, the 67th edition of South America's premier club association football tournament organized by CONMEBOL. The match was played by Brazilian club Palmeiras and Argentine team Estudiantes de La Plata on 28 November 2026 at Estadio Centenario in Montevideo, Uruguay. Palmeiras defeated Estudiantes LP 1–0 in the match to win their fourth Copa Libertadores title.",
+     "extract": "The 2026 Copa Libertadores final was the decisive match of the 2026 Copa Libertadores, the 67th edition of South America's premier club association football tournament organized by CONMEBOL. The match was played by Brazilian club Palmeiras and Argentine team Estudiantes de La Plata on 28 November 2026 at Estadio Centenario in Montevideo, Uruguay. Palmeiras defeated Estudiantes 1–0 in the match to win their fourth Copa Libertadores title.",
      "title": "2026 Copa Libertadores final",
      "url": "https://en.wikipedia.org/wiki/2026_Copa_Libertadores_final"
     },
@@ -861,20 +934,20 @@
   },
   {
    "article": {
-    "extract": "Piracy occurs in the Gulf of Aden, Guardafui Channel, and Indian Ocean, in Somali territorial waters and other surrounding places and has a long troubled history with different perspectives from different communities. It was initially a threat to international fishing vessels during the early 2000s, only to rapidly escalate and expand to international shipping during the War in Somalia (2006–2009).",
-    "location": "Gulf of Aden, Guardafui Channel, Bab-el-Mandeb, Arabian Sea, Indian Ocean",
-    "title": "Piracy off the coast of Somalia",
-    "url": "https://en.wikipedia.org/wiki/Piracy_off_the_coast_of_Somalia"
+    "extract": "The 2024–2026 Georgian protests (Georgian: საქართველოს საპროტესტო აქციები, romanized: sakartvelos sap’rot’est’o aktsiebi) began on 28 October 2024 after the preliminary official results of the parliamentary election of 26 October were announced. The ruling Georgian Dream party, led by Bidzina Ivanishvili, declared victory according to those results.",
+    "location": "Georgia (Tbilisi, Kutaisi, Batumi, Zugdidi, Telavi and other cities); Diaspora: Various cities in European Union and United States.",
+    "title": "2024–2026 Georgian protests",
+    "url": "https://en.wikipedia.org/wiki/2024%E2%80%932026_Georgian_protests"
    },
    "categories": [
-    "Armed conflicts and attacks"
+    "Politics and elections"
    ],
-   "group": "2026-11-28-8d97fb87ff22",
+   "group": "2026-11-28-07cf9582e596",
    "headlines": [
     {
-     "category": "Armed conflicts and attacks",
-     "html": "Six gunmen from <a href=\"https://en.wikipedia.org/wiki/Somalia\">Somalia</a> that were hiding among refugees in <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a> hijack <a href=\"https://en.wikipedia.org/wiki/Panama\">Panama</a>-<a href=\"https://en.wikipedia.org/wiki/Flag_state\">flagged</a> <a href=\"https://en.wikipedia.org/wiki/Merchant_vessel\">merchant vessel</a> <i>Marsa Virgo</i> off <a href=\"https://en.wikipedia.org/wiki/Balhaf\">Balhaf</a>, <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a>.",
-     "id": "2026-11-28-8d97fb87ff22",
+     "category": "Politics and elections",
+     "html": "Tens of thousands rally in Georgia's capital of <a href=\"https://en.wikipedia.org/wiki/Tbilisi\">Tbilisi</a> to mark the second anniversary of the <a href=\"https://en.wikipedia.org/wiki/Georgian_Dream\">Georgian Dream</a> government halting its <a href=\"https://en.wikipedia.org/wiki/European_Union\">European Union</a> accession bid—a move that sparked continuous anti-government demonstrations and an escalating state crackdown.",
+     "id": "2026-11-28-07cf9582e596",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_28&action=history",
       "title": "Portal:Current events/2026 November 28",
@@ -882,28 +955,33 @@
      },
      "sources": [
       {
-       "name": "AFP via Arab News",
-       "url": "https://www.arabnews.com/middle-east/somali-pirates-hijack-uae-ship-off-yemen-coast-security-officials-3014353"
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path"
       }
      ],
      "topics": [
       {
-       "label": "Piracy off the coast of Somalia",
+       "label": "2024–2026 Georgian protests",
        "links": [
         {
-         "label": "Piracy off the coast of Somalia",
-         "url": "https://en.wikipedia.org/wiki/Piracy_off_the_coast_of_Somalia"
+         "label": "2024–2026 Georgian protests",
+         "url": "https://en.wikipedia.org/wiki/2024%E2%80%932026_Georgian_protests"
         }
        ],
-       "url": "https://en.wikipedia.org/wiki/Piracy_off_the_coast_of_Somalia"
+       "url": "https://en.wikipedia.org/wiki/2024%E2%80%932026_Georgian_protests"
       }
      ]
     }
    ],
-   "id": "2026-11-28-8d97fb87ff22",
+   "id": "2026-11-28-07cf9582e596",
+   "image": {
+    "link": "https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path",
+    "source": "Euronews",
+    "url": "https://images.euronews.com/articles/stories/10/01/27/06/1200x675_cmsv2_4c715ca4-7279-51bb-96fe-410fd9ec8536-10012706.jpg"
+   },
    "more_articles": [],
    "pub_date": "2026-11-28T00:00:00Z",
-   "title": "Piracy off the coast of Somalia: Six gunmen from Somalia that were hiding among refugees in Yemen hijack Panama-flagged merchant vessel Marsa Virgo off Balhaf, Yemen."
+   "title": "2024–2026 Georgian protests: Tens of thousands rally in Georgia's capital of Tbilisi to mark the second anniversary of the Georgian Dream government halting its European Union accession bid—a move that sparked continuous…"
   },
   {
    "article": {
@@ -1043,6 +1121,52 @@
    "more_articles": [],
    "pub_date": "2026-11-28T00:00:00Z",
    "title": "Aftermath of the July Uprising: Crowds vandalise and burn the homes of former Awami League MPs Habibur Rahman Habib and Ahmad Hossain in Dakshin Surma, Sylhet District, and Purbadhala, Netrokona District, Bangladesh. / In Dakshin Surma, Sylhet District unidentified attackers hurl a petrol bomb onto the roof of BNP MP MA Malek's (Sylhet-3) residence. / Several people are injured in clashes between the Awami League and the Bangladesh Nationalist Party in Mollahat Upazila, Bagerhat District, with police firing sound grenades to disperse them. / … (+1 more)"
+  },
+  {
+   "article": {
+    "extract": "Piracy occurs in the Gulf of Aden, Guardafui Channel, and Indian Ocean, in Somali territorial waters and other surrounding places and has a long troubled history with different perspectives from different communities. It was initially a threat to international fishing vessels during the early 2000s, only to rapidly escalate and expand to international shipping during the War in Somalia (2006–2009).",
+    "location": "Gulf of Aden, Guardafui Channel, Bab-el-Mandeb, Arabian Sea, Indian Ocean",
+    "title": "Piracy off the coast of Somalia",
+    "url": "https://en.wikipedia.org/wiki/Piracy_off_the_coast_of_Somalia"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-11-28-8d97fb87ff22",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Six gunmen from <a href=\"https://en.wikipedia.org/wiki/Somalia\">Somalia</a> that were hiding among refugees in <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a> hijack the <a href=\"https://en.wikipedia.org/wiki/Panama\">Panama</a>-<a href=\"https://en.wikipedia.org/wiki/Flag_state\">flagged</a>, <a href=\"https://en.wikipedia.org/wiki/United_Arab_Emirates\">United Arab Emirates</a>-operated <a href=\"https://en.wikipedia.org/wiki/Merchant_vessel\">merchant vessel</a> <i>Marsa Virgo</i> off <a href=\"https://en.wikipedia.org/wiki/Balhaf\">Balhaf</a>, <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a>.",
+     "id": "2026-11-28-8d97fb87ff22",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_28&action=history",
+      "title": "Portal:Current events/2026 November 28",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28"
+     },
+     "sources": [
+      {
+       "name": "AFP via Arab News",
+       "url": "https://www.arabnews.com/middle-east/somali-pirates-hijack-uae-ship-off-yemen-coast-security-officials-3014353"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Piracy off the coast of Somalia",
+       "links": [
+        {
+         "label": "Piracy off the coast of Somalia",
+         "url": "https://en.wikipedia.org/wiki/Piracy_off_the_coast_of_Somalia"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Piracy_off_the_coast_of_Somalia"
+      }
+     ]
+    }
+   ],
+   "id": "2026-11-28-8d97fb87ff22",
+   "more_articles": [],
+   "pub_date": "2026-11-28T00:00:00Z",
+   "title": "Piracy off the coast of Somalia: Six gunmen from Somalia that were hiding among refugees in Yemen hijack the Panama-flagged, United Arab Emirates-operated merchant vessel Marsa Virgo off Balhaf, Yemen."
   },
   {
    "article": null,
@@ -1440,7 +1564,7 @@
    "headlines": [
     {
      "category": "Disasters and accidents",
-     "html": "Eight <a href=\"https://en.wikipedia.org/wiki/Peruvian_Army\">peruvian soldiers</a> died and one was injuried after the crash of a military helicopter in a rural area of <a href=\"https://en.wikipedia.org/w/index.php?title=Departamento_de_Ayacucho&amp;action=edit&amp;redlink=1\">Departamento de Ayacucho</a>,<a href=\"https://en.wikipedia.org/wiki/Peru\">Peru</a>.",
+     "html": "Eight <a href=\"https://en.wikipedia.org/wiki/Peruvian_Army\">Peruvian soldiers</a> die and one is injured after the crash of a military helicopter in a rural area of <a href=\"https://en.wikipedia.org/wiki/Department_of_Ayacucho\">Ayacucho Department</a>, <a href=\"https://en.wikipedia.org/wiki/Peru\">Peru</a>.",
      "id": "2026-11-27-0b44b7cb0c9d",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_27&action=history",
@@ -1449,7 +1573,7 @@
      },
      "sources": [
       {
-       "name": "Deutche Welle",
+       "name": "Deutsche Welle in Spanish",
        "url": "https://www.dw.com/es/ocho-militares-mueren-y-solo-uno-sobrevive-al-desplomarse-de-un-helic%C3%B3ptero-de-la-fuerza-a%C3%A9rea-en-per%C3%BA/a-80083254"
       }
      ],
@@ -1459,12 +1583,12 @@
    "id": "2026-11-27-0b44b7cb0c9d",
    "image": {
     "link": "https://www.dw.com/es/ocho-militares-mueren-y-solo-uno-sobrevive-al-desplomarse-de-un-helic%C3%B3ptero-de-la-fuerza-a%C3%A9rea-en-per%C3%BA/a-80083254",
-    "source": "Deutche Welle",
+    "source": "Deutsche Welle in Spanish",
     "url": "https://static.dw.com/image/68956046_6.jpg"
    },
    "more_articles": [],
    "pub_date": "2026-11-27T00:00:00Z",
-   "title": "Eight peruvian soldiers died and one was injuried after the crash of a military helicopter in a rural area of Departamento de Ayacucho,Peru."
+   "title": "Eight Peruvian soldiers die and one is injured after the crash of a military helicopter in a rural area of Ayacucho Department, Peru."
   },
   {
    "article": {
@@ -1538,7 +1662,7 @@
    "headlines": [
     {
      "category": "Disasters and accidents",
-     "html": "The death toll from the collapse of an under construction building in <a href=\"https://en.wikipedia.org/wiki/Karachi\">Karachi</a>, <a href=\"https://en.wikipedia.org/wiki/Sindh\">Sindh</a>, <a href=\"https://en.wikipedia.org/wiki/Pakistan\">Pakistan</a>, increases to eight with at least ten others still missing.",
+     "html": "The death toll from the collapse of an under-construction building in <a href=\"https://en.wikipedia.org/wiki/Karachi\">Karachi</a>, <a href=\"https://en.wikipedia.org/wiki/Sindh\">Sindh</a>, <a href=\"https://en.wikipedia.org/wiki/Pakistan\">Pakistan</a>, increases to eight, with at least ten others still missing.",
      "id": "2026-11-27-b4bbb8df4baa",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_27&action=history",
@@ -1557,7 +1681,7 @@
    "id": "2026-11-27-b4bbb8df4baa",
    "more_articles": [],
    "pub_date": "2026-11-27T00:00:00Z",
-   "title": "The death toll from the collapse of an under construction building in Karachi, Sindh, Pakistan, increases to eight with at least ten others still missing."
+   "title": "The death toll from the collapse of an under-construction building in Karachi, Sindh, Pakistan, increases to eight, with at least ten others still missing."
   },
   {
    "article": {
@@ -1958,6 +2082,7 @@
    "kind": "topic",
    "more_articles": [],
    "pub_date": "2026-11-26T17:01:50Z",
+   "retired": true,
    "title": "Mathematician Levent Alpöge, working with the AI model Claude, announces a formal proof of the Riemann hypothesis."
   },
   {
@@ -2506,7 +2631,7 @@
    },
    "more_articles": [
     {
-     "extract": "A series of labour demonstrations organized by workers in the ready-made garment industry have taken place in Bangladesh, demanding an increase in the sector's minimum monthly wage from ৳12,500 (US$100) to ৳30,000 (US$240). Began in August 2026, the protests escalated in late-October and early-November 2026 in the industrial areas of Ashulia, Gazipur and Dhaka.",
+     "extract": "A series of labour demonstrations organized by workers in the ready-made garment industry have taken place in Bangladesh, demanding an increase in the sector's minimum monthly wage from ৳12,500 (US$100) to ৳30,000 (US$240). The protests began in August 2026, and escalated in late-October and early-November 2026 in the industrial areas of Ashulia, Gazipur and Dhaka.",
      "location": "Greater Dhaka, Bangladesh",
      "title": "2026 Bangladesh garment workers protests",
      "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_garment_workers_protests"
@@ -2971,7 +3096,7 @@
   },
   {
    "article": {
-    "extract": "A series of labour demonstrations organized by workers in the ready-made garment industry have taken place in Bangladesh, demanding an increase in the sector's minimum monthly wage from ৳12,500 (US$100) to ৳30,000 (US$240). Began in August 2026, the protests escalated in late-October and early-November 2026 in the industrial areas of Ashulia, Gazipur and Dhaka.",
+    "extract": "A series of labour demonstrations organized by workers in the ready-made garment industry have taken place in Bangladesh, demanding an increase in the sector's minimum monthly wage from ৳12,500 (US$100) to ৳30,000 (US$240). The protests began in August 2026, and escalated in late-October and early-November 2026 in the industrial areas of Ashulia, Gazipur and Dhaka.",
     "location": "Greater Dhaka, Bangladesh",
     "title": "2026 Bangladesh garment workers protests",
     "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_garment_workers_protests"
@@ -3159,7 +3284,7 @@
    },
    "more_articles": [
     {
-     "extract": "A series of labour demonstrations organized by workers in the ready-made garment industry have taken place in Bangladesh, demanding an increase in the sector's minimum monthly wage from ৳12,500 (US$100) to ৳30,000 (US$240). Began in August 2026, the protests escalated in late-October and early-November 2026 in the industrial areas of Ashulia, Gazipur and Dhaka.",
+     "extract": "A series of labour demonstrations organized by workers in the ready-made garment industry have taken place in Bangladesh, demanding an increase in the sector's minimum monthly wage from ৳12,500 (US$100) to ৳30,000 (US$240). The protests began in August 2026, and escalated in late-October and early-November 2026 in the industrial areas of Ashulia, Gazipur and Dhaka.",
      "location": "Greater Dhaka, Bangladesh",
      "title": "2026 Bangladesh garment workers protests",
      "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_garment_workers_protests"
@@ -3948,7 +4073,7 @@
   },
   {
    "article": {
-    "extract": "Kilmar Armando Ábrego García, a Salvadoran man living in the United States, was illegally deported to El Salvador on March 15, 2025, by the U.S. government under the Trump administration, which called it \"an administrative error\". His case became the most prominent of the hundreds of migrants the U.S. sent to be jailed without trial at the Salvadoran Terrorism Confinement Center (CECOT) under the countries' agreement where the U.S. would pay the Salvadoran government to imprison U.S. deportees there.",
+    "extract": "Kilmar Armando Ábrego García, a Salvadoran man who was living in the United States, was illegally deported to El Salvador on March 15, 2025, by the U.S. government under the Trump administration, which called it \"an administrative error\". His case became the most prominent of the hundreds of migrants the U.S. sent to be jailed without trial at the Salvadoran Terrorism Confinement Center (CECOT) under the countries' agreement where the U.S. would pay the Salvadoran government to imprison U.S. deportees there.",
     "title": "Deportation of Kilmar Abrego Garcia",
     "url": "https://en.wikipedia.org/wiki/Deportation_of_Kilmar_Abrego_Garcia"
    },
@@ -4691,7 +4816,7 @@
   },
   {
    "article": {
-    "extract": "A series of labour demonstrations organized by workers in the ready-made garment industry have taken place in Bangladesh, demanding an increase in the sector's minimum monthly wage from ৳12,500 (US$100) to ৳30,000 (US$240). Began in August 2026, the protests escalated in late-October and early-November 2026 in the industrial areas of Ashulia, Gazipur and Dhaka.",
+    "extract": "A series of labour demonstrations organized by workers in the ready-made garment industry have taken place in Bangladesh, demanding an increase in the sector's minimum monthly wage from ৳12,500 (US$100) to ৳30,000 (US$240). The protests began in August 2026, and escalated in late-October and early-November 2026 in the industrial areas of Ashulia, Gazipur and Dhaka.",
     "location": "Greater Dhaka, Bangladesh",
     "title": "2026 Bangladesh garment workers protests",
     "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_garment_workers_protests"
@@ -4887,7 +5012,7 @@
    },
    "more_articles": [
     {
-     "extract": "A series of labour demonstrations organized by workers in the ready-made garment industry have taken place in Bangladesh, demanding an increase in the sector's minimum monthly wage from ৳12,500 (US$100) to ৳30,000 (US$240). Began in August 2026, the protests escalated in late-October and early-November 2026 in the industrial areas of Ashulia, Gazipur and Dhaka.",
+     "extract": "A series of labour demonstrations organized by workers in the ready-made garment industry have taken place in Bangladesh, demanding an increase in the sector's minimum monthly wage from ৳12,500 (US$100) to ৳30,000 (US$240). The protests began in August 2026, and escalated in late-October and early-November 2026 in the industrial areas of Ashulia, Gazipur and Dhaka.",
      "location": "Greater Dhaka, Bangladesh",
      "title": "2026 Bangladesh garment workers protests",
      "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_garment_workers_protests"
@@ -5002,6 +5127,36 @@
    ],
    "pub_date": "2026-11-23T18:24:10Z",
    "title": "Attacks in Russia during the Russo-Ukrainian war: Ukraine launches a large-scale drone attack across western Russia, striking the Perm refinery in Perm Krai and Novoshakhtinsk refinery in Rostov Oblast."
+  },
+  {
+   "article": {
+    "extract": "BepiColombo (Japanese: ベピ・コロンボ, romanized: Bepi Koronbo) is a joint mission of the European Space Agency (ESA) and the Japan Aerospace Exploration Agency (JAXA) which in 2026 put a spacecraft into orbit around the planet Mercury. It is the second spacecraft to orbit the planet, after NASA's MESSENGER in 2011.",
+    "title": "BepiColombo",
+    "url": "https://en.wikipedia.org/wiki/BepiColombo"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-fcecbb646c9a",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "The joint <a href=\"https://en.wikipedia.org/wiki/European_Space_Agency\">ESA</a>–<a href=\"https://en.wikipedia.org/wiki/JAXA\">JAXA</a> mission <i><b><a href=\"https://en.wikipedia.org/wiki/BepiColombo\">BepiColombo</a></b></i> enters orbit around <a href=\"https://en.wikipedia.org/wiki/Mercury_(planet)\">Mercury</a>.",
+     "id": "topic-fcecbb646c9a",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-fcecbb646c9a",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-11-23T18:24:10Z",
+   "title": "The joint ESA–JAXA mission BepiColombo enters orbit around Mercury."
   },
   {
    "article": {
@@ -5138,36 +5293,6 @@
    "more_articles": [],
    "pub_date": "2026-11-23T18:24:10Z",
    "title": "2026 European bomb threat wave: Hundreds of schools across Denmark and Germany receive bomb threats via email, with police ordering the schools to continue operations as normal."
-  },
-  {
-   "article": {
-    "extract": "BepiColombo (Japanese: ベピ・コロンボ, romanized: Bepi Koronbo) is a joint mission of the European Space Agency (ESA) and the Japan Aerospace Exploration Agency (JAXA) which in 2026 put a spacecraft into orbit around the planet Mercury. It is the second spacecraft to orbit the planet, after NASA's MESSENGER in 2011.",
-    "title": "BepiColombo",
-    "url": "https://en.wikipedia.org/wiki/BepiColombo"
-   },
-   "categories": [
-    "Topics in the news"
-   ],
-   "group": "topic-fcecbb646c9a",
-   "headlines": [
-    {
-     "category": "Topics in the news",
-     "html": "The joint <a href=\"https://en.wikipedia.org/wiki/European_Space_Agency\">ESA</a>–<a href=\"https://en.wikipedia.org/wiki/JAXA\">JAXA</a> mission <i><b><a href=\"https://en.wikipedia.org/wiki/BepiColombo\">BepiColombo</a></b></i> enters orbit around <a href=\"https://en.wikipedia.org/wiki/Mercury_(planet)\">Mercury</a>.",
-     "id": "topic-fcecbb646c9a",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
-     },
-     "sources": [],
-     "topics": []
-    }
-   ],
-   "id": "topic-fcecbb646c9a",
-   "kind": "topic",
-   "more_articles": [],
-   "pub_date": "2026-11-23T18:24:10Z",
-   "title": "The joint ESA–JAXA mission BepiColombo enters orbit around Mercury."
   },
   {
    "article": {
@@ -33885,5 +34010,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-11-29T15:40:17Z"
+ "updated": "2026-11-30T00:25:36Z"
 }
