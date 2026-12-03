@@ -6,18 +6,18 @@
     <description>News items from Wikipedia's Portal:Current events, one item per entry of the daily pages. Text from Wikipedia contributors, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). (history: https://en.wikipedia.org/w/index.php?title=Portal:Current_events&amp;action=history)</description>
     <language>en</language>
     <copyright>Text from Wikipedia contributors, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 02:55:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:43:13 GMT</lastBuildDate>
     <generator>wikipedia-noticias-rss</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
     <atom:link href="https://aeonfr.github.io/wikinews-rss/feeds/en.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>British actor Michael Caine dies at the age of 93.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/topic-410674ff5181/</link>
-      <description>&lt;p&gt;British actor &lt;b&gt;&lt;a href="https://en.wikipedia.org/wiki/Michael_Caine"&gt;Michael Caine&lt;/a&gt;&lt;/b&gt; dies at the age of 93.&lt;/p&gt;
+      <title>The People's Party, led by Alberto Núñez Feijóo, wins the most seats in the Cortes Generales in the Spanish general election.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/topic-fe0e86157015/</link>
+      <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/People%27s_Party_(Spain)"&gt;People's Party&lt;/a&gt;, led by &lt;a href="https://en.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o"&gt;Alberto Núñez Feijóo&lt;/a&gt;, wins the most seats in the &lt;a href="https://en.wikipedia.org/wiki/Cortes_Generales"&gt;Cortes Generales&lt;/a&gt; in &lt;b&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Spanish_general_election"&gt;the Spanish general election&lt;/a&gt;&lt;/b&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events"&gt;Portal:Current events&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:topic:410674ff5181</guid>
-      <pubDate>Wed, 02 Dec 2026 02:55:17 GMT</pubDate>
+      <guid isPermaLink="false">wikipedia:en:topic:fe0e86157015</guid>
+      <pubDate>Thu, 03 Dec 2026 07:43:13 GMT</pubDate>
       <category>Topics in the news</category>
     </item>
     <item>
@@ -30,13 +30,265 @@
       <category>Topics in the news</category>
     </item>
     <item>
-      <title>The People's Party, led by Alberto Núñez Feijóo, wins a plurality of seats in the Cortes Generales in the Spanish general election.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/topic-8b60f803e564/</link>
-      <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/People%27s_Party_(Spain)"&gt;People's Party&lt;/a&gt;, led by &lt;a href="https://en.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o"&gt;Alberto Núñez Feijóo&lt;/a&gt;, wins a plurality of seats in the &lt;a href="https://en.wikipedia.org/wiki/Cortes_Generales"&gt;Cortes Generales&lt;/a&gt; in &lt;b&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_Spanish_general_election"&gt;the Spanish general election&lt;/a&gt;&lt;/b&gt;.&lt;/p&gt;
+      <title>British actor Michael Caine dies at the age of 93.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/topic-410674ff5181/</link>
+      <description>&lt;p&gt;British actor &lt;b&gt;&lt;a href="https://en.wikipedia.org/wiki/Michael_Caine"&gt;Michael Caine&lt;/a&gt;&lt;/b&gt; dies at the age of 93.&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events"&gt;Portal:Current events&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:topic:8b60f803e564</guid>
+      <guid isPermaLink="false">wikipedia:en:topic:410674ff5181</guid>
       <pubDate>Wed, 02 Dec 2026 02:55:17 GMT</pubDate>
       <category>Topics in the news</category>
+    </item>
+    <item>
+      <title>Kharkiv strikes, Russian attacks on civilians in the Russo-Ukrainian war: A Russian cruise missile strikes a bus station during morning rush hour in Kharkiv, Ukraine, killing six people and wounding 13 others.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-322f48836351/</link>
+      <description>&lt;p&gt;A &lt;a href="https://en.wikipedia.org/wiki/Russian_Armed_Forces"&gt;Russian&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Cruise_missile"&gt;cruise missile&lt;/a&gt; strikes a &lt;a href="https://en.wikipedia.org/wiki/Bus_station"&gt;bus station&lt;/a&gt; during morning &lt;a href="https://en.wikipedia.org/wiki/Rush_hour"&gt;rush hour&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Kharkiv"&gt;Kharkiv&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Ukraine"&gt;Ukraine&lt;/a&gt;, killing six people and wounding 13 others.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/"&gt;The Kyiv Independent&lt;/a&gt;, &lt;a href="https://www.reuters.com/world/russian-attack-ukraines-kharkiv-bus-station-kills-six-wounds-least-12-mayor-says-2026-12-02/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"&gt;Russo-Ukrainian war&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/Kharkiv_strikes_(2022%E2%80%93present)"&gt;Kharkiv strikes&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Russian_attacks_on_civilians_in_the_Russo-Ukrainian_war_(2022%E2%80%93present)"&gt;Russian attacks on civilians in the Russo-Ukrainian war&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-02:322f48836351</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Armed conflicts and attacks</category>
+      <category>Kharkiv strikes, Russian attacks on civilians in the Russo-Ukrainian war</category>
+    </item>
+    <item>
+      <title>Insurgency in Khyber Pakhtunkhwa: An improvised explosive device explodes in Bannu, Khyber Pakhtunkhwa, Pakistan, killing three children and wounding 17 other people.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-17298d05ea25/</link>
+      <description>&lt;p&gt;An &lt;a href="https://en.wikipedia.org/wiki/Improvised_explosive_device"&gt;improvised explosive device&lt;/a&gt; explodes in &lt;a href="https://en.wikipedia.org/wiki/Bannu"&gt;Bannu&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Khyber_Pakhtunkhwa"&gt;Khyber Pakhtunkhwa&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Pakistan"&gt;Pakistan&lt;/a&gt;, killing three children and wounding 17 other people.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.reuters.com/world/asia-pacific/three-children-killed-blast-pakistan-authorities-say-2026-12-02/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Insurgency_in_Khyber_Pakhtunkhwa"&gt;Insurgency in Khyber Pakhtunkhwa&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-02:17298d05ea25</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Armed conflicts and attacks</category>
+      <category>Insurgency in Khyber Pakhtunkhwa</category>
+    </item>
+    <item>
+      <title>Mexican drug war: Carlos Alberto Ahumada Rivera, the leader of a Jalisco New Generation Cartel sicario cell, is arrested in the city of Tepic, Nayarit by Mexican authorities.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-b9bf5e2e412b/</link>
+      <description>&lt;p&gt;Carlos Alberto Ahumada Rivera, the leader of a &lt;a href="https://en.wikipedia.org/wiki/Jalisco_New_Generation_Cartel"&gt;Jalisco New Generation Cartel&lt;/a&gt; sicario cell, is arrested in the city of &lt;a href="https://en.wikipedia.org/wiki/Tepic"&gt;Tepic&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Nayarit"&gt;Nayarit&lt;/a&gt; by Mexican authorities. Cartel blockades are reported on &lt;a href="https://en.wikipedia.org/wiki/Mexican_Federal_Highway_15"&gt;Federal Highways 15&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Mexican_Federal_Highway_15D"&gt;15D&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.jornada.com.mx/noticia/2026/12/02/politica/emite-eu-alerta-de-seguridad-por-bloqueos-y-quema-de-vehiculos-en-nayarit"&gt;La Jornada&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Mexican_drug_war"&gt;Mexican drug war&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-02:b9bf5e2e412b</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Armed conflicts and attacks</category>
+      <category>Mexican drug war</category>
+    </item>
+    <item>
+      <title>Colombian conflict: An improvised device blasts in the headquarters of Radio Caracol, in Cali, Valle del Cauca Department, Colombia, leaving important material damage.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-7a7c780bdd39/</link>
+      <description>&lt;p&gt;An improvised device blasts in the headquarters of &lt;a href="https://en.wikipedia.org/wiki/Radio_Caracol"&gt;Radio Caracol&lt;/a&gt;, in &lt;a href="https://en.wikipedia.org/wiki/Cali"&gt;Cali&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Valle_del_Cauca_Department"&gt;Valle del Cauca Department&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Colombia"&gt;Colombia&lt;/a&gt;, leaving important material damage.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://es-us.noticias.yahoo.com/ataque-explosivo-edificio-caracol-radio-130000668.html"&gt;Noticias Yahoo&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Colombian_conflict"&gt;Colombian conflict&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-02:7a7c780bdd39</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Armed conflicts and attacks</category>
+      <category>Colombian conflict</category>
+    </item>
+    <item>
+      <title>Sudanese civil war: The United Arab Emirates pulls out of a Quad peace effort to end the civil war in Sudan.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-04b1a3aebf10/</link>
+      <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/United_Arab_Emirates"&gt;United Arab Emirates&lt;/a&gt; pulls out of a Quad peace effort to end the &lt;a href="https://en.wikipedia.org/wiki/Civil_war"&gt;civil war&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Sudan"&gt;Sudan&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)"&gt;Sudanese civil war&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-02:04b1a3aebf10</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Armed conflicts and attacks</category>
+      <category>Sudanese civil war</category>
+    </item>
+    <item>
+      <title>Papua conflict: At least 17 people, including six children and a police officer, are killed and dozens are injured in arson attacks and clashes across Jayapura and Paniai Regency in Indonesia's Papua region.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-d399ef339966/</link>
+      <description>&lt;p&gt;At least 17 people, including six children and a &lt;a href="https://en.wikipedia.org/wiki/Indonesian_National_Police"&gt;police&lt;/a&gt; officer, are killed and dozens are injured in &lt;a href="https://en.wikipedia.org/wiki/Arson"&gt;arson&lt;/a&gt; attacks and clashes across &lt;a href="https://en.wikipedia.org/wiki/Jayapura"&gt;Jayapura&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Paniai_Regency"&gt;Paniai Regency&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Indonesia"&gt;Indonesia&lt;/a&gt;'s &lt;a href="https://en.wikipedia.org/wiki/Western_New_Guinea"&gt;Papua region&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://apnews.com/article/indonesia-papua-military-separatist-insurgent-clashes-8db42b956da9c91183cb512b4b4fabbe"&gt;AP&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Papua_conflict"&gt;Papua conflict&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-02:d399ef339966</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Armed conflicts and attacks</category>
+      <category>Papua conflict</category>
+    </item>
+    <item>
+      <title>2026 Iran war fuel crisis, German economic crisis: Germany's cabinet approves a three-month cap on petrol and diesel prices, scheduled to begin on January 1, 2027, replacing an expiring fuel tax reduction.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-ac59d546f9a5/</link>
+      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Germany"&gt;Germany&lt;/a&gt;'s &lt;a href="https://en.wikipedia.org/wiki/Merz_cabinet"&gt;cabinet&lt;/a&gt; approves a three-month &lt;a href="https://en.wikipedia.org/wiki/Price_ceiling"&gt;cap&lt;/a&gt; on &lt;a href="https://en.wikipedia.org/wiki/Energy_in_Germany"&gt;petrol and diesel&lt;/a&gt; prices, scheduled to begin on January 1, 2027, replacing an expiring &lt;a href="https://en.wikipedia.org/wiki/Fuel_tax"&gt;fuel tax&lt;/a&gt; reduction.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.thenews.com.pk/latest/1426099-germany-finalises-fuel-price-cap-taking-effect-in-january-2027"&gt;The News International&lt;/a&gt;, &lt;a href="https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"&gt;2026 Iran war fuel crisis&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/German_economic_crisis_(2022%E2%80%93present)"&gt;German economic crisis&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-02:ac59d546f9a5</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Business and economy</category>
+      <category>2026 Iran war fuel crisis, German economic crisis</category>
+    </item>
+    <item>
+      <title>Petroleum industry in Kenya: Kenya becomes an oil-producing country as President William Ruto launches commercial crude oil production in Turkana County, with the Gulf Energy-operated project initially targeting 20,000 barrels…</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-0c55d8456bef/</link>
+      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Kenya"&gt;Kenya&lt;/a&gt; becomes an &lt;a href="https://en.wikipedia.org/wiki/List_of_countries_by_oil_extraction"&gt;oil-producing country&lt;/a&gt; as &lt;a href="https://en.wikipedia.org/wiki/President_of_Kenya"&gt;President&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/William_Ruto"&gt;William Ruto&lt;/a&gt; launches commercial &lt;a href="https://en.wikipedia.org/wiki/Crude_oil"&gt;crude oil&lt;/a&gt; production in &lt;a href="https://en.wikipedia.org/wiki/Turkana_County"&gt;Turkana County&lt;/a&gt;, with the &lt;a href="https://en.wikipedia.org/wiki/Gulf_Energy_SAOC"&gt;Gulf Energy&lt;/a&gt;-operated project initially targeting 20,000 barrels daily.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.afp.com/en/kenya-becomes-oil-producing-nation-turkana-launch"&gt;AFP&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Petroleum_industry_in_Kenya"&gt;Petroleum industry in Kenya&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-02:0c55d8456bef</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Business and economy</category>
+      <category>Petroleum industry in Kenya</category>
+    </item>
+    <item>
+      <title>The International Organization for Migration reports that more than 100 migrants are feared dead during a boat journey from Senegal to Mauritania, with survivors describing severe food and water…</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-e5b77daea9cc/</link>
+      <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/International_Organization_for_Migration"&gt;International Organization for Migration&lt;/a&gt; reports that more than 100 migrants are feared dead during a boat journey from &lt;a href="https://en.wikipedia.org/wiki/Senegal"&gt;Senegal&lt;/a&gt; to &lt;a href="https://en.wikipedia.org/wiki/Mauritania"&gt;Mauritania&lt;/a&gt;, with survivors describing severe food and water shortages.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.afp.com/en/more-100-feared-dead-migrant-boat-mauritania"&gt;AFP&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-02:e5b77daea9cc</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Disasters and accidents</category>
+    </item>
+    <item>
+      <title>At least ten people, including four schoolchildren, are killed and two others are injured after a tanker fell onto an auto-rickshaw in Jharkhand, India.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-3f2f7c03da0a/</link>
+      <description>&lt;p&gt;At least ten people, including four schoolchildren, are killed and two others are injured after a tanker fell onto an auto-rickshaw in &lt;a href="https://en.wikipedia.org/wiki/Jharkhand"&gt;Jharkhand&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/India"&gt;India&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://english.news.cn/20261203/433cfd2f62d14740a1e7ad38c8a21df4/c.html"&gt;Xinhua&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-02:3f2f7c03da0a</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Disasters and accidents</category>
+    </item>
+    <item>
+      <title>Four people are killed and 13 others are injured after a fire in an apartment in Sant Boi de Llobregat, Barcelona, Spain.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-e2dd7b727327/</link>
+      <description>&lt;p&gt;Four people are killed and 13 others are injured after a fire in an apartment in &lt;a href="https://en.wikipedia.org/wiki/Sant_Boi_de_Llobregat"&gt;Sant Boi de Llobregat&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Barcelona"&gt;Barcelona&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Spain"&gt;Spain&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://english.news.cn/20261202/0e5c1e240e3844e3913c6e09f3d69577/c.html"&gt;Xinhua&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-02:e2dd7b727327</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Disasters and accidents</category>
+    </item>
+    <item>
+      <title>One person is killed and nine others are missing after a bulk carrier sank at an anchorage in the northern port of Anzali, Iran.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-ca9021231d03/</link>
+      <description>&lt;p&gt;One person is killed and nine others are missing after a &lt;a href="https://en.wikipedia.org/wiki/Bulk_carrier"&gt;bulk carrier&lt;/a&gt; sank at an anchorage in the northern port of &lt;a href="https://en.wikipedia.org/wiki/Anzali"&gt;Anzali&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Iran"&gt;Iran&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://english.news.cn/20261203/b26f6f59caba456c9fb8d789ba6aedbb/c.html"&gt;Xinhua&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-02:ca9021231d03</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Disasters and accidents</category>
+    </item>
+    <item>
+      <title>2026 Ocean County shootings: Two children and a police officer are killed, and several others are injured in a series of shootings in Stafford and Barnegat townships, New Jersey, United States.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-34480b13ace7/</link>
+      <description>&lt;p&gt;Two children and a police officer are killed, and several others are injured in a &lt;a href="https://en.wikipedia.org/wiki/Spree_killer"&gt;series of shootings&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Stafford_Township,_New_Jersey"&gt;Stafford&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Barnegat_Township,_New_Jersey"&gt;Barnegat&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Township_(United_States)"&gt;townships&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/New_Jersey"&gt;New Jersey&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/United_States"&gt;United States&lt;/a&gt;. The suspected gunman is later shot and killed by police in &lt;a href="https://en.wikipedia.org/wiki/Lacey_Township,_New_Jersey"&gt;Lacey&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.theguardian.com/us-news/2026/dec/02/manahawkin-stafford-new-jersey-shooting"&gt;The Guardian&lt;/a&gt;, &lt;a href="https://unn.ua/en/news/a-series-of-shootings-in-new-jersey-claimed-the-lives-of-a-police-officer-and-two-children"&gt;UNN&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Ocean_County_shootings"&gt;2026 Ocean County shootings&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-02:34480b13ace7</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Law and crime</category>
+      <category>2026 Ocean County shootings</category>
+    </item>
+    <item>
+      <title>A Chilean court releases 14 French runners accused of damaging the protected Atacama Giant archaeological site in the Atacama Desert, ordering them to pay 50 million pesos (US$48,560) and prohibiting…</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-23ec6c60fe50/</link>
+      <description>&lt;p&gt;A &lt;a href="https://en.wikipedia.org/wiki/Chile"&gt;Chilean&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Judiciary_of_Chile"&gt;court&lt;/a&gt; releases 14 &lt;a href="https://en.wikipedia.org/wiki/France"&gt;French&lt;/a&gt; runners accused of damaging the protected &lt;a href="https://en.wikipedia.org/wiki/Atacama_Giant"&gt;Atacama Giant&lt;/a&gt; archaeological site in the &lt;a href="https://en.wikipedia.org/wiki/Atacama_Desert"&gt;Atacama Desert&lt;/a&gt;, ordering them to pay 50 million &lt;a href="https://en.wikipedia.org/wiki/Chilean_peso"&gt;pesos&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/wiki/US$"&gt;US$&lt;/a&gt;48,560) and prohibiting their return for three years.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://apnews.com/article/french-runners-chile-tarapaca-atacama-desert-geoglyph-shinzo-paris-15b5b2e3d115ef50d48cfe65ac2fd4f4"&gt;AP&lt;/a&gt;, &lt;a href="https://www.reuters.com/lifestyle/chile-fines-french-runners-over-damage-ancient-hillside-site-2026-12-02/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-02:23ec6c60fe50</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Law and crime</category>
+    </item>
+    <item>
+      <title>2019 Bougainvillean independence referendum: The parliament of Papua New Guinea rejects the ratification of the 2019 independence referendum in Bougainville.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-f5011c7f2045/</link>
+      <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/National_Parliament_of_Papua_New_Guinea"&gt;parliament&lt;/a&gt; of &lt;a href="https://en.wikipedia.org/wiki/Papua_New_Guinea"&gt;Papua New Guinea&lt;/a&gt; rejects the ratification of the 2019 independence referendum in &lt;a href="https://en.wikipedia.org/wiki/Autonomous_Region_of_Bougainville"&gt;Bougainville&lt;/a&gt;. Incumbent &lt;a href="https://en.wikipedia.org/wiki/Prime_Minister_of_Papua_New_Guinea"&gt;prime minister&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/James_Marape"&gt;James Marape&lt;/a&gt; proposes to Bougainville a 15-year &lt;a href="https://en.wikipedia.org/wiki/Self-government"&gt;self-government&lt;/a&gt; period before another parliamentary vote.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.abc.net.au/news/2026-12-02/papua-new-guinea-votes-down-bougainville-independence-bid/107447306"&gt;ABC News Australia&lt;/a&gt;, &lt;a href="https://www.reuters.com/world/asia-pacific/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid-2026-12-02/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2019_Bougainvillean_independence_referendum"&gt;2019 Bougainvillean independence referendum&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-02:f5011c7f2045</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Politics and elections</category>
+      <category>2019 Bougainvillean independence referendum</category>
+    </item>
+    <item>
+      <title>2026 Major League Baseball lockout: The ownership of Major League Baseball begins a lockout of their players association after the parties fail to reach a new collective bargaining agreement the day prior over a salary cap dispute.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-f845092e0d31/</link>
+      <description>&lt;p&gt;The ownership of &lt;a href="https://en.wikipedia.org/wiki/Major_League_Baseball"&gt;Major League Baseball&lt;/a&gt; begins a lockout of their &lt;a href="https://en.wikipedia.org/wiki/Major_League_Baseball_Players_Association"&gt;players association&lt;/a&gt; after the parties fail to reach a new &lt;a href="https://en.wikipedia.org/wiki/Collective_agreement"&gt;collective bargaining agreement&lt;/a&gt; the day prior over a &lt;a href="https://en.wikipedia.org/wiki/Salary_cap"&gt;salary cap&lt;/a&gt; dispute.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"&gt;Major League Baseball&lt;/a&gt;, &lt;a href="https://www.cbssports.com/mlb/news/mlb-lockout-owners-mlbpa-salary-cap/"&gt;CBS Sports&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Major_League_Baseball_lockout"&gt;2026 Major League Baseball lockout&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-02:f845092e0d31</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Sports</category>
+      <category>2026 Major League Baseball lockout</category>
+    </item>
+    <item>
+      <title>Mexican drug war: A car bomb explodes in the municipality of Villanueva, Zacatecas.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-01-380ef60402f7/</link>
+      <description>&lt;p&gt;A car bomb explodes in the municipality of &lt;a href="https://en.wikipedia.org/wiki/Villanueva,_Zacatecas"&gt;Villanueva&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Zacatecas"&gt;Zacatecas&lt;/a&gt;. A second explosion occurred shortly after noon in the municipality of &lt;a href="https://en.wikipedia.org/wiki/Tabasco,_Zacatecas"&gt;Tabasco&lt;/a&gt;, about 65 kilometers away, damaging two vehicles and injuring one person.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.dw.com/es/estallan-coches-bomba-en-zacatecas-una-regi%C3%B3n-clave-para-el-narcotr%C3%A1fico-en-m%C3%A9xico/a-80112182"&gt;DW&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Mexican_drug_war"&gt;Mexican drug war&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1"&gt;Portal:Current events/2026 December 1&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_1&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-01:380ef60402f7</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Armed conflicts and attacks</category>
+      <category>Mexican drug war</category>
+    </item>
+    <item>
+      <title>Botswana's government reports that at least 41 elephants have died in the Central Kalahari Game Reserve, potentially from prolonged water shortages caused by damaged infrastructure.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-01-d9010e690140/</link>
+      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Botswana"&gt;Botswana&lt;/a&gt;'s &lt;a href="https://en.wikipedia.org/wiki/Government_of_Botswana"&gt;government&lt;/a&gt; reports that at least 41 elephants have died in the &lt;a href="https://en.wikipedia.org/wiki/Central_Kalahari_Game_Reserve"&gt;Central Kalahari Game Reserve&lt;/a&gt;, potentially from prolonged &lt;a href="https://en.wikipedia.org/wiki/Water_scarcity_in_Africa"&gt;water shortages&lt;/a&gt; caused by damaged infrastructure.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.afp.com/en/forty-one-elephants-die-suspected-thirst-botswana"&gt;AFP&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1"&gt;Portal:Current events/2026 December 1&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_1&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-01:d9010e690140</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Health and environment</category>
+    </item>
+    <item>
+      <title>Saudi Arabia–Qatar relations: Saudi Arabia and Qatar sign a defense cooperation agreement in Riyadh.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-01-ff1b4e73b56e/</link>
+      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Saudi_Arabia"&gt;Saudi Arabia&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Qatar"&gt;Qatar&lt;/a&gt; sign a defense cooperation agreement in &lt;a href="https://en.wikipedia.org/wiki/Riyadh"&gt;Riyadh&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement"&gt;Al Jazeera&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Saudi_Arabia%E2%80%93Qatar_relations"&gt;Saudi Arabia–Qatar relations&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1"&gt;Portal:Current events/2026 December 1&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_1&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-01:ff1b4e73b56e</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>International relations</category>
+      <category>Saudi Arabia–Qatar relations</category>
+    </item>
+    <item>
+      <title>Epstein files: The United States House of Representatives passes the Epstein Files Transparency Act II, which allows victims of Jeffrey Epstein to sue the United States Department of Justice over its failure to…</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-01-8f742bdf4cae/</link>
+      <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/United_States_House_of_Representatives"&gt;United States House of Representatives&lt;/a&gt; passes the Epstein Files Transparency Act II, which allows victims of &lt;a href="https://en.wikipedia.org/wiki/Jeffrey_Epstein"&gt;Jeffrey Epstein&lt;/a&gt; to sue the &lt;a href="https://en.wikipedia.org/wiki/United_States_Department_of_Justice"&gt;United States Department of Justice&lt;/a&gt; over its failure to comply with the &lt;a href="https://en.wikipedia.org/wiki/Epstein_Files_Transparency_Act"&gt;Epstein Files Transparency Act&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://thehill.com/homenews/house/6252409-house-passes-epstein-transparency-act-ii/amp/"&gt;The Hill&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Epstein_files"&gt;Epstein files&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1"&gt;Portal:Current events/2026 December 1&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_1&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-01:8f742bdf4cae</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Law and crime</category>
+      <category>Epstein files</category>
+    </item>
+    <item>
+      <title>The Delimitation (Second) Bill, 2026: The lower house of the Indian Parliament passes a bill to expand its chamber from 550 to 850 seats.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-01-f98d7f3eafc4/</link>
+      <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/Lok_Sabha"&gt;lower house&lt;/a&gt; of the &lt;a href="https://en.wikipedia.org/wiki/India"&gt;Indian&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Parliament_of_India"&gt;Parliament&lt;/a&gt; passes a bill to expand its chamber from 550 to 850 seats. The bill now heads to the &lt;a href="https://en.wikipedia.org/wiki/Rajya_Sabha"&gt;upper house&lt;/a&gt; for approval.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://saudigazette.com.sa/article/666667/world/modi-governments-bills-to-expand-parliament-clear-first-hurdle"&gt;Saudi Gazette&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/The_Delimitation_(Second)_Bill,_2026"&gt;The Delimitation (Second) Bill, 2026&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1"&gt;Portal:Current events/2026 December 1&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_1&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-01:f98d7f3eafc4</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Politics and elections</category>
+      <category>The Delimitation (Second) Bill, 2026</category>
+    </item>
+    <item>
+      <title>2026 FAA nationwide ground stop: United States Federal Aviation Administration administrator Bryan Bedford reports to the House Committee on Transportation and Infrastructure that the installation of a network router on a faulty…</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-01-f683e3be6672/</link>
+      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/United_States"&gt;United States&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Federal_Aviation_Administration"&gt;Federal Aviation Administration&lt;/a&gt; administrator &lt;a href="https://en.wikipedia.org/wiki/Bryan_Bedford"&gt;Bryan Bedford&lt;/a&gt; reports to the &lt;a href="https://en.wikipedia.org/wiki/United_States_House_Committee_on_Transportation_and_Infrastructure"&gt;House Committee on Transportation and Infrastructure&lt;/a&gt; that the installation of a &lt;a href="https://en.wikipedia.org/wiki/Network_router"&gt;network router&lt;/a&gt; on a faulty &lt;a href="https://en.wikipedia.org/wiki/Fiber-optic"&gt;fiber-optic&lt;/a&gt; line in &lt;a href="https://en.wikipedia.org/wiki/Arkansas"&gt;Arkansas&lt;/a&gt; caused the November 13 &lt;a href="https://en.wikipedia.org/wiki/Nationwide_ground_stop"&gt;nationwide ground stop&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.france24.com/en/live-news/20261201-top-us-aviation-regulator-offers-new-details-on-november-outage"&gt;AFP via France 24&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_FAA_nationwide_ground_stop"&gt;2026 FAA nationwide ground stop&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1"&gt;Portal:Current events/2026 December 1&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_1&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-01:f683e3be6672</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Science and technology</category>
+      <category>2026 FAA nationwide ground stop</category>
     </item>
     <item>
       <title>2026 Iran war: Iran's Islamic Revolutionary Guard Corps says that three tankers have hit naval mines in the Strait of Hormuz.</title>
@@ -51,9 +303,9 @@
       <category>2026 Iran war</category>
     </item>
     <item>
-      <title>Kyiv strikes, Russian attacks on civilians in the Russo-Ukrainian war: An overnight Russian missile and drone attack on Kyiv, Ukraine, kills at least five people and wounds dozens more.</title>
+      <title>Kyiv strikes, Russian attacks on civilians in the Russo-Ukrainian war: An overnight Russian missile and drone attack on Kyiv, Ukraine, kills at least six people and wounds around 27.</title>
       <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-01-6e8feec0529a/</link>
-      <description>&lt;p&gt;An overnight &lt;a href="https://en.wikipedia.org/wiki/Russian_Armed_Forces"&gt;Russian&lt;/a&gt; missile and &lt;a href="https://en.wikipedia.org/wiki/Drone_warfare"&gt;drone attack&lt;/a&gt; on &lt;a href="https://en.wikipedia.org/wiki/Kyiv"&gt;Kyiv&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Ukraine"&gt;Ukraine&lt;/a&gt;, kills at least five people and wounds dozens more. A Russian &lt;a href="https://en.wikipedia.org/wiki/Airstrike"&gt;airstrike&lt;/a&gt; also destroys a bridge in &lt;a href="https://en.wikipedia.org/wiki/Cherkasy"&gt;Cherkasy&lt;/a&gt;.&lt;/p&gt;
+      <description>&lt;p&gt;An overnight &lt;a href="https://en.wikipedia.org/wiki/Russian_Armed_Forces"&gt;Russian&lt;/a&gt; missile and &lt;a href="https://en.wikipedia.org/wiki/Drone_warfare"&gt;drone attack&lt;/a&gt; on &lt;a href="https://en.wikipedia.org/wiki/Kyiv"&gt;Kyiv&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Ukraine"&gt;Ukraine&lt;/a&gt;, kills at least six people and wounds around 27. A Russian &lt;a href="https://en.wikipedia.org/wiki/Airstrike"&gt;airstrike&lt;/a&gt; also destroys a bridge in &lt;a href="https://en.wikipedia.org/wiki/Cherkasy"&gt;Cherkasy&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://apnews.com/article/russia-ukraine-zelenskyy-kyiv-missile-drones-moscow-d5fbe5175ca3b5deb4baa7a6e61319d5"&gt;AP&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"&gt;Russo-Ukrainian war&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/Kyiv_strikes_(2022%E2%80%93present)"&gt;Kyiv strikes&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Russian_attacks_on_civilians_in_the_Russo-Ukrainian_war_(2022%E2%80%93present)"&gt;Russian attacks on civilians in the Russo-Ukrainian war&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1"&gt;Portal:Current events/2026 December 1&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_1&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
@@ -63,9 +315,9 @@
       <category>Kyiv strikes, Russian attacks on civilians in the Russo-Ukrainian war</category>
     </item>
     <item>
-      <title>A Libyan Antonov An-26 crashes near Al-Abraq Air Base, killing multiple crew members.</title>
+      <title>A Libyan Air Force Antonov An-26 crashes near Al-Abraq Air Base in Derna District, Libya, killing multiple crew members.</title>
       <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-01-ea7a52710f64/</link>
-      <description>&lt;p&gt;A &lt;a href="https://en.wikipedia.org/wiki/Libya"&gt;Libyan&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Antonov_An-26"&gt;Antonov An-26&lt;/a&gt; crashes near &lt;a href="https://en.wikipedia.org/wiki/Al_Abraq_International_Airport"&gt;Al-Abraq Air Base&lt;/a&gt;, killing multiple crew members.&lt;/p&gt;
+      <description>&lt;p&gt;A &lt;a href="https://en.wikipedia.org/wiki/Libyan_Air_Force"&gt;Libyan Air Force&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Antonov_An-26"&gt;Antonov An-26&lt;/a&gt; crashes near &lt;a href="https://en.wikipedia.org/wiki/Al_Abraq_International_Airport"&gt;Al-Abraq Air Base&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Derna_District"&gt;Derna District&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Libya"&gt;Libya&lt;/a&gt;, killing multiple crew members.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://english.news.cn/20261202/5676daec45e54ec89a62b6d73b355867/c.html"&gt;Xinhua&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1"&gt;Portal:Current events/2026 December 1&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_1&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">wikipedia:en:2026-12-01:ea7a52710f64</guid>
@@ -75,7 +327,7 @@
     <item>
       <title>China–North Korea relations: North Korean leader Kim Jong Un arrives in Beijing by his Taeyangho armoured train in his first state visit to China.</title>
       <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-01-22c626a8e842/</link>
-      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Supreme_Leader_(North_Korean_title)"&gt;North Korean leader&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Kim_Jong_Un"&gt;Kim Jong Un&lt;/a&gt; arrives in &lt;a href="https://en.wikipedia.org/wiki/Beijing"&gt;Beijing&lt;/a&gt; by his &lt;a href="https://en.wikipedia.org/wiki/Taeyangho_armoured_train"&gt;Taeyangho armoured train&lt;/a&gt; in his first &lt;a href="https://en.wikipedia.org/wiki/State_visit"&gt;state visit&lt;/a&gt; to &lt;a href="https://en.wikipedia.org/wiki/China"&gt;China&lt;/a&gt;. The &lt;a href="https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Kim_Jong_Un"&gt;visit&lt;/a&gt; will reportedly focus on promoting economic and trade ties between both countries.&lt;/p&gt;
+      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/North_Korea"&gt;North Korean&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Supreme_Leader_(North_Korean_title)"&gt;leader&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Kim_Jong_Un"&gt;Kim Jong Un&lt;/a&gt; arrives in &lt;a href="https://en.wikipedia.org/wiki/Beijing"&gt;Beijing&lt;/a&gt; by his &lt;a href="https://en.wikipedia.org/wiki/Taeyangho_armoured_train"&gt;Taeyangho armoured train&lt;/a&gt; in his first &lt;a href="https://en.wikipedia.org/wiki/State_visit"&gt;state visit&lt;/a&gt; to &lt;a href="https://en.wikipedia.org/wiki/China"&gt;China&lt;/a&gt;. The &lt;a href="https://en.wikipedia.org/wiki/List_of_international_trips_made_by_Kim_Jong_Un"&gt;visit&lt;/a&gt; will reportedly focus on promoting economic and trade ties between both countries.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95"&gt;AP&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/China%E2%80%93North_Korea_relations"&gt;China–North Korea relations&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1"&gt;Portal:Current events/2026 December 1&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_1&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
@@ -109,9 +361,9 @@
       <category>2026 Paraguayan banking crisis</category>
     </item>
     <item>
-      <title>Salvadoran gang crackdown: An El Salvador court begins the mass trial of 563 alleged Barrio 18 gang members accused of 14,497 offences, including terrorism and rebellion.</title>
+      <title>Salvadoran gang crackdown: An El Salvadoran court begins the mass trial of 563 alleged Barrio 18 gang members accused of 14,497 offences, including terrorism and rebellion.</title>
       <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-01-cf42a19d8681/</link>
-      <description>&lt;p&gt;An &lt;a href="https://en.wikipedia.org/wiki/El_Salvador"&gt;El Salvador&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Judiciary_of_El_Salvador"&gt;court&lt;/a&gt; begins the mass trial of 563 alleged &lt;a href="https://en.wikipedia.org/wiki/Barrio_18"&gt;Barrio 18&lt;/a&gt; gang members accused of 14,497 offences, including terrorism and &lt;a href="https://en.wikipedia.org/wiki/Rebellion"&gt;rebellion&lt;/a&gt;.&lt;/p&gt;
+      <description>&lt;p&gt;An &lt;a href="https://en.wikipedia.org/wiki/El_Salvador"&gt;El Salvadoran&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Judiciary_of_El_Salvador"&gt;court&lt;/a&gt; begins the mass trial of 563 alleged &lt;a href="https://en.wikipedia.org/wiki/Barrio_18"&gt;Barrio 18&lt;/a&gt; gang members accused of 14,497 offences, including &lt;a href="https://en.wikipedia.org/wiki/Terrorism"&gt;terrorism&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Rebellion"&gt;rebellion&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.afp.com/en/mass-trial-alleged-gang-members-starts-el-salvador"&gt;AFP&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Salvadoran_gang_crackdown"&gt;Salvadoran gang crackdown&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1"&gt;Portal:Current events/2026 December 1&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_1&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
@@ -121,9 +373,9 @@
       <category>Salvadoran gang crackdown</category>
     </item>
     <item>
-      <title>Thirty-eighth government of Israel: Israel's Yashar party, led by former Israel Defense Forces general Gadi Eisenkot, says it has reached a coalition agreement with opposition leaders Naftali Bennett and Yair Lapid and is ready to form…</title>
+      <title>Thirty-eighth government of Israel: Israel's Yashar party, led by former Israel Defense Forces general Gadi Eisenkot, says it has reached a coalition agreement with opposition leaders Naftali Bennett of Together and Yair Lapid of Yesh…</title>
       <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-01-39d589e54c2d/</link>
-      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Israel"&gt;Israel&lt;/a&gt;'s &lt;a href="https://en.wikipedia.org/wiki/Yashar_(political_party)"&gt;Yashar&lt;/a&gt; party, led by former &lt;a href="https://en.wikipedia.org/wiki/Israel_Defense_Forces"&gt;Israel Defense Forces&lt;/a&gt; general &lt;a href="https://en.wikipedia.org/wiki/Gadi_Eisenkot"&gt;Gadi Eisenkot&lt;/a&gt;, says it has reached a coalition agreement with opposition leaders &lt;a href="https://en.wikipedia.org/wiki/Naftali_Bennett"&gt;Naftali Bennett&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Yair_Lapid"&gt;Yair Lapid&lt;/a&gt; and is ready to form the next &lt;a href="https://en.wikipedia.org/wiki/Cabinet_of_Israel"&gt;Israeli government&lt;/a&gt;.&lt;/p&gt;
+      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Israel"&gt;Israel&lt;/a&gt;'s &lt;a href="https://en.wikipedia.org/wiki/Yashar_(political_party)"&gt;Yashar&lt;/a&gt; party, led by former &lt;a href="https://en.wikipedia.org/wiki/Israel_Defense_Forces"&gt;Israel Defense Forces&lt;/a&gt; general &lt;a href="https://en.wikipedia.org/wiki/Gadi_Eisenkot"&gt;Gadi Eisenkot&lt;/a&gt;, says it has reached a coalition agreement with opposition leaders &lt;a href="https://en.wikipedia.org/wiki/Naftali_Bennett"&gt;Naftali Bennett&lt;/a&gt; of &lt;a href="https://en.wikipedia.org/wiki/Together_(Israel)"&gt;Together&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Yair_Lapid"&gt;Yair Lapid&lt;/a&gt; of &lt;a href="https://en.wikipedia.org/wiki/Yesh_Atid"&gt;Yesh Atid&lt;/a&gt;, and is ready to form the next &lt;a href="https://en.wikipedia.org/wiki/Cabinet_of_Israel"&gt;Israeli government&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"&gt;Al Jazeera&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"&gt;2026 Israeli legislative election&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/Thirty-eighth_government_of_Israel"&gt;Thirty-eighth government of Israel&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1"&gt;Portal:Current events/2026 December 1&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_1&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
@@ -133,9 +385,9 @@
       <category>Thirty-eighth government of Israel</category>
     </item>
     <item>
-      <title>2026 Victorian state election: The Victorian Greens are projected to form the opposition in the Victorian Legislative Assembly, becoming the first Green political party to form opposition on a state or federal level, and the first…</title>
+      <title>2026 Victorian state election: The Victorian Greens are projected to form the opposition in the Victorian Legislative Assembly, becoming the first political party to form opposition on a state or federal level outside of the…</title>
       <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-01-e3d3e4af9d01/</link>
-      <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/Victorian_Greens"&gt;Victorian Greens&lt;/a&gt; are projected to form the &lt;a href="https://en.wikipedia.org/wiki/Opposition_(Australia)"&gt;opposition&lt;/a&gt; in the &lt;a href="https://en.wikipedia.org/wiki/Victorian_Legislative_Assembly"&gt;Victorian Legislative Assembly&lt;/a&gt;, becoming the first Green &lt;a href="https://en.wikipedia.org/wiki/Political_parties_in_Australia"&gt;political party&lt;/a&gt; to form opposition on a &lt;a href="https://en.wikipedia.org/wiki/States_and_territories_of_Australia"&gt;state&lt;/a&gt; or &lt;a href="https://en.wikipedia.org/wiki/Australian_Government"&gt;federal&lt;/a&gt; level, and the first outside of the &lt;a href="https://en.wikipedia.org/wiki/Australian_Labor_Party"&gt;Australian Labor Party&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Liberal%E2%80%93National_Coalition"&gt;Liberal–National Coalition&lt;/a&gt; in modern &lt;a href="https://en.wikipedia.org/wiki/Australia"&gt;Australian&lt;/a&gt; history.&lt;/p&gt;
+      <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/Victorian_Greens"&gt;Victorian Greens&lt;/a&gt; are projected to form the &lt;a href="https://en.wikipedia.org/wiki/Opposition_(Australia)"&gt;opposition&lt;/a&gt; in the &lt;a href="https://en.wikipedia.org/wiki/Victorian_Legislative_Assembly"&gt;Victorian Legislative Assembly&lt;/a&gt;, becoming the first &lt;a href="https://en.wikipedia.org/wiki/Political_parties_in_Australia"&gt;political party&lt;/a&gt; to form opposition on a &lt;a href="https://en.wikipedia.org/wiki/States_and_territories_of_Australia"&gt;state&lt;/a&gt; or &lt;a href="https://en.wikipedia.org/wiki/Australian_Government"&gt;federal&lt;/a&gt; level outside of the &lt;a href="https://en.wikipedia.org/wiki/Australian_Labor_Party"&gt;Australian Labor Party&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Liberal%E2%80%93National_Coalition"&gt;Liberal–National Coalition&lt;/a&gt; in modern &lt;a href="https://en.wikipedia.org/wiki/Australia"&gt;Australian&lt;/a&gt; history.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.abc.net.au/news/2026-12-01/ellen-sandell-victorian-greens-opposition-leader/107447104"&gt;ABC News Australia&lt;/a&gt;, &lt;a href="https://www.bbc.com/news/articles/c6wy07zjwkkro"&gt;BBC News&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Victorian_state_election"&gt;2026 Victorian state election&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1"&gt;Portal:Current events/2026 December 1&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_1&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
@@ -145,26 +397,16 @@
       <category>2026 Victorian state election</category>
     </item>
     <item>
-      <title>The Delimitation (Second) Bill, 2026: The Lok Sabha of India passes a bill to expand its chamber from 550 to 850 seats.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-01-bd95aa2bca51/</link>
-      <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/Lok_Sabha"&gt;Lok Sabha&lt;/a&gt; of &lt;a href="https://en.wikipedia.org/wiki/India"&gt;India&lt;/a&gt; passes a bill to expand its chamber from 550 to 850 seats. The bill now heads to the &lt;a href="https://en.wikipedia.org/wiki/Rajya_Sabha"&gt;Rajya Sabha&lt;/a&gt; for approval.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.bbc.com/news/articles/c60qjpp72l3go"&gt;BBC News&lt;/a&gt;, &lt;a href="https://saudigazette.com.sa/article/666667/world/modi-governments-bills-to-expand-parliament-clear-first-hurdle"&gt;Saudi Gazette&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/The_Delimitation_(Second)_Bill,_2026"&gt;The Delimitation (Second) Bill, 2026&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1"&gt;Portal:Current events/2026 December 1&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_1&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-12-01:bd95aa2bca51</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Politics and elections</category>
-      <category>The Delimitation (Second) Bill, 2026</category>
-    </item>
-    <item>
-      <title>Commissioner of Baseball Rob Manfred announces that Major League Baseball will lock out its players once the collective bargaining agreement between the league and its players' union expires at the…</title>
+      <title>2026 Major League Baseball lockout: Commissioner of Baseball Rob Manfred announces that Major League Baseball will lock out its players once the collective bargaining agreement between the league and its players' union expires at the…</title>
       <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-01-5a73ad7b90e2/</link>
       <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Commissioner_of_Baseball"&gt;Commissioner of Baseball&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Rob_Manfred"&gt;Rob Manfred&lt;/a&gt; announces that &lt;a href="https://en.wikipedia.org/wiki/Major_League_Baseball"&gt;Major League Baseball&lt;/a&gt; will &lt;a href="https://en.wikipedia.org/wiki/Lockout_(industry)"&gt;lock out&lt;/a&gt; its players once the &lt;a href="https://en.wikipedia.org/wiki/Collective_bargaining_agreement"&gt;collective bargaining agreement&lt;/a&gt; between the league and its &lt;a href="https://en.wikipedia.org/wiki/Major_League_Baseball_Players_Association"&gt;players' union&lt;/a&gt; expires at the end of the day.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.espn.com/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap"&gt;ESPN&lt;/a&gt;, &lt;a href="https://www.reuters.com/sports/mlb-lock-out-players-after-labor-talks-fail-produce-deal-2026-12-02/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Major_League_Baseball_lockout"&gt;2026 Major League Baseball lockout&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1"&gt;Portal:Current events/2026 December 1&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_1&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">wikipedia:en:2026-12-01:5a73ad7b90e2</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <category>Sports</category>
+      <category>2026 Major League Baseball lockout</category>
     </item>
     <item>
       <title>Blue Nile campaign: The Sudanese Army says that it has destroyed a FB-10 air defence system in the Blue Nile region.</title>
@@ -234,13 +476,38 @@
       <category>Topics in the news</category>
     </item>
     <item>
-      <title>The National Party wins a plurality of seats but the incumbent coalition government falls short of a majority in the New Zealand general election.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/topic-62fd50b4c838/</link>
-      <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/New_Zealand_National_Party"&gt;National Party&lt;/a&gt; &lt;b&gt;&lt;a href="https://en.wikipedia.org/wiki/Results_of_the_2026_New_Zealand_general_election"&gt;wins&lt;/a&gt;&lt;/b&gt; a plurality of seats but the incumbent &lt;a href="https://en.wikipedia.org/wiki/Sixth_National_Government_of_New_Zealand"&gt;coalition government&lt;/a&gt; falls short of a majority in &lt;b&gt;&lt;a href="https://en.wikipedia.org/wiki/2026_New_Zealand_general_election"&gt;the New Zealand general election&lt;/a&gt;&lt;/b&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events"&gt;Portal:Current events&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:topic:62fd50b4c838</guid>
-      <pubDate>Mon, 30 Nov 2026 00:25:36 GMT</pubDate>
-      <category>Topics in the news</category>
+      <title>Houthi–Saudi conflict: A Houthi missile attack on a Yemeni military unit in Asir, Saudi Arabia, kills 60 soldiers and injures more than 150 others.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-30-5f9849d1b00d/</link>
+      <description>&lt;p&gt;A &lt;a href="https://en.wikipedia.org/wiki/Houthi"&gt;Houthi&lt;/a&gt; missile attack on a &lt;a href="https://en.wikipedia.org/wiki/Yemen"&gt;Yemeni&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Yemeni_Armed_Forces"&gt;military&lt;/a&gt; unit in &lt;a href="https://en.wikipedia.org/wiki/Asir"&gt;Asir&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Saudi_Arabia"&gt;Saudi Arabia&lt;/a&gt;, kills 60 soldiers and injures more than 150 others.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.france24.com/en/live-news/20261201-houthi-strike-kills-60-yemeni-soldiers-across-saudi-border-yemeni-military-sources-to-afp"&gt;AFP via France 24&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"&gt;Middle Eastern crisis&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"&gt;Houthi–Saudi conflict&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_30"&gt;Portal:Current events/2026 November 30&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_30&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-11-30:5f9849d1b00d</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Armed conflicts and attacks</category>
+      <category>Houthi–Saudi conflict</category>
+    </item>
+    <item>
+      <title>The government of Canada reports a suspected artificial intelligence-assisted cyberattack targeting federal networks, including an export permit system, and warns that some government websites and…</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-30-4d9c711ea984/</link>
+      <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/Government_of_Canada"&gt;government&lt;/a&gt; of &lt;a href="https://en.wikipedia.org/wiki/Canada"&gt;Canada&lt;/a&gt; reports a suspected artificial intelligence-assisted cyberattack targeting federal networks, including an &lt;a href="https://en.wikipedia.org/wiki/List_of_exports_of_Canada"&gt;export&lt;/a&gt; permit system, and warns that some government websites and online services may be temporarily suspended while security measures are implemented.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.abs-cbn.com/news/world/2026/12/1/canada-says-it-was-targeted-by-ai-enabled-cyberattack-1252"&gt;AFP via ABS-CBN News&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_30"&gt;Portal:Current events/2026 November 30&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_30&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-11-30:4d9c711ea984</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Science and technology</category>
+    </item>
+    <item>
+      <title>Gaza war: Gaza's civil defence agency reports that Israeli shelling killed a woman and her three-year-old daughter in Khan Yunis, Palestine, while a separate Israeli drone strike killed a 14-year-old in…</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-30-4978af7f082e/</link>
+      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Gaza_Strip"&gt;Gaza&lt;/a&gt;'s &lt;a href="https://en.wikipedia.org/wiki/Palestinian_Civil_Defence"&gt;civil defence agency&lt;/a&gt; reports that &lt;a href="https://en.wikipedia.org/wiki/Israel_Defense_Forces"&gt;Israeli&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Shell_(projectile)"&gt;shelling&lt;/a&gt; killed a woman and her three-year-old daughter in &lt;a href="https://en.wikipedia.org/wiki/Khan_Yunis"&gt;Khan Yunis&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Palestine"&gt;Palestine&lt;/a&gt;, while a separate Israeli &lt;a href="https://en.wikipedia.org/wiki/Drone_warfare"&gt;drone strike&lt;/a&gt; killed a 14-year-old in &lt;a href="https://en.wikipedia.org/wiki/Az-Zawayda"&gt;Az-Zawayda&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Deir_al-Balah_Governorate"&gt;Deir al-Balah Governorate&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.france24.com/en/live-news/20261130-gaza-authorities-say-israeli-strikes-kill-three-including-girl"&gt;AFP via France 24&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"&gt;Middle Eastern crisis&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/Gaza_war"&gt;Gaza war&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_30"&gt;Portal:Current events/2026 November 30&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_30&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-11-30:4978af7f082e</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Armed conflicts and attacks</category>
+      <category>Gaza war</category>
     </item>
     <item>
       <title>United States strikes on alleged drug traffickers during Operation Southern Spear: Six people are killed in an American airstrike against an alleged drug boat in the Caribbean Sea, bringing the total number of people killed since the strikes began to 246.</title>
@@ -255,7 +522,7 @@
       <category>United States strikes on alleged drug traffickers during Operation Southern Spear</category>
     </item>
     <item>
-      <title>Aftermath of the July Uprising: The residence of former information minister Murad Hasan is vandalised and set on fire in Sarishabari Upazila, Jamalpur District. / Members of the Awami League hurl petrol bombs and crude bombs at police and block the Dhaka–Chattogram highway by felling trees in Gazaria Upazila, Munshiganj District, with police firing shotgun… / Between 20 and 25 houses in a government shelter project and multiple shops are vandalised, looted, and set on fire in Rangabali Upazila, Patuakhali District, Bangladesh, following clashes between…</title>
+      <title>2026 Bangladesh political violence: The residence of former information minister Murad Hasan is vandalised and set on fire in Sarishabari Upazila, Jamalpur District. / Members of the Awami League hurl petrol bombs and crude bombs at police and block the Dhaka–Chattogram highway by felling trees in Gazaria Upazila, Munshiganj District, with police firing shotgun… / Between 20 and 25 houses in a government shelter project and multiple shops are vandalised, looted, and set on fire in Rangabali Upazila, Patuakhali District, Bangladesh, following clashes between…</title>
       <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-30-e49713c0bd6d/</link>
       <description>&lt;p&gt;&lt;a href="https://www.thedailystar.net/news/crime-justice/news/ex-al-minister-murads-house-vandalised-set-ablaze-jamalpur-4336926"&gt;&lt;img src="https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/Vandalised_MuradHome_Jamalpur_30Nov26.PNG" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: The Daily Star&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;The residence of former &lt;a href="https://en.wikipedia.org/wiki/Ministry_of_Information_and_Broadcasting_(Bangladesh)"&gt;information minister&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Murad_Hasan"&gt;Murad Hasan&lt;/a&gt; is &lt;a href="https://en.wikipedia.org/wiki/Vandalism"&gt;vandalised&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Arson"&gt;set on fire&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Sarishabari_Upazila"&gt;Sarishabari Upazila&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Jamalpur_District"&gt;Jamalpur District&lt;/a&gt;.&lt;/p&gt;
@@ -264,25 +531,13 @@
 &lt;p&gt;Sources: &lt;a href="https://www.tbsnews.net/bangladesh/awami-league-activists-hurl-petrol-bombs-police-block-dhaka-ctg-highway-munshiganj"&gt;The Business Standard&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Between 20 and 25 houses in a government shelter project and multiple shops are &lt;a href="https://en.wikipedia.org/wiki/Vandalism"&gt;vandalised&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Looting"&gt;looted&lt;/a&gt;, and &lt;a href="https://en.wikipedia.org/wiki/Arson"&gt;set on fire&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Rangabali_Upazila"&gt;Rangabali Upazila&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Patuakhali_District"&gt;Patuakhali District&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Bangladesh"&gt;Bangladesh&lt;/a&gt;, following clashes between the &lt;a href="https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party"&gt;Bangladesh Nationalist Party&lt;/a&gt; and the &lt;a href="https://en.wikipedia.org/wiki/Awami_League"&gt;Awami League&lt;/a&gt;, during which a &lt;a href="https://en.wikipedia.org/wiki/Union_councils_of_Bangladesh"&gt;union parishad&lt;/a&gt; hall room is also burned.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://en.prothomalo.com/bangladesh/crime-and-law/t9atfkbjfv"&gt;Prothom Alo&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Aftermath_of_the_July_Uprising"&gt;Aftermath of the July Uprising&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"&gt;2026 Bangladesh political violence&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_30"&gt;Portal:Current events/2026 November 30&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_30&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">wikipedia:en:2026-11-30:e49713c0bd6d</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <category>Armed conflicts and attacks</category>
-      <category>Aftermath of the July Uprising</category>
+      <category>2026 Bangladesh political violence</category>
       <media:content url="https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/Vandalised_MuradHome_Jamalpur_30Nov26.PNG" medium="image" />
-    </item>
-    <item>
-      <title>Gaza war: Gaza's civil defence agency reports that Israeli shelling killed a woman and her three-year-old daughter in Khan Yunis, Palestine, while a separate Israeli drone strike killed a 14-year-old in…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-30-4978af7f082e/</link>
-      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Gaza_Strip"&gt;Gaza&lt;/a&gt;'s &lt;a href="https://en.wikipedia.org/wiki/Palestinian_Civil_Defence"&gt;civil defence agency&lt;/a&gt; reports that &lt;a href="https://en.wikipedia.org/wiki/Israel_Defense_Forces"&gt;Israeli&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Shell_(projectile)"&gt;shelling&lt;/a&gt; killed a woman and her three-year-old daughter in &lt;a href="https://en.wikipedia.org/wiki/Khan_Yunis"&gt;Khan Yunis&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Palestine"&gt;Palestine&lt;/a&gt;, while a separate Israeli &lt;a href="https://en.wikipedia.org/wiki/Drone_warfare"&gt;drone strike&lt;/a&gt; killed a 14-year-old in &lt;a href="https://en.wikipedia.org/wiki/Az-Zawayda"&gt;Az-Zawayda&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Deir_al-Balah_Governorate"&gt;Deir al-Balah Governorate&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.france24.com/en/live-news/20261130-gaza-authorities-say-israeli-strikes-kill-three-including-girl"&gt;AFP via France 24&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Gaza_war"&gt;Gaza war&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_30"&gt;Portal:Current events/2026 November 30&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_30&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-30:4978af7f082e</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Armed conflicts and attacks</category>
-      <category>Gaza war</category>
     </item>
     <item>
       <title>Terrorism in France: A French court sentences former Islamic State propagandist and recruiter Emilie König to 16 years in prison for criminal terrorist conspiracy by assisting women to travel to Syria.</title>
@@ -331,274 +586,6 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
       <category>Science and technology</category>
       <media:content url="https://i.guim.co.uk/img/media/2da8dd3b85b4530d4fe33ac139083b997b372cb5/283_0_1621_1297/master/1621.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=90e45b88e10bb1bc34e90df7786b8695" medium="image" />
-    </item>
-    <item>
-      <title>Aftermath of the July Uprising: Awami League supporters attack a police station in Bera, Pabna District, with spears and crude bombs, setting a police motorcycle on fire before police disperse them with tear gas and rubber bullets. / At least two people are killed and several others are injured in clashes between the Awami League and the Bangladesh Nationalist Party near the Padma Bridge in Zajira Upazila, Bangladesh, with MP…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-29-f8566bd3fad6/</link>
-      <description>&lt;p&gt;&lt;a href="https://en.prothomalo.com/bangladesh/id8vrv8i7x"&gt;&lt;img src="https://media.prothomalo.com/prothomalo-english%2F2026-11-29%2F45av4568%2Fprothomalo-bangla2026-11-28sirzssk6WhatsApp-Image-2026-11-28-at-10.19.16-PM.avif?w=1200&amp;amp;ar=40%3A21&amp;amp;auto=format%2Ccompress&amp;amp;ogImage=true&amp;amp;mode=crop&amp;amp;overlay=&amp;amp;overlay_position=bottom&amp;amp;overlay_width_pct=1" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: Prothom Alo&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;Awami League supporters attack a police station in &lt;a href="https://en.wikipedia.org/wiki/Bera_Upazila"&gt;Bera&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Pabna_District"&gt;Pabna District&lt;/a&gt;, with &lt;a href="https://en.wikipedia.org/wiki/Spear"&gt;spears&lt;/a&gt; and crude bombs, setting a &lt;a href="https://en.wikipedia.org/wiki/Police_motorcycle"&gt;police motorcycle&lt;/a&gt; on fire before police disperse them with tear gas and &lt;a href="https://en.wikipedia.org/wiki/Rubber_bullet"&gt;rubber bullets&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://en.prothomalo.com/bangladesh/id8vrv8i7x"&gt;Prothom Alo&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;At least two people are killed and several others are injured in clashes between the &lt;a href="https://en.wikipedia.org/wiki/Awami_League"&gt;Awami League&lt;/a&gt; and the &lt;a href="https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party"&gt;Bangladesh Nationalist Party&lt;/a&gt; near the &lt;a href="https://en.wikipedia.org/wiki/Padma_Bridge"&gt;Padma Bridge&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Zajira_Upazila"&gt;Zajira Upazila&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Bangladesh"&gt;Bangladesh&lt;/a&gt;, with &lt;a href="https://en.wikipedia.org/wiki/Member_of_Parliament_(Bangladesh)"&gt;MP&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Sayeed_Ahmed_Aslam"&gt;Sayeed Ahmed Aslam&lt;/a&gt; present at the scene. Hundreds of &lt;a href="https://en.wikipedia.org/wiki/Improvised_explosive_device"&gt;crude bombs&lt;/a&gt; are detonated and a restaurant and up to 25 &lt;a href="https://en.wikipedia.org/wiki/Motorcycle"&gt;motorcycles&lt;/a&gt; are &lt;a href="https://en.wikipedia.org/wiki/Arson"&gt;set on fire&lt;/a&gt; before &lt;a href="https://en.wikipedia.org/wiki/Bangladesh_Police"&gt;police&lt;/a&gt; disperse the crowd with &lt;a href="https://en.wikipedia.org/wiki/Tear_gas"&gt;tear gas&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Stun_grenade"&gt;stun grenades&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.aa.com.tr/en/asia-pacific/2-killed-several-injured-as-supporters-of-ousted-leader-hasina-clash-with-ruling-party-activists-in-bangladesh/4141933"&gt;AA&lt;/a&gt;, &lt;a href="https://en.prothomalo.com/bangladesh/ejwwvbv7lm"&gt;Prothom Alo&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Aftermath_of_the_July_Uprising"&gt;Aftermath of the July Uprising&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"&gt;Portal:Current events/2026 November 29&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_29&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-29:f8566bd3fad6</guid>
-      <pubDate>Sun, 29 Nov 2026 15:40:17 GMT</pubDate>
-      <category>Armed conflicts and attacks</category>
-      <category>Aftermath of the July Uprising</category>
-      <media:content url="https://media.prothomalo.com/prothomalo-english%2F2026-11-29%2F45av4568%2Fprothomalo-bangla2026-11-28sirzssk6WhatsApp-Image-2026-11-28-at-10.19.16-PM.avif?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;overlay=&amp;overlay_position=bottom&amp;overlay_width_pct=1" medium="image" />
-    </item>
-    <item>
-      <title>2026 Bangladesh garment workers protests: Border Guard Bangladesh deploys 120 platoons across Dhaka and six other districts, including 56 in Gopalganj, under instructions from the Ministry of Home Affairs to strengthen security and…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-29-8baeee81129e/</link>
-      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Border_Guard_Bangladesh"&gt;Border Guard Bangladesh&lt;/a&gt; deploys 120 &lt;a href="https://en.wikipedia.org/wiki/Platoon"&gt;platoons&lt;/a&gt; across &lt;a href="https://en.wikipedia.org/wiki/Dhaka"&gt;Dhaka&lt;/a&gt; and six other districts, including 56 in &lt;a href="https://en.wikipedia.org/wiki/Gopalganj_District,_Bangladesh"&gt;Gopalganj&lt;/a&gt;, under instructions from the &lt;a href="https://en.wikipedia.org/wiki/Ministry_of_Home_Affairs_(Bangladesh)"&gt;Ministry of Home Affairs&lt;/a&gt; to strengthen security and surveillance at key installations and industrial zones.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.thedailystar.net/news/news/120-bgb-platoons-deployed-dhaka-6-other-districts-4335701"&gt;The Daily Star&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Bangladesh_garment_workers_protests"&gt;2026 Bangladesh garment workers protests&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"&gt;Portal:Current events/2026 November 29&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_29&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-29:8baeee81129e</guid>
-      <pubDate>Sun, 29 Nov 2026 15:40:17 GMT</pubDate>
-      <category>Law and crime</category>
-      <category>2026 Bangladesh garment workers protests</category>
-    </item>
-    <item>
-      <title>2026 Swiss referendums: Swiss citizens vote on four ballot measures, including on increases to the value-added tax for funding pensions, proposals to restrict fireworks to lower noise pollution, changes to taxes for married…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-29-0c99b0c4f871/</link>
-      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Switzerland"&gt;Swiss&lt;/a&gt; citizens vote on four &lt;a href="https://en.wikipedia.org/wiki/Ballot_measures"&gt;ballot measures&lt;/a&gt;, including on increases to the &lt;a href="https://en.wikipedia.org/wiki/Value-added_tax"&gt;value-added tax&lt;/a&gt; for funding &lt;a href="https://en.wikipedia.org/wiki/Pensions"&gt;pensions&lt;/a&gt;, proposals to restrict &lt;a href="https://en.wikipedia.org/wiki/Fireworks"&gt;fireworks&lt;/a&gt; to lower &lt;a href="https://en.wikipedia.org/wiki/Noise_pollution"&gt;noise pollution&lt;/a&gt;, changes to taxes for &lt;a href="https://en.wikipedia.org/wiki/Married_couples"&gt;married couples&lt;/a&gt;, and the potential easement of &lt;a href="https://en.wikipedia.org/wiki/Export_restrictions"&gt;export restrictions&lt;/a&gt; on weapons. The firework initiative and the easement of export restrictions on weapons are accepted, while the value-added tax increase and joint taxation for married couples are rejected.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.msn.com/en-us/news/other/neutral-swiss-vote-on-easing-arms-export-rules/ar-AA2irqF8"&gt;AFP via MSN&lt;/a&gt;, &lt;a href="https://www.swissinfo.ch/eng/swiss-democracy/swiss-voters-agree-to-loosen-arms-export-rules/92443538"&gt;Swissinfo&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Swiss_referendums"&gt;2026 Swiss referendums&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"&gt;Portal:Current events/2026 November 29&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_29&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-29:0c99b0c4f871</guid>
-      <pubDate>Sun, 29 Nov 2026 15:40:17 GMT</pubDate>
-      <category>Politics and elections</category>
-      <category>2026 Swiss referendums</category>
-    </item>
-    <item>
-      <title>Gaza peace plan: Israel's security cabinet approves an initial deployment of the International Stabilization Force into the Gaza Strip, restricting the operation to disarming Hamas, despite the force's broader…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-29-f7b822c0f737/</link>
-      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Israel"&gt;Israel&lt;/a&gt;'s &lt;a href="https://en.wikipedia.org/wiki/Security_Cabinet_of_Israel"&gt;security cabinet&lt;/a&gt; approves an initial deployment of the &lt;a href="https://en.wikipedia.org/wiki/International_Stabilization_Force"&gt;International Stabilization Force&lt;/a&gt; into the &lt;a href="https://en.wikipedia.org/wiki/Gaza_Strip"&gt;Gaza Strip&lt;/a&gt;, restricting the operation to disarming &lt;a href="https://en.wikipedia.org/wiki/Hamas"&gt;Hamas&lt;/a&gt;, despite the force's broader mandate under a &lt;a href="https://en.wikipedia.org/wiki/United_Nations_Security_Council"&gt;United Nations Security Council&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/United_Nations_resolution"&gt;resolution&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.france24.com/en/live-news/20261130-israel-approves-pilot-deployment-of-gaza-stabilisation-force"&gt;AFP via France 24&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"&gt;Middle Eastern crisis&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/Gaza_war"&gt;Gaza war&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/Gaza_peace_plan"&gt;Gaza peace plan&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"&gt;Portal:Current events/2026 November 29&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_29&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-29:f7b822c0f737</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Armed conflicts and attacks</category>
-      <category>Gaza peace plan</category>
-    </item>
-    <item>
-      <title>Twenty-four people are killed and 14 others are injured after a vehicle plunges into a ravine in Pyin Oo Lwin, Mandalay Region, Myanmar.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-29-e888610ccaeb/</link>
-      <description>&lt;p&gt;Twenty-four people are killed and 14 others are injured after a vehicle plunges into a ravine in &lt;a href="https://en.wikipedia.org/wiki/Pyin_Oo_Lwin"&gt;Pyin Oo Lwin&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Mandalay_Region"&gt;Mandalay Region&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Myanmar"&gt;Myanmar&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://apnews.com/article/myanmar-bus-crash-0d2dd80892b9ab7737399fc9092134e4"&gt;AP&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"&gt;Portal:Current events/2026 November 29&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_29&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-29:e888610ccaeb</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Disasters and accidents</category>
-    </item>
-    <item>
-      <title>Houthi–Saudi conflict: Pakistan announces that it is deploying 100 troops from the Pakistan Army's Lahore Corps to Saudi Arabia under existing agreements amid attacks on the country from the Houthis.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-29-632852f5b6bf/</link>
-      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Pakistan"&gt;Pakistan&lt;/a&gt; announces that it is deploying 100 &lt;a href="https://en.wikipedia.org/wiki/Pakistan_Armed_Forces"&gt;troops&lt;/a&gt; from the &lt;a href="https://en.wikipedia.org/wiki/Pakistan_Army"&gt;Pakistan Army&lt;/a&gt;'s &lt;a href="https://en.wikipedia.org/wiki/Lahore_Corps"&gt;Lahore Corps&lt;/a&gt; to &lt;a href="https://en.wikipedia.org/wiki/Saudi_Arabia"&gt;Saudi Arabia&lt;/a&gt; under existing &lt;a href="https://en.wikipedia.org/wiki/Mecca_Defence_Alliance"&gt;agreements&lt;/a&gt; amid attacks on the country from the &lt;a href="https://en.wikipedia.org/wiki/Houthis"&gt;Houthis&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis"&gt;Al Jazeera&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"&gt;Middle Eastern crisis&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"&gt;Yemeni civil war&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"&gt;Houthi–Saudi conflict&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"&gt;Portal:Current events/2026 November 29&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_29&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-29:632852f5b6bf</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Armed conflicts and attacks</category>
-      <category>Houthi–Saudi conflict</category>
-    </item>
-    <item>
-      <title>Mexican drug war: Authorities find the body of William Fernando Álvarez, the leader of the Los Reyes Cártel and confirm that his death was the result of an operation earlier this week in Los Reyes, Michoacán, Mexico…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-29-d2f697ebab05/</link>
-      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Federal_Police_(Mexico)"&gt;Authorities&lt;/a&gt; find the body of William Fernando Álvarez, the leader of the Los Reyes Cártel and confirm that his death was the result of an operation earlier this week in &lt;a href="https://en.wikipedia.org/wiki/Los_Reyes,_Michoac%C3%A1n"&gt;Los Reyes&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Michoac%C3%A1n"&gt;Michoacán&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Mexico"&gt;Mexico&lt;/a&gt;, that killed seven cartel members and had ten others detained.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.tvazteca.com/aztecanoticias/podria-ser-el-maniaco-william-fernando-alvarez-del-cartel-de-los-reyes-investigan-identidad-de-hombre-ejecutado-en-los-reyes-michoacan/"&gt;TV Azteca in Spanish&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Mexican_drug_war"&gt;Mexican drug war&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"&gt;Portal:Current events/2026 November 29&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_29&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-29:d2f697ebab05</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Armed conflicts and attacks</category>
-      <category>Mexican drug war</category>
-    </item>
-    <item>
-      <title>Thirteen people are killed and one other person is injured after a road accident in Ramgarh district, Jharkhand, India.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-29-c8b1808daef0/</link>
-      <description>&lt;p&gt;Thirteen people are killed and one other person is injured after a road accident in &lt;a href="https://en.wikipedia.org/wiki/Ramgarh_district"&gt;Ramgarh district&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Jharkhand"&gt;Jharkhand&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/India"&gt;India&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://english.news.cn/20261129/a3b12c3b98464219ad8c49a6529cb08c/c.html"&gt;Xinhua&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"&gt;Portal:Current events/2026 November 29&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_29&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-29:c8b1808daef0</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Disasters and accidents</category>
-    </item>
-    <item>
-      <title>2026 Gagauz general election: In Moldova, independent candidate Alexandr Stoianoglo is elected in the second round as the governor of Gagauzia, defeating PSRM candidate Fiodor Gagauz.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-29-1d7c27a2b775/</link>
-      <description>&lt;p&gt;In &lt;a href="https://en.wikipedia.org/wiki/Moldova"&gt;Moldova&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Independent_politician"&gt;independent&lt;/a&gt; candidate &lt;a href="https://en.wikipedia.org/wiki/Alexandr_Stoianoglo"&gt;Alexandr Stoianoglo&lt;/a&gt; is elected in the second round as the &lt;a href="https://en.wikipedia.org/wiki/Governor_of_Gagauzia"&gt;governor&lt;/a&gt; of &lt;a href="https://en.wikipedia.org/wiki/Gagauzia"&gt;Gagauzia&lt;/a&gt;, defeating &lt;a href="https://en.wikipedia.org/wiki/Party_of_Socialists_of_the_Republic_of_Moldova"&gt;PSRM&lt;/a&gt; candidate &lt;a href="https://en.wikipedia.org/wiki/Fiodor_Gagauz"&gt;Fiodor Gagauz&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://kyivindependent.com/autonomous-pro-russian-moldovan-region-elects-leader-open-to-eu-accession/"&gt;The Kyiv Independent&lt;/a&gt;, &lt;a href="https://www.reuters.com/world/moldovas-pro-russian-gagauzia-region-elects-new-leader-2026-11-29/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Gagauz_general_election"&gt;2026 Gagauz general election&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"&gt;Portal:Current events/2026 November 29&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_29&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-29:1d7c27a2b775</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Politics and elections</category>
-      <category>2026 Gagauz general election</category>
-    </item>
-    <item>
-      <title>In athletics, Brazilian 400-metre hurdler Alison dos Santos and American 100-metre hurdler Masai Russell are named Athletes of the Year by World Athletics, following their undefeated seasons and…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-29-9ae87d1a9421/</link>
-      <description>&lt;p&gt;In &lt;a href="https://en.wikipedia.org/wiki/Sport_of_athletics"&gt;athletics&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Athletics_in_Brazil"&gt;Brazilian&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/400_metres_hurdles"&gt;400-metre hurdler&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Alison_dos_Santos"&gt;Alison dos Santos&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Athletics_in_the_United_States"&gt;American&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/100_metres_hurdles"&gt;100-metre hurdler&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Masai_Russell"&gt;Masai Russell&lt;/a&gt; are named &lt;a href="https://en.wikipedia.org/wiki/World_Athletics_Awards"&gt;Athletes of the Year&lt;/a&gt; by &lt;a href="https://en.wikipedia.org/wiki/World_Athletics"&gt;World Athletics&lt;/a&gt;, following their undefeated seasons and &lt;a href="https://en.wikipedia.org/wiki/2026_in_the_sport_of_athletics"&gt;world-record&lt;/a&gt; performances.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.afp.com/en/dos-santos-and-russell-named-world-athletes-year"&gt;AFP&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"&gt;Portal:Current events/2026 November 29&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_29&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-29:9ae87d1a9421</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Sports</category>
-    </item>
-    <item>
-      <title>The death toll from the collapse of a six-storey building under construction in Baloch Colony, Karachi, Pakistan, rises to 16.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-29-0d9184516474/</link>
-      <description>&lt;p&gt;The death toll from the collapse of a six-storey building under construction in &lt;a href="https://en.wikipedia.org/wiki/Baloch_Colony"&gt;Baloch Colony&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Karachi"&gt;Karachi&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Pakistan"&gt;Pakistan&lt;/a&gt;, rises to 16.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://apnews.com/article/pakistan-karachi-building-collapse-death-toll-rises-0b6870d2da0b352655c3703afee02aab"&gt;AP&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"&gt;Portal:Current events/2026 November 29&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_29&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-29:0d9184516474</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Disasters and accidents</category>
-    </item>
-    <item>
-      <title>2026 Spanish general election: Amid a high turnout, the conservative People's Party, led by opposition leader Alberto Núñez Feijóo, wins a plurality of seats in the Cortes Generales, likely ending the premiership of Pedro Sánchez.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-29-163170af39e2/</link>
-      <description>&lt;p&gt;Amid a high turnout, the conservative &lt;a href="https://en.wikipedia.org/wiki/People%27s_Party_(Spain)"&gt;People's Party&lt;/a&gt;, led by &lt;a href="https://en.wikipedia.org/wiki/Leader_of_the_Opposition_(Spain)"&gt;opposition leader&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o"&gt;Alberto Núñez Feijóo&lt;/a&gt;, wins a &lt;a href="https://en.wikipedia.org/wiki/Plurality_(voting)"&gt;plurality&lt;/a&gt; of seats in the &lt;a href="https://en.wikipedia.org/wiki/Cortes_Generales"&gt;Cortes Generales&lt;/a&gt;, likely ending the &lt;a href="https://en.wikipedia.org/wiki/Prime_Minister_of_Spain"&gt;premiership&lt;/a&gt; of &lt;a href="https://en.wikipedia.org/wiki/Pedro_S%C3%A1nchez"&gt;Pedro Sánchez&lt;/a&gt;. Feijóo is expected to need the support of the &lt;a href="https://en.wikipedia.org/wiki/Populist_right"&gt;populist right&lt;/a&gt; party &lt;a href="https://en.wikipedia.org/wiki/Vox_(political_party)"&gt;Vox&lt;/a&gt; to govern.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c"&gt;AP&lt;/a&gt;, &lt;a href="https://www.bbc.com/news/articles/cxvg29m9393do"&gt;BBC&lt;/a&gt;, &lt;a href="https://www.razonysaber.com/en/2026/world/spain-election-2026-november-29-results/"&gt;Razón y Saber&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Spanish_general_election"&gt;2026 Spanish general election&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"&gt;Portal:Current events/2026 November 29&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_29&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-29:163170af39e2</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Politics and elections</category>
-      <category>2026 Spanish general election</category>
-    </item>
-    <item>
-      <title>Attacks on health facilities during the Gaza war, Attacks on humanitarian workers: Médecins Sans Frontières (MSF) reports that an Israeli drone strike killed two of its security guards at a clinic in Gaza City.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-28-f9ebfd4cfccc/</link>
-      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/M%C3%A9decins_Sans_Fronti%C3%A8res"&gt;Médecins Sans Frontières&lt;/a&gt; (MSF) reports that an &lt;a href="https://en.wikipedia.org/wiki/Israel"&gt;Israeli&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Drone_warfare"&gt;drone strike&lt;/a&gt; killed two of its security guards at a clinic in &lt;a href="https://en.wikipedia.org/wiki/Gaza_City"&gt;Gaza City&lt;/a&gt;. Israel identified the men as &lt;a href="https://en.wikipedia.org/wiki/Hamas"&gt;Hamas&lt;/a&gt; members, while MSF described them as its employees.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"&gt;The Guardian&lt;/a&gt;, &lt;a href="https://www.independent.co.uk/news/world/middle-east/doctors-without-borders-gaza-israel-b3093320.html"&gt;The Independent&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"&gt;Middle Eastern crisis&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/Israeli%E2%80%93Palestinian_conflict"&gt;Israeli–Palestinian conflict&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Gaza_war"&gt;Gaza war&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/Attacks_on_health_facilities_during_the_Gaza_war"&gt;Attacks on health facilities during the Gaza war&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Attacks_on_humanitarian_workers"&gt;Attacks on humanitarian workers&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28"&gt;Portal:Current events/2026 November 28&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_28&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-28:f9ebfd4cfccc</guid>
-      <pubDate>Sat, 28 Nov 2026 23:44:20 GMT</pubDate>
-      <category>Armed conflicts and attacks</category>
-      <category>Attacks on health facilities during the Gaza war, Attacks on humanitarian workers</category>
-    </item>
-    <item>
-      <title>Israeli settler violence: Dozens of masked Israeli settlers attack and wound six Palestinians, assault several others, seize three homes, and destroy a building in Al-Mughayyir and Deir Jarir near Ramallah in the West Bank.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-28-85ef0b0f645c/</link>
-      <description>&lt;p&gt;Dozens of masked &lt;a href="https://en.wikipedia.org/wiki/Israeli_settlement"&gt;Israeli settlers&lt;/a&gt; attack and wound six &lt;a href="https://en.wikipedia.org/wiki/Palestinians"&gt;Palestinians&lt;/a&gt;, assault several others, seize three homes, and destroy a building in &lt;a href="https://en.wikipedia.org/wiki/Al-Mughayyir,_Ramallah"&gt;Al-Mughayyir&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Deir_Jarir"&gt;Deir Jarir&lt;/a&gt; near &lt;a href="https://en.wikipedia.org/wiki/Ramallah"&gt;Ramallah&lt;/a&gt; in the &lt;a href="https://en.wikipedia.org/wiki/West_Bank"&gt;West Bank&lt;/a&gt;. In a separate incident, five Palestinians are hospitalized after being beaten by Israeli settlers in &lt;a href="https://en.wikipedia.org/wiki/Al-Malha"&gt;Al-Malha&lt;/a&gt; and near &lt;a href="https://en.wikipedia.org/wiki/Hebron"&gt;Hebron&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.aa.com.tr/en/middle-east/israeli-occupiers-shoot-3-palestinians-seize-homes-in-west-bank-attacks/4141726"&gt;AA&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"&gt;Middle Eastern crisis&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/Israeli_settler_violence"&gt;Israeli settler violence&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28"&gt;Portal:Current events/2026 November 28&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_28&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-28:85ef0b0f645c</guid>
-      <pubDate>Sat, 28 Nov 2026 23:44:20 GMT</pubDate>
-      <category>Armed conflicts and attacks</category>
-      <category>Israeli settler violence</category>
-    </item>
-    <item>
-      <title>Airstrikes in the Myanmar civil war: Myanmar's military carries out four airstrikes over three days, killing more than 60 people in Mobye in Shan State, Rakhine State, and Magway Region, according to witnesses and the opposition…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-28-7e423bf03dc1/</link>
-      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Myanmar"&gt;Myanmar&lt;/a&gt;'s &lt;a href="https://en.wikipedia.org/wiki/Tatmadaw"&gt;military&lt;/a&gt; carries out four &lt;a href="https://en.wikipedia.org/wiki/Airstrike"&gt;airstrikes&lt;/a&gt; over three days, killing more than 60 people in &lt;a href="https://en.wikipedia.org/wiki/Mobye"&gt;Mobye&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Shan_State"&gt;Shan State&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Rakhine_State"&gt;Rakhine State&lt;/a&gt;, and &lt;a href="https://en.wikipedia.org/wiki/Magway_Region"&gt;Magway Region&lt;/a&gt;, according to witnesses and the &lt;a href="https://en.wikipedia.org/wiki/Opposition_(politics)"&gt;opposition&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/National_Unity_Government_of_Myanmar"&gt;National Unity Government&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.afp.com/en/four-myanmar-airstrikes-3-days-leave-scores-dead"&gt;AFP&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Myanmar_civil_war_(2021%E2%80%93present)"&gt;Myanmar civil war&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/Airstrikes_in_the_Myanmar_civil_war_(2021%E2%80%93present)"&gt;Airstrikes in the Myanmar civil war&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28"&gt;Portal:Current events/2026 November 28&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_28&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-28:7e423bf03dc1</guid>
-      <pubDate>Sat, 28 Nov 2026 23:44:20 GMT</pubDate>
-      <category>Armed conflicts and attacks</category>
-      <category>Airstrikes in the Myanmar civil war</category>
-    </item>
-    <item>
-      <title>The Office of the Comptroller of the Currency shuts down United Fidelity Bank in Indiana, United States, after regulators found the bank likely to default on its debts.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-28-2b83b7f13dce/</link>
-      <description>&lt;p&gt;&lt;a href="https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic"&gt;&lt;img src="https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2287379479.jpg?c=16x9&amp;amp;q=w_800,c_fill" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: CNN&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/Office_of_the_Comptroller_of_the_Currency"&gt;Office of the Comptroller of the Currency&lt;/a&gt; shuts down &lt;a href="https://en.wikipedia.org/wiki/United_Fidelity_Bank"&gt;United Fidelity Bank&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Indiana"&gt;Indiana&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/United_States"&gt;United States&lt;/a&gt;, after regulators found the bank likely to &lt;a href="https://en.wikipedia.org/wiki/Default_(finance)"&gt;default&lt;/a&gt; on its debts. With around &lt;a href="https://en.wikipedia.org/wiki/US$"&gt;$&lt;/a&gt;5.9 billion in assets, it is the &lt;a href="https://en.wikipedia.org/wiki/List_of_largest_bank_failures_in_the_United_States"&gt;largest bank failure in the U.S.&lt;/a&gt; since &lt;a href="https://en.wikipedia.org/wiki/First_Republic_Bank"&gt;First Republic Bank&lt;/a&gt; in 2023.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic"&gt;CNN&lt;/a&gt;, &lt;a href="https://www.reuters.com/sustainability/boards-policy-regulation/united-fidelity-bank-shut-biggest-us-bank-failure-2-years-first-citizens-buys-2026-11-28/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28"&gt;Portal:Current events/2026 November 28&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_28&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-28:2b83b7f13dce</guid>
-      <pubDate>Sat, 28 Nov 2026 23:44:20 GMT</pubDate>
-      <category>Business and economy</category>
-      <media:content url="https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2287379479.jpg?c=16x9&amp;q=w_800,c_fill" medium="image" />
-    </item>
-    <item>
-      <title>Argentina and the United Nations, Falkland Islands sovereignty dispute: The International Tribunal for the Law of the Sea rejects Argentina's request to suspend a British-Israeli oil project at the Sea Lion Field near the disputed Falkland Islands, citing jurisdictional…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-28-3658131e5184/</link>
-      <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/International_Tribunal_for_the_Law_of_the_Sea"&gt;International Tribunal for the Law of the Sea&lt;/a&gt; rejects &lt;a href="https://en.wikipedia.org/wiki/Argentina"&gt;Argentina&lt;/a&gt;'s request to suspend a &lt;a href="https://en.wikipedia.org/wiki/United_Kingdom"&gt;British&lt;/a&gt;-&lt;a href="https://en.wikipedia.org/wiki/Israel"&gt;Israeli&lt;/a&gt; oil project at the &lt;a href="https://en.wikipedia.org/wiki/Sea_Lion_Field"&gt;Sea Lion Field&lt;/a&gt; near the disputed &lt;a href="https://en.wikipedia.org/wiki/Falkland_Islands"&gt;Falkland Islands&lt;/a&gt;, citing jurisdictional limits concerning &lt;a href="https://en.wikipedia.org/wiki/Sovereignty"&gt;sovereignty&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.afp.com/en/un-backed-court-rejects-argentine-bid-halt-falklands-oil-project"&gt;AFP&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Argentina_and_the_United_Nations"&gt;Argentina and the United Nations&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Falkland_Islands_sovereignty_dispute"&gt;Falkland Islands sovereignty dispute&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28"&gt;Portal:Current events/2026 November 28&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_28&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-28:3658131e5184</guid>
-      <pubDate>Sat, 28 Nov 2026 23:44:20 GMT</pubDate>
-      <category>International relations</category>
-      <category>Argentina and the United Nations, Falkland Islands sovereignty dispute</category>
-    </item>
-    <item>
-      <title>Flamingo Revolution: At least 30 people are injured, and three protesters are arrested when thousands of people demanding Albanian prime minister Edi Rama's resignation clash with police in Tirana, where officers use…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-28-10c40df8de54/</link>
-      <description>&lt;p&gt;At least 30 people are injured, and three protesters are arrested when thousands of people demanding &lt;a href="https://en.wikipedia.org/wiki/Albania"&gt;Albanian&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Prime_Minister_of_Albania"&gt;prime minister&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Edi_Rama"&gt;Edi Rama&lt;/a&gt;'s resignation clash with &lt;a href="https://en.wikipedia.org/wiki/State_Police_(Albania)"&gt;police&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Tirana"&gt;Tirana&lt;/a&gt;, where officers use &lt;a href="https://en.wikipedia.org/wiki/Tear_gas"&gt;tear gas&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Water_cannon"&gt;water cannons&lt;/a&gt; to disperse the crowds.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.afp.com/en/albanian-police-clash-anti-govt-protesters-tirana"&gt;AFP&lt;/a&gt;, &lt;a href="https://apnews.com/article/albania-antigovernment-protest-rama-6f9308aae6e5919cdd8b921c1e1287e3"&gt;AP&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_European_unrest"&gt;2026 European unrest&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/Flamingo_Revolution"&gt;Flamingo Revolution&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28"&gt;Portal:Current events/2026 November 28&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_28&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-28:10c40df8de54</guid>
-      <pubDate>Sat, 28 Nov 2026 23:44:20 GMT</pubDate>
-      <category>Law and crime</category>
-      <category>Flamingo Revolution</category>
-    </item>
-    <item>
-      <title>2026 Taiwanese local elections: The ruling Democratic Progressive Party wins control of 10 of the country's 22 local governments, increasing its share from the previous election, while the opposition Kuomintang wins 12, a decline. / Taiwan holds local elections for city mayors, county magistrates, local councilors, township and town chiefs and representatives, Indigenous Area chiefs and councilors, and village and borough…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-28-a5fa85d0181a/</link>
-      <description>&lt;p&gt;&lt;a href="https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"&gt;&lt;img src="https://i.guim.co.uk/img/media/1f0eb7fd86d1d5b48750744f4d17758191b19de3/500_0_5000_4000/master/5000.jpg?width=1200&amp;amp;height=630&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=crop&amp;amp;precrop=40:21,offset-x50,offset-y0&amp;amp;overlay-align=bottom%2Cleft&amp;amp;overlay-width=100p&amp;amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;amp;enable=upscale&amp;amp;s=c61e5197a2221e39697e1ed93a684329" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: The Guardian&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;The ruling &lt;a href="https://en.wikipedia.org/wiki/Democratic_Progressive_Party_(Taiwan)"&gt;Democratic Progressive Party&lt;/a&gt; wins control of 10 of the country's 22 local governments, increasing its share from the &lt;a href="https://en.wikipedia.org/wiki/2022_Taiwanese_local_elections"&gt;previous election&lt;/a&gt;, while the opposition &lt;a href="https://en.wikipedia.org/wiki/Kuomintang"&gt;Kuomintang&lt;/a&gt; wins 12, a decline.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"&gt;The Guardian&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Taiwan"&gt;Taiwan&lt;/a&gt; holds &lt;a href="https://en.wikipedia.org/wiki/Local_elections_in_Taiwan"&gt;local elections&lt;/a&gt; for &lt;a href="https://en.wikipedia.org/wiki/List_of_magistrates_and_mayors_in_Taiwan"&gt;city mayors, county magistrates&lt;/a&gt;, local &lt;a href="https://en.wikipedia.org/wiki/Councillor"&gt;councilors&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Township_(Taiwan)"&gt;township&lt;/a&gt; and town chiefs and representatives, &lt;a href="https://en.wikipedia.org/wiki/Indigenous_Area_(Taiwan)"&gt;Indigenous Area&lt;/a&gt; chiefs and councilors, and &lt;a href="https://en.wikipedia.org/wiki/Village_(Taiwan)"&gt;village&lt;/a&gt; and borough chiefs, filling approximately 11,000 positions across 22 &lt;a href="https://en.wikipedia.org/wiki/List_of_cities_in_Taiwan"&gt;cities&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Counties_of_Taiwan"&gt;counties&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.afp.com/en/polls-close-china-critic-close-election-race-taipei-mayor"&gt;AFP&lt;/a&gt;, &lt;a href="https://www.dw.com/en/taiwan-election-dpp-gains-ground-but-loses-taipei-race/a-80083086"&gt;DW&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Taiwanese_local_elections"&gt;2026 Taiwanese local elections&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28"&gt;Portal:Current events/2026 November 28&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_28&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-28:a5fa85d0181a</guid>
-      <pubDate>Sat, 28 Nov 2026 23:44:20 GMT</pubDate>
-      <category>Politics and elections</category>
-      <category>2026 Taiwanese local elections</category>
-      <media:content url="https://i.guim.co.uk/img/media/1f0eb7fd86d1d5b48750744f4d17758191b19de3/500_0_5000_4000/master/5000.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=c61e5197a2221e39697e1ed93a684329" medium="image" />
-    </item>
-    <item>
-      <title>2026 Copa Libertadores final, SE Palmeiras in international football: In association football, Brazilian team Palmeiras defeats the Argentine team Estudiantes de La Plata 1–0 to win their fourth Copa Libertadores title to become the most successful Brazilian club in…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-28-94d2fa6622e6/</link>
-      <description>&lt;p&gt;In &lt;a href="https://en.wikipedia.org/wiki/Association_football"&gt;association football&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Football_in_Brazil"&gt;Brazilian&lt;/a&gt; team &lt;a href="https://en.wikipedia.org/wiki/Palmeiras"&gt;Palmeiras&lt;/a&gt; defeats the &lt;a href="https://en.wikipedia.org/wiki/Football_in_Argentina"&gt;Argentine&lt;/a&gt; team &lt;a href="https://en.wikipedia.org/wiki/Estudiantes_de_La_Plata"&gt;Estudiantes de La Plata&lt;/a&gt; 1–0 to win their fourth &lt;a href="https://en.wikipedia.org/wiki/Copa_Libertadores"&gt;Copa Libertadores&lt;/a&gt; title to become the most successful Brazilian club in the &lt;a href="https://en.wikipedia.org/wiki/Football_in_South_America"&gt;South American&lt;/a&gt; competition.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/libertadores-final-review"&gt;FIFA&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Copa_Libertadores"&gt;2026 Copa Libertadores&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/2026_Copa_Libertadores_final"&gt;2026 Copa Libertadores final&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/SE_Palmeiras_in_international_football"&gt;SE Palmeiras in international football&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28"&gt;Portal:Current events/2026 November 28&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_28&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-28:94d2fa6622e6</guid>
-      <pubDate>Sat, 28 Nov 2026 23:44:20 GMT</pubDate>
-      <category>Sports</category>
-      <category>2026 Copa Libertadores final, SE Palmeiras in international football</category>
-    </item>
-    <item>
-      <title>2026 Victorian state election: Premier and Labor leader Ben Carroll concedes defeat to Liberal leader Jess Wilson, with preliminary results suggesting a significant decline in the Labor vote. / Residents of the Australian state of Victoria vote to elect 88 seats of the Legislative Assembly and 40 seats of the Legislative Council.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-28-bdeeb3d51c20/</link>
-      <description>&lt;p&gt;&lt;a href="https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320"&gt;&lt;img src="https://live-production.wcms.abc-cdn.net.au/665aba88ba07e2f414029979af3a12b7?impolicy=wcms_watermark_news&amp;amp;cropH=2813&amp;amp;cropW=5000&amp;amp;xPos=0&amp;amp;yPos=260&amp;amp;width=862&amp;amp;height=485&amp;amp;imformat=generic" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: ABC News Australia&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Premier_of_Victoria"&gt;Premier&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Victorian_Labor_Party"&gt;Labor&lt;/a&gt; leader &lt;a href="https://en.wikipedia.org/wiki/Ben_Carroll"&gt;Ben Carroll&lt;/a&gt; concedes defeat to &lt;a href="https://en.wikipedia.org/wiki/Victorian_Liberal_Party"&gt;Liberal&lt;/a&gt; leader &lt;a href="https://en.wikipedia.org/wiki/Jess_Wilson"&gt;Jess Wilson&lt;/a&gt;, with preliminary results suggesting a significant decline in the Labor vote. Wilson is set to become the first &lt;a href="https://en.wikipedia.org/wiki/Millennials"&gt;millennial&lt;/a&gt; to lead Victoria, and the first woman to do so by winning a general election.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320"&gt;ABC News Australia&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Residents of the &lt;a href="https://en.wikipedia.org/wiki/Australia"&gt;Australian&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/States_and_territories_of_Australia"&gt;state&lt;/a&gt; of &lt;a href="https://en.wikipedia.org/wiki/Victoria_(state)"&gt;Victoria&lt;/a&gt; vote to elect 88 seats of the &lt;a href="https://en.wikipedia.org/wiki/Victorian_Legislative_Assembly"&gt;Legislative Assembly&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/2026_Victorian_Legislative_Council_election"&gt;40 seats&lt;/a&gt; of the &lt;a href="https://en.wikipedia.org/wiki/Victorian_Legislative_Council"&gt;Legislative Council&lt;/a&gt;. Incumbent &lt;a href="https://en.wikipedia.org/wiki/Premier_of_Victoria"&gt;premier&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Ben_Carroll"&gt;Ben Carroll&lt;/a&gt; seeks to win a fourth consecutive &lt;a href="https://en.wikipedia.org/wiki/Victorian_Labor_Party"&gt;Labor&lt;/a&gt; government over the &lt;a href="https://en.wikipedia.org/wiki/Liberal%E2%80%93National_Coalition_(Victoria)"&gt;Liberal–National Coalition&lt;/a&gt;, led by &lt;a href="https://en.wikipedia.org/wiki/Leader_of_the_Opposition_(Victoria)"&gt;opposition&lt;/a&gt; leader &lt;a href="https://en.wikipedia.org/wiki/Jess_Wilson"&gt;Jess Wilson&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.abc.net.au/news/2026-11-28/victorian-election-live-updates-voting-results-seat-count/107418038"&gt;ABC News Australia&lt;/a&gt;, &lt;a href="https://www.theguardian.com/australia-news/2026/nov/28/victorian-election-2026-when-is-it-how-to-vote-date-where-victoria-state-polls-candidates-voting-near-count-ntwnfb"&gt;The Guardian&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Victorian_state_election"&gt;2026 Victorian state election&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28"&gt;Portal:Current events/2026 November 28&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_28&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-28:bdeeb3d51c20</guid>
-      <pubDate>Sat, 28 Nov 2026 01:29:16 GMT</pubDate>
-      <category>Politics and elections</category>
-      <category>2026 Victorian state election</category>
-      <media:content url="https://live-production.wcms.abc-cdn.net.au/665aba88ba07e2f414029979af3a12b7?impolicy=wcms_watermark_news&amp;cropH=2813&amp;cropW=5000&amp;xPos=0&amp;yPos=260&amp;width=862&amp;height=485&amp;imformat=generic" medium="image" />
-    </item>
-    <item>
-      <title>2024–2026 Georgian protests: Tens of thousands of people rally in Tbilisi, Georgia, on the second anniversary of the Georgian Dream government halting its European Union accession bid, which sparked continuous anti-government…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-11-28-07cf9582e596/</link>
-      <description>&lt;p&gt;Tens of thousands of people rally in &lt;a href="https://en.wikipedia.org/wiki/Tbilisi"&gt;Tbilisi&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Georgia_(country)"&gt;Georgia&lt;/a&gt;, on the second anniversary of the &lt;a href="https://en.wikipedia.org/wiki/Georgian_Dream"&gt;Georgian Dream&lt;/a&gt; government halting its &lt;a href="https://en.wikipedia.org/wiki/European_Union"&gt;European Union&lt;/a&gt; accession bid, which sparked continuous anti-&lt;a href="https://en.wikipedia.org/wiki/Government_of_Georgia_(country)"&gt;government&lt;/a&gt; demonstrations and an escalating state crackdown.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.euronews.com/2026/11/29/tens-of-thousands-rally-in-georgia-to-demand-return-to-eu-path"&gt;Euronews&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2024%E2%80%932026_Georgian_protests"&gt;2024–2026 Georgian protests&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28"&gt;Portal:Current events/2026 November 28&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_28&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-11-28:07cf9582e596</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Politics and elections</category>
-      <category>2024–2026 Georgian protests</category>
     </item>
   </channel>
 </rss>

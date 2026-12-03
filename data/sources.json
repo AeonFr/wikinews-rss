@@ -351,9 +351,21 @@
    "description": "26 killed, 12 injured in bus-dumper collision in India's Madhya Pradesh-",
    "title": "26 killed, 12 injured in bus-dumper collision in India's Madhya Pradesh"
   },
+  "https://english.news.cn/20261202/0e5c1e240e3844e3913c6e09f3d69577/c.html": {
+   "description": "4 killed in apartment building fire in northeastern Spain-",
+   "title": "4 killed in apartment building fire in northeastern Spain"
+  },
   "https://english.news.cn/20261202/5676daec45e54ec89a62b6d73b355867/c.html": {
    "description": "Crew members of military aircraft killed in crash in E. Libya -- media-",
    "title": "Crew members of military aircraft killed in crash in E. Libya -- media"
+  },
+  "https://english.news.cn/20261203/433cfd2f62d14740a1e7ad38c8a21df4/c.html": {
+   "description": "10 killed as tanker overturns onto auto-rickshaw in India's Jharkhand-",
+   "title": "10 killed as tanker overturns onto auto-rickshaw in India's Jharkhand"
+  },
+  "https://english.news.cn/20261203/b26f6f59caba456c9fb8d789ba6aedbb/c.html": {
+   "description": "1 crew member found dead, 9 missing after cargo ship sinks in N. Iran -- media-",
+   "title": "1 crew member found dead, 9 missing after cargo ship sinks in N. Iran -- media"
   },
   "https://english.news.cn/africa/20261113/75a689cf03b845409fd909fec59f84ba/c.html": {
    "description": "At least 6 killed as building under construction collapses in Nairobi-",
@@ -362,6 +374,12 @@
   "https://english.news.cn/asiapacific/20261022/d3f0402fc54446f4a7e9b61bc33f97f2/c.html": {
    "description": "6 killed, 25 injured as bus hits roadside tree in central India-",
    "title": "6 killed, 25 injured as bus hits roadside tree in central India"
+  },
+  "https://es-us.noticias.yahoo.com/ataque-explosivo-edificio-caracol-radio-130000668.html": {
+   "description": "Un artefacto explosivo lanzado contra un edificio de Cali que acoge a Caracol Radio y otras empresas, causó daños a la Librería Nacional, sin que se registraran personas heridas, según información pre...",
+   "image": "https://s.yimg.com/lo/mysterio/api/55e39b3ad0b2fe169a98068108446152e4a220b6b4f3464dcf90fd0ee0087be5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fdeutsche_welle_articles_es_448%2Fb123cb69eeaf1a20c5adff2001920e6e.jpg",
+   "site": "Yahoo Noticias",
+   "title": "Ataque explosivo contra edificio de Caracol Radio y Librería Nacional en Colombia"
   },
   "https://gulfnews.com/uae/emergencies/ras-al-khaimah-bus-truck-crash-death-toll-rises-to-13-14-injured-what-we-know-so-far-1.500752440": {
    "description": "Two more passengers die in hospital following early-morning collision on Al Watan Road",
@@ -409,6 +427,12 @@
    "image": "https://assets.kyivindependent.com/content/images/2026/10/photo_2026-10-30_09-25-17_20261030-082531.jpg",
    "site": "The Kyiv Independent",
    "title": "Russian attacks across Ukraine kill 27, injure 127 over past day as 'horrific attack' strikes Dnipro train station"
+  },
+  "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/": {
+   "description": "Kharkiv Mayor Ihor Terekhov said that Russia struck the city's Osnovyanskyi District with a Banderol missile.",
+   "image": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-02_10-46-07_20261202-094632.jpg",
+   "site": "The Kyiv Independent",
+   "title": "'Terror for the sake of terror' — Russian missile strike on Kharkiv bus station kills 6, injures 13"
   },
   "https://kyivindependent.com/ukraine-war-latest-ukraine-russia-agree-to-local-ceasefire-for-russian-occupied-oleshky-mediated-by-melania-trump/": {
    "description": "Key developments on Oct. 23: * Ukraine, Russia agree on local ceasefire for Russian-occupied Oleshky, mediated by Melania Trump * Civilian cargo ship sinks off coast of Romania after Russian drone strike, authorities say * Ukraine to end automatic 100% mobilization exemptions for critical industries, Prime Minister says * Ukrainian drone attack triggers shut down of Moscow airports, missile…",
@@ -513,6 +537,12 @@
    "image": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/183582/bagerhat-map-fe-900x600.jpg",
    "title": "AL men clash with BNP activists in Bagerhat"
   },
+  "https://thehill.com/homenews/house/6252409-house-passes-epstein-transparency-act-ii/amp/": {
+   "description": "The House on Tuesday passed legislation that would empower members of Congress, state attorneys general and victims of the convicted sex offender Jeffrey Epstein to sue the Department of Justice (D…",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/09/massiethomas_091626gn09_w.jpg?w=1280",
+   "site": "The Hill",
+   "title": "House passes Epstein legislation in overwhelming vote"
+  },
   "https://therecord.media/suspected-kazakhstan-phishing-central-asia-espionage": {
    "description": "A roughly 2-year-old cyber-espionage campaign against Central Asian states appears to originate in Kazakhstan, researchers said.",
    "image": "https://cms.therecord.media/uploads/Baiterek_paws_and_prints_unsplash_67789aeb4f.jpg",
@@ -596,6 +626,12 @@
    "site": "unb.com.bd",
    "title": "BNP, AL activists clash repeatedly in Pabna's Bera; several injured"
   },
+  "https://unn.ua/en/news/a-series-of-shootings-in-new-jersey-claimed-the-lives-of-a-police-officer-and-two-children": {
+   "description": "УНН Crimes and emergencies ✎ A police officer and two children were killed in New Jersey, and several other people were injured. The suspect was shot dead by law enforcement offic…",
+   "image": "https://unn.ua/img/2026/12/02/1796224401-1098-large.webp",
+   "site": "Ukrainian National News (UNN)",
+   "title": "A series of shootings in New Jersey claimed the lives of a police officer and two children"
+  },
   "https://variety.com/2026/film/global/robert-pattinson-new-james-bond-007-1236946655/": {
    "description": "Robert Pattinson is James Bond, ending the search for the new 007 actor.",
    "title": "Robert Pattinson Is James Bond: Meet New 007 Actor"
@@ -648,6 +684,11 @@
    "description": "Victoria's new opposition leader Ellen Sandell entered parliament in 2014 as the first Greens MP in the lower house.",
    "image": "https://live-production.wcms.abc-cdn.net.au/2f9eec1c5c92d80bfefa9f5c8643c492?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
    "title": "Ellen Sandell makes Greens history as party forms Victoria's opposition"
+  },
+  "https://www.abc.net.au/news/2026-12-02/papua-new-guinea-votes-down-bougainville-independence-bid/107447306": {
+   "description": "PNG's parliament votes against ratifying a referendum to allow Bougainville to break away from PNG and become its own country.",
+   "image": "https://live-production.wcms.abc-cdn.net.au/64d1771cac1e16faae5aaf502898d798?impolicy=wcms_watermark_news&cropH=1377&cropW=2448&xPos=0&yPos=128&width=862&height=485&imformat=generic",
+   "title": "PNG parliament rejects Bougainville's bid to become world's newest country"
   },
   "https://www.al-monitor.com/originals/2026/11/pif-aramco-strikes-hit-heart-saudi-arabias-economic-overhaul": {
    "description": "Long-term economic damage from the Saudi-Houthi conflict is mounting even as a recovery in oil production offers Riyadh a financial lifeline.",
@@ -1057,6 +1098,12 @@
    "site": "Al Jazeera",
    "title": "Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid"
   },
+  "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement": {
+   "description": "Pact will contribute to the Qatari-Saudi 'defence partnership and enhanced joint coordination', minister says.",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T040222Z_756917507_RC29ZOAP1W1H_RTRMADP_3_IRAN-CRISIS-SAUDI-QATAR-1796188207_7cfd82-1796191855.jpg?resize=1200%2C630&quality=80",
+   "site": "Al Jazeera",
+   "title": "Saudi Arabia, Qatar sign defence cooperation agreement"
+  },
   "https://www.aljazeera.com/sports/2026/11/14/jesus-de-miguel-death-goalkeeper-owono-12-match-ban-collision-tenerife-andorra": {
    "description": "Owono and De Miguel ⁠collided during a Spanish second-tier match between FC Andorra and ​Tenerife on November 2.",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261113__D7F93G3__v1__HighRes__FilesFblEspAndorraTenerifeAccident-1794634335.jpg?resize=1920%2C1440",
@@ -1148,11 +1195,6 @@
    "description": "Microsoft said the outage was caused by servers unexpected becoming unavailable, straining other systems.",
    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/28a7/live/2a181e50-defa-11f1-b877-3169a3b63f2c.jpg",
    "title": "Global Microsoft outage affecting tens of thousands of users"
-  },
-  "https://www.bbc.com/news/articles/c60qjpp72l3go": {
-   "description": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
-   "image": "https://ichef.bbci.co.uk/news/1024/branded_news/f59b/live/7b1275d0-ed50-11f1-9331-5f10f19f68d9.jpg",
-   "title": "India delimitation: Who wins or loses with a bigger parliament?"
   },
   "https://www.bbc.com/news/articles/c623j4ln97x7o": {
    "description": "While the presidents have previously met for one-on-one meetings, this is their first trilateral discussion.",
@@ -1433,6 +1475,12 @@
    "site": "CBS News",
    "title": "Duchess Meghan's father, Thomas Markle Sr., arrested in Florida in child pornography probe"
   },
+  "https://www.cbssports.com/mlb/news/mlb-lockout-owners-mlbpa-salary-cap/": {
+   "description": "The owners' lockout began minutes after the CBA expired at 11:59 p.m. on Dec. 1",
+   "image": "https://sportshub.cbsistatic.com/i/r/2026/11/29/32ff28e5-5046-4985-bc22-c1f07c7044d8/thumbnail/1200x675/ffcc622e965dadfe9e33113790f234e0/lockout-getty.png",
+   "site": "CBS Sports",
+   "title": "MLB locks out players amid owners' push for salary cap: Inside the 10th work stoppage in league history"
+  },
   "https://www.cbssports.com/nfl/news/what-is-illegal-forward-handing-bears-patriots-nfl-penalty/": {
    "description": "Caleb Williams handed the ball to offensive lineman Joe Thuney, resulting in a five-yard penalty that hadn't been called in an NFL game since 2010.",
    "image": "https://sportshub.cbsistatic.com/i/r/2026/10/23/8191a10a-dc72-4043-bcca-fd360accf477/thumbnail/1200x675/bb06bc5df3275725155f65b10ef5ce36/caleb-williams.jpg",
@@ -1629,6 +1677,12 @@
    "image": "https://static.dw.com/image/79918459_6.jpg",
    "site": "dw.com",
    "title": "US, Russia and Ukraine wrap up Abu Dhabi talks with teams agreeing to a prisoner exchange"
+  },
+  "https://www.dw.com/es/estallan-coches-bomba-en-zacatecas-una-regi%C3%B3n-clave-para-el-narcotr%C3%A1fico-en-m%C3%A9xico/a-80112182": {
+   "description": "El estado ha sido escenario de una prolongada guerra territorial entre los dos cárteles más poderosos de México: el Cártel Jalisco Nueva Generación y el Cártel de Sinaloa.",
+   "image": "https://static.dw.com/image/80112164_6.jpg",
+   "site": "dw.com",
+   "title": "Estallan coches bomba en Zacatecas, región clave para el narcotráfico en México"
   },
   "https://www.dw.com/es/ocho-militares-mueren-y-solo-uno-sobrevive-al-desplomarse-de-un-helic%C3%B3ptero-de-la-fuerza-a%C3%A9rea-en-per%C3%BA/a-80083254": {
    "description": "La aeronave de la Fuerza Aérea peruana realizaba una misión de rescate en una remota zona del valle cocalero en la región de Ayacucho.",
@@ -2091,6 +2145,18 @@
    "site": "France 24",
    "title": "Israel approves 'pilot' deployment of Gaza stabilisation force"
   },
+  "https://www.france24.com/en/live-news/20261201-houthi-strike-kills-60-yemeni-soldiers-across-saudi-border-yemeni-military-sources-to-afp": {
+   "description": "Yemen's Houthis launched a missile attack overnight that killed 60 Yemeni soldiers across the Saudi border, three Yemeni military sources told AFP on Tuesday, one of the deadliest attacks in weeks.",
+   "image": "https://s.france24.com/media/display/46f265b8-ed68-11f1-894d-f9cf020caef6/w:1280/p:16x9/6914554344975973c2463cce35bb19d416080566.jpg",
+   "site": "France 24",
+   "title": "Houthi strike kills 60 Yemeni soldiers across Saudi border"
+  },
+  "https://www.france24.com/en/live-news/20261201-top-us-aviation-regulator-offers-new-details-on-november-outage": {
+   "description": "Last month's nationwide ground stop was due to a flawed telecommunications line coupled with a \"bad\" installation of a new router, a top US aviation official told Congress on Tuesday.",
+   "image": "https://s.france24.com/media/display/48c612bc-e067-11f1-9fc5-5f54d898a954/w:1280/p:16x9/47e7980fa1d75739f8422248e537e35a3cb8b6b6.jpg",
+   "site": "France 24",
+   "title": "Top US aviation regulator offers new details on November outage"
+  },
   "https://www.france24.com/en/middle-east/20261026-iran-talks-mecca-pact-nations-war": {
    "description": "Senior officials from Saudi Arabia, Turkey and Pakistan held talks in Iran on Monday aimed at preventing renewed fighting in the Middle East, with Tehran describing discussions as “very good”. The diplomatic…",
    "image": "https://s.france24.com/media/display/484996fa-cd8f-11f1-8da3-4da0d2c6855d/w:1280/p:16x9/2f310afab0f2ee355e67e96c836f9f342820c590.jpg",
@@ -2255,6 +2321,12 @@
    "image": "https://i0.wp.com/www.middleeastmonitor.com/wp-content/uploads/2026/11/GettyImages-1450052920-e1715779817972-1-1.jpg?fit=920%2C613&ssl=1",
    "site": "Middle East Monitor",
    "title": "Houthi attack damages tower in Riyadh’s financial district: Saudi Civil Defense"
+  },
+  "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026": {
+   "description": "SCOTTSDALE – Meetings between Major League Baseball and the MLB Players Association wrapped on Tuesday without a new Collective Bargaining Agreement, and with no further meetings planned, the league implemented a lockout of its players at 12:01 a.m. ET Wednesday. Commissioner Rob Manfred announced the league’s plans on Tuesday evening",
+   "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/ttakzplmjc0b4kypxbmx.jpg",
+   "site": "MLB.com",
+   "title": "Without agreement on new CBA, MLB commences lockout"
   },
   "https://www.modernghana.com/news/1542285/somalia-faces-fresh-chaos-as-court-finds-president.html": {
    "description": "Somalia waded further into uncharted terrain on Thursday as the Supreme Court ruled an extension of the president's term was unlawful and dismissed his attempt to sack the chief justice, adding to the country's political and security chaos .",
@@ -3000,6 +3072,12 @@
    "site": "the Guardian",
    "title": "DWP hack was enabled by AI, Andy Burnham tells MPs"
   },
+  "https://www.theguardian.com/us-news/2026/dec/02/manahawkin-stafford-new-jersey-shooting": {
+   "description": "Shooting coincides with supreme court hearing arguments that could end state’s decades-old assault weapons ban",
+   "image": "https://i.guim.co.uk/img/media/0a9da51e8c0348dd2a50b4ad815e8822e9e88e9e/732_1298_2154_1723/master/2154.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c67ef9cd3614e9bae06bb48434de192d",
+   "site": "the Guardian",
+   "title": "Two children and a police officer killed in New Jersey shooting spree"
+  },
   "https://www.theguardian.com/us-news/2026/nov/02/what-are-midterm-elections": {
    "description": "US voters will decide whether Republicans will retain control of Congress or whether Democrats will rise up to stymie Trump’s agenda",
    "image": "https://i.guim.co.uk/img/media/526757e18a47caab7d3bd7e45c3c0f02f0b60269/0_0_3434_2747/master/3434.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=46f04e754bff72e8282a15d24fc00d4c",
@@ -3107,6 +3185,12 @@
    "image": "https://www.thenationalnews.com/resizer/v2/5IS3HYLXF5AWRAIY7T35R4BQVM.JPG?auth=1942d2bfcde7cc63279149ff2cd2d36befa120cc7b34b3555dbef6dd1483e0f4&smart=true&width=1200&height=630",
    "site": "The National",
    "title": "Bahrain intercepts Iranian attacks after first nationwide alert in months | The National"
+  },
+  "https://www.thenews.com.pk/latest/1426099-germany-finalises-fuel-price-cap-taking-effect-in-january-2027": {
+   "description": "Germany's finance and economy ministries agreed on Wednesday, December 2, 2026, on final details for a temporary fuel price cap taking effect on January 1, 2027, to curb pump prices that have...",
+   "image": "https://www.thenews.com.pk/assets/uploads/2026-12-02/1426099_083731_updates.jpg",
+   "site": "The News International",
+   "title": "Germany finalises fuel price cap taking effect in January 2027"
   },
   "https://www.turkiyetoday.com/region/irgc-claims-strike-on-us-early-warning-radar-in-bahrain-after-sirik-attack-3232293?s=1": {
    "description": "Iran’s Revolutionary Guards say they destroyed US early-warning radar in Bahrain after Sirik attack",
