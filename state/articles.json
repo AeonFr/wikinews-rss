@@ -336,6 +336,16 @@
   "https://en.wikipedia.org/wiki/2026_NHK_Trophy": {
    "checked": "2026-11-27T16:46:58Z"
   },
+  "https://en.wikipedia.org/wiki/2026_Nepal%E2%80%93Tibet_floods": {
+   "checked": "2026-12-04T09:44:16Z",
+   "location": "Rasuwa & Nuwakot districts; Bagmati Province; Nepal; Gyirong County; Tibet Autonomous Region; People's Republic of China; 28°18′N 85°30′E﻿ / ﻿28.3°N 85.5°E",
+   "map": {
+    "height": 200,
+    "url": "https://maps.wikimedia.org/img/osm-intl,a,a,a,270x200.png?lang=en&domain=en.wikipedia.org&title=2026_Nepal%E2%80%93Tibet_floods&groups=_9a2a50e94f27cd120468706a327f076ad7baad69&parser=legacy",
+    "url2x": "https://maps.wikimedia.org/img/osm-intl,a,a,a,270x200@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Nepal%E2%80%93Tibet_floods&groups=_9a2a50e94f27cd120468706a327f076ad7baad69&parser=legacy",
+    "width": 270
+   }
+  },
   "https://en.wikipedia.org/wiki/2026_New_Orleans_ship_collision": {
    "checked": "2026-11-22T10:14:34Z",
    "location": "New Orleans, Louisiana"
@@ -771,8 +781,14 @@
   "https://en.wikipedia.org/wiki/Corruption_in_Hungary": {
    "checked": "2026-11-22T10:14:34Z"
   },
+  "https://en.wikipedia.org/wiki/Corruption_in_Mexico": {
+   "checked": "2026-12-04T09:44:16Z"
+  },
   "https://en.wikipedia.org/wiki/Corruption_in_Mongolia": {
    "checked": "2026-11-22T10:14:34Z"
+  },
+  "https://en.wikipedia.org/wiki/Corruption_in_South_Korea": {
+   "checked": "2026-12-04T09:44:16Z"
   },
   "https://en.wikipedia.org/wiki/Cost-of-living_crisis": {
    "checked": "2026-12-02T02:55:17Z"
@@ -830,6 +846,9 @@
    "checked": "2026-11-22T10:14:34Z",
    "location": "Central Africa"
   },
+  "https://en.wikipedia.org/wiki/Denmark%E2%80%93France_relations": {
+   "checked": "2026-12-04T09:44:16Z"
+  },
   "https://en.wikipedia.org/wiki/Deportation_of_Kilmar_Abrego_Garcia": {
    "checked": "2026-11-26T01:49:12Z"
   },
@@ -873,6 +892,12 @@
   "https://en.wikipedia.org/wiki/Flamingo_Revolution": {
    "checked": "2026-11-22T10:14:34Z",
    "location": "Albania, and worldwide in the Albanian diaspora"
+  },
+  "https://en.wikipedia.org/wiki/Foreign_involvement_in_the_Sudanese_civil_war_(2023%E2%80%93present)": {
+   "checked": "2026-12-04T09:44:16Z"
+  },
+  "https://en.wikipedia.org/wiki/France%E2%80%93Haiti_relations": {
+   "checked": "2026-12-04T09:44:16Z"
   },
   "https://en.wikipedia.org/wiki/France%E2%80%93Malaysia_relations": {
    "checked": "2026-11-22T10:14:34Z"
@@ -928,9 +953,16 @@
    "checked": "2026-11-22T10:14:34Z",
    "location": "Haiti"
   },
+  "https://en.wikipedia.org/wiki/Haitian_independence_debt": {
+   "checked": "2026-12-04T09:44:16Z"
+  },
   "https://en.wikipedia.org/wiki/Herder%E2%80%93farmer_conflicts_in_Nigeria": {
    "checked": "2026-11-22T10:14:34Z",
    "location": "Middle Belt, Nigeria"
+  },
+  "https://en.wikipedia.org/wiki/Hezbollah%E2%80%93Israel_conflict_(2023%E2%80%93present)": {
+   "checked": "2026-12-04T09:44:16Z",
+   "location": "Israel, Lebanon and Syria"
   },
   "https://en.wikipedia.org/wiki/Honduras%E2%80%93United_States_relations": {
    "checked": "2026-11-22T10:14:34Z"
@@ -1242,6 +1274,9 @@
   "https://en.wikipedia.org/wiki/Sandagiin_Byambatsogt": {
    "checked": "2026-11-26T01:49:12Z"
   },
+  "https://en.wikipedia.org/wiki/Saudi_Arabia%E2%80%93Syria_relations": {
+   "checked": "2026-12-04T09:44:16Z"
+  },
   "https://en.wikipedia.org/wiki/Saudi_Arabia%E2%80%93United_States_relations": {
    "checked": "2026-11-22T10:14:34Z"
   },
@@ -1280,6 +1315,9 @@
   "https://en.wikipedia.org/wiki/Sudanese_nomadic_conflicts": {
    "checked": "2026-11-25T02:34:34Z",
    "location": "Darfur, West Kordofan and South Sudan"
+  },
+  "https://en.wikipedia.org/wiki/Sudanese_peace_process": {
+   "checked": "2026-12-04T09:44:16Z"
   },
   "https://en.wikipedia.org/wiki/Suspension_of_Bogdan_%C5%9Awi%C4%99czkowski": {
    "checked": "2026-11-22T10:14:34Z",
