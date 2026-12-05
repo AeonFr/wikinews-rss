@@ -300,9 +300,9 @@
    "fails": 3
   },
   "https://apnews.com/article/ford-recall-bronco-carbon-monoxide-nhtsa-b7e699e04c274f19ba66128dc5473bd1": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://apnews.com/article/france-bus-crash-e024a5428966dd6c3415c881bc503811": {
    "checked": "2026-11-22T23:39:34Z",
@@ -310,9 +310,14 @@
    "fails": 3
   },
   "https://apnews.com/article/french-runners-chile-tarapaca-atacama-desert-geoglyph-shinzo-paris-15b5b2e3d115ef50d48cfe65ac2fd4f4": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
+  },
+  "https://apnews.com/article/gambia-president-election-marbles-83fafad617e61a00124e8229472a4306": {
+   "checked": "2026-12-05T15:44:43Z",
+   "error": "HTTP 403",
+   "fails": 1
   },
   "https://apnews.com/article/georgia-governor-lance-bottom-jackson-midterm-election-67c22a38b9a6e4cad5584aa44acf106f": {
    "checked": "2026-11-22T23:39:34Z",
@@ -350,14 +355,14 @@
    "fails": 3
   },
   "https://apnews.com/article/india-parliament-delimitation-modi-boundaries-election-gerrymandering-8cc0a99f68b8a9b778668dc35bf1d019": {
-   "checked": "2026-12-04T09:44:16Z",
-   "error": "HTTP 403",
-   "fails": 1
-  },
-  "https://apnews.com/article/indonesia-papua-military-separatist-insurgent-clashes-8db42b956da9c91183cb512b4b4fabbe": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "HTTP 403",
    "fails": 2
+  },
+  "https://apnews.com/article/indonesia-papua-military-separatist-insurgent-clashes-8db42b956da9c91183cb512b4b4fabbe": {
+   "checked": "2026-12-05T15:44:43Z",
+   "error": "HTTP 403",
+   "fails": 3
   },
   "https://apnews.com/article/iran-protests-workers-death-war-7c35c26b338bcae409e5c5c5200b88e5": {
    "checked": "2026-11-22T10:14:34Z",
@@ -555,9 +560,9 @@
    "fails": 3
   },
   "https://apnews.com/article/russia-ukraine-war-daylight-attacks-c46876006df0b3579938a48d934652c6": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://apnews.com/article/russia-ukraine-war-libya-drone-attack-warship-officers-5719d6750c0619695c7f23a373cecd7b": {
    "checked": "2026-11-28T16:37:09Z",
@@ -585,9 +590,9 @@
    "fails": 3
   },
   "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://apnews.com/article/saudi-yemen-war-iran-iraq-november-20-2026-16c39c487a23b53b73c5eabb7f0fd57a": {
    "checked": "2026-11-23T18:24:10Z",
@@ -595,9 +600,9 @@
    "fails": 3
   },
   "https://apnews.com/article/serbia-arrests-russian-citizens-crypto-money-laundering-d46eab91055b200d093f4ba2eb31372c": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://apnews.com/article/serbia-election-students-vucic-fdf5def8a20aebc8ae139fd719478775": {
    "checked": "2026-11-23T18:24:10Z",
@@ -625,9 +630,9 @@
    "fails": 3
   },
   "https://apnews.com/article/south-korea-kim-keon-hee-prison-gifts-874fa43cb39ad60ebffcd7fc0a6b8951": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://apnews.com/article/spain-bus-crash-injured-barcelona-catalonia-c731feec49bd7feb77ab44c57ba2e57b": {
    "checked": "2026-11-23T18:24:10Z",
@@ -1006,6 +1011,14 @@
    "checked": "2026-11-22T10:14:34Z",
    "error": "URLError",
    "fails": 3
+  },
+  "https://en.prothomalo.com/amp/story/bangladesh/ayp7atl1j7": {
+   "checked": "2026-12-05T15:44:43Z",
+   "preview": {
+    "image": "https://media.prothomalo.com/prothomalo-english/2021-01/c3dbed49-9972-49c7-83ed-ef4927b04b9f/english_site_og_image.png",
+    "site": "Prothomalo",
+    "title": "Video received by BGB shows three missing people alive, all-out rescue efforts under way"
+   }
   },
   "https://en.prothomalo.com/bangladesh/crime-and-law/t9atfkbjfv": {
    "checked": "2026-12-02T02:55:17Z",
@@ -1911,9 +1924,9 @@
    "fails": 3
   },
   "https://www.abs-cbn.com/news/world/2026/12/1/canada-says-it-was-targeted-by-ai-enabled-cyberattack-1252": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://www.afp.com/en/albanian-police-clash-anti-govt-protesters-tirana": {
    "checked": "2026-12-02T02:55:17Z",
@@ -2021,9 +2034,9 @@
    "fails": 3
   },
   "https://www.afp.com/en/forty-one-elephants-die-suspected-thirst-botswana": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://www.afp.com/en/four-myanmar-airstrikes-3-days-leave-scores-dead": {
    "checked": "2026-12-02T02:55:17Z",
@@ -2066,9 +2079,9 @@
    "fails": 3
   },
   "https://www.afp.com/en/kenya-becomes-oil-producing-nation-turkana-launch": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://www.afp.com/en/king-charless-former-horse-point-law-wins-melbourne-cup": {
    "checked": "2026-11-22T23:39:34Z",
@@ -2091,9 +2104,9 @@
    "fails": 3
   },
   "https://www.afp.com/en/more-100-feared-dead-migrant-boat-mauritania": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://www.afp.com/en/myanmar-guilty-genocide-against-rohingya-says-top-un-court": {
    "checked": "2026-11-22T10:14:34Z",
@@ -3436,9 +3449,9 @@
    }
   },
   "https://www.bloomberg.com/news/articles/2026-12-03/mexico-arrests-four-mayors-in-sheinbaum-crackdown-on-corruption": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://www.bssnews.net/district/445828": {
    "checked": "2026-11-22T10:14:34Z",
@@ -3490,6 +3503,15 @@
    "checked": "2026-11-25T02:34:34Z",
    "error": "TimeoutError",
    "fails": 3
+  },
+  "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/": {
+   "checked": "2026-12-05T15:44:43Z",
+   "preview": {
+    "description": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday, two U.S. officials told CBS News.",
+    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/05/5e93aa02-20f8-4786-afb9-47decedcfdf1/thumbnail/1200x630/d0d6926950dccf2995a748b4f98864aa/ap26337589466464.jpg",
+    "site": "CBS News",
+    "title": "Pilot rescued after F-16 fighter jet goes down near Strait of Hormuz"
+   }
   },
   "https://www.cbsnews.com/news/israel-election-exit-polls-stalemate/": {
    "checked": "2026-11-21T14:45:33Z",
@@ -4833,9 +4855,9 @@
    "fails": 3
   },
   "https://www.itv.com/news/2026-12-03/thousands-missing-in-nepals-august-inundation-declared-dead-by-authorities": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "TimeoutError",
-   "fails": 1
+   "fails": 2
   },
   "https://www.jornada.com.mx/noticia/2026/11/01/estados/atacan-centros-de-rehabilitacion-en-mazatlan-y-matan-a-3-personas": {
    "checked": "2026-11-22T23:39:34Z",
@@ -4848,9 +4870,9 @@
    "fails": 3
   },
   "https://www.jornada.com.mx/noticia/2026/12/02/politica/emite-eu-alerta-de-seguridad-por-bloqueos-y-quema-de-vehiculos-en-nayarit": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://www.jpost.com/israel-news/defense-news/article-912959": {
    "checked": "2026-11-21T14:45:33Z",
@@ -4980,9 +5002,9 @@
    }
   },
   "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article318375923.html": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "TimeoutError",
-   "fails": 1
+   "fails": 2
   },
   "https://www.middleeasteye.net/live-blog/live-blog-update/explosions-heard-irans-qeshm-island-state-media-reports": {
    "checked": "2026-11-19T19:44:35Z",
@@ -5204,9 +5226,9 @@
    "fails": 3
   },
   "https://www.npr.org/2026/12/01/nx-s1-6060273/pantone-waves-in-aqua-splash-as-color-of-the-year-2027": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "TimeoutError",
-   "fails": 1
+   "fails": 2
   },
   "https://www.nst.com.my/amp/world/world/2026/11/1576502/us-ukraine-say-europe-join-russia-talks-putin-sticks-hardline-stance": {
    "checked": "2026-11-19T19:44:35Z",
@@ -5543,9 +5565,9 @@
    "fails": 3
   },
   "https://www.reuters.com/lifestyle/chile-fines-french-runners-over-damage-ancient-hillside-site-2026-12-02/": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/live/brazil-election-live-lula-bolsonaro-face-off-presidential-runoff-2026-10-25/": {
    "checked": "2026-11-23T18:24:10Z",
@@ -5558,9 +5580,9 @@
    "fails": 3
   },
   "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/science/chinas-shenzhou-24-space-flight-takes-off-with-pakistani-national-first-foreign-2026-11-25/": {
    "checked": "2026-11-28T16:37:09Z",
@@ -5623,9 +5645,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/africa/ethiopias-prime-minister-abiy-become-president-following-constitutional-changes-2026-12-03/": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/africa/gambia-clears-barrow-run-third-presidential-term-approves-eight-other-candidates-2026-11-16/": {
    "checked": "2026-11-22T10:14:34Z",
@@ -5788,9 +5810,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/asia-pacific/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid-2026-12-02/": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/asia-pacific/sheikh-hasina-seeks-return-bangladesh-december-16-state-carrier-2026-11-24/": {
    "checked": "2026-11-28T01:29:16Z",
@@ -5808,9 +5830,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/asia-pacific/three-children-killed-blast-pakistan-authorities-say-2026-12-02/": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/asia-pacific/turkey-qatar-pakistan-indonesia-sign-defence-cooperation-accord-ankara-says-2026-10-21/": {
    "checked": "2026-11-25T02:34:34Z",
@@ -5863,9 +5885,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/europe/denmark-says-it-will-sign-nuclear-deterrence-plan-with-france-2026-12-03/": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/europe/melania-trump-secures-oleshky-ceasefire-between-russia-ukraine-white-house-says-2026-10-23/": {
    "checked": "2026-11-24T17:54:20Z",
@@ -5943,9 +5965,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/india/indias-parliament-approves-landmark-bill-expand-legislatures-2026-12-03/": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/india/one-indian-killed-attack-ship-near-oman-indian-foreign-ministry-says-2026-11-03/": {
    "checked": "2026-11-22T23:39:34Z",
@@ -6013,14 +6035,14 @@
    "fails": 3
   },
   "https://www.reuters.com/world/middle-east/several-syrian-officers-killed-military-exercise-saudi-arabia-syria-says-2026-12-03/": {
-   "checked": "2026-12-04T09:44:16Z",
-   "error": "disallowed by robots.txt",
-   "fails": 1
-  },
-  "https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "disallowed by robots.txt",
    "fails": 2
+  },
+  "https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/": {
+   "checked": "2026-12-05T15:44:43Z",
+   "error": "disallowed by robots.txt",
+   "fails": 3
   },
   "https://www.reuters.com/world/middle-east/us-strikes-iranian-missile-launch-site-qeshm-island-us-official-says-2026-11-17/": {
    "checked": "2026-11-22T10:14:34Z",
@@ -6043,9 +6065,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/russian-attack-ukraines-kharkiv-bus-station-kills-six-wounds-least-12-mayor-says-2026-12-02/": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/senior-uae-diplomat-lana-nusseibeh-enters-race-un-chief-2026-10-21/": {
    "checked": "2026-11-24T17:54:20Z",
@@ -7208,9 +7230,9 @@
    "fails": 3
   },
   "https://www.upi.com/Top_News/World-News/2026/12/03/latam-haiti-regains-control-from-gangs/3621796309771/": {
-   "checked": "2026-12-04T09:44:16Z",
+   "checked": "2026-12-05T15:44:43Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://www.vanguardngr.com/2026/11/military-rescues-125-kidnap-victims-neutralises-eight-terrorists/": {
    "checked": "2026-11-19T19:33:46Z",

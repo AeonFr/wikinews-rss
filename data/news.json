@@ -7,6 +7,81 @@
  "stories": [
   {
    "article": {
+    "extract": "Presidential elections are being held in the Gambia on 5 December 2026. Incumbent president Adama Barrow is running for a third term.",
+    "title": "2026 Gambian presidential election",
+    "url": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election"
+   },
+   "categories": [
+    "Politics and elections"
+   ],
+   "group": "2026-12-05-fb322de2688e",
+   "headlines": [
+    {
+     "category": "Politics and elections",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/The_Gambia\">Gambians</a> vote to elect a <a href=\"https://en.wikipedia.org/wiki/President_of_the_Gambia\">president</a> amid high <a href=\"https://en.wikipedia.org/wiki/Unemployment\">unemployment</a> and a <a href=\"https://en.wikipedia.org/wiki/Cost-of-living_crisis\">cost-of-living crisis</a>. Incumbent president and <a href=\"https://en.wikipedia.org/wiki/National_People%27s_Party_(The_Gambia)\">NPP</a> leader <a href=\"https://en.wikipedia.org/wiki/Adama_Barrow\">Adama Barrow</a> faces challenges from both <a href=\"https://en.wikipedia.org/wiki/United_Democratic_Party_(The_Gambia)\">UDP</a> leader <a href=\"https://en.wikipedia.org/wiki/Ousainou_Darboe\">Ousainou Darboe</a> and UNITE leader <a href=\"https://en.wikipedia.org/wiki/Talib_Ahmed_Bensouda\">Talib Ahmed Bensouda</a>.",
+     "id": "2026-12-05-fb322de2688e",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_5&action=history",
+      "title": "Portal:Current events/2026 December 5",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/gambia-president-election-marbles-83fafad617e61a00124e8229472a4306"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Gambian presidential election",
+       "links": [
+        {
+         "label": "2026 Gambian presidential election",
+         "url": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-05-fb322de2688e",
+   "more_articles": [],
+   "pub_date": "2026-12-05T15:44:43Z",
+   "title": "2026 Gambian presidential election: Gambians vote to elect a president amid high unemployment and a cost-of-living crisis."
+  },
+  {
+   "article": {
+    "extract": "General elections were held in Sweden on 13 September 2026 to elect the 349 members of the Riksdag, alongside municipal and regional elections. The incumbent Ulf Kristersson cabinet was a coalition minority between the Moderate Party (M), the Christian Democrats (KD), and the Liberals (L), with external support from the Sweden Democrats (SD) under the Tidö Agreement.",
+    "title": "2026 Swedish general election",
+    "url": "https://en.wikipedia.org/wiki/2026_Swedish_general_election"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-25d710eb459c",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "Following <b><a href=\"https://en.wikipedia.org/wiki/2026_Swedish_general_election\">the Swedish general election</a></b>, the <a href=\"https://en.wikipedia.org/wiki/Moderate_Party\">M</a>+<a href=\"https://en.wikipedia.org/wiki/Centre_Party_(Sweden)\">C</a>+<a href=\"https://en.wikipedia.org/wiki/Christian_Democrats_(Sweden)\">KD</a>+<a href=\"https://en.wikipedia.org/wiki/Liberals_(Sweden)\">L</a> coalition <b><a href=\"https://en.wikipedia.org/wiki/2026_Swedish_government_formation\">forms a minority government</a></b> led by incumbent prime minister <a href=\"https://en.wikipedia.org/wiki/Ulf_Kristersson\">Ulf Kristersson</a>.",
+     "id": "topic-25d710eb459c",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-25d710eb459c",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-05T15:44:43Z",
+   "title": "Following the Swedish general election, the M+C+KD+L coalition forms a minority government led by incumbent prime minister Ulf Kristersson."
+  },
+  {
+   "article": {
     "extract": "The 2026 Swedish general election, held on 13 September 2026, resulted in no clear alternative for a government. The Tidö parties – the Moderates (M), Christian Democrats (KD), Liberals (L) and Sweden Democrats (SD) – captured 173 seats, while the opposition – the Social Democrats (S), Left Party (V), Green Party (MP) and Centre Party (C) – captured 176 seats, with 175 seats required for a majority.",
     "title": "2026 Swedish government formation",
     "url": "https://en.wikipedia.org/wiki/2026_Swedish_government_formation"
@@ -33,6 +108,7 @@
    "kind": "topic",
    "more_articles": [],
    "pub_date": "2026-12-05T01:03:21Z",
+   "retired": true,
    "title": "The M+C+KD+L coalition forms a minority government led by incumbent prime minister Ulf Kristersson following the Swedish general election."
   },
   {
@@ -65,6 +141,146 @@
    "pub_date": "2026-12-04T09:44:16Z",
    "retired": true,
    "title": "The centre-right wing (M+C+KD+L) coalition forms a minority government led by incumbent prime minister Ulf Kristersson following the Swedish general election."
+  },
+  {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the ongoing Gaza war and the genocide in Gaza. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the \"Axis of Resistance\", which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-04-159a1f7f6107",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "A US <a href=\"https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon\">F-16 Fighting Falcon</a> is shot down over the <a href=\"https://en.wikipedia.org/wiki/Strait_of_Hormuz\">Strait of Hormuz</a>. The pilot is rescued by a <a href=\"https://en.wikipedia.org/wiki/Unmanned_surface_vehicle\">drone boat</a>.",
+     "id": "2026-12-04-159a1f7f6107",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_4&action=history",
+      "title": "Portal:Current events/2026 December 4",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+     },
+     "sources": [
+      {
+       "name": "CBS",
+       "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "2026 Iran war",
+       "links": [
+        {
+         "label": "2026 Iran war",
+         "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+      },
+      {
+       "label": "Aviation shootdowns during the 2026 Iran war",
+       "links": [
+        {
+         "label": "Aviation shootdowns during the 2026 Iran war",
+         "url": "https://en.wikipedia.org/wiki/List_of_aviation_shootdowns_and_accidents_during_the_2026_Iran_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/List_of_aviation_shootdowns_and_accidents_during_the_2026_Iran_war"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-04-159a1f7f6107",
+   "image": {
+    "link": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+    "source": "CBS",
+    "url": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/05/5e93aa02-20f8-4786-afb9-47decedcfdf1/thumbnail/1200x630/d0d6926950dccf2995a748b4f98864aa/ap26337589466464.jpg"
+   },
+   "more_articles": [
+    {
+     "extract": "Since 28 February 2026, the United States and Israel have been at war with Iran and its regional allies, following the Twelve-Day War in June 2025 and sporadic fighting during the Middle Eastern crisis sparked by the Gaza war, which began in 2023. Amid ongoing US–Iran negotiations regarding Iran's nuclear program, the war began when the US and Israel conducted hundreds of air strikes on targets across Iran, including strikes that assassinated Supreme Leader Ali Khamenei alongside several other Iranian officials.",
+     "location": "West Asia",
+     "map": {
+      "height": 295,
+      "url": "https://maps.wikimedia.org/img/osm-intl,3,30,47,295x295.png?lang=en&domain=en.wikipedia.org&title=2026_Iran_war&groups=_44adc35176c326053c7025a4520ec1d824a75f51&parser=legacy",
+      "url2x": "https://maps.wikimedia.org/img/osm-intl,3,30,47,295x295@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Iran_war&groups=_44adc35176c326053c7025a4520ec1d824a75f51&parser=legacy",
+      "width": 295
+     },
+     "title": "2026 Iran war",
+     "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+    },
+    {
+     "extract": "This is a list of aviation shootdowns, incidents and accidents during the 2026 Iran war based on visual evidence or official self-admission from involved parties. It includes proven helicopters, fixed-wing aircraft and military drones (UCAVs) losses.",
+     "title": "List of aviation shootdowns and accidents during the 2026 Iran war",
+     "url": "https://en.wikipedia.org/wiki/List_of_aviation_shootdowns_and_accidents_during_the_2026_Iran_war"
+    }
+   ],
+   "pub_date": "2026-12-04T00:00:00Z",
+   "title": "Aviation shootdowns during the 2026 Iran war: A US F-16 Fighting Falcon is shot down over the Strait of Hormuz."
+  },
+  {
+   "article": {
+    "extract": "The insurgency in the Chittagong Hill Tracts (Bengali: পার্বত্য চট্টগ্রামে বিদ্রোহ), also known as the Chittagong Hill Tracts conflict (Bengali: পার্বত্য চট্টগ্রাম যুদ্ধ), refers to a political and armed conflict that occurred in Bangladesh in two phases. The first phase took place from 1977 to 1997 between the government of Bangladesh and the Parbatya Chattagram Jana Samhati Samiti (United People's Party of the Chittagong Hill Tracts) and its armed wing, the Shanti Bahini, over the issue of autonomy and the land rights of Jumma people, mainly for Chakma people and the other ethnic minority of Chittagong Hill Tracts.",
+    "location": "Chittagong Hill Tracts, Bangladesh",
+    "title": "Chittagong Hill Tracts conflict",
+    "url": "https://en.wikipedia.org/wiki/Chittagong_Hill_Tracts_conflict"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-04-e0a89f5a9db1",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Three <a href=\"https://en.wikipedia.org/wiki/Border_Guard_Bangladesh\">BGB</a> personnel and one <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Army\">Army</a> personnel killed in an <a href=\"https://en.wikipedia.org/wiki/Ambush\">ambush</a> by the <a href=\"https://en.wikipedia.org/wiki/Kuki-Chin_National_Front\">Kuki-Chin National Front</a> in <a href=\"https://en.wikipedia.org/wiki/Bandarban_District\">Bandarban</a>, <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a>, with one BGB personnel and two civilians taken hostage.",
+     "id": "2026-12-04-e0a89f5a9db1",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_4&action=history",
+      "title": "Portal:Current events/2026 December 4",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+     },
+     "sources": [
+      {
+       "name": "Prothom Alo",
+       "url": "https://en.prothomalo.com/amp/story/bangladesh/ayp7atl1j7"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Chittagong Hill Tracts conflict",
+       "links": [
+        {
+         "label": "Chittagong Hill Tracts conflict",
+         "url": "https://en.wikipedia.org/wiki/Chittagong_Hill_Tracts_conflict"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Chittagong_Hill_Tracts_conflict"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-04-e0a89f5a9db1",
+   "image": {
+    "link": "https://en.prothomalo.com/amp/story/bangladesh/ayp7atl1j7",
+    "source": "Prothom Alo",
+    "url": "https://media.prothomalo.com/prothomalo-english/2021-01/c3dbed49-9972-49c7-83ed-ef4927b04b9f/english_site_og_image.png"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-04T00:00:00Z",
+   "title": "Chittagong Hill Tracts conflict: Three BGB personnel and one Army personnel killed in an ambush by the Kuki-Chin National Front in Bandarban, Bangladesh, with one BGB personnel and two civilians taken hostage."
   },
   {
    "article": {
@@ -105,14 +321,14 @@
        "url": "https://en.wikipedia.org/wiki/Papua_conflict"
       },
       {
-       "label": "2026 Papuan riots",
+       "label": "2026 Papua riots",
        "links": [
         {
-         "label": "2026 Papuan riots",
-         "url": "https://en.wikipedia.org/wiki/2026_Papuan_riots"
+         "label": "2026 Papua riots",
+         "url": "https://en.wikipedia.org/wiki/2026_Papua_riots"
         }
        ],
-       "url": "https://en.wikipedia.org/wiki/2026_Papuan_riots"
+       "url": "https://en.wikipedia.org/wiki/2026_Papua_riots"
       }
      ]
     }
@@ -127,15 +343,20 @@
     {
      "extract": "The 2026 Papua riots are an ongoing series of demonstrations that escalated into riots in Western New Guinea that began on 1 December 2026.",
      "location": "Various cities and regencies across Western New Guinea",
-     "title": "2026 Papuan riots",
-     "url": "https://en.wikipedia.org/wiki/2026_Papuan_riots"
+     "title": "2026 Papua riots",
+     "url": "https://en.wikipedia.org/wiki/2026_Papua_riots"
     }
    ],
    "pub_date": "2026-12-04T00:00:00Z",
-   "title": "2026 Papuan riots: The casualty toll from the riots in Jayapura and Paniai Regency in Indonesia's Papua region increases to 62 people killed and 69 others injured."
+   "title": "2026 Papua riots: The casualty toll from the riots in Jayapura and Paniai Regency in Indonesia's Papua region increases to 62 people killed and 69 others injured."
   },
   {
-   "article": null,
+   "article": {
+    "extract": "Since January 2026, the United States has been imposing a fuel blockade on Cuba, causing an ongoing fuel shortage resulting in an economic and humanitarian crisis in the latter. As an island, Cuba heavily depends on importing petroleum to meet its energy needs, particularly from nearby Venezuela and Mexico.",
+    "location": "Cuba",
+    "title": "2026 United States fuel blockade on Cuba",
+    "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"
+   },
    "categories": [
     "Armed conflicts and attacks"
    ],
@@ -156,13 +377,24 @@
        "url": "https://apnews.com/article/plane-drops-leaflets-havana-cuba-8991c5f12875641005808e54c48c29de"
       }
      ],
-     "topics": []
+     "topics": [
+      {
+       "label": "Cuban crisis",
+       "links": [
+        {
+         "label": "Cuban crisis",
+         "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"
+      }
+     ]
     }
    ],
    "id": "2026-12-04-c66f935e2fed",
    "more_articles": [],
    "pub_date": "2026-12-04T00:00:00Z",
-   "title": "A small plane of unclear origin drops a large amount of anti-governmental leaflets over Havana, Cuba."
+   "title": "Cuban crisis: A small plane of unclear origin drops a large amount of anti-governmental leaflets over Havana, Cuba."
   },
   {
    "article": null,
@@ -552,6 +784,7 @@
    "kind": "topic",
    "more_articles": [],
    "pub_date": "2026-12-03T07:43:13Z",
+   "retired": true,
    "title": "The People's Party, led by Alberto Núñez Feijóo, wins the most seats in the Cortes Generales in the Spanish general election."
   },
   {
@@ -1354,36 +1587,6 @@
   },
   {
    "article": {
-    "extract": "Warren Edward Buffett ( BUFF-it; August 30, 1930 – December 1, 2026) was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. As a result of his success, Buffett was dubbed \"the greatest investor of all time\".",
-    "title": "Warren Buffett",
-    "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
-   },
-   "categories": [
-    "Topics in the news"
-   ],
-   "group": "topic-b64ed506bf3b",
-   "headlines": [
-    {
-     "category": "Topics in the news",
-     "html": "American investor and philanthropist <b><a href=\"https://en.wikipedia.org/wiki/Warren_Buffett\">Warren Buffett</a></b> dies at the age of 96.",
-     "id": "topic-b64ed506bf3b",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
-     },
-     "sources": [],
-     "topics": []
-    }
-   ],
-   "id": "topic-b64ed506bf3b",
-   "kind": "topic",
-   "more_articles": [],
-   "pub_date": "2026-12-02T02:55:17Z",
-   "title": "American investor and philanthropist Warren Buffett dies at the age of 96."
-  },
-  {
-   "article": {
     "extract": "A general election was held in Spain on 29 November 2026 to elect the members of the 16th Cortes Generales under the Spanish Constitution of 1978. All 350 seats in the Congress of Deputies were up for election, as well as 209 of 267 seats in the Senate.",
     "title": "2026 Spanish general election",
     "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
@@ -1412,6 +1615,36 @@
    "pub_date": "2026-12-02T02:55:17Z",
    "retired": true,
    "title": "The People's Party, led by Alberto Núñez Feijóo, wins a plurality of seats in the Cortes Generales in the Spanish general election."
+  },
+  {
+   "article": {
+    "extract": "Warren Edward Buffett ( BUFF-it; August 30, 1930 – December 1, 2026) was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. As a result of his success, Buffett was dubbed \"the greatest investor of all time\".",
+    "title": "Warren Buffett",
+    "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-b64ed506bf3b",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "American investor and philanthropist <b><a href=\"https://en.wikipedia.org/wiki/Warren_Buffett\">Warren Buffett</a></b> dies at the age of 96.",
+     "id": "topic-b64ed506bf3b",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-b64ed506bf3b",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-02T02:55:17Z",
+   "title": "American investor and philanthropist Warren Buffett dies at the age of 96."
   },
   {
    "article": {
@@ -1963,8 +2196,8 @@
     {
      "extract": "The 2026 Papua riots are an ongoing series of demonstrations that escalated into riots in Western New Guinea that began on 1 December 2026.",
      "location": "Various cities and regencies across Western New Guinea",
-     "title": "2026 Papuan riots",
-     "url": "https://en.wikipedia.org/wiki/2026_Papuan_riots"
+     "title": "2026 Papua riots",
+     "url": "https://en.wikipedia.org/wiki/2026_Papua_riots"
     }
    ],
    "pub_date": "2026-12-02T00:00:00Z",
@@ -3630,6 +3863,7 @@
    "kind": "topic",
    "more_articles": [],
    "pub_date": "2026-11-30T19:26:35Z",
+   "retired": true,
    "title": "In association football, the Copa Libertadores concludes with Palmeiras defeating Estudiantes de La Plata in the final."
   },
   {
@@ -38765,5 +38999,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-05T01:03:21Z"
+ "updated": "2026-12-05T15:44:43Z"
 }
