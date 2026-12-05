@@ -7,6 +7,36 @@
  "stories": [
   {
    "article": {
+    "extract": "The 2026 Swedish general election, held on 13 September 2026, resulted in no clear alternative for a government. The Tidö parties – the Moderates (M), Christian Democrats (KD), Liberals (L) and Sweden Democrats (SD) – captured 173 seats, while the opposition – the Social Democrats (S), Left Party (V), Green Party (MP) and Centre Party (C) – captured 176 seats, with 175 seats required for a majority.",
+    "title": "2026 Swedish government formation",
+    "url": "https://en.wikipedia.org/wiki/2026_Swedish_government_formation"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-3da9d4eaf53f",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Moderate_Party\">M</a>+<a href=\"https://en.wikipedia.org/wiki/Centre_Party_(Sweden)\">C</a>+<a href=\"https://en.wikipedia.org/wiki/Christian_Democrats_(Sweden)\">KD</a>+<a href=\"https://en.wikipedia.org/wiki/Liberals_(Sweden)\">L</a> coalition <b><a href=\"https://en.wikipedia.org/wiki/2026_Swedish_government_formation\">forms a minority government</a></b> led by incumbent prime minister <a href=\"https://en.wikipedia.org/wiki/Ulf_Kristersson\">Ulf Kristersson</a> following <b><a href=\"https://en.wikipedia.org/wiki/2026_Swedish_general_election\">the Swedish general election</a></b>.",
+     "id": "topic-3da9d4eaf53f",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-3da9d4eaf53f",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-05T01:03:21Z",
+   "title": "The M+C+KD+L coalition forms a minority government led by incumbent prime minister Ulf Kristersson following the Swedish general election."
+  },
+  {
+   "article": {
     "extract": "The 2026 Swedish general election, held on 13 September 2026, resulted in no clear alternative for a government. The Tidö parties – the Moderates (M), Christian Democrats (KD), Liberals (L) and Sweden Democrats (SD) – captured 173 seats, while the opposition – the Social Democrats (S), Left Party (V), Green Party (MP) and Centre Party (C) – captured 176 seats.",
     "title": "2026 Swedish government formation",
     "url": "https://en.wikipedia.org/wiki/2026_Swedish_government_formation"
@@ -33,7 +63,466 @@
    "kind": "topic",
    "more_articles": [],
    "pub_date": "2026-12-04T09:44:16Z",
+   "retired": true,
    "title": "The centre-right wing (M+C+KD+L) coalition forms a minority government led by incumbent prime minister Ulf Kristersson following the Swedish general election."
+  },
+  {
+   "article": {
+    "extract": "The Papua conflict (Indonesian: Konflik Papua) is an ongoing conflict in Western New Guinea between Indonesia and the Free Papua Movement (Organisasi Papua Merdeka, OPM), a pro-independence group in the region. Following the withdrawal of Dutch colonial rule from Dutch New Guinea in 1962, the United Nations (UN) oversaw a short transitional period before Indonesia took full control in 1963.",
+    "location": "Predominantly in Central Papua and Highland Papua; less prominent in Papua, South Papua, and West Papua, Indonesia; (New Guinea)",
+    "title": "Papua conflict",
+    "url": "https://en.wikipedia.org/wiki/Papua_conflict"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-04-a6285bd5d9cb",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "The casualty toll from the riots in <a href=\"https://en.wikipedia.org/wiki/Jayapura\">Jayapura</a> and <a href=\"https://en.wikipedia.org/wiki/Paniai_Regency\">Paniai Regency</a> in <a href=\"https://en.wikipedia.org/wiki/Indonesia\">Indonesia</a>'s <a href=\"https://en.wikipedia.org/wiki/Western_New_Guinea\">Papua region</a> increases to 62 people killed and 69 others injured.",
+     "id": "2026-12-04-a6285bd5d9cb",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_4&action=history",
+      "title": "Portal:Current events/2026 December 4",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Papua conflict",
+       "links": [
+        {
+         "label": "Papua conflict",
+         "url": "https://en.wikipedia.org/wiki/Papua_conflict"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Papua_conflict"
+      },
+      {
+       "label": "2026 Papuan riots",
+       "links": [
+        {
+         "label": "2026 Papuan riots",
+         "url": "https://en.wikipedia.org/wiki/2026_Papuan_riots"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Papuan_riots"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-04-a6285bd5d9cb",
+   "image": {
+    "link": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b102e900cde-1796222608.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [
+    {
+     "extract": "The 2026 Papua riots are an ongoing series of demonstrations that escalated into riots in Western New Guinea that began on 1 December 2026.",
+     "location": "Various cities and regencies across Western New Guinea",
+     "title": "2026 Papuan riots",
+     "url": "https://en.wikipedia.org/wiki/2026_Papuan_riots"
+    }
+   ],
+   "pub_date": "2026-12-04T00:00:00Z",
+   "title": "2026 Papuan riots: The casualty toll from the riots in Jayapura and Paniai Regency in Indonesia's Papua region increases to 62 people killed and 69 others injured."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-04-c66f935e2fed",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "A small plane of unclear origin drops a large amount of <a href=\"https://en.wikipedia.org/wiki/Cuban_dissident_movement\">anti-governmental</a> leaflets over <a href=\"https://en.wikipedia.org/wiki/Havana\">Havana</a>, <a href=\"https://en.wikipedia.org/wiki/Cuba\">Cuba</a>. <a href=\"https://en.wikipedia.org/wiki/Politics_of_Cuba\">Cuban authorities</a> call the incident a violation of national <a href=\"https://en.wikipedia.org/wiki/Airspace\">airspace</a>, and scrambles fighter jets to respond.",
+     "id": "2026-12-04-c66f935e2fed",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_4&action=history",
+      "title": "Portal:Current events/2026 December 4",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/plane-drops-leaflets-havana-cuba-8991c5f12875641005808e54c48c29de"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-04-c66f935e2fed",
+   "more_articles": [],
+   "pub_date": "2026-12-04T00:00:00Z",
+   "title": "A small plane of unclear origin drops a large amount of anti-governmental leaflets over Havana, Cuba."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-04-37859896be3a",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "Five people are killed in an accident at the <a href=\"https://en.wikipedia.org/wiki/All-Russian_Scientific_Research_Institute_of_Experimental_Physics\">All-Russian Scientific Research Institute of Experimental Physics</a> nuclear facility in <a href=\"https://en.wikipedia.org/wiki/Sarov\">Sarov</a>, <a href=\"https://en.wikipedia.org/wiki/Nizhny_Novgorod_Oblast\">Nizhny Novgorod Oblast</a>, <a href=\"https://en.wikipedia.org/wiki/Russia\">Russia</a>.",
+     "id": "2026-12-04-37859896be3a",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_4&action=history",
+      "title": "Portal:Current events/2026 December 4",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+     },
+     "sources": [
+      {
+       "name": "NBC News",
+       "url": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-04-37859896be3a",
+   "image": {
+    "link": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771",
+    "source": "NBC News",
+    "url": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261204-Sarov-rs-bb7c1c.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-04T00:00:00Z",
+   "title": "Five people are killed in an accident at the All-Russian Scientific Research Institute of Experimental Physics nuclear facility in Sarov, Nizhny Novgorod Oblast, Russia."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-04-1c9180c1c440",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Shiveluch\">Shiveluch</a> <a href=\"https://en.wikipedia.org/wiki/Stratovolcano\">stratovolcano</a> in <a href=\"https://en.wikipedia.org/wiki/Kamchatka_Krai\">Kamchatka Krai</a>, Russia, erupts following months of seismic activity, ejecting an ash column 10 kilometres above sea level.",
+     "id": "2026-12-04-1c9180c1c440",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_4&action=history",
+      "title": "Portal:Current events/2026 December 4",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+     },
+     "sources": [
+      {
+       "name": "Times Now",
+       "url": "https://www.timesnownews.com/world/europe/russias-shiveluch-volcano-erupts-sends-10-km-high-ash-column-into-the-sky-article-156612457"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-04-1c9180c1c440",
+   "image": {
+    "link": "https://www.timesnownews.com/world/europe/russias-shiveluch-volcano-erupts-sends-10-km-high-ash-column-into-the-sky-article-156612457",
+    "source": "Times Now",
+    "url": "https://images.timesnownews.com/thumb/msid-156612497,thumbsize-1756917,width-1280,height-720,resizemode-75/156612497.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-04T00:00:00Z",
+   "title": "The Shiveluch stratovolcano in Kamchatka Krai, Russia, erupts following months of seismic activity, ejecting an ash column 10 kilometres above sea level."
+  },
+  {
+   "article": {
+    "extract": "On 3 December 2024, at 22:27 Korea Standard Time (KST), Yoon Suk Yeol, the then-president of South Korea, attempted a self-coup by declaring martial law during a televised address. In the address, he accused the Democratic Party (DPK), which held a majority in the National Assembly, of engaging in \"anti-state activities\" and collaborating with \"North Korean communists\" to undermine the country, describing their dominance as a \"legislative dictatorship\".",
+    "location": "South Korea",
+    "title": "2024 South Korean martial law crisis",
+    "url": "https://en.wikipedia.org/wiki/2024_South_Korean_martial_law_crisis"
+   },
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-04-c70b83732bdd",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Seoul\">Seoul</a> <a href=\"https://en.wikipedia.org/wiki/Seoul_High_Court\">High Court</a> reduces former <a href=\"https://en.wikipedia.org/wiki/South_Korea\">South Korean</a> <a href=\"https://en.wikipedia.org/wiki/President_of_South_Korea\">president</a> <a href=\"https://en.wikipedia.org/wiki/Yoon_Suk_Yeol\">Yoon Suk Yeol</a>'s <a href=\"https://en.wikipedia.org/wiki/Arrest_of_Yoon_Suk_Yeol\">prison sentence</a> from 30 to 23 years for ordering <a href=\"https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle\">drone</a> incursions into <a href=\"https://en.wikipedia.org/wiki/North_Korea\">North Korea</a> to provoke <a href=\"https://en.wikipedia.org/wiki/North_Korea%E2%80%93South_Korea_relations\">tensions</a> and justify his December 2024 declaration of <a href=\"https://en.wikipedia.org/wiki/Martial_law\">martial law</a>.",
+     "id": "2026-12-04-c70b83732bdd",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_4&action=history",
+      "title": "Portal:Current events/2026 December 4",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+     },
+     "sources": [
+      {
+       "name": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261204-south-korea-cuts-ex-president-s-jail-term-for-drone-flights-to-north-1"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2024 South Korean martial law crisis, 2024 South Korean drone intrusion incident in North Korea",
+       "links": [
+        {
+         "label": "2024 South Korean martial law crisis",
+         "url": "https://en.wikipedia.org/wiki/2024_South_Korean_martial_law_crisis"
+        },
+        {
+         "label": "2024 South Korean drone intrusion incident in North Korea",
+         "url": "https://en.wikipedia.org/wiki/2024_South_Korean_drone_intrusion_incident_in_North_Korea"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2024_South_Korean_martial_law_crisis"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-04-c70b83732bdd",
+   "image": {
+    "link": "https://www.france24.com/en/live-news/20261204-south-korea-cuts-ex-president-s-jail-term-for-drone-flights-to-north-1",
+    "source": "AFP via France 24",
+    "url": "https://s.france24.com/media/display/5dbaff7e-efbd-11f1-963a-6f4f4903fd92/w:1280/p:16x9/Part-GTY-1425603780-1-1-1.jpg"
+   },
+   "more_articles": [
+    {
+     "extract": "In October 2024, North Korea accused South Korea of flying drones into the airspace over Chung-guyok, Pyongyang and dropping a large number of anti-North Korea political propaganda leaflets between 3 and 10 October. This incident ultimately led to the destruction of the Gyeongui Line and Donghae Line railways located in North Korea, further deteriorating inter-Korean relations and causing tensions on the Korean Peninsula.",
+     "title": "2024 South Korean drone intrusion incident in North Korea",
+     "url": "https://en.wikipedia.org/wiki/2024_South_Korean_drone_intrusion_incident_in_North_Korea"
+    }
+   ],
+   "pub_date": "2026-12-04T00:00:00Z",
+   "title": "2024 South Korean martial law crisis, 2024 South Korean drone intrusion incident in North Korea: The Seoul High Court reduces former South Korean president Yoon Suk Yeol's prison sentence from 30 to 23 years for ordering drone incursions into North Korea to provoke tensions and justify his…"
+  },
+  {
+   "article": {
+    "extract": "Abby Choi Tin-fung (Chinese: 蔡天鳳: 15 July 1994 – 21 February 2023) was a Hong Kong model, influencer, and socialite who was murdered and dismembered. First reported missing on 21 February 2023, she was found dead three days later at a village house in Lung Mei, a rural outskirt of Tai Po District.",
+    "title": "Murder of Abby Choi",
+    "url": "https://en.wikipedia.org/wiki/Murder_of_Abby_Choi"
+   },
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-04-c1c969622b54",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Hong_Kong\">Hong Kong</a> <a href=\"https://en.wikipedia.org/wiki/Hong_Kong_High_Court\">High Court</a> sentences model Abby Choi's ex-husband, his father, and his brother to <a href=\"https://en.wikipedia.org/wiki/Life_imprisonment\">life imprisonment</a> for <a href=\"https://en.wikipedia.org/wiki/Murder_in_Hong_Kong_law\">murdering</a> Choi and <a href=\"https://en.wikipedia.org/wiki/Dismemberment\">dismembering</a> her body in February 2023 following a financial dispute.",
+     "id": "2026-12-04-c1c969622b54",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_4&action=history",
+      "title": "Portal:Current events/2026 December 4",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+     },
+     "sources": [
+      {
+       "name": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261204-three-sentenced-to-life-for-murder-dismemberment-of-hong-kong-model"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Murder of Abby Choi",
+       "links": [
+        {
+         "label": "Murder of Abby Choi",
+         "url": "https://en.wikipedia.org/wiki/Murder_of_Abby_Choi"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Murder_of_Abby_Choi"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-04-c1c969622b54",
+   "image": {
+    "link": "https://www.france24.com/en/live-news/20261204-three-sentenced-to-life-for-murder-dismemberment-of-hong-kong-model",
+    "source": "AFP via France 24",
+    "url": "https://s.france24.com/media/display/92100ca4-efba-11f1-9de8-bb901a9e300d/w:1280/p:16x9/745626d07b092bb21be41b7c0ffc568717f7c9db.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-04T00:00:00Z",
+   "title": "Murder of Abby Choi: The Hong Kong High Court sentences model Abby Choi's ex-husband, his father, and his brother to life imprisonment for murdering Choi and dismembering her body in February 2023 following a financial…"
+  },
+  {
+   "article": null,
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-04-8d0aea92b418",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Austria\">Austria</a> announces that it will expand <a href=\"https://en.wikipedia.org/wiki/Conscription\">compulsory military service</a> for its male citizens from six months to nine months starting from January 2027, citing the growing threat posed by <a href=\"https://en.wikipedia.org/wiki/Russian_Armed_Forces\">Russian military</a> aggression as the reason for the extension.",
+     "id": "2026-12-04-8d0aea92b418",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_4&action=history",
+      "title": "Portal:Current events/2026 December 4",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/austria-extend-compulsory-military-service-nine-months-2026-12-04/"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-04-8d0aea92b418",
+   "more_articles": [],
+   "pub_date": "2026-12-04T00:00:00Z",
+   "title": "Austria announces that it will expand compulsory military service for its male citizens from six months to nine months starting from January 2027, citing the growing threat posed by Russian military…"
+  },
+  {
+   "article": null,
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-04-32f42141018e",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "Hundreds of demonstrators march through <a href=\"https://en.wikipedia.org/wiki/Yangon\">Yangon</a> and <a href=\"https://en.wikipedia.org/wiki/Mandalay\">Mandalay</a>, <a href=\"https://en.wikipedia.org/wiki/Myanmar\">Myanmar</a>, in protest of the <a href=\"https://en.wikipedia.org/wiki/International_Court_of_Justice\">International Court of Justice</a>'s ruling in the <a href=\"https://en.wikipedia.org/wiki/Rohingya_genocide_case\">Rohingya genocide case</a>. The march was organized by the Patriotic Myanmar Monks Union and the Nationalist Brothers and Sisters group.",
+     "id": "2026-12-04-32f42141018e",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_4&action=history",
+      "title": "Portal:Current events/2026 December 4",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-04-32f42141018e",
+   "image": {
+    "link": "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b12d16bd8464-1796395371.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-04T00:00:00Z",
+   "title": "Hundreds of demonstrators march through Yangon and Mandalay, Myanmar, in protest of the International Court of Justice's ruling in the Rohingya genocide case."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-04-3cb099d8812b",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/John_Bolton\">John Bolton</a>, former <a href=\"https://en.wikipedia.org/wiki/United_States_National_Security_Advisor\">national security adviser</a> to <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a> <a href=\"https://en.wikipedia.org/wiki/President_of_the_United_States\">president</a> <a href=\"https://en.wikipedia.org/wiki/Donald_Trump\">Donald Trump</a>, is sentenced to six months <a href=\"https://en.wikipedia.org/wiki/Incarceration_in_the_United_States\">imprisonment</a> for leaking <a href=\"https://en.wikipedia.org/wiki/Classified_information\">classified information</a>.",
+     "id": "2026-12-04-3cb099d8812b",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_4&action=history",
+      "title": "Portal:Current events/2026 December 4",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+     },
+     "sources": [
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/us-ex-national-security-advisor-bolton-sentenced-six-months-prison"
+      },
+      {
+       "name": "Politico",
+       "url": "https://www.politico.com/news/2026/12/04/john-bolton-sentence-classified-information"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-04-3cb099d8812b",
+   "more_articles": [],
+   "pub_date": "2026-12-04T00:00:00Z",
+   "title": "John Bolton, former national security adviser to United States president Donald Trump, is sentenced to six months imprisonment for leaking classified information."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Politics and elections"
+   ],
+   "group": "2026-12-04-1e145981c31a",
+   "headlines": [
+    {
+     "category": "Politics and elections",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Uzbekistan\">Uzbekistan</a>'s ruling Liberal Democratic Party unanimously elects <a href=\"https://en.wikipedia.org/wiki/Saida_Mirziyoyeva\">Saida Mirziyoyeva</a>, the eldest daughter and <a href=\"https://en.wikipedia.org/wiki/Chief_of_staff\">chief of staff</a> of <a href=\"https://en.wikipedia.org/wiki/President_of_Uzbekistan\">President</a> <a href=\"https://en.wikipedia.org/wiki/Shavkat_Mirziyoyev\">Shavkat Mirziyoyev</a>, as its leader and renames itself the <a href=\"https://en.wikipedia.org/wiki/New_Uzbekistan_Party\">New Uzbekistan Party</a>.",
+     "id": "2026-12-04-1e145981c31a",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_4&action=history",
+      "title": "Portal:Current events/2026 December 4",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+     },
+     "sources": [
+      {
+       "name": "AFP via RFI",
+       "url": "https://www.rfi.fr/en/international-news/20261204-uzbek-president-s-daughter-elected-ruling-party-leader"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-04-1e145981c31a",
+   "image": {
+    "link": "https://www.rfi.fr/en/international-news/20261204-uzbek-president-s-daughter-elected-ruling-party-leader",
+    "source": "AFP via RFI",
+    "url": "https://s.rfi.fr/media/display/943f897c-f001-11f1-a060-39135063a4e7/w:1280/p:16x9/3becd813aed5d720f2e42b70b8c1763f7cb82787.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-04T00:00:00Z",
+   "title": "Uzbekistan's ruling Liberal Democratic Party unanimously elects Saida Mirziyoyeva, the eldest daughter and chief of staff of President Shavkat Mirziyoyev, as its leader and renames itself the New…"
+  },
+  {
+   "article": {
+    "extract": "The 2026–27 International cricket season is taking place from late September 2026 to March 2027. This calendar includes men's Test, men's One Day International (ODI), men's Twenty20 International (T20I), women's Test, women's One Day International (ODI) and women's Twenty20 International (T20I) matches, as well as some other significant series.",
+    "title": "International cricket in 2026–27",
+    "url": "https://en.wikipedia.org/wiki/International_cricket_in_2026%E2%80%9327"
+   },
+   "categories": [
+    "Sports"
+   ],
+   "group": "2026-12-04-0cf4a7492c87",
+   "headlines": [
+    {
+     "category": "Sports",
+     "html": "In <a href=\"https://en.wikipedia.org/wiki/Cricket\">cricket</a>, <a href=\"https://en.wikipedia.org/wiki/South_Africa_national_cricket_team\">South African</a> <a href=\"https://en.wikipedia.org/wiki/Batsman\">batsman</a> <a href=\"https://en.wikipedia.org/wiki/Lhuan-dre_Pretorius\">Lhuan-dre Pretorius</a> becomes the youngest male cricketer to record <a href=\"https://en.wikipedia.org/wiki/Century_(cricket)\">centuries</a> in all three international formats at 20 years and 252 days, scoring 124 <a href=\"https://en.wikipedia.org/wiki/Run_(cricket)\">runs</a> in a <a href=\"https://en.wikipedia.org/wiki/One_Day_International\">One Day International</a> against <a href=\"https://en.wikipedia.org/wiki/Bangladesh_national_cricket_team\">Bangladesh</a>.",
+     "id": "2026-12-04-0cf4a7492c87",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_4&action=history",
+      "title": "Portal:Current events/2026 December 4",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+     },
+     "sources": [
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/pretorius-completes-full-house-international-centuries-20"
+      }
+     ],
+     "topics": [
+      {
+       "label": "International cricket in 2026–27",
+       "links": [
+        {
+         "label": "International cricket in 2026–27",
+         "url": "https://en.wikipedia.org/wiki/International_cricket_in_2026%E2%80%9327"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/International_cricket_in_2026%E2%80%9327"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-04-0cf4a7492c87",
+   "more_articles": [],
+   "pub_date": "2026-12-04T00:00:00Z",
+   "title": "International cricket in 2026–27: In cricket, South African batsman Lhuan-dre Pretorius becomes the youngest male cricketer to record centuries in all three international formats at 20 years and 252 days, scoring 124 runs in a One…"
   },
   {
    "article": {
@@ -64,6 +553,67 @@
    "more_articles": [],
    "pub_date": "2026-12-03T07:43:13Z",
    "title": "The People's Party, led by Alberto Núñez Feijóo, wins the most seats in the Cortes Generales in the Spanish general election."
+  },
+  {
+   "article": {
+    "extract": "Germany–Russia relations display cyclical patterns, moving back and forth from cooperation and alliance to strain and to total warfare. Historian John Wheeler-Bennett says that since the 1740s: Relations between Russia and Germany have been a series of alienations, distinguished for their bitterness, and of rapprochements, remarkable for their warmth.",
+    "title": "Germany–Russia relations",
+    "url": "https://en.wikipedia.org/wiki/Germany%E2%80%93Russia_relations"
+   },
+   "categories": [
+    "International relations"
+   ],
+   "group": "2026-12-03-be8eb8509ce3",
+   "headlines": [
+    {
+     "category": "International relations",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Federal_Government_of_Germany\">German government</a> summons the <a href=\"https://en.wikipedia.org/wiki/Russia\">Russian</a> <a href=\"https://en.wikipedia.org/wiki/List_of_ambassadors_of_Russia_to_Germany\">ambassador</a> <a href=\"https://en.wikipedia.org/wiki/Sergey_Nechayev_(diplomat)\">Sergey Nechayev</a> in response to a Russian drone strike in <a href=\"https://en.wikipedia.org/wiki/Kyiv\">Kyiv</a> which damaged the <a href=\"https://en.wikipedia.org/wiki/Embassy_of_Germany,_Kyiv\">German embassy</a> the day before. <a href=\"https://en.wikipedia.org/wiki/List_of_German_defence_ministers\">German defence minister</a> <a href=\"https://en.wikipedia.org/wiki/Boris_Pistorius\">Boris Pistorius</a> says the incident is part of a wider <a href=\"https://en.wikipedia.org/wiki/Hybrid_warfare\">hybrid warfare</a> campaign being waged against <a href=\"https://en.wikipedia.org/wiki/Europe\">Europe</a> by <a href=\"https://en.wikipedia.org/wiki/Vladimir_Putin\">Vladimir Putin</a>.",
+     "id": "2026-12-03-be8eb8509ce3",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_3&action=history",
+      "title": "Portal:Current events/2026 December 3",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3"
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/germany-summon-russian-ambassador-after-drone-incident-kyiv-2026-12-03/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Germany–Russia relations",
+       "links": [
+        {
+         "label": "Germany–Russia relations",
+         "url": "https://en.wikipedia.org/wiki/Germany%E2%80%93Russia_relations"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Germany%E2%80%93Russia_relations"
+      },
+      {
+       "label": "Germany and the Russo-Ukrainian war",
+       "links": [
+        {
+         "label": "Germany and the Russo-Ukrainian war",
+         "url": "https://en.wikipedia.org/wiki/Germany_and_the_Russo-Ukrainian_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Germany_and_the_Russo-Ukrainian_war"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-03-be8eb8509ce3",
+   "more_articles": [
+    {
+     "extract": "Germany has supported Ukraine during the ongoing Russian invasion of Ukraine, during both Social Democratic and Conservative governments. After it began on 24 February 2022, then Social Democratic Chancellor Olaf Scholz condemned the invasion, provided military and humanitarian aid to Ukraine, and sanctioned Russia and Belarus, the two countries most involved in invading Ukraine.",
+     "title": "Germany and the Russo-Ukrainian war",
+     "url": "https://en.wikipedia.org/wiki/Germany_and_the_Russo-Ukrainian_war"
+    }
+   ],
+   "pub_date": "2026-12-03T00:00:00Z",
+   "title": "Germany and the Russo-Ukrainian war: The German government summons the Russian ambassador Sergey Nechayev in response to a Russian drone strike in Kyiv which damaged the German embassy the day before."
   },
   {
    "article": {
@@ -338,7 +888,7 @@
    "id": "2026-12-03-98f44d4972e5",
    "more_articles": [
     {
-     "extract": "On the morning of 26 August 2026, a series of flash floods and debris flows destroyed the Gyirong Port on the China–Nepal border and struck dozens of settlements along a 72 km (45 mi) stretch of the Trishuli River in Nepal. These events are also known as the 2026 Nepal-China floods, Bhotekoshi flood, or Rasuwa flood.",
+     "extract": "On the morning of 26 August 2026, a series of flash floods and debris flows destroyed the Gyirong Port on the China–Nepal border and struck dozens of settlements along a 72 km (45 mi) stretch of the Trishuli River in Nepal. These events are also known as the 2026 Nepal-China floods, Bhotekoshi floods, or Rasuwa floods.",
      "location": "Rasuwa & Nuwakot districts; Bagmati Province; Nepal; Gyirong County; Tibet Autonomous Region; People's Republic of China; 28°18′N 85°30′E﻿ / ﻿28.3°N 85.5°E",
      "map": {
       "height": 200,
@@ -705,7 +1255,7 @@
    "headlines": [
     {
      "category": "Politics and elections",
-     "html": "Venezuelan opposition leader and <a href=\"https://en.wikipedia.org/wiki/2024_Venezuelan_presidential_election\">disputed</a> <a href=\"https://en.wikipedia.org/wiki/President_of_Venezuela\">president of Venezuela</a> <a href=\"https://en.wikipedia.org/wiki/Edmundo_Gonz%C3%A1lez\">Edmundo González</a> announces he is returning to Venezuela from exile in Spain.",
+     "html": "Venezuelan opposition leader and <a href=\"https://en.wikipedia.org/wiki/2024_Venezuelan_presidential_election\">disputed</a> <a href=\"https://en.wikipedia.org/wiki/President_of_Venezuela\">president of Venezuela</a> <a href=\"https://en.wikipedia.org/wiki/Edmundo_Gonz%C3%A1lez\">Edmundo González</a> announces he is returning to Venezuela from exile in <a href=\"https://en.wikipedia.org/wiki/Spain\">Spain</a>.",
      "id": "2026-12-03-33a3e2538b29",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_3&action=history",
@@ -774,37 +1324,6 @@
   },
   {
    "article": {
-    "extract": "A general election was held in Spain on 29 November 2026 to elect the members of the 16th Cortes Generales under the Spanish Constitution of 1978. All 350 seats in the Congress of Deputies were up for election, as well as 209 of 267 seats in the Senate.",
-    "title": "2026 Spanish general election",
-    "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
-   },
-   "categories": [
-    "Topics in the news"
-   ],
-   "group": "topic-8b60f803e564",
-   "headlines": [
-    {
-     "category": "Topics in the news",
-     "html": "The <a href=\"https://en.wikipedia.org/wiki/People%27s_Party_(Spain)\">People's Party</a>, led by <a href=\"https://en.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o\">Alberto Núñez Feijóo</a>, wins a plurality of seats in the <a href=\"https://en.wikipedia.org/wiki/Cortes_Generales\">Cortes Generales</a> in <b><a href=\"https://en.wikipedia.org/wiki/2026_Spanish_general_election\">the Spanish general election</a></b>.",
-     "id": "topic-8b60f803e564",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
-     },
-     "sources": [],
-     "topics": []
-    }
-   ],
-   "id": "topic-8b60f803e564",
-   "kind": "topic",
-   "more_articles": [],
-   "pub_date": "2026-12-02T02:55:17Z",
-   "retired": true,
-   "title": "The People's Party, led by Alberto Núñez Feijóo, wins a plurality of seats in the Cortes Generales in the Spanish general election."
-  },
-  {
-   "article": {
     "extract": "Sir Michael Caine (born Maurice Joseph Micklewhite Jr.; 14 March 1933 – 1 December 2026) was an English actor. Known for his distinctive leading man roles, he acted in more than 130 films over a career that spanned nine decades and was a major figure in British culture.",
     "title": "Michael Caine",
     "url": "https://en.wikipedia.org/wiki/Michael_Caine"
@@ -862,6 +1381,37 @@
    "more_articles": [],
    "pub_date": "2026-12-02T02:55:17Z",
    "title": "American investor and philanthropist Warren Buffett dies at the age of 96."
+  },
+  {
+   "article": {
+    "extract": "A general election was held in Spain on 29 November 2026 to elect the members of the 16th Cortes Generales under the Spanish Constitution of 1978. All 350 seats in the Congress of Deputies were up for election, as well as 209 of 267 seats in the Senate.",
+    "title": "2026 Spanish general election",
+    "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-8b60f803e564",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/People%27s_Party_(Spain)\">People's Party</a>, led by <a href=\"https://en.wikipedia.org/wiki/Alberto_N%C3%BA%C3%B1ez_Feij%C3%B3o\">Alberto Núñez Feijóo</a>, wins a plurality of seats in the <a href=\"https://en.wikipedia.org/wiki/Cortes_Generales\">Cortes Generales</a> in <b><a href=\"https://en.wikipedia.org/wiki/2026_Spanish_general_election\">the Spanish general election</a></b>.",
+     "id": "topic-8b60f803e564",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-8b60f803e564",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-02T02:55:17Z",
+   "retired": true,
+   "title": "The People's Party, led by Alberto Núñez Feijóo, wins a plurality of seats in the Cortes Generales in the Spanish general election."
   },
   {
    "article": {
@@ -1394,14 +1944,31 @@
         }
        ],
        "url": "https://en.wikipedia.org/wiki/Papua_conflict"
+      },
+      {
+       "label": "2026 Papuan riots",
+       "links": [
+        {
+         "label": "2026 Papuan riots",
+         "url": "https://en.wikipedia.org/wiki/2026_Papuan_riots"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Papuan_riots"
       }
      ]
     }
    ],
    "id": "2026-12-02-d399ef339966",
-   "more_articles": [],
+   "more_articles": [
+    {
+     "extract": "The 2026 Papua riots are an ongoing series of demonstrations that escalated into riots in Western New Guinea that began on 1 December 2026.",
+     "location": "Various cities and regencies across Western New Guinea",
+     "title": "2026 Papuan riots",
+     "url": "https://en.wikipedia.org/wiki/2026_Papuan_riots"
+    }
+   ],
    "pub_date": "2026-12-02T00:00:00Z",
-   "title": "Papua conflict: At least 17 people, including six children and a police officer, are killed and dozens are injured in arson attacks and clashes across Jayapura and Paniai Regency in Indonesia's Papua region."
+   "title": "2026 Papuan riots: At least 17 people, including six children and a police officer, are killed and dozens are injured in arson attacks and clashes across Jayapura and Paniai Regency in Indonesia's Papua region."
   },
   {
    "article": {
@@ -1777,7 +2344,7 @@
   },
   {
    "article": {
-    "extract": "The 2026 Major League Baseball lockout is an ongoing work stoppage, the tenth such in Major League Baseball (MLB) history. It began at 12:01 a.m.",
+    "extract": "The 2026 Major League Baseball lockout is an ongoing work stoppage which began at 12:01 a.m. EST on December 2, 2026, when the Major League Baseball (MLB) owners unanimously voted to lockout players following a breakdown in negotiations over a new collective bargaining agreement.",
     "location": "United States; Canada",
     "title": "2026 Major League Baseball lockout",
     "url": "https://en.wikipedia.org/wiki/2026_Major_League_Baseball_lockout"
@@ -1907,74 +2474,6 @@
    ],
    "pub_date": "2026-12-01T00:00:00Z",
    "title": "Hezbollah–Israel conflict, 2026 Lebanon war: A United Nations investigation concludes that Israel likely committed war crimes in Lebanon, including murder and forcible transfer of civilians."
-  },
-  {
-   "article": {
-    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the ongoing Gaza war and the genocide in Gaza. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the \"Axis of Resistance\", which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
-    "location": "Middle East",
-    "title": "Middle Eastern crisis (2023–present)",
-    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
-   },
-   "categories": [
-    "Armed conflicts and attacks"
-   ],
-   "group": "2026-12-01-d3b49a17e979",
-   "headlines": [
-    {
-     "category": "Armed conflicts and attacks",
-     "html": "A missile attack by the <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthis</a> in <a href=\"https://en.wikipedia.org/wiki/Saudi_Arabia\">Saudi Arabia</a>, near the border with <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a>, kills 60 <a href=\"https://en.wikipedia.org/wiki/Presidential_Leadership_Council\">Yemeni government</a> <a href=\"https://en.wikipedia.org/wiki/Yemeni_Armed_Forces\">troops</a> and injures 150.",
-     "id": "2026-12-01-7b20c32472f7",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_1&action=history",
-      "title": "Portal:Current events/2026 December 1",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1"
-     },
-     "sources": [
-      {
-       "name": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers"
-      }
-     ],
-     "topics": [
-      {
-       "label": "Middle Eastern crisis",
-       "links": [
-        {
-         "label": "Middle Eastern crisis",
-         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
-      },
-      {
-       "label": "Yemeni civil war",
-       "links": [
-        {
-         "label": "Yemeni civil war",
-         "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
-      }
-     ]
-    }
-   ],
-   "id": "2026-12-01-7b20c32472f7",
-   "image": {
-    "link": "https://edition.cnn.com/2026/12/01/middleeast/israel-committed-war-crimes-un-investigation-intl",
-    "source": "CNN",
-    "url": "https://media.cnn.com/api/v1/images/stellar/prod/2026-04-08t145101z-302752832-rc21lkaa26i2-rtrmadp-3-iran-crisis-lebanon-israel-strike.JPG?c=16x9&q=w_800,c_fill"
-   },
-   "more_articles": [
-    {
-     "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council and the Mahdi al-Mashat-led Houthi Supreme Political Council, along with their respective supporters and allies. Both sides claim to constitute the official government of Yemen while the Presidential Leadership Council is recognized by the United Nations as the official government.",
-     "location": "Yemen and Saudi Arabia",
-     "title": "Yemeni civil war (2014–present)",
-     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
-    }
-   ],
-   "pub_date": "2026-12-01T00:00:00Z",
-   "title": "Yemeni civil war: A missile attack by the Houthis in Saudi Arabia, near the border with Yemen, kills 60 Yemeni government troops and injures 150."
   },
   {
    "article": null,
@@ -2335,6 +2834,16 @@
         }
        ],
        "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+      },
+      {
+       "label": "2026 Strait of Hormuz crisis",
+       "links": [
+        {
+         "label": "2026 Strait of Hormuz crisis",
+         "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
       }
      ]
     }
@@ -2357,10 +2866,22 @@
      },
      "title": "2026 Iran war",
      "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+    },
+    {
+     "extract": "Shipping traffic through the Strait of Hormuz, a major maritime choke point for world energy trade, has been largely blocked by Iran since 28 February 2026, when the United States and Israel launched an air war against Iran. In retaliation, the Iranian Revolutionary Guard Corps (IRGC) issued warnings forbidding passage through the strait, boarded and attacked merchant ships, and laid sea mines in the strait.",
+     "location": "Strait of Hormuz, Persian Gulf, and Gulf of Oman",
+     "map": {
+      "height": 200,
+      "url": "https://maps.wikimedia.org/img/osm-intl,4,a,a,270x200.png?lang=en&domain=en.wikipedia.org&title=2026_Strait_of_Hormuz_crisis&groups=_4b3558fae93e7b8a782016e784d3e4476ba348e3&parser=legacy",
+      "url2x": "https://maps.wikimedia.org/img/osm-intl,4,a,a,270x200@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Strait_of_Hormuz_crisis&groups=_4b3558fae93e7b8a782016e784d3e4476ba348e3&parser=legacy",
+      "width": 270
+     },
+     "title": "2026 Strait of Hormuz crisis",
+     "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
     }
    ],
    "pub_date": "2026-12-01T00:00:00Z",
-   "title": "2026 Iran war: Iran's Islamic Revolutionary Guard Corps says that three tankers have hit naval mines in the Strait of Hormuz."
+   "title": "2026 Strait of Hormuz crisis: Iran's Islamic Revolutionary Guard Corps says that three tankers have hit naval mines in the Strait of Hormuz."
   },
   {
    "article": {
@@ -2786,7 +3307,7 @@
   },
   {
    "article": {
-    "extract": "The 2026 Major League Baseball lockout is an ongoing work stoppage, the tenth such in Major League Baseball (MLB) history. It began at 12:01 a.m.",
+    "extract": "The 2026 Major League Baseball lockout is an ongoing work stoppage which began at 12:01 a.m. EST on December 2, 2026, when the Major League Baseball (MLB) owners unanimously voted to lockout players following a breakdown in negotiations over a new collective bargaining agreement.",
     "location": "United States; Canada",
     "title": "2026 Major League Baseball lockout",
     "url": "https://en.wikipedia.org/wiki/2026_Major_League_Baseball_lockout"
@@ -3073,7 +3594,7 @@
    "id": "2026-11-30-2c74c0fdce3f",
    "more_articles": [
     {
-     "extract": "The 2026 Swedish general election, held on 13 September 2026, resulted in no clear alternative for a government. The Tidö parties – the Moderates (M), Christian Democrats (KD), Liberals (L) and Sweden Democrats (SD) – captured 173 seats, while the opposition – the Social Democrats (S), Left Party (V), Green Party (MP) and Centre Party (C) – captured 176 seats.",
+     "extract": "The 2026 Swedish general election, held on 13 September 2026, resulted in no clear alternative for a government. The Tidö parties – the Moderates (M), Christian Democrats (KD), Liberals (L) and Sweden Democrats (SD) – captured 173 seats, while the opposition – the Social Democrats (S), Left Party (V), Green Party (MP) and Centre Party (C) – captured 176 seats, with 175 seats required for a majority.",
      "title": "2026 Swedish government formation",
      "url": "https://en.wikipedia.org/wiki/2026_Swedish_government_formation"
     }
@@ -3404,7 +3925,7 @@
   },
   {
    "article": {
-    "extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in early November 2026 between supporters of the banned Awami League and the ruling Bangladesh Nationalist Party, Bangladesh Jamaat-e-Islami and the National Citizen Party. The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
+    "extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in early November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
     "location": "Bangladesh",
     "title": "2026 Bangladesh political violence",
     "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
@@ -3692,7 +4213,7 @@
   },
   {
    "article": {
-    "extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in early November 2026 between supporters of the banned Awami League and the ruling Bangladesh Nationalist Party, Bangladesh Jamaat-e-Islami and the National Citizen Party. The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
+    "extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in early November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
     "location": "Bangladesh",
     "title": "2026 Bangladesh political violence",
     "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
@@ -38244,5 +38765,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-04T09:44:16Z"
+ "updated": "2026-12-05T01:03:21Z"
 }

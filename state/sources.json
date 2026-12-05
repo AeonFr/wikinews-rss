@@ -509,6 +509,11 @@
    "error": "HTTP 403",
    "fails": 3
   },
+  "https://apnews.com/article/plane-drops-leaflets-havana-cuba-8991c5f12875641005808e54c48c29de": {
+   "checked": "2026-12-05T01:03:21Z",
+   "error": "HTTP 403",
+   "fails": 1
+  },
   "https://apnews.com/article/poland-european-union-justice-protests-police-tribunal-67eda2e3a151e00038d85a5e894a2a72": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
@@ -2125,6 +2130,11 @@
    "error": "HTTP 403",
    "fails": 3
   },
+  "https://www.afp.com/en/pretorius-completes-full-house-international-centuries-20": {
+   "checked": "2026-12-05T01:03:21Z",
+   "error": "HTTP 403",
+   "fails": 1
+  },
   "https://www.afp.com/en/remains-guatemalan-nobel-laureate-asturias-return-home-france": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
@@ -2174,6 +2184,11 @@
    "checked": "2026-11-29T15:40:17Z",
    "error": "HTTP 403",
    "fails": 3
+  },
+  "https://www.afp.com/en/us-ex-national-security-advisor-bolton-sentenced-six-months-prison": {
+   "checked": "2026-12-05T01:03:21Z",
+   "error": "HTTP 403",
+   "fails": 1
   },
   "https://www.afp.com/en/us-grant-flavio-bolsonaro-visa-he-flees-brazil-after-election-loss": {
    "checked": "2026-11-23T18:24:10Z",
@@ -2819,6 +2834,24 @@
     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T040222Z_756917507_RC29ZOAP1W1H_RTRMADP_3_IRAN-CRISIS-SAUDI-QATAR-1796188207_7cfd82-1796191855.jpg?resize=1200%2C630&quality=80",
     "site": "Al Jazeera",
     "title": "Saudi Arabia, Qatar sign defence cooperation agreement"
+   }
+  },
+  "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest": {
+   "checked": "2026-12-05T01:03:21Z",
+   "preview": {
+    "description": "Separatist violence and rioting flaring in the annexed region after independence rallies confronted by security forces.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b102e900cde-1796222608.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Indonesian police report at least 62 people killed in Papua unrest"
+   }
+  },
+  "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling": {
+   "checked": "2026-12-05T01:03:21Z",
+   "preview": {
+    "description": "Buddhist monks among nationalist activists leading marches in Yangon and Mandalay against the ICJ's Rohingya decision.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b12d16bd8464-1796395371.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Myanmar nationalists protest against ICJ’s Rohingya genocide ruling"
    }
   },
   "https://www.aljazeera.com/sports/2026/11/14/jesus-de-miguel-death-goalkeeper-owono-12-match-ban-collision-tenerife-andorra": {
@@ -4649,6 +4682,24 @@
     "title": "Attack hits centre of Saudi capital for first time in Houthi war"
    }
   },
+  "https://www.france24.com/en/live-news/20261204-south-korea-cuts-ex-president-s-jail-term-for-drone-flights-to-north-1": {
+   "checked": "2026-12-05T01:03:21Z",
+   "preview": {
+    "description": "A South Korean appeals court on Friday cut former president Yoon Suk Yeol's sentence by seven years for sending drones into North Korea to \"manufacture\" a crisis ahead of his disastrous martial law bid.",
+    "image": "https://s.france24.com/media/display/5dbaff7e-efbd-11f1-963a-6f4f4903fd92/w:1280/p:16x9/Part-GTY-1425603780-1-1-1.jpg",
+    "site": "France 24",
+    "title": "South Korea cuts ex-president's jail term for drone flights to North"
+   }
+  },
+  "https://www.france24.com/en/live-news/20261204-three-sentenced-to-life-for-murder-dismemberment-of-hong-kong-model": {
+   "checked": "2026-12-05T01:03:21Z",
+   "preview": {
+    "description": "A Hong Kong court sentenced the former husband and in-laws of model and influencer Abby Choi to life in jail for murdering her and dismembering her body following a financial dispute in a case the judge…",
+    "image": "https://s.france24.com/media/display/92100ca4-efba-11f1-9de8-bb901a9e300d/w:1280/p:16x9/745626d07b092bb21be41b7c0ffc568717f7c9db.jpg",
+    "site": "France 24",
+    "title": "Three sentenced to life for murder, dismemberment of Hong Kong model"
+   }
+  },
   "https://www.france24.com/en/middle-east/20261026-iran-talks-mecca-pact-nations-war": {
    "checked": "2026-11-21T14:45:33Z",
    "preview": {
@@ -5054,6 +5105,15 @@
     "title": "Solomon Islands signs treaty with Australia that checks China’s influence in the South Pacific"
    }
   },
+  "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771": {
+   "checked": "2026-12-05T01:03:21Z",
+   "preview": {
+    "description": "The incident was caused by the accidental detonation of a gunpowder charge at a site in the town of Sarov, some 200 miles east of Moscow.",
+    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261204-Sarov-rs-bb7c1c.jpg",
+    "site": "NBC News",
+    "title": "Five workers killed in blast at Russia’s main nuclear research center"
+   }
+  },
   "https://www.nbcnews.com/world/saudi-arabia/yemen-houthi-rebels-attack-saudi-arabia-largest-oil-refinery-rcna611319": {
    "checked": "2026-11-26T01:49:12Z",
    "preview": {
@@ -5261,6 +5321,11 @@
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3
+  },
+  "https://www.politico.com/news/2026/12/04/john-bolton-sentence-classified-information": {
+   "checked": "2026-12-05T01:03:21Z",
+   "error": "HTTP 403",
+   "fails": 1
   },
   "https://www.prensalibre.com/guatemala/justicia/ejercito-moviliza-hasta-600-soldados-tras-siete-asesinatos-en-zacapa-e-izabal-que-revelan-las-investigaciones-breaking/": {
    "checked": "2026-11-19T19:33:46Z",
@@ -5757,6 +5822,11 @@
    "error": "disallowed by robots.txt",
    "fails": 3
   },
+  "https://www.reuters.com/world/austria-extend-compulsory-military-service-nine-months-2026-12-04/": {
+   "checked": "2026-12-05T01:03:21Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
+  },
   "https://www.reuters.com/world/building-collapse-brooklyn-kills-least-one-injures-10-2026-11-12/": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "disallowed by robots.txt",
@@ -5846,6 +5916,11 @@
    "checked": "2026-11-23T18:24:10Z",
    "error": "disallowed by robots.txt",
    "fails": 3
+  },
+  "https://www.reuters.com/world/germany-summon-russian-ambassador-after-drone-incident-kyiv-2026-12-03/": {
+   "checked": "2026-12-05T01:03:21Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
   },
   "https://www.reuters.com/world/greeks-strike-over-wages-public-services-2026-11-25/": {
    "checked": "2026-11-28T16:37:09Z",
@@ -6123,6 +6198,15 @@
     "image": "https://s.rfi.fr/media/display/2610c6e8-edcf-11f1-981a-f9cf020caef6/w:1280/p:16x9/6541dd45fe9bf54b9051f45248c56ad89efd6b1f.jpg",
     "site": "RFI",
     "title": "Paraguayan former first lady held over banking scandal"
+   }
+  },
+  "https://www.rfi.fr/en/international-news/20261204-uzbek-president-s-daughter-elected-ruling-party-leader": {
+   "checked": "2026-12-05T01:03:21Z",
+   "preview": {
+    "description": "Saida Mirziyoyeva, the eldest daughter of Uzbek President Shavkat Mirziyoyev, was on Friday elected leader of the Central Asian country's ruling party in a sign of her growing power.",
+    "image": "https://s.rfi.fr/media/display/943f897c-f001-11f1-a060-39135063a4e7/w:1280/p:16x9/3becd813aed5d720f2e42b70b8c1763f7cb82787.jpg",
+    "site": "RFI",
+    "title": "Uzbek president's daughter elected ruling party leader"
    }
   },
   "https://www.rfi.fr/en/middle-east/20261112-iran-pair-guilty-of-spying-on-london-based-journalists-for-tehran": {
@@ -6887,15 +6971,6 @@
     "title": "Democrats win control of Senate as US voters reject Trump’s agenda"
    }
   },
-  "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers": {
-   "checked": "2026-12-04T09:44:16Z",
-   "preview": {
-    "description": "Another 150 soldiers reported to be injured in attack across border on soil of Yemen’s main sponsor",
-    "image": "https://i.guim.co.uk/img/media/a1a0c6574defdde3ca7536f425657c895d05a4e0/81_0_5215_4172/master/5215.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5e0151444707dbd6b8bde74bc4a61afc",
-    "site": "the Guardian",
-    "title": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers"
-   }
-  },
   "https://www.theguardian.com/world/2026/nov/10/us-officials-russia-ukraine-war-abu-dhabi-talks": {
    "checked": "2026-11-19T19:44:35Z",
    "preview": {
@@ -7047,6 +7122,15 @@
     "image": "https://www.thenews.com.pk/assets/uploads/2026-12-02/1426099_083731_updates.jpg",
     "site": "The News International",
     "title": "Germany finalises fuel price cap taking effect in January 2027"
+   }
+  },
+  "https://www.timesnownews.com/world/europe/russias-shiveluch-volcano-erupts-sends-10-km-high-ash-column-into-the-sky-article-156612457": {
+   "checked": "2026-12-05T01:03:21Z",
+   "preview": {
+    "description": "Russia's Shiveluch volcano in Kamchatka has become active, sending an ash column 10 kilometres above sea level amid months of eruptions., Europe, Times Now",
+    "image": "https://images.timesnownews.com/thumb/msid-156612497,thumbsize-1756917,width-1280,height-720,resizemode-75/156612497.jpg",
+    "site": "TimesNow",
+    "title": "Russia's Shiveluch Volcano Erupts, Sends 10-Km-High Ash Column Into The Sky | Watch"
    }
   },
   "https://www.timesofisrael.com/air-force-bombs-entrances-to-underground-hezbollah-missile-site-in-east-lebanon-idf/": {
