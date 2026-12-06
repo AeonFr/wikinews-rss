@@ -7,7 +7,7 @@
  "stories": [
   {
    "article": {
-    "extract": "Presidential elections are being held in the Gambia on 5 December 2026. Incumbent president Adama Barrow is running for a third term.",
+    "extract": "Presidential elections were held in the Gambia on 5 December 2026. Incumbent president Adama Barrow is running for a third term.",
     "title": "2026 Gambian presidential election",
     "url": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election"
    },
@@ -18,7 +18,7 @@
    "headlines": [
     {
      "category": "Politics and elections",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/The_Gambia\">Gambians</a> vote to elect a <a href=\"https://en.wikipedia.org/wiki/President_of_the_Gambia\">president</a> amid high <a href=\"https://en.wikipedia.org/wiki/Unemployment\">unemployment</a> and a <a href=\"https://en.wikipedia.org/wiki/Cost-of-living_crisis\">cost-of-living crisis</a>. Incumbent president and <a href=\"https://en.wikipedia.org/wiki/National_People%27s_Party_(The_Gambia)\">NPP</a> leader <a href=\"https://en.wikipedia.org/wiki/Adama_Barrow\">Adama Barrow</a> faces challenges from both <a href=\"https://en.wikipedia.org/wiki/United_Democratic_Party_(The_Gambia)\">UDP</a> leader <a href=\"https://en.wikipedia.org/wiki/Ousainou_Darboe\">Ousainou Darboe</a> and UNITE leader <a href=\"https://en.wikipedia.org/wiki/Talib_Ahmed_Bensouda\">Talib Ahmed Bensouda</a>.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/The_Gambia\">Gambians</a> vote to elect a <a href=\"https://en.wikipedia.org/wiki/President_of_the_Gambia\">president</a> amid high <a href=\"https://en.wikipedia.org/wiki/Unemployment\">unemployment</a> and a <a href=\"https://en.wikipedia.org/wiki/Cost-of-living_crisis\">cost-of-living crisis</a>. Incumbent president and <a href=\"https://en.wikipedia.org/wiki/National_People%27s_Party_(The_Gambia)\">National People's Party</a> leader <a href=\"https://en.wikipedia.org/wiki/Adama_Barrow\">Adama Barrow</a> faces challenges from both <a href=\"https://en.wikipedia.org/wiki/United_Democratic_Party_(The_Gambia)\">United Democratic Party</a> leader <a href=\"https://en.wikipedia.org/wiki/Ousainou_Darboe\">Ousainou Darboe</a> and UNITE leader <a href=\"https://en.wikipedia.org/wiki/Talib_Ahmed_Bensouda\">Talib Ahmed Bensouda</a>.",
      "id": "2026-12-05-fb322de2688e",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_5&action=history",
@@ -113,6 +113,282 @@
   },
   {
    "article": {
+    "extract": "An ongoing insurgency in Pakistan's Balochistan province and Iran's Sistan and Baluchestan province is fought between Baloch nationalist separatist groups, Islamist militants, and the governments of Pakistan and Iran. The conflict is rooted in long-standing grievances over political marginalisation, economic underdevelopment, enforced disappearances, and the control of Balochistan's natural resources.",
+    "location": "Pakistani Balochistan, Sistan and Baluchestan",
+    "title": "Insurgency in Balochistan",
+    "url": "https://en.wikipedia.org/wiki/Insurgency_in_Balochistan"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-05-baabc240e574",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Balochistan_Liberation_Front\">Balochistan Liberation Front</a> gunmen <a href=\"https://en.wikipedia.org/wiki/Mass_shooting\">open fire</a> and take <a href=\"https://en.wikipedia.org/wiki/Hostage\">hostages</a> at the <a href=\"https://en.wikipedia.org/wiki/Rikodiq_Mine\">Rikodiq Mine</a> in <a href=\"https://en.wikipedia.org/wiki/Balochistan,_Pakistan\">Balochistan</a>, <a href=\"https://en.wikipedia.org/wiki/Pakistan\">Pakistan</a>, killing eight people, including three foreigners, and wounding 14 more. All attackers are killed in the ensuing <a href=\"https://en.wikipedia.org/wiki/Shootout\">shootout</a> with the <a href=\"https://en.wikipedia.org/wiki/Pakistan_Army\">army</a>.",
+     "id": "2026-12-05-baabc240e574",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_5&action=history",
+      "title": "Portal:Current events/2026 December 5",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5"
+     },
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.com/news/articles/cm782xw1dw56o"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Balochistan insurgency",
+       "links": [
+        {
+         "label": "Balochistan insurgency",
+         "url": "https://en.wikipedia.org/wiki/Balochistan_insurgency"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Balochistan_insurgency"
+      },
+      {
+       "label": "Reko Diq Mine attack",
+       "links": [
+        {
+         "label": "Reko Diq Mine attack",
+         "url": "https://en.wikipedia.org/wiki/Reko_Diq_Mine_attack"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Reko_Diq_Mine_attack"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-05-baabc240e574",
+   "image": {
+    "link": "https://www.bbc.com/news/articles/cm782xw1dw56o",
+    "source": "BBC News",
+    "url": "https://ichef.bbci.co.uk/news/1024/branded_news/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+   },
+   "more_articles": [
+    {
+     "extract": "On 4 December 2026, the Reko Diq Mine in Balochistan, Pakistan, was attacked by the Balochistan Liberation Front (BLF).",
+     "location": "Reko Diq Mine, Chagai District, Balochistan, Pakistan",
+     "title": "Reko Diq Mine attack",
+     "url": "https://en.wikipedia.org/wiki/Reko_Diq_Mine_attack"
+    }
+   ],
+   "pub_date": "2026-12-05T00:00:00Z",
+   "title": "Reko Diq Mine attack: Balochistan Liberation Front gunmen open fire and take hostages at the Rikodiq Mine in Balochistan, Pakistan, killing eight people, including three foreigners, and wounding 14 more."
+  },
+  {
+   "article": {
+    "extract": "On November 5, 2009, a mass shooting took place at Fort Hood near Killeen, Texas, United States. Nidal Hasan, a U.S. Army major and psychiatrist, fatally shot 13 people and injured 32 others.",
+    "location": "31°8′33″N 97°47′47″W﻿ / ﻿31.14250°N 97.79639°W; Fort Hood, Texas, U.S.",
+    "title": "2009 Fort Hood shooting",
+    "url": "https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-05-547d778b8f3e",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Nidal_Hasan\">Nidal Hasan</a> is <a href=\"https://en.wikipedia.org/wiki/Capital_punishment_by_the_United_States_military\">executed</a> by a <a href=\"https://en.wikipedia.org/wiki/United_States_Army\">United States Army</a> <a href=\"https://en.wikipedia.org/wiki/Execution_by_firing_squad\">firing squad</a> for his perpetration of a <a href=\"https://en.wikipedia.org/wiki/Mass_shooting_in_the_United_States\">mass shooting</a> at <a href=\"https://en.wikipedia.org/wiki/Fort_Hood\">Fort Hood</a> near <a href=\"https://en.wikipedia.org/wiki/Killeen,_Texas\">Killeen</a>, <a href=\"https://en.wikipedia.org/wiki/Texas\">Texas</a>, U.S., which killed 13 people and injured 32 others.",
+     "id": "2026-12-05-547d778b8f3e",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_5&action=history",
+      "title": "Portal:Current events/2026 December 5",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5"
+     },
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.com/news/articles/cv8e0507432jo/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2009 Fort Hood shooting",
+       "links": [
+        {
+         "label": "2009 Fort Hood shooting",
+         "url": "https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-05-547d778b8f3e",
+   "image": {
+    "link": "https://www.bbc.com/news/articles/cv8e0507432jo/",
+    "source": "BBC News",
+    "url": "https://ichef.bbci.co.uk/news/1024/branded_news/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-05T00:00:00Z",
+   "title": "2009 Fort Hood shooting: Nidal Hasan is executed by a United States Army firing squad for his perpetration of a mass shooting at Fort Hood near Killeen, Texas, U.S., which killed 13 people and injured 32 others."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-05-c437001c32db",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "Ten people are killed and six others are seriously injured after a collision between a bus and a taxi in <a href=\"https://en.wikipedia.org/wiki/Kassanda_District\">Kassanda District</a>, <a href=\"https://en.wikipedia.org/wiki/Uganda\">Uganda</a>.",
+     "id": "2026-12-05-c437001c32db",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_5&action=history",
+      "title": "Portal:Current events/2026 December 5",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5"
+     },
+     "sources": [
+      {
+       "name": "Xinhua",
+       "url": "https://english.news.cn/20261206/4e51006131c44659a467444582581d9b/c.html"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-05-c437001c32db",
+   "more_articles": [],
+   "pub_date": "2026-12-05T00:00:00Z",
+   "title": "Ten people are killed and six others are seriously injured after a collision between a bus and a taxi in Kassanda District, Uganda."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-05-be9a24071494",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "Three people are killed and two others are injured after a landslide struck a house in <a href=\"https://en.wikipedia.org/wiki/Kunar_Province\">Kunar Province</a>, <a href=\"https://en.wikipedia.org/wiki/Afghanistan\">Afghanistan</a>.",
+     "id": "2026-12-05-be9a24071494",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_5&action=history",
+      "title": "Portal:Current events/2026 December 5",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5"
+     },
+     "sources": [
+      {
+       "name": "Xinhua",
+       "url": "https://english.news.cn/20261205/2483c4f702ac4a8abaf37cdb2c256682/c.html"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-05-be9a24071494",
+   "more_articles": [],
+   "pub_date": "2026-12-05T00:00:00Z",
+   "title": "Three people are killed and two others are injured after a landslide struck a house in Kunar Province, Afghanistan."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Health and environment"
+   ],
+   "group": "2026-12-05-2d1d2b2a8427",
+   "headlines": [
+    {
+     "category": "Health and environment",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Nauru\">Nauru</a> introduces compulsory <a href=\"https://en.wikipedia.org/wiki/HIV_screening\">HIV screening</a> for travellers from <a href=\"https://en.wikipedia.org/wiki/Fiji\">Fiji</a> following Fiji's declaration of a public health emergency over rising <a href=\"https://en.wikipedia.org/wiki/HIV\">HIV</a> infections. Travellers must provide test results no older than three months or undergo testing within 48 hours of arrival.",
+     "id": "2026-12-05-2d1d2b2a8427",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_5&action=history",
+      "title": "Portal:Current events/2026 December 5",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5"
+     },
+     "sources": [
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/nauru-imposes-mandatory-hiv-testing-travellers-fiji"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-05-2d1d2b2a8427",
+   "more_articles": [],
+   "pub_date": "2026-12-05T00:00:00Z",
+   "title": "Nauru introduces compulsory HIV screening for travellers from Fiji following Fiji's declaration of a public health emergency over rising HIV infections."
+  },
+  {
+   "article": {
+    "extract": "The 2026 FIA Formula One World Championship is a motor racing championship for Formula One cars and the 77th running of the Formula One World Championship. It is recognised by the Fédération Internationale de l'Automobile (FIA), the governing body of international motorsport, as the highest class of competition for open-wheel racing cars.",
+    "title": "2026 Formula One World Championship",
+    "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+   },
+   "categories": [
+    "Sports"
+   ],
+   "group": "2026-12-05-d745ea4b00dc",
+   "headlines": [
+    {
+     "category": "Sports",
+     "html": "In <a href=\"https://en.wikipedia.org/wiki/Formula_One\">Formula One</a> racing, <a href=\"https://en.wikipedia.org/wiki/Red_Bull_Racing\">Red Bull Racing</a> driver <a href=\"https://en.wikipedia.org/wiki/Isack_Hadjar\">Isack Hadjar</a> wins <a href=\"https://en.wikipedia.org/wiki/Pole_position\">pole position</a> at the 2026 <a href=\"https://en.wikipedia.org/wiki/Abu_Dhabi_Grand_Prix\">Abu Dhabi Grand Prix</a>, the first of his career.",
+     "id": "2026-12-05-d745ea4b00dc",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_5&action=history",
+      "title": "Portal:Current events/2026 December 5",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5"
+     },
+     "sources": [
+      {
+       "name": "Road and Track",
+       "url": "https://www.roadandtrack.com/news/a74619906/isack-hadjar-first-f1-pole-abu-dhabi/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Formula One World Championship",
+       "links": [
+        {
+         "label": "2026 Formula One World Championship",
+         "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      },
+      {
+       "label": "2026 Abu Dhabi Grand Prix",
+       "links": [
+        {
+         "label": "2026 Abu Dhabi Grand Prix",
+         "url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-05-d745ea4b00dc",
+   "image": {
+    "link": "https://www.roadandtrack.com/news/a74619906/isack-hadjar-first-f1-pole-abu-dhabi/",
+    "source": "Road and Track",
+    "url": "https://hips.hearstapps.com/hmg-prod/images/a0167c17-d548-405e-864c-fff73df187e5.jpeg?crop=1xw:0.749633967789xh;center,top&resize=1200:*"
+   },
+   "more_articles": [
+    {
+     "extract": "The 2026 Abu Dhabi Grand Prix (officially known as the Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026) is a Formula One motor race scheduled to be held on 6 December 2026 at the Yas Marina Circuit in Abu Dhabi, United Arab Emirates. It is the twenty-third and final round of the 2026 Formula One World Championship.",
+     "location": "Yas Marina Circuit; Abu Dhabi, United Arab Emirates",
+     "title": "2026 Abu Dhabi Grand Prix",
+     "url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix"
+    }
+   ],
+   "pub_date": "2026-12-05T00:00:00Z",
+   "title": "2026 Abu Dhabi Grand Prix: In Formula One racing, Red Bull Racing driver Isack Hadjar wins pole position at the 2026 Abu Dhabi Grand Prix, the first of his career."
+  },
+  {
+   "article": {
     "extract": "The 2026 Swedish general election, held on 13 September 2026, resulted in no clear alternative for a government. The Tidö parties – the Moderates (M), Christian Democrats (KD), Liberals (L) and Sweden Democrats (SD) – captured 173 seats, while the opposition – the Social Democrats (S), Left Party (V), Green Party (MP) and Centre Party (C) – captured 176 seats.",
     "title": "2026 Swedish government formation",
     "url": "https://en.wikipedia.org/wiki/2026_Swedish_government_formation"
@@ -152,12 +428,12 @@
    "categories": [
     "Armed conflicts and attacks"
    ],
-   "group": "2026-12-04-159a1f7f6107",
+   "group": "2026-12-04-a4e24a4b6927",
    "headlines": [
     {
      "category": "Armed conflicts and attacks",
-     "html": "A US <a href=\"https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon\">F-16 Fighting Falcon</a> is shot down over the <a href=\"https://en.wikipedia.org/wiki/Strait_of_Hormuz\">Strait of Hormuz</a>. The pilot is rescued by a <a href=\"https://en.wikipedia.org/wiki/Unmanned_surface_vehicle\">drone boat</a>.",
-     "id": "2026-12-04-159a1f7f6107",
+     "html": "A <a href=\"https://en.wikipedia.org/wiki/United_States_Air_Force\">United States</a> <a href=\"https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon\">F-16 Fighting Falcon</a> is shot down over the <a href=\"https://en.wikipedia.org/wiki/Strait_of_Hormuz\">Strait of Hormuz</a>. The pilot is rescued by a <a href=\"https://en.wikipedia.org/wiki/Unmanned_surface_vehicle\">drone boat</a>.",
+     "id": "2026-12-04-a4e24a4b6927",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_4&action=history",
       "title": "Portal:Current events/2026 December 4",
@@ -165,7 +441,11 @@
      },
      "sources": [
       {
-       "name": "CBS",
+       "name": "BBC News",
+       "url": "https://www.bbc.com/news/articles/ck868y92xjy6o"
+      },
+      {
+       "name": "CBS News",
        "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
       }
      ],
@@ -203,11 +483,11 @@
      ]
     }
    ],
-   "id": "2026-12-04-159a1f7f6107",
+   "id": "2026-12-04-a4e24a4b6927",
    "image": {
-    "link": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
-    "source": "CBS",
-    "url": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/05/5e93aa02-20f8-4786-afb9-47decedcfdf1/thumbnail/1200x630/d0d6926950dccf2995a748b4f98864aa/ap26337589466464.jpg"
+    "link": "https://www.bbc.com/news/articles/ck868y92xjy6o",
+    "source": "BBC News",
+    "url": "https://ichef.bbci.co.uk/news/1024/branded_news/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
    },
    "more_articles": [
     {
@@ -229,11 +509,131 @@
     }
    ],
    "pub_date": "2026-12-04T00:00:00Z",
-   "title": "Aviation shootdowns during the 2026 Iran war: A US F-16 Fighting Falcon is shot down over the Strait of Hormuz."
+   "title": "Aviation shootdowns during the 2026 Iran war: A United States F-16 Fighting Falcon is shot down over the Strait of Hormuz."
   },
   {
    "article": {
-    "extract": "The insurgency in the Chittagong Hill Tracts (Bengali: পার্বত্য চট্টগ্রামে বিদ্রোহ), also known as the Chittagong Hill Tracts conflict (Bengali: পার্বত্য চট্টগ্রাম যুদ্ধ), refers to a political and armed conflict that occurred in Bangladesh in two phases. The first phase took place from 1977 to 1997 between the government of Bangladesh and the Parbatya Chattagram Jana Samhati Samiti (United People's Party of the Chittagong Hill Tracts) and its armed wing, the Shanti Bahini, over the issue of autonomy and the land rights of Jumma people, mainly for Chakma people and the other ethnic minority of Chittagong Hill Tracts.",
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the ongoing Gaza war and the genocide in Gaza. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the \"Axis of Resistance\", which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-04-a4e24a4b6927",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Six gunmen are killed by <a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> troops in southern <a href=\"https://en.wikipedia.org/wiki/Syria\">Syria</a>, after they fired at an Israeli <a href=\"https://en.wikipedia.org/wiki/Drone_warfare\">drone</a>. A helicopter is also hit by small-arms fire.",
+     "id": "2026-12-04-9e358abaf678",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_4&action=history",
+      "title": "Portal:Current events/2026 December 4",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-armed-suspects-southern-syria-2026-12-04/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "2026 Iran war",
+       "links": [
+        {
+         "label": "2026 Iran war",
+         "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+      },
+      {
+       "label": "Southern Syria conflict",
+       "links": [
+        {
+         "label": "Southern Syria conflict",
+         "url": "https://en.wikipedia.org/wiki/Southern_Syria_conflict_(2025%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Southern_Syria_conflict_(2025%E2%80%93present)"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-04-9e358abaf678",
+   "image": {
+    "link": "https://www.bbc.com/news/articles/ck868y92xjy6o",
+    "source": "BBC News",
+    "url": "https://ichef.bbci.co.uk/news/1024/branded_news/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
+   },
+   "more_articles": [
+    {
+     "extract": "Since 28 February 2026, the United States and Israel have been at war with Iran and its regional allies, following the Twelve-Day War in June 2025 and sporadic fighting during the Middle Eastern crisis sparked by the Gaza war, which began in 2023. Amid ongoing US–Iran negotiations regarding Iran's nuclear program, the war began when the US and Israel conducted hundreds of air strikes on targets across Iran, including strikes that assassinated Supreme Leader Ali Khamenei alongside several other Iranian officials.",
+     "location": "West Asia",
+     "map": {
+      "height": 295,
+      "url": "https://maps.wikimedia.org/img/osm-intl,3,30,47,295x295.png?lang=en&domain=en.wikipedia.org&title=2026_Iran_war&groups=_44adc35176c326053c7025a4520ec1d824a75f51&parser=legacy",
+      "url2x": "https://maps.wikimedia.org/img/osm-intl,3,30,47,295x295@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Iran_war&groups=_44adc35176c326053c7025a4520ec1d824a75f51&parser=legacy",
+      "width": 295
+     },
+     "title": "2026 Iran war",
+     "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+    },
+    {
+     "extract": "The Southern Syria conflict is an ongoing conflict in southern Syria between Druze militias and the Syrian transitional government. Since the fall of the Assad regime, the conflict has centered around control of Druze-majority areas in Suwayda Governorate and conflict with local Muslim Bedouins.",
+     "location": "Jaramana, Sahnaya, and Ashrafiyat in Rif Dimashq Governorate, Suwayda Governorate",
+     "title": "Southern Syria conflict (2025–present)",
+     "url": "https://en.wikipedia.org/wiki/Southern_Syria_conflict_(2025%E2%80%93present)"
+    }
+   ],
+   "pub_date": "2026-12-04T00:00:00Z",
+   "title": "Southern Syria conflict: Six gunmen are killed by Israeli troops in southern Syria, after they fired at an Israeli drone."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-04-18e5f490cf2d",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "Twenty-six people are killed and ten others are hospitalized after a <a href=\"https://en.wikipedia.org/wiki/Semi-trailer_truck\">semi-trailer truck</a> caught fire inside a tunnel on the <a href=\"https://en.wikipedia.org/wiki/G15_Shenyang%E2%80%93Haikou_Expressway\">G15 Shenyang–Haikou Expressway</a> in <a href=\"https://en.wikipedia.org/wiki/Fujian\">Fujian</a>, <a href=\"https://en.wikipedia.org/wiki/China\">China</a>. <a href=\"https://en.wikipedia.org/wiki/People%27s_Police_(China)\">Police</a> detain five people, including the truck driver.",
+     "id": "2026-12-04-18e5f490cf2d",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_4&action=history",
+      "title": "Portal:Current events/2026 December 4",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+     },
+     "sources": [
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/china-tunnel-fire-kills-26-worlds-deadliest-years"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-04-18e5f490cf2d",
+   "more_articles": [],
+   "pub_date": "2026-12-04T00:00:00Z",
+   "title": "Twenty-six people are killed and ten others are hospitalized after a semi-trailer truck caught fire inside a tunnel on the G15 Shenyang–Haikou Expressway in Fujian, China."
+  },
+  {
+   "article": {
+    "extract": "The insurgency in the Chittagong Hill Tracts (Bengali: পার্বত্য চট্টগ্রামে বিদ্রোহ), also known as the Chittagong Hill Tracts conflict (Bengali: পার্বত্য চট্টগ্রাম যুদ্ধ), refers to a political and armed conflict that has occurred in Bangladesh in two phases. The first phase took place from 1977 to 1997 between the government of Bangladesh and the Parbatya Chattagram Jana Samhati Samiti (United People's Party of the Chittagong Hill Tracts) and its armed wing, the Shanti Bahini, over the issue of autonomy and the land rights of Jumma people, mainly for Chakma people and the other ethnic minority of Chittagong Hill Tracts.",
     "location": "Chittagong Hill Tracts, Bangladesh",
     "title": "Chittagong Hill Tracts conflict",
     "url": "https://en.wikipedia.org/wiki/Chittagong_Hill_Tracts_conflict"
@@ -379,10 +779,10 @@
      ],
      "topics": [
       {
-       "label": "Cuban crisis",
+       "label": "2026 United States fuel blockade on Cuba",
        "links": [
         {
-         "label": "Cuban crisis",
+         "label": "2026 United States fuel blockade on Cuba",
          "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"
         }
        ],
@@ -394,7 +794,7 @@
    "id": "2026-12-04-c66f935e2fed",
    "more_articles": [],
    "pub_date": "2026-12-04T00:00:00Z",
-   "title": "Cuban crisis: A small plane of unclear origin drops a large amount of anti-governmental leaflets over Havana, Cuba."
+   "title": "2026 United States fuel blockade on Cuba: A small plane of unclear origin drops a large amount of anti-governmental leaflets over Havana, Cuba."
   },
   {
    "article": null,
@@ -1404,7 +1804,7 @@
    "headlines": [
     {
      "category": "Law and crime",
-     "html": "In a joint operation with <a href=\"https://en.wikipedia.org/wiki/Law_enforcement_in_Germany\">Germany</a>, the <a href=\"https://en.wikipedia.org/wiki/Law_enforcement_in_the_Czech_Republic\">Czech Republic</a>, and the <a href=\"https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation\">United States</a>, <a href=\"https://en.wikipedia.org/wiki/Serbia\">Serbian</a> <a href=\"https://en.wikipedia.org/wiki/Police_of_Serbia\">police</a> arrest two <a href=\"https://en.wikipedia.org/wiki/Russians\">Russian citizens</a> suspected of running an illegal <a href=\"https://en.wikipedia.org/wiki/Cryptocurrency\">cryptocurrency</a> <a href=\"https://en.wikipedia.org/wiki/Money_laundering\">money laundering</a> operation, and seize electronic equipment and around $21,900 in cryptocurrencies and $22,000 of cash in <a href=\"https://en.wikipedia.org/wiki/Euro\">Euros</a>, <a href=\"https://en.wikipedia.org/wiki/Russian_ruble\">Russian rubles</a>, and <a href=\"https://en.wikipedia.org/wiki/Serbian_dinar\">Serbian dinars</a>.",
+     "html": "In a joint operation with <a href=\"https://en.wikipedia.org/wiki/Law_enforcement_in_Germany\">Germany</a>, the <a href=\"https://en.wikipedia.org/wiki/Law_enforcement_in_the_Czech_Republic\">Czech Republic</a>, and the <a href=\"https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation\">United States</a>, <a href=\"https://en.wikipedia.org/wiki/Serbia\">Serbian</a> <a href=\"https://en.wikipedia.org/wiki/Police_of_Serbia\">police</a> arrest two <a href=\"https://en.wikipedia.org/wiki/Russians\">Russian citizens</a> suspected of running an illegal <a href=\"https://en.wikipedia.org/wiki/Cryptocurrency\">cryptocurrency</a> <a href=\"https://en.wikipedia.org/wiki/Money_laundering\">money laundering</a> operation, and seize electronic equipment and around <a href=\"https://en.wikipedia.org/wiki/US$\">US$</a>21,900 in cryptocurrencies and $22,000 of cash in <a href=\"https://en.wikipedia.org/wiki/Euro\">Euros</a>, <a href=\"https://en.wikipedia.org/wiki/Russian_ruble\">Russian rubles</a>, and <a href=\"https://en.wikipedia.org/wiki/Serbian_dinar\">Serbian dinars</a>.",
      "id": "2026-12-03-55c82e3cddf4",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_3&action=history",
@@ -1557,6 +1957,36 @@
   },
   {
    "article": {
+    "extract": "Warren Edward Buffett ( BUFF-it; August 30, 1930 – December 1, 2026) was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. Buffett was dubbed \"the greatest investor of all time.\" According to Forbes, Buffett's estimated net worth made him the richest person in the world for a year (US$62 billion in 2008, equivalent to US$92.7 billion in 2025) and the seventh-richest person in the world at the time of his death (US$157.5 billion in 2026).",
+    "title": "Warren Buffett",
+    "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-b64ed506bf3b",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "American investor and philanthropist <b><a href=\"https://en.wikipedia.org/wiki/Warren_Buffett\">Warren Buffett</a></b> dies at the age of 96.",
+     "id": "topic-b64ed506bf3b",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-b64ed506bf3b",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-02T02:55:17Z",
+   "title": "American investor and philanthropist Warren Buffett dies at the age of 96."
+  },
+  {
+   "article": {
     "extract": "Sir Michael Caine (born Maurice Joseph Micklewhite Jr.; 14 March 1933 – 1 December 2026) was an English actor. Known for his distinctive leading man roles, he acted in more than 130 films over a career that spanned nine decades and was a major figure in British culture.",
     "title": "Michael Caine",
     "url": "https://en.wikipedia.org/wiki/Michael_Caine"
@@ -1615,36 +2045,6 @@
    "pub_date": "2026-12-02T02:55:17Z",
    "retired": true,
    "title": "The People's Party, led by Alberto Núñez Feijóo, wins a plurality of seats in the Cortes Generales in the Spanish general election."
-  },
-  {
-   "article": {
-    "extract": "Warren Edward Buffett ( BUFF-it; August 30, 1930 – December 1, 2026) was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. As a result of his success, Buffett was dubbed \"the greatest investor of all time\".",
-    "title": "Warren Buffett",
-    "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
-   },
-   "categories": [
-    "Topics in the news"
-   ],
-   "group": "topic-b64ed506bf3b",
-   "headlines": [
-    {
-     "category": "Topics in the news",
-     "html": "American investor and philanthropist <b><a href=\"https://en.wikipedia.org/wiki/Warren_Buffett\">Warren Buffett</a></b> dies at the age of 96.",
-     "id": "topic-b64ed506bf3b",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
-     },
-     "sources": [],
-     "topics": []
-    }
-   ],
-   "id": "topic-b64ed506bf3b",
-   "kind": "topic",
-   "more_articles": [],
-   "pub_date": "2026-12-02T02:55:17Z",
-   "title": "American investor and philanthropist Warren Buffett dies at the age of 96."
   },
   {
    "article": {
@@ -2523,7 +2923,7 @@
   },
   {
    "article": {
-    "extract": "A non-binding independence referendum was held in Bougainville, an autonomous region of Papua New Guinea, between 23 November and 7 December 2019. The referendum question presented a choice between greater autonomy within Papua New Guinea and full independence; voters voted overwhelmingly (98.31%) for independence.",
+    "extract": "A non-binding independence referendum was held in Bougainville, an autonomous region of Papua New Guinea, between 23 November and 7 December 2019. The referendum question presented a choice between greater autonomy within Papua New Guinea and full independence; voters voted overwhelmingly (98.31% of valid votes) for independence.",
     "title": "2019 Bougainvillean independence referendum",
     "url": "https://en.wikipedia.org/wiki/2019_Bougainvillean_independence_referendum"
    },
@@ -38999,5 +39399,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-05T15:44:43Z"
+ "updated": "2026-12-06T00:12:24Z"
 }

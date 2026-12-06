@@ -377,6 +377,14 @@
    "description": "1 crew member found dead, 9 missing after cargo ship sinks in N. Iran -- media-",
    "title": "1 crew member found dead, 9 missing after cargo ship sinks in N. Iran -- media"
   },
+  "https://english.news.cn/20261205/2483c4f702ac4a8abaf37cdb2c256682/c.html": {
+   "description": "Landslide kills 3, injures 2 in E. Afghanistan-",
+   "title": "Landslide kills 3, injures 2 in E. Afghanistan"
+  },
+  "https://english.news.cn/20261206/4e51006131c44659a467444582581d9b/c.html": {
+   "description": "10 killed, 6 injured in road crash in central Uganda-",
+   "title": "10 killed, 6 injured in road crash in central Uganda"
+  },
   "https://english.news.cn/africa/20261113/75a689cf03b845409fd909fec59f84ba/c.html": {
    "description": "At least 6 killed as building under construction collapses in Nairobi-",
    "title": "At least 6 killed as building under construction collapses in Nairobi"
@@ -1311,6 +1319,11 @@
    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/fe24/live/7227bf90-ce27-11f1-9f18-490cec60aa0f.png",
    "title": "Durban attack: Crowd of 50 beats foreigner to death in South Africa"
   },
+  "https://www.bbc.com/news/articles/ck868y92xjy6o": {
+   "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+   "image": "https://ichef.bbci.co.uk/news/1024/branded_news/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+   "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz"
+  },
   "https://www.bbc.com/news/articles/ckp80jyz6dl8o": {
    "description": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg",
@@ -1335,6 +1348,11 @@
    "description": "The deaths include two women found drowned in a cellar in the Bouches-du-Rhône region.",
    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/ba84/live/388ad750-cdf9-11f1-9a39-31b474234113.jpg",
    "title": "Storm Adam flooding: At least four dead in southern France"
+  },
+  "https://www.bbc.com/news/articles/cm782xw1dw56o": {
+   "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+   "image": "https://ichef.bbci.co.uk/news/1024/branded_news/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+   "title": "Pakistan mine attack: Three foreigners among eight killed"
   },
   "https://www.bbc.com/news/articles/cmdx33v9vvr2o": {
    "description": "Au Kam San was sentenced to 12 years and six months' jail for \"subversion against the political power of the state\".",
@@ -1395,6 +1413,11 @@
    "description": "The escalation came after the government suspended two senior justices and moved to bring criminal charges against them.",
    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/308f/live/f44b1080-d50c-11f1-9db5-95ff6e967be3.jpg",
    "title": "Police deployed during stand-off over control of top Poland court"
+  },
+  "https://www.bbc.com/news/articles/cv8e0507432jo/": {
+   "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+   "image": "https://ichef.bbci.co.uk/news/1024/branded_news/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+   "title": "US military executes Fort Hood attacker by firing squad"
   },
   "https://www.bbc.com/news/articles/cw20xmy0m5yyo": {
    "description": "The collision leaves 32 people in hospital with non-critical injuries, but no-one unaccounted for.",
@@ -2734,6 +2757,12 @@
    "image": "https://media.rnztools.nz/rnz/image/upload/s--Pt1jLp7---/t_tohu-badge-facebook/f_auto/q_auto/4JHSYZB_election_2026_luxon_wong_jpg",
    "site": "RNZ",
    "title": "Election 2026 final results: Coalition loses majority, another election possible"
+  },
+  "https://www.roadandtrack.com/news/a74619906/isack-hadjar-first-f1-pole-abu-dhabi/": {
+   "description": "The Red Bull driver ends his second season, interrupted by an injury, with his maiden F1 pole position.",
+   "image": "https://hips.hearstapps.com/hmg-prod/images/a0167c17-d548-405e-864c-fff73df187e5.jpeg?crop=1xw:0.749633967789xh;center,top&resize=1200:*",
+   "site": "Road & Track",
+   "title": "Isack Hadjar Gets His First F1 Pole in 2026 Season Finale"
   },
   "https://www.rte.ie/news/2026/1110/1598675-walliams-named-in-failed-injunction/": {
    "description": "Multiple women have accused British comedian and author David Walliams of sexual misconduct, including when they were teenagers.",

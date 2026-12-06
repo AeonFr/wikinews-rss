@@ -1241,6 +1241,20 @@
     "title": "1 crew member found dead, 9 missing after cargo ship sinks in N. Iran -- media"
    }
   },
+  "https://english.news.cn/20261205/2483c4f702ac4a8abaf37cdb2c256682/c.html": {
+   "checked": "2026-12-06T00:12:24Z",
+   "preview": {
+    "description": "Landslide kills 3, injures 2 in E. Afghanistan-",
+    "title": "Landslide kills 3, injures 2 in E. Afghanistan"
+   }
+  },
+  "https://english.news.cn/20261206/4e51006131c44659a467444582581d9b/c.html": {
+   "checked": "2026-12-06T00:12:24Z",
+   "preview": {
+    "description": "10 killed, 6 injured in road crash in central Uganda-",
+    "title": "10 killed, 6 injured in road crash in central Uganda"
+   }
+  },
   "https://english.news.cn/africa/20261113/75a689cf03b845409fd909fec59f84ba/c.html": {
    "checked": "2026-11-19T19:33:46Z",
    "preview": {
@@ -1993,6 +2007,11 @@
    "error": "HTTP 403",
    "fails": 3
   },
+  "https://www.afp.com/en/china-tunnel-fire-kills-26-worlds-deadliest-years": {
+   "checked": "2026-12-06T00:12:24Z",
+   "error": "HTTP 403",
+   "fails": 1
+  },
   "https://www.afp.com/en/china-us-russia-issue-declaration-toward-peace-after-first-summit": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
@@ -2112,6 +2131,11 @@
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3
+  },
+  "https://www.afp.com/en/nauru-imposes-mandatory-hiv-testing-travellers-fiji": {
+   "checked": "2026-12-06T00:12:24Z",
+   "error": "HTTP 403",
+   "fails": 1
   },
   "https://www.afp.com/en/nvidia-ceo-jensen-huang-resigns": {
    "checked": "2026-11-22T10:14:34Z",
@@ -3179,6 +3203,14 @@
     "title": "Durban attack: Crowd of 50 beats foreigner to death in South Africa"
    }
   },
+  "https://www.bbc.com/news/articles/ck868y92xjy6o": {
+   "checked": "2026-12-06T00:12:24Z",
+   "preview": {
+    "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz"
+   }
+  },
   "https://www.bbc.com/news/articles/ckp80jyz6dl8o": {
    "checked": "2026-11-28T15:39:14Z",
    "preview": {
@@ -3217,6 +3249,14 @@
     "description": "The deaths include two women found drowned in a cellar in the Bouches-du-Rhône region.",
     "image": "https://ichef.bbci.co.uk/news/1024/branded_news/ba84/live/388ad750-cdf9-11f1-9a39-31b474234113.jpg",
     "title": "Storm Adam flooding: At least four dead in southern France"
+   }
+  },
+  "https://www.bbc.com/news/articles/cm782xw1dw56o": {
+   "checked": "2026-12-06T00:12:24Z",
+   "preview": {
+    "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+    "title": "Pakistan mine attack: Three foreigners among eight killed"
    }
   },
   "https://www.bbc.com/news/articles/cmdx33v9vvr2o": {
@@ -3313,6 +3353,14 @@
     "description": "The escalation came after the government suspended two senior justices and moved to bring criminal charges against them.",
     "image": "https://ichef.bbci.co.uk/news/1024/branded_news/308f/live/f44b1080-d50c-11f1-9db5-95ff6e967be3.jpg",
     "title": "Police deployed during stand-off over control of top Poland court"
+   }
+  },
+  "https://www.bbc.com/news/articles/cv8e0507432jo/": {
+   "checked": "2026-12-06T00:12:24Z",
+   "preview": {
+    "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+    "title": "US military executes Fort Hood attacker by firing squad"
    }
   },
   "https://www.bbc.com/news/articles/cw20xmy0m5yyo": {
@@ -6014,6 +6062,11 @@
    "error": "disallowed by robots.txt",
    "fails": 3
   },
+  "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-armed-suspects-southern-syria-2026-12-04/": {
+   "checked": "2026-12-06T00:12:24Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
+  },
   "https://www.reuters.com/world/middle-east/israeli-strike-kills-three-vehicle-distributing-aid-gaza-witnesses-say-2026-11-21/": {
    "checked": "2026-11-24T17:54:20Z",
    "error": "disallowed by robots.txt",
@@ -6274,6 +6327,15 @@
     "image": "https://media.rnztools.nz/rnz/image/upload/s--Pt1jLp7---/t_tohu-badge-facebook/f_auto/q_auto/4JHSYZB_election_2026_luxon_wong_jpg",
     "site": "RNZ",
     "title": "Election 2026 final results: Coalition loses majority, another election possible"
+   }
+  },
+  "https://www.roadandtrack.com/news/a74619906/isack-hadjar-first-f1-pole-abu-dhabi/": {
+   "checked": "2026-12-06T00:12:24Z",
+   "preview": {
+    "description": "The Red Bull driver ends his second season, interrupted by an injury, with his maiden F1 pole position.",
+    "image": "https://hips.hearstapps.com/hmg-prod/images/a0167c17-d548-405e-864c-fff73df187e5.jpeg?crop=1xw:0.749633967789xh;center,top&resize=1200:*",
+    "site": "Road & Track",
+    "title": "Isack Hadjar Gets His First F1 Pole in 2026 Season Finale"
    }
   },
   "https://www.rte.ie/news/2026/1110/1598675-walliams-named-in-failed-injunction/": {

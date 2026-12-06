@@ -6,7 +6,7 @@
     <description>News items from Wikipedia's Portal:Current events, one item per entry of the daily pages. Text from Wikipedia contributors, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). (history: https://en.wikipedia.org/w/index.php?title=Portal:Current_events&amp;action=history)</description>
     <language>en</language>
     <copyright>Text from Wikipedia contributors, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).</copyright>
-    <lastBuildDate>Sat, 05 Dec 2026 15:44:43 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 00:12:24 GMT</lastBuildDate>
     <generator>wikipedia-noticias-rss</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
@@ -14,7 +14,7 @@
     <item>
       <title>2026 Gambian presidential election: Gambians vote to elect a president amid high unemployment and a cost-of-living crisis.</title>
       <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-05-fb322de2688e/</link>
-      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/The_Gambia"&gt;Gambians&lt;/a&gt; vote to elect a &lt;a href="https://en.wikipedia.org/wiki/President_of_the_Gambia"&gt;president&lt;/a&gt; amid high &lt;a href="https://en.wikipedia.org/wiki/Unemployment"&gt;unemployment&lt;/a&gt; and a &lt;a href="https://en.wikipedia.org/wiki/Cost-of-living_crisis"&gt;cost-of-living crisis&lt;/a&gt;. Incumbent president and &lt;a href="https://en.wikipedia.org/wiki/National_People%27s_Party_(The_Gambia)"&gt;NPP&lt;/a&gt; leader &lt;a href="https://en.wikipedia.org/wiki/Adama_Barrow"&gt;Adama Barrow&lt;/a&gt; faces challenges from both &lt;a href="https://en.wikipedia.org/wiki/United_Democratic_Party_(The_Gambia)"&gt;UDP&lt;/a&gt; leader &lt;a href="https://en.wikipedia.org/wiki/Ousainou_Darboe"&gt;Ousainou Darboe&lt;/a&gt; and UNITE leader &lt;a href="https://en.wikipedia.org/wiki/Talib_Ahmed_Bensouda"&gt;Talib Ahmed Bensouda&lt;/a&gt;.&lt;/p&gt;
+      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/The_Gambia"&gt;Gambians&lt;/a&gt; vote to elect a &lt;a href="https://en.wikipedia.org/wiki/President_of_the_Gambia"&gt;president&lt;/a&gt; amid high &lt;a href="https://en.wikipedia.org/wiki/Unemployment"&gt;unemployment&lt;/a&gt; and a &lt;a href="https://en.wikipedia.org/wiki/Cost-of-living_crisis"&gt;cost-of-living crisis&lt;/a&gt;. Incumbent president and &lt;a href="https://en.wikipedia.org/wiki/National_People%27s_Party_(The_Gambia)"&gt;National People's Party&lt;/a&gt; leader &lt;a href="https://en.wikipedia.org/wiki/Adama_Barrow"&gt;Adama Barrow&lt;/a&gt; faces challenges from both &lt;a href="https://en.wikipedia.org/wiki/United_Democratic_Party_(The_Gambia)"&gt;United Democratic Party&lt;/a&gt; leader &lt;a href="https://en.wikipedia.org/wiki/Ousainou_Darboe"&gt;Ousainou Darboe&lt;/a&gt; and UNITE leader &lt;a href="https://en.wikipedia.org/wiki/Talib_Ahmed_Bensouda"&gt;Talib Ahmed Bensouda&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://apnews.com/article/gambia-president-election-marbles-83fafad617e61a00124e8229472a4306"&gt;AP&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Gambian_presidential_election"&gt;2026 Gambian presidential election&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5"&gt;Portal:Current events/2026 December 5&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_5&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
@@ -33,16 +33,104 @@
       <category>Topics in the news</category>
     </item>
     <item>
-      <title>Aviation shootdowns during the 2026 Iran war: A US F-16 Fighting Falcon is shot down over the Strait of Hormuz.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-04-159a1f7f6107/</link>
-      <description>&lt;p&gt;A US &lt;a href="https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon"&gt;F-16 Fighting Falcon&lt;/a&gt; is shot down over the &lt;a href="https://en.wikipedia.org/wiki/Strait_of_Hormuz"&gt;Strait of Hormuz&lt;/a&gt;. The pilot is rescued by a &lt;a href="https://en.wikipedia.org/wiki/Unmanned_surface_vehicle"&gt;drone boat&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"&gt;CBS&lt;/a&gt;&lt;/p&gt;
+      <title>Reko Diq Mine attack: Balochistan Liberation Front gunmen open fire and take hostages at the Rikodiq Mine in Balochistan, Pakistan, killing eight people, including three foreigners, and wounding 14 more.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-05-baabc240e574/</link>
+      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Balochistan_Liberation_Front"&gt;Balochistan Liberation Front&lt;/a&gt; gunmen &lt;a href="https://en.wikipedia.org/wiki/Mass_shooting"&gt;open fire&lt;/a&gt; and take &lt;a href="https://en.wikipedia.org/wiki/Hostage"&gt;hostages&lt;/a&gt; at the &lt;a href="https://en.wikipedia.org/wiki/Rikodiq_Mine"&gt;Rikodiq Mine&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Balochistan,_Pakistan"&gt;Balochistan&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Pakistan"&gt;Pakistan&lt;/a&gt;, killing eight people, including three foreigners, and wounding 14 more. All attackers are killed in the ensuing &lt;a href="https://en.wikipedia.org/wiki/Shootout"&gt;shootout&lt;/a&gt; with the &lt;a href="https://en.wikipedia.org/wiki/Pakistan_Army"&gt;army&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bbc.com/news/articles/cm782xw1dw56o"&gt;BBC News&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Balochistan_insurgency"&gt;Balochistan insurgency&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/Reko_Diq_Mine_attack"&gt;Reko Diq Mine attack&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5"&gt;Portal:Current events/2026 December 5&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_5&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-05:baabc240e574</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Armed conflicts and attacks</category>
+      <category>Reko Diq Mine attack</category>
+    </item>
+    <item>
+      <title>2009 Fort Hood shooting: Nidal Hasan is executed by a United States Army firing squad for his perpetration of a mass shooting at Fort Hood near Killeen, Texas, U.S., which killed 13 people and injured 32 others.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-05-547d778b8f3e/</link>
+      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Nidal_Hasan"&gt;Nidal Hasan&lt;/a&gt; is &lt;a href="https://en.wikipedia.org/wiki/Capital_punishment_by_the_United_States_military"&gt;executed&lt;/a&gt; by a &lt;a href="https://en.wikipedia.org/wiki/United_States_Army"&gt;United States Army&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Execution_by_firing_squad"&gt;firing squad&lt;/a&gt; for his perpetration of a &lt;a href="https://en.wikipedia.org/wiki/Mass_shooting_in_the_United_States"&gt;mass shooting&lt;/a&gt; at &lt;a href="https://en.wikipedia.org/wiki/Fort_Hood"&gt;Fort Hood&lt;/a&gt; near &lt;a href="https://en.wikipedia.org/wiki/Killeen,_Texas"&gt;Killeen&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Texas"&gt;Texas&lt;/a&gt;, U.S., which killed 13 people and injured 32 others.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bbc.com/news/articles/cv8e0507432jo/"&gt;BBC News&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting"&gt;2009 Fort Hood shooting&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5"&gt;Portal:Current events/2026 December 5&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_5&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-05:547d778b8f3e</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Armed conflicts and attacks</category>
+      <category>2009 Fort Hood shooting</category>
+    </item>
+    <item>
+      <title>Ten people are killed and six others are seriously injured after a collision between a bus and a taxi in Kassanda District, Uganda.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-05-c437001c32db/</link>
+      <description>&lt;p&gt;Ten people are killed and six others are seriously injured after a collision between a bus and a taxi in &lt;a href="https://en.wikipedia.org/wiki/Kassanda_District"&gt;Kassanda District&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Uganda"&gt;Uganda&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://english.news.cn/20261206/4e51006131c44659a467444582581d9b/c.html"&gt;Xinhua&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5"&gt;Portal:Current events/2026 December 5&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_5&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-05:c437001c32db</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Disasters and accidents</category>
+    </item>
+    <item>
+      <title>Three people are killed and two others are injured after a landslide struck a house in Kunar Province, Afghanistan.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-05-be9a24071494/</link>
+      <description>&lt;p&gt;Three people are killed and two others are injured after a landslide struck a house in &lt;a href="https://en.wikipedia.org/wiki/Kunar_Province"&gt;Kunar Province&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Afghanistan"&gt;Afghanistan&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://english.news.cn/20261205/2483c4f702ac4a8abaf37cdb2c256682/c.html"&gt;Xinhua&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5"&gt;Portal:Current events/2026 December 5&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_5&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-05:be9a24071494</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Disasters and accidents</category>
+    </item>
+    <item>
+      <title>Nauru introduces compulsory HIV screening for travellers from Fiji following Fiji's declaration of a public health emergency over rising HIV infections.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-05-2d1d2b2a8427/</link>
+      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Nauru"&gt;Nauru&lt;/a&gt; introduces compulsory &lt;a href="https://en.wikipedia.org/wiki/HIV_screening"&gt;HIV screening&lt;/a&gt; for travellers from &lt;a href="https://en.wikipedia.org/wiki/Fiji"&gt;Fiji&lt;/a&gt; following Fiji's declaration of a public health emergency over rising &lt;a href="https://en.wikipedia.org/wiki/HIV"&gt;HIV&lt;/a&gt; infections. Travellers must provide test results no older than three months or undergo testing within 48 hours of arrival.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.afp.com/en/nauru-imposes-mandatory-hiv-testing-travellers-fiji"&gt;AFP&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5"&gt;Portal:Current events/2026 December 5&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_5&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-05:2d1d2b2a8427</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Health and environment</category>
+    </item>
+    <item>
+      <title>2026 Abu Dhabi Grand Prix: In Formula One racing, Red Bull Racing driver Isack Hadjar wins pole position at the 2026 Abu Dhabi Grand Prix, the first of his career.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-05-d745ea4b00dc/</link>
+      <description>&lt;p&gt;In &lt;a href="https://en.wikipedia.org/wiki/Formula_One"&gt;Formula One&lt;/a&gt; racing, &lt;a href="https://en.wikipedia.org/wiki/Red_Bull_Racing"&gt;Red Bull Racing&lt;/a&gt; driver &lt;a href="https://en.wikipedia.org/wiki/Isack_Hadjar"&gt;Isack Hadjar&lt;/a&gt; wins &lt;a href="https://en.wikipedia.org/wiki/Pole_position"&gt;pole position&lt;/a&gt; at the 2026 &lt;a href="https://en.wikipedia.org/wiki/Abu_Dhabi_Grand_Prix"&gt;Abu Dhabi Grand Prix&lt;/a&gt;, the first of his career.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.roadandtrack.com/news/a74619906/isack-hadjar-first-f1-pole-abu-dhabi/"&gt;Road and Track&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"&gt;2026 Formula One World Championship&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix"&gt;2026 Abu Dhabi Grand Prix&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5"&gt;Portal:Current events/2026 December 5&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_5&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-05:d745ea4b00dc</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Sports</category>
+      <category>2026 Abu Dhabi Grand Prix</category>
+    </item>
+    <item>
+      <title>Aviation shootdowns during the 2026 Iran war: A United States F-16 Fighting Falcon is shot down over the Strait of Hormuz.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-04-a4e24a4b6927/</link>
+      <description>&lt;p&gt;A &lt;a href="https://en.wikipedia.org/wiki/United_States_Air_Force"&gt;United States&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon"&gt;F-16 Fighting Falcon&lt;/a&gt; is shot down over the &lt;a href="https://en.wikipedia.org/wiki/Strait_of_Hormuz"&gt;Strait of Hormuz&lt;/a&gt;. The pilot is rescued by a &lt;a href="https://en.wikipedia.org/wiki/Unmanned_surface_vehicle"&gt;drone boat&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.bbc.com/news/articles/ck868y92xjy6o"&gt;BBC News&lt;/a&gt;, &lt;a href="https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"&gt;CBS News&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"&gt;Middle Eastern crisis&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/2026_Iran_war"&gt;2026 Iran war&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/List_of_aviation_shootdowns_and_accidents_during_the_2026_Iran_war"&gt;Aviation shootdowns during the 2026 Iran war&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"&gt;Portal:Current events/2026 December 4&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_4&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-12-04:159a1f7f6107</guid>
+      <guid isPermaLink="false">wikipedia:en:2026-12-04:a4e24a4b6927</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <category>Armed conflicts and attacks</category>
       <category>Aviation shootdowns during the 2026 Iran war</category>
+    </item>
+    <item>
+      <title>Southern Syria conflict: Six gunmen are killed by Israeli troops in southern Syria, after they fired at an Israeli drone.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-04-9e358abaf678/</link>
+      <description>&lt;p&gt;Six gunmen are killed by &lt;a href="https://en.wikipedia.org/wiki/Israel"&gt;Israeli&lt;/a&gt; troops in southern &lt;a href="https://en.wikipedia.org/wiki/Syria"&gt;Syria&lt;/a&gt;, after they fired at an Israeli &lt;a href="https://en.wikipedia.org/wiki/Drone_warfare"&gt;drone&lt;/a&gt;. A helicopter is also hit by small-arms fire.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-armed-suspects-southern-syria-2026-12-04/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"&gt;Middle Eastern crisis&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/2026_Iran_war"&gt;2026 Iran war&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/Southern_Syria_conflict_(2025%E2%80%93present)"&gt;Southern Syria conflict&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"&gt;Portal:Current events/2026 December 4&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_4&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-04:9e358abaf678</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Armed conflicts and attacks</category>
+      <category>Southern Syria conflict</category>
+    </item>
+    <item>
+      <title>Twenty-six people are killed and ten others are hospitalized after a semi-trailer truck caught fire inside a tunnel on the G15 Shenyang–Haikou Expressway in Fujian, China.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-04-18e5f490cf2d/</link>
+      <description>&lt;p&gt;Twenty-six people are killed and ten others are hospitalized after a &lt;a href="https://en.wikipedia.org/wiki/Semi-trailer_truck"&gt;semi-trailer truck&lt;/a&gt; caught fire inside a tunnel on the &lt;a href="https://en.wikipedia.org/wiki/G15_Shenyang%E2%80%93Haikou_Expressway"&gt;G15 Shenyang–Haikou Expressway&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Fujian"&gt;Fujian&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/China"&gt;China&lt;/a&gt;. &lt;a href="https://en.wikipedia.org/wiki/People%27s_Police_(China)"&gt;Police&lt;/a&gt; detain five people, including the truck driver.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.afp.com/en/china-tunnel-fire-kills-26-worlds-deadliest-years"&gt;AFP&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"&gt;Portal:Current events/2026 December 4&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_4&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-04:18e5f490cf2d</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Disasters and accidents</category>
     </item>
     <item>
       <title>Chittagong Hill Tracts conflict: Three BGB personnel and one Army personnel killed in an ambush by the Kuki-Chin National Front in Bandarban, Bangladesh, with one BGB personnel and two civilians taken hostage.</title>
@@ -69,16 +157,16 @@
       <category>2026 Papua riots</category>
     </item>
     <item>
-      <title>Cuban crisis: A small plane of unclear origin drops a large amount of anti-governmental leaflets over Havana, Cuba.</title>
+      <title>2026 United States fuel blockade on Cuba: A small plane of unclear origin drops a large amount of anti-governmental leaflets over Havana, Cuba.</title>
       <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-04-c66f935e2fed/</link>
       <description>&lt;p&gt;A small plane of unclear origin drops a large amount of &lt;a href="https://en.wikipedia.org/wiki/Cuban_dissident_movement"&gt;anti-governmental&lt;/a&gt; leaflets over &lt;a href="https://en.wikipedia.org/wiki/Havana"&gt;Havana&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Cuba"&gt;Cuba&lt;/a&gt;. &lt;a href="https://en.wikipedia.org/wiki/Politics_of_Cuba"&gt;Cuban authorities&lt;/a&gt; call the incident a violation of national &lt;a href="https://en.wikipedia.org/wiki/Airspace"&gt;airspace&lt;/a&gt;, and scrambles fighter jets to respond.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://apnews.com/article/plane-drops-leaflets-havana-cuba-8991c5f12875641005808e54c48c29de"&gt;AP&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"&gt;Cuban crisis&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"&gt;2026 United States fuel blockade on Cuba&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"&gt;Portal:Current events/2026 December 4&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_4&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">wikipedia:en:2026-12-04:c66f935e2fed</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <category>Armed conflicts and attacks</category>
-      <category>Cuban crisis</category>
+      <category>2026 United States fuel blockade on Cuba</category>
     </item>
     <item>
       <title>Five people are killed in an accident at the All-Russian Scientific Research Institute of Experimental Physics nuclear facility in Sarov, Nizhny Novgorod Oblast, Russia.</title>
@@ -299,7 +387,7 @@
     <item>
       <title>In a joint operation with Germany, the Czech Republic, and the United States, Serbian police arrest two Russian citizens suspected of running an illegal cryptocurrency money laundering operation, and…</title>
       <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-03-55c82e3cddf4/</link>
-      <description>&lt;p&gt;In a joint operation with &lt;a href="https://en.wikipedia.org/wiki/Law_enforcement_in_Germany"&gt;Germany&lt;/a&gt;, the &lt;a href="https://en.wikipedia.org/wiki/Law_enforcement_in_the_Czech_Republic"&gt;Czech Republic&lt;/a&gt;, and the &lt;a href="https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation"&gt;United States&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Serbia"&gt;Serbian&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Police_of_Serbia"&gt;police&lt;/a&gt; arrest two &lt;a href="https://en.wikipedia.org/wiki/Russians"&gt;Russian citizens&lt;/a&gt; suspected of running an illegal &lt;a href="https://en.wikipedia.org/wiki/Cryptocurrency"&gt;cryptocurrency&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Money_laundering"&gt;money laundering&lt;/a&gt; operation, and seize electronic equipment and around $21,900 in cryptocurrencies and $22,000 of cash in &lt;a href="https://en.wikipedia.org/wiki/Euro"&gt;Euros&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Russian_ruble"&gt;Russian rubles&lt;/a&gt;, and &lt;a href="https://en.wikipedia.org/wiki/Serbian_dinar"&gt;Serbian dinars&lt;/a&gt;.&lt;/p&gt;
+      <description>&lt;p&gt;In a joint operation with &lt;a href="https://en.wikipedia.org/wiki/Law_enforcement_in_Germany"&gt;Germany&lt;/a&gt;, the &lt;a href="https://en.wikipedia.org/wiki/Law_enforcement_in_the_Czech_Republic"&gt;Czech Republic&lt;/a&gt;, and the &lt;a href="https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation"&gt;United States&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Serbia"&gt;Serbian&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Police_of_Serbia"&gt;police&lt;/a&gt; arrest two &lt;a href="https://en.wikipedia.org/wiki/Russians"&gt;Russian citizens&lt;/a&gt; suspected of running an illegal &lt;a href="https://en.wikipedia.org/wiki/Cryptocurrency"&gt;cryptocurrency&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Money_laundering"&gt;money laundering&lt;/a&gt; operation, and seize electronic equipment and around &lt;a href="https://en.wikipedia.org/wiki/US$"&gt;US$&lt;/a&gt;21,900 in cryptocurrencies and $22,000 of cash in &lt;a href="https://en.wikipedia.org/wiki/Euro"&gt;Euros&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Russian_ruble"&gt;Russian rubles&lt;/a&gt;, and &lt;a href="https://en.wikipedia.org/wiki/Serbian_dinar"&gt;Serbian dinars&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://apnews.com/article/serbia-arrests-russian-citizens-crypto-money-laundering-d46eab91055b200d093f4ba2eb31372c"&gt;AP&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_3"&gt;Portal:Current events/2026 December 3&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_3&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">wikipedia:en:2026-12-03:55c82e3cddf4</guid>
@@ -341,20 +429,20 @@
       <category>Politics and elections</category>
     </item>
     <item>
-      <title>British actor Michael Caine dies at the age of 93.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/topic-410674ff5181/</link>
-      <description>&lt;p&gt;British actor &lt;b&gt;&lt;a href="https://en.wikipedia.org/wiki/Michael_Caine"&gt;Michael Caine&lt;/a&gt;&lt;/b&gt; dies at the age of 93.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events"&gt;Portal:Current events&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:topic:410674ff5181</guid>
-      <pubDate>Wed, 02 Dec 2026 02:55:17 GMT</pubDate>
-      <category>Topics in the news</category>
-    </item>
-    <item>
       <title>American investor and philanthropist Warren Buffett dies at the age of 96.</title>
       <link>https://aeonfr.github.io/wikinews-rss/articles/topic-b64ed506bf3b/</link>
       <description>&lt;p&gt;American investor and philanthropist &lt;b&gt;&lt;a href="https://en.wikipedia.org/wiki/Warren_Buffett"&gt;Warren Buffett&lt;/a&gt;&lt;/b&gt; dies at the age of 96.&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events"&gt;Portal:Current events&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">wikipedia:en:topic:b64ed506bf3b</guid>
+      <pubDate>Wed, 02 Dec 2026 02:55:17 GMT</pubDate>
+      <category>Topics in the news</category>
+    </item>
+    <item>
+      <title>British actor Michael Caine dies at the age of 93.</title>
+      <link>https://aeonfr.github.io/wikinews-rss/articles/topic-410674ff5181/</link>
+      <description>&lt;p&gt;British actor &lt;b&gt;&lt;a href="https://en.wikipedia.org/wiki/Michael_Caine"&gt;Michael Caine&lt;/a&gt;&lt;/b&gt; dies at the age of 93.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events"&gt;Portal:Current events&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:topic:410674ff5181</guid>
       <pubDate>Wed, 02 Dec 2026 02:55:17 GMT</pubDate>
       <category>Topics in the news</category>
     </item>
@@ -499,92 +587,6 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <category>Business and economy</category>
       <category>Petroleum industry in Kenya</category>
-    </item>
-    <item>
-      <title>The International Organization for Migration reports that more than 100 migrants are presumed dead during a boat journey from Senegal to Mauritania, with survivors describing severe food and water…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-e5b77daea9cc/</link>
-      <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/International_Organization_for_Migration"&gt;International Organization for Migration&lt;/a&gt; reports that more than 100 migrants are presumed dead during a boat journey from &lt;a href="https://en.wikipedia.org/wiki/Senegal"&gt;Senegal&lt;/a&gt; to &lt;a href="https://en.wikipedia.org/wiki/Mauritania"&gt;Mauritania&lt;/a&gt;, with survivors describing severe food and water shortages.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.afp.com/en/more-100-feared-dead-migrant-boat-mauritania"&gt;AFP&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-12-02:e5b77daea9cc</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Disasters and accidents</category>
-    </item>
-    <item>
-      <title>Ten people, including four schoolchildren, are killed and two others are injured after a tanker fell onto an auto-rickshaw in Jharkhand, India.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-3f2f7c03da0a/</link>
-      <description>&lt;p&gt;Ten people, including four schoolchildren, are killed and two others are injured after a tanker fell onto an &lt;a href="https://en.wikipedia.org/wiki/Auto_rickshaw"&gt;auto-rickshaw&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Jharkhand"&gt;Jharkhand&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/India"&gt;India&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://english.news.cn/20261203/433cfd2f62d14740a1e7ad38c8a21df4/c.html"&gt;Xinhua&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-12-02:3f2f7c03da0a</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Disasters and accidents</category>
-    </item>
-    <item>
-      <title>Four people are killed and 13 others are injured in a fire in an apartment in Sant Boi de Llobregat, Province of Barcelona, Catalonia, Spain.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-e2dd7b727327/</link>
-      <description>&lt;p&gt;Four people are killed and 13 others are injured in a fire in an apartment in &lt;a href="https://en.wikipedia.org/wiki/Sant_Boi_de_Llobregat"&gt;Sant Boi de Llobregat&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Province_of_Barcelona"&gt;Province of Barcelona&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Catalonia"&gt;Catalonia&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Spain"&gt;Spain&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://english.news.cn/20261202/0e5c1e240e3844e3913c6e09f3d69577/c.html"&gt;Xinhua&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-12-02:e2dd7b727327</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Disasters and accidents</category>
-    </item>
-    <item>
-      <title>One person is killed and nine others are missing after a bulk carrier sinks at an anchorage in the northern port of Anzali, Iran.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-ca9021231d03/</link>
-      <description>&lt;p&gt;One person is killed and nine others are missing after a &lt;a href="https://en.wikipedia.org/wiki/Bulk_carrier"&gt;bulk carrier&lt;/a&gt; sinks at an anchorage in the northern port of &lt;a href="https://en.wikipedia.org/wiki/Anzali"&gt;Anzali&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Iran"&gt;Iran&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://english.news.cn/20261203/b26f6f59caba456c9fb8d789ba6aedbb/c.html"&gt;Xinhua&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-12-02:ca9021231d03</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Disasters and accidents</category>
-    </item>
-    <item>
-      <title>2026 Ocean County shootings: Two children and a police officer are killed, and several others are injured in a series of shootings in Stafford and Barnegat townships, New Jersey, United States.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-34480b13ace7/</link>
-      <description>&lt;p&gt;Two children and a police officer are killed, and several others are injured in a &lt;a href="https://en.wikipedia.org/wiki/Spree_killer"&gt;series of shootings&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Stafford_Township,_New_Jersey"&gt;Stafford&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Barnegat_Township,_New_Jersey"&gt;Barnegat&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Township_(United_States)"&gt;townships&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/New_Jersey"&gt;New Jersey&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/United_States"&gt;United States&lt;/a&gt;. The suspected gunman is later shot and killed by police in &lt;a href="https://en.wikipedia.org/wiki/Lacey_Township,_New_Jersey"&gt;Lacey&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.theguardian.com/us-news/2026/dec/02/manahawkin-stafford-new-jersey-shooting"&gt;The Guardian&lt;/a&gt;, &lt;a href="https://unn.ua/en/news/a-series-of-shootings-in-new-jersey-claimed-the-lives-of-a-police-officer-and-two-children"&gt;UNN&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Ocean_County_shootings"&gt;2026 Ocean County shootings&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-12-02:34480b13ace7</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Law and crime</category>
-      <category>2026 Ocean County shootings</category>
-    </item>
-    <item>
-      <title>A Chilean court releases 14 French runners accused of damaging the protected Atacama Giant archaeological site in the Atacama Desert, ordering them to pay 50 million pesos (US$48,560) and prohibiting…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-23ec6c60fe50/</link>
-      <description>&lt;p&gt;A &lt;a href="https://en.wikipedia.org/wiki/Chile"&gt;Chilean&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Judiciary_of_Chile"&gt;court&lt;/a&gt; releases 14 &lt;a href="https://en.wikipedia.org/wiki/France"&gt;French&lt;/a&gt; runners accused of damaging the protected &lt;a href="https://en.wikipedia.org/wiki/Atacama_Giant"&gt;Atacama Giant&lt;/a&gt; archaeological site in the &lt;a href="https://en.wikipedia.org/wiki/Atacama_Desert"&gt;Atacama Desert&lt;/a&gt;, ordering them to pay 50 million &lt;a href="https://en.wikipedia.org/wiki/Chilean_peso"&gt;pesos&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/wiki/US$"&gt;US$&lt;/a&gt;48,560) and prohibiting their return for three years.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://apnews.com/article/french-runners-chile-tarapaca-atacama-desert-geoglyph-shinzo-paris-15b5b2e3d115ef50d48cfe65ac2fd4f4"&gt;AP&lt;/a&gt;, &lt;a href="https://www.reuters.com/lifestyle/chile-fines-french-runners-over-damage-ancient-hillside-site-2026-12-02/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-12-02:23ec6c60fe50</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Law and crime</category>
-    </item>
-    <item>
-      <title>2019 Bougainvillean independence referendum: The parliament of Papua New Guinea rejects the ratification of the 2019 independence referendum in Bougainville.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-f5011c7f2045/</link>
-      <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/National_Parliament_of_Papua_New_Guinea"&gt;parliament&lt;/a&gt; of &lt;a href="https://en.wikipedia.org/wiki/Papua_New_Guinea"&gt;Papua New Guinea&lt;/a&gt; rejects the ratification of the 2019 &lt;a href="https://en.wikipedia.org/wiki/Bougainville_Independence_Movement"&gt;independence&lt;/a&gt; referendum in &lt;a href="https://en.wikipedia.org/wiki/Autonomous_Region_of_Bougainville"&gt;Bougainville&lt;/a&gt;. Incumbent &lt;a href="https://en.wikipedia.org/wiki/Prime_Minister_of_Papua_New_Guinea"&gt;prime minister&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/James_Marape"&gt;James Marape&lt;/a&gt; proposes to Bougainville a 15-year &lt;a href="https://en.wikipedia.org/wiki/Self-government"&gt;self-government&lt;/a&gt; period before another parliamentary vote.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.abc.net.au/news/2026-12-02/papua-new-guinea-votes-down-bougainville-independence-bid/107447306"&gt;ABC News Australia&lt;/a&gt;, &lt;a href="https://www.reuters.com/world/asia-pacific/papua-new-guinea-parliament-votes-against-bougainville-regions-independence-bid-2026-12-02/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2019_Bougainvillean_independence_referendum"&gt;2019 Bougainvillean independence referendum&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-12-02:f5011c7f2045</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Politics and elections</category>
-      <category>2019 Bougainvillean independence referendum</category>
-    </item>
-    <item>
-      <title>2026 Major League Baseball lockout: The ownership of Major League Baseball begins a lockout of their players association after the parties fail to reach a new collective bargaining agreement the day prior over a salary cap dispute.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-02-f845092e0d31/</link>
-      <description>&lt;p&gt;The ownership of &lt;a href="https://en.wikipedia.org/wiki/Major_League_Baseball"&gt;Major League Baseball&lt;/a&gt; begins a lockout of their &lt;a href="https://en.wikipedia.org/wiki/Major_League_Baseball_Players_Association"&gt;players association&lt;/a&gt; after the parties fail to reach a new &lt;a href="https://en.wikipedia.org/wiki/Collective_agreement"&gt;collective bargaining agreement&lt;/a&gt; the day prior over a &lt;a href="https://en.wikipedia.org/wiki/Salary_cap"&gt;salary cap&lt;/a&gt; dispute.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.mlb.com/news/mlb-lockout-begins-december-2-2026"&gt;Major League Baseball&lt;/a&gt;, &lt;a href="https://www.cbssports.com/mlb/news/mlb-lockout-owners-mlbpa-salary-cap/"&gt;CBS Sports&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Major_League_Baseball_lockout"&gt;2026 Major League Baseball lockout&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"&gt;Portal:Current events/2026 December 2&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_2&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-12-02:f845092e0d31</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Sports</category>
-      <category>2026 Major League Baseball lockout</category>
     </item>
   </channel>
 </rss>
