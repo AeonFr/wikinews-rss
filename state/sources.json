@@ -300,9 +300,9 @@
    "fails": 3
   },
   "https://apnews.com/article/ford-recall-bronco-carbon-monoxide-nhtsa-b7e699e04c274f19ba66128dc5473bd1": {
-   "checked": "2026-12-05T15:44:43Z",
+   "checked": "2026-12-06T15:46:45Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://apnews.com/article/france-bus-crash-e024a5428966dd6c3415c881bc503811": {
    "checked": "2026-11-22T23:39:34Z",
@@ -315,9 +315,9 @@
    "fails": 3
   },
   "https://apnews.com/article/gambia-president-election-marbles-83fafad617e61a00124e8229472a4306": {
-   "checked": "2026-12-05T15:44:43Z",
+   "checked": "2026-12-06T15:46:45Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://apnews.com/article/georgia-governor-lance-bottom-jackson-midterm-election-67c22a38b9a6e4cad5584aa44acf106f": {
    "checked": "2026-11-22T23:39:34Z",
@@ -354,10 +354,15 @@
    "error": "HTTP 403",
    "fails": 3
   },
-  "https://apnews.com/article/india-parliament-delimitation-modi-boundaries-election-gerrymandering-8cc0a99f68b8a9b778668dc35bf1d019": {
-   "checked": "2026-12-05T15:44:43Z",
+  "https://apnews.com/article/human-zoo-france-french-guiana-amerindians-buried-ba673d96190188f6fbc9d45da8132a14": {
+   "checked": "2026-12-06T15:46:45Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 1
+  },
+  "https://apnews.com/article/india-parliament-delimitation-modi-boundaries-election-gerrymandering-8cc0a99f68b8a9b778668dc35bf1d019": {
+   "checked": "2026-12-06T15:46:45Z",
+   "error": "HTTP 403",
+   "fails": 3
   },
   "https://apnews.com/article/indonesia-papua-military-separatist-insurgent-clashes-8db42b956da9c91183cb512b4b4fabbe": {
    "checked": "2026-12-05T15:44:43Z",
@@ -515,9 +520,9 @@
    "fails": 3
   },
   "https://apnews.com/article/plane-drops-leaflets-havana-cuba-8991c5f12875641005808e54c48c29de": {
-   "checked": "2026-12-05T01:03:21Z",
+   "checked": "2026-12-06T15:46:45Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://apnews.com/article/poland-european-union-justice-protests-police-tribunal-67eda2e3a151e00038d85a5e894a2a72": {
    "checked": "2026-11-23T18:24:10Z",
@@ -560,9 +565,9 @@
    "fails": 3
   },
   "https://apnews.com/article/russia-ukraine-war-daylight-attacks-c46876006df0b3579938a48d934652c6": {
-   "checked": "2026-12-05T15:44:43Z",
+   "checked": "2026-12-06T15:46:45Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://apnews.com/article/russia-ukraine-war-libya-drone-attack-warship-officers-5719d6750c0619695c7f23a373cecd7b": {
    "checked": "2026-11-28T16:37:09Z",
@@ -590,9 +595,9 @@
    "fails": 3
   },
   "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937": {
-   "checked": "2026-12-05T15:44:43Z",
+   "checked": "2026-12-06T15:46:45Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://apnews.com/article/saudi-yemen-war-iran-iraq-november-20-2026-16c39c487a23b53b73c5eabb7f0fd57a": {
    "checked": "2026-11-23T18:24:10Z",
@@ -600,9 +605,9 @@
    "fails": 3
   },
   "https://apnews.com/article/serbia-arrests-russian-citizens-crypto-money-laundering-d46eab91055b200d093f4ba2eb31372c": {
-   "checked": "2026-12-05T15:44:43Z",
+   "checked": "2026-12-06T15:46:45Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://apnews.com/article/serbia-election-students-vucic-fdf5def8a20aebc8ae139fd719478775": {
    "checked": "2026-11-23T18:24:10Z",
@@ -630,9 +635,9 @@
    "fails": 3
   },
   "https://apnews.com/article/south-korea-kim-keon-hee-prison-gifts-874fa43cb39ad60ebffcd7fc0a6b8951": {
-   "checked": "2026-12-05T15:44:43Z",
+   "checked": "2026-12-06T15:46:45Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://apnews.com/article/spain-bus-crash-injured-barcelona-catalonia-c731feec49bd7feb77ab44c57ba2e57b": {
    "checked": "2026-11-23T18:24:10Z",
@@ -815,6 +820,15 @@
    "preview": {
     "description": "Web Summit cancelled day two in Lisbon on government advice as Storm Charles brought severe weather. Organizers aim to resume Thursday.",
     "title": "Web Summit Cancels Day Two In Lisbon As Storm Charles Hits Portugal"
+   }
+  },
+  "https://defence-blog.com/sudan-says-it-destroyed-cargo-plane-bringing-arms-to-rsf/?amp": {
+   "checked": "2026-12-06T15:46:45Z",
+   "preview": {
+    "description": "Sudan's army said it destroyed a cargo plane at Nyala airport in South Darfur at dawn on Sunday, hitting what pro-army sources and open-source trackers identified as a UAE-linked Ilyushin Il-76 that had just flown in military supplies for the",
+    "image": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3899.jpg",
+    "site": "The Defence Blog – Military and Defense News",
+    "title": "Sudan says it destroyed cargo plane bringing arms to RSF"
    }
   },
   "https://e.vnexpress.net/news/news/death-toll-from-hanoi-eatery-blast-rises-to-7-5148312.html": {
@@ -1319,6 +1333,11 @@
     "title": "France's National Assembly approves bill to restitute 1825 indemnity imposed on Haiti"
    }
   },
+  "https://ilkha.com/english/world/trnc-voters-to-head-to-polls-for-parliamentary-and-local-elections-580337": {
+   "checked": "2026-12-06T15:46:45Z",
+   "error": "HTTP 403",
+   "fails": 1
+  },
   "https://indianexpress.com/article/explained/explained-culture/miss-universe-2026-controversies-ownership-judging-five-problems-10977410/": {
    "checked": "2026-11-28T15:39:14Z",
    "error": "HTTP 403",
@@ -1483,6 +1502,15 @@
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
    "fails": 3
+  },
+  "https://policypress.cy/what-is-driving-turkish-cypriot-voters-to-the-polls/": {
+   "checked": "2026-12-06T15:46:45Z",
+   "preview": {
+    "description": "As Turkish Cypriots prepare to go to the polls for parliamentary and local elections on 6 December, economic problems, poor governance, corruption and",
+    "image": "https://policypress.cy/wp-content/uploads/2026/12/Policypress-Nicosia-Website.webp",
+    "site": "Policypress",
+    "title": "What Is Driving Turkish Cypriot Voters to the Polls? - Policypress"
+   }
   },
   "https://punchng.com/bandits-kill-niger-village-head-five-others/": {
    "checked": "2026-11-24T17:54:20Z",
@@ -2168,9 +2196,9 @@
    "fails": 3
   },
   "https://www.afp.com/en/pretorius-completes-full-house-international-centuries-20": {
-   "checked": "2026-12-05T01:03:21Z",
+   "checked": "2026-12-06T15:46:45Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://www.afp.com/en/remains-guatemalan-nobel-laureate-asturias-return-home-france": {
    "checked": "2026-11-22T10:14:34Z",
@@ -2223,9 +2251,9 @@
    "fails": 3
   },
   "https://www.afp.com/en/us-ex-national-security-advisor-bolton-sentenced-six-months-prison": {
-   "checked": "2026-12-05T01:03:21Z",
+   "checked": "2026-12-06T15:46:45Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://www.afp.com/en/us-grant-flavio-bolsonaro-visa-he-flees-brazil-after-election-loss": {
    "checked": "2026-11-23T18:24:10Z",
@@ -2891,6 +2919,15 @@
     "title": "Myanmar nationalists protest against ICJ’s Rohingya genocide ruling"
    }
   },
+  "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone": {
+   "checked": "2026-12-06T15:46:45Z",
+   "preview": {
+    "description": "Nafez Sabih's assassination exposes how Israel uses Gaza 'truce' to hunt Hamas leaders and sway domestic politics.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15463283b3-1796556338.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’"
+   }
+  },
   "https://www.aljazeera.com/sports/2026/11/14/jesus-de-miguel-death-goalkeeper-owono-12-match-ban-collision-tenerife-andorra": {
    "checked": "2026-11-19T19:44:35Z",
    "preview": {
@@ -3497,9 +3534,9 @@
    }
   },
   "https://www.bloomberg.com/news/articles/2026-12-03/mexico-arrests-four-mayors-in-sheinbaum-crackdown-on-corruption": {
-   "checked": "2026-12-05T15:44:43Z",
+   "checked": "2026-12-06T15:46:45Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://www.bssnews.net/district/445828": {
    "checked": "2026-11-22T10:14:34Z",
@@ -4903,9 +4940,9 @@
    "fails": 3
   },
   "https://www.itv.com/news/2026-12-03/thousands-missing-in-nepals-august-inundation-declared-dead-by-authorities": {
-   "checked": "2026-12-05T15:44:43Z",
+   "checked": "2026-12-06T15:46:45Z",
    "error": "TimeoutError",
-   "fails": 2
+   "fails": 3
   },
   "https://www.jornada.com.mx/noticia/2026/11/01/estados/atacan-centros-de-rehabilitacion-en-mazatlan-y-matan-a-3-personas": {
    "checked": "2026-11-22T23:39:34Z",
@@ -5050,9 +5087,9 @@
    }
   },
   "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article318375923.html": {
-   "checked": "2026-12-05T15:44:43Z",
+   "checked": "2026-12-06T15:46:45Z",
    "error": "TimeoutError",
-   "fails": 2
+   "fails": 3
   },
   "https://www.middleeasteye.net/live-blog/live-blog-update/explosions-heard-irans-qeshm-island-state-media-reports": {
    "checked": "2026-11-19T19:44:35Z",
@@ -5274,9 +5311,9 @@
    "fails": 3
   },
   "https://www.npr.org/2026/12/01/nx-s1-6060273/pantone-waves-in-aqua-splash-as-color-of-the-year-2027": {
-   "checked": "2026-12-05T15:44:43Z",
+   "checked": "2026-12-06T15:46:45Z",
    "error": "TimeoutError",
-   "fails": 2
+   "fails": 3
   },
   "https://www.nst.com.my/amp/world/world/2026/11/1576502/us-ukraine-say-europe-join-russia-talks-putin-sticks-hardline-stance": {
    "checked": "2026-11-19T19:44:35Z",
@@ -5393,9 +5430,9 @@
    "fails": 3
   },
   "https://www.politico.com/news/2026/12/04/john-bolton-sentence-classified-information": {
-   "checked": "2026-12-05T01:03:21Z",
+   "checked": "2026-12-06T15:46:45Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://www.prensalibre.com/guatemala/justicia/ejercito-moviliza-hasta-600-soldados-tras-siete-asesinatos-en-zacapa-e-izabal-que-revelan-las-investigaciones-breaking/": {
    "checked": "2026-11-19T19:33:46Z",
@@ -5693,9 +5730,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/africa/ethiopias-prime-minister-abiy-become-president-following-constitutional-changes-2026-12-03/": {
-   "checked": "2026-12-05T15:44:43Z",
+   "checked": "2026-12-06T15:46:45Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/africa/gambia-clears-barrow-run-third-presidential-term-approves-eight-other-candidates-2026-11-16/": {
    "checked": "2026-11-22T10:14:34Z",
@@ -5893,9 +5930,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/austria-extend-compulsory-military-service-nine-months-2026-12-04/": {
-   "checked": "2026-12-05T01:03:21Z",
+   "checked": "2026-12-06T15:46:45Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/building-collapse-brooklyn-kills-least-one-injures-10-2026-11-12/": {
    "checked": "2026-11-22T10:14:34Z",
@@ -5933,9 +5970,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/europe/denmark-says-it-will-sign-nuclear-deterrence-plan-with-france-2026-12-03/": {
-   "checked": "2026-12-05T15:44:43Z",
+   "checked": "2026-12-06T15:46:45Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/europe/melania-trump-secures-oleshky-ceasefire-between-russia-ukraine-white-house-says-2026-10-23/": {
    "checked": "2026-11-24T17:54:20Z",
@@ -5988,9 +6025,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/germany-summon-russian-ambassador-after-drone-incident-kyiv-2026-12-03/": {
-   "checked": "2026-12-05T01:03:21Z",
+   "checked": "2026-12-06T15:46:45Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/greeks-strike-over-wages-public-services-2026-11-25/": {
    "checked": "2026-11-28T16:37:09Z",
@@ -6013,9 +6050,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/india/indias-parliament-approves-landmark-bill-expand-legislatures-2026-12-03/": {
-   "checked": "2026-12-05T15:44:43Z",
+   "checked": "2026-12-06T15:46:45Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/india/one-indian-killed-attack-ship-near-oman-indian-foreign-ministry-says-2026-11-03/": {
    "checked": "2026-11-22T23:39:34Z",
@@ -6088,9 +6125,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/middle-east/several-syrian-officers-killed-military-exercise-saudi-arabia-syria-says-2026-12-03/": {
-   "checked": "2026-12-05T15:44:43Z",
+   "checked": "2026-12-06T15:46:45Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/": {
    "checked": "2026-12-05T15:44:43Z",
@@ -6327,15 +6364,6 @@
     "image": "https://media.rnztools.nz/rnz/image/upload/s--Pt1jLp7---/t_tohu-badge-facebook/f_auto/q_auto/4JHSYZB_election_2026_luxon_wong_jpg",
     "site": "RNZ",
     "title": "Election 2026 final results: Coalition loses majority, another election possible"
-   }
-  },
-  "https://www.roadandtrack.com/news/a74619906/isack-hadjar-first-f1-pole-abu-dhabi/": {
-   "checked": "2026-12-06T00:12:24Z",
-   "preview": {
-    "description": "The Red Bull driver ends his second season, interrupted by an injury, with his maiden F1 pole position.",
-    "image": "https://hips.hearstapps.com/hmg-prod/images/a0167c17-d548-405e-864c-fff73df187e5.jpeg?crop=1xw:0.749633967789xh;center,top&resize=1200:*",
-    "site": "Road & Track",
-    "title": "Isack Hadjar Gets His First F1 Pole in 2026 Season Finale"
    }
   },
   "https://www.rte.ie/news/2026/1110/1598675-walliams-named-in-failed-injunction/": {
@@ -7292,9 +7320,9 @@
    "fails": 3
   },
   "https://www.upi.com/Top_News/World-News/2026/12/03/latam-haiti-regains-control-from-gangs/3621796309771/": {
-   "checked": "2026-12-05T15:44:43Z",
+   "checked": "2026-12-06T15:46:45Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://www.vanguardngr.com/2026/11/military-rescues-125-kidnap-victims-neutralises-eight-terrorists/": {
    "checked": "2026-11-19T19:33:46Z",

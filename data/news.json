@@ -7,7 +7,224 @@
  "stories": [
   {
    "article": {
-    "extract": "Presidential elections were held in the Gambia on 5 December 2026. Incumbent president Adama Barrow is running for a third term.",
+    "extract": "The Gaza war is an armed conflict in the Gaza Strip and Israel, fought as part of the unresolved Israeli–Palestinian and Gaza–Israel conflicts. The war began on 7 October 2023, when Palestinian militant group Hamas led an attack on Israel, in which 1,195 Israelis and foreign nationals were killed and 251 were taken hostage.",
+    "location": "Gaza Strip and Israel",
+    "title": "Gaza war",
+    "url": "https://en.wikipedia.org/wiki/Gaza_war"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-06-00b79e4761ec",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Six <a href=\"https://en.wikipedia.org/wiki/Palestinians\">Palestinians</a>, including <a href=\"https://en.wikipedia.org/wiki/Nafez_Sabih\">Nafez Sabih</a> and two children, are killed and nine more injured in an <a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrike</a> against a building in <a href=\"https://en.wikipedia.org/wiki/Gaza_City\">Gaza City</a>, <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip\">Gaza Strip</a>. Sabih is the fifth <a href=\"https://en.wikipedia.org/wiki/Al-Qassam_Brigades\">Al-Qassam Brigades</a>' commander who has been <a href=\"https://en.wikipedia.org/wiki/Targeted_killing_by_Israel\">assassinated</a> since the start of the <a href=\"https://en.wikipedia.org/wiki/Gaza_genocide\">Gaza genocide</a>.",
+     "id": "2026-12-06-00b79e4761ec",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_6&action=history",
+      "title": "Portal:Current events/2026 December 6",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Gaza war",
+       "links": [
+        {
+         "label": "Gaza war",
+         "url": "https://en.wikipedia.org/wiki/Gaza_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Gaza_war"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-06-00b79e4761ec",
+   "image": {
+    "link": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15463283b3-1796556338.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-06T15:46:45Z",
+   "title": "Gaza war: Six Palestinians, including Nafez Sabih and two children, are killed and nine more injured in an Israeli airstrike against a building in Gaza City, Gaza Strip."
+  },
+  {
+   "article": {
+    "extract": "Since April 2023, there has been a civil war in Sudan between the two main factions of the country's military government. The conflict involves the internationally recognized government of Sudan led by the Sudanese Armed Forces (SAF), under General Abdel Fattah al-Burhan; against the rival Government of Peace and Unity led by the Rapid Support Forces (RSF) paramilitary group, commanded by General Hemedti (Muhammad Hamdan Dagalo Musa).",
+    "location": "Sudan (with spillovers into Libya, Egypt, Ethiopia, Chad, South Sudan and Central African Republic)",
+    "title": "Sudanese civil war (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-06-49c717c66c7c",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "An <a href=\"https://en.wikipedia.org/wiki/Ilyushin_Il-76\">Ilyushin Il-76</a>TD cargo plane, reportedly belonging to the <a href=\"https://en.wikipedia.org/wiki/Rapid_Support_Forces\">Rapid Support Forces</a>, is destroyed after landing at <a href=\"https://en.wikipedia.org/wiki/Nyala_Airport\">Nyala Airport</a>.",
+     "id": "2026-12-06-49c717c66c7c",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_6&action=history",
+      "title": "Portal:Current events/2026 December 6",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6"
+     },
+     "sources": [
+      {
+       "name": "Defense Blog",
+       "url": "https://defence-blog.com/sudan-says-it-destroyed-cargo-plane-bringing-arms-to-rsf/?amp"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Sudanese civil war (2023-present)",
+       "links": [
+        {
+         "label": "Sudanese civil war (2023-present)",
+         "url": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023-present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023-present)"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-06-49c717c66c7c",
+   "image": {
+    "link": "https://defence-blog.com/sudan-says-it-destroyed-cargo-plane-bringing-arms-to-rsf/?amp",
+    "source": "Defense Blog",
+    "url": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3899.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-06T15:46:45Z",
+   "title": "Sudanese civil war (2023-present): An Ilyushin Il-76TD cargo plane, reportedly belonging to the Rapid Support Forces, is destroyed after landing at Nyala Airport."
+  },
+  {
+   "article": {
+    "extract": "Elections for members of the Assembly are being held in Northern Cyprus on 6 December 2026.",
+    "title": "2026 Northern Cypriot parliamentary election",
+    "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election"
+   },
+   "categories": [
+    "Politics and elections"
+   ],
+   "group": "2026-12-06-83d1cb70c0aa",
+   "headlines": [
+    {
+     "category": "Politics and elections",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Turkish_Cypriots\">Turkish Cypriots</a> in <a href=\"https://en.wikipedia.org/wiki/Northern_Cyprus\">Northern Cyprus</a> vote in early parliamentary elections for 50 seats of their <a href=\"https://en.wikipedia.org/wiki/Assembly_of_the_Republic_(Northern_Cyprus)\">regional assembly</a>, brought forward due to instability within a <a href=\"https://en.wikipedia.org/wiki/Coalition_government\">coalition government</a> following the <a href=\"https://en.wikipedia.org/wiki/Sinking_of_the_Filo_Jet\">sinking of the <i>Filo Jet</i></a> on 30 August.",
+     "id": "2026-12-06-83d1cb70c0aa",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_6&action=history",
+      "title": "Portal:Current events/2026 December 6",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6"
+     },
+     "sources": [
+      {
+       "name": "Ilkha",
+       "url": "https://ilkha.com/english/world/trnc-voters-to-head-to-polls-for-parliamentary-and-local-elections-580337"
+      },
+      {
+       "name": "Policypress",
+       "url": "https://policypress.cy/what-is-driving-turkish-cypriot-voters-to-the-polls/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Northern Cypriot parliamentary election",
+       "links": [
+        {
+         "label": "2026 Northern Cypriot parliamentary election",
+         "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-06-83d1cb70c0aa",
+   "image": {
+    "link": "https://policypress.cy/what-is-driving-turkish-cypriot-voters-to-the-polls/",
+    "source": "Policypress",
+    "url": "https://policypress.cy/wp-content/uploads/2026/12/Policypress-Nicosia-Website.webp"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-06T15:46:45Z",
+   "title": "2026 Northern Cypriot parliamentary election: Turkish Cypriots in Northern Cyprus vote in early parliamentary elections for 50 seats of their regional assembly, brought forward due to instability within a coalition government following the…"
+  },
+  {
+   "article": {
+    "extract": "The 2026 Papua riots are an ongoing series of demonstrations that escalated into riots in Western New Guinea that began on 2 December 2026.",
+    "location": "Various cities and regencies across Western New Guinea",
+    "title": "2026 Papua riots",
+    "url": "https://en.wikipedia.org/wiki/2026_Papua_riots"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-ce3f3c46c601",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "<b><a href=\"https://en.wikipedia.org/wiki/2026_Papua_riots\">Riots</a></b> in <a href=\"https://en.wikipedia.org/wiki/Western_New_Guinea\">Western New Guinea</a> after a <a href=\"https://en.wikipedia.org/wiki/Papua_conflict\">pro-independence</a> protester is killed by a mob in <a href=\"https://en.wikipedia.org/wiki/Kendari\">Kendari</a> leave 62 people dead.",
+     "id": "topic-ce3f3c46c601",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-ce3f3c46c601",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-06T15:46:45Z",
+   "title": "Riots in Western New Guinea after a pro-independence protester is killed by a mob in Kendari leave 62 people dead."
+  },
+  {
+   "article": {
+    "extract": "A non-binding independence referendum was held in Bougainville, an autonomous region of Papua New Guinea, between 23 November and 7 December 2019. The referendum question presented a choice between greater autonomy within Papua New Guinea and full independence; voters voted overwhelmingly (98.31% of valid votes) for independence.",
+    "title": "2019 Bougainvillean independence referendum",
+    "url": "https://en.wikipedia.org/wiki/2019_Bougainvillean_independence_referendum"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-83d1b8006d29",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/National_Parliament_of_Papua_New_Guinea\">parliament of Papua New Guinea</a> rejects the <b><a href=\"https://en.wikipedia.org/wiki/2019_Bougainvillean_independence_referendum\">2019 independence referendum</a></b> of <a href=\"https://en.wikipedia.org/wiki/Autonomous_Region_of_Bougainville\">Bougainville</a>.",
+     "id": "topic-83d1b8006d29",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-83d1b8006d29",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-06T15:46:45Z",
+   "title": "The parliament of Papua New Guinea rejects the 2019 independence referendum of Bougainville."
+  },
+  {
+   "article": {
+    "extract": "Presidential elections were held in the Gambia on 5 December 2026. Incumbent president Adama Barrow ran for a third term.",
     "title": "2026 Gambian presidential election",
     "url": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election"
    },
@@ -78,11 +295,13 @@
    "kind": "topic",
    "more_articles": [],
    "pub_date": "2026-12-05T15:44:43Z",
+   "retired": true,
    "title": "Following the Swedish general election, the M+C+KD+L coalition forms a minority government led by incumbent prime minister Ulf Kristersson."
   },
   {
    "article": {
     "extract": "The 2026 Swedish general election, held on 13 September 2026, resulted in no clear alternative for a government. The Tidö parties – the Moderates (M), Christian Democrats (KD), Liberals (L) and Sweden Democrats (SD) – captured 173 seats, while the opposition – the Social Democrats (S), Left Party (V), Green Party (MP) and Centre Party (C) – captured 176 seats, with 175 seats required for a majority.",
+    "location": "Sweden",
     "title": "2026 Swedish government formation",
     "url": "https://en.wikipedia.org/wiki/2026_Swedish_government_formation"
    },
@@ -112,6 +331,36 @@
    "title": "The M+C+KD+L coalition forms a minority government led by incumbent prime minister Ulf Kristersson following the Swedish general election."
   },
   {
+   "article": null,
+   "categories": [
+    "Arts and culture"
+   ],
+   "group": "2026-12-05-63074e795390",
+   "headlines": [
+    {
+     "category": "Arts and culture",
+     "html": "The remains of six <a href=\"https://en.wikipedia.org/wiki/Indigenous_peoples_of_the_Americas\">Amerindians</a> of the <a href=\"https://en.wikipedia.org/wiki/Kalina_people\">Kalina</a> and <a href=\"https://en.wikipedia.org/wiki/Arawak_people\">Arawak</a> peoples, who died in 1892 after being exhibited in a <a href=\"https://en.wikipedia.org/wiki/Human_zoo\">human zoo</a> in <a href=\"https://en.wikipedia.org/wiki/Paris\">Paris</a>, <a href=\"https://en.wikipedia.org/wiki/France\">France</a>, are <a href=\"https://en.wikipedia.org/wiki/Repatriation\">repatriated</a> from the <a href=\"https://en.wikipedia.org/wiki/Mus%C3%A9e_de_l%27Homme\">Musée de l'Homme</a> and buried in <a href=\"https://en.wikipedia.org/wiki/Iracoubo\">Iracoubo</a>, <a href=\"https://en.wikipedia.org/wiki/French_Guiana\">French Guiana</a>.",
+     "id": "2026-12-05-63074e795390",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_5&action=history",
+      "title": "Portal:Current events/2026 December 5",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/human-zoo-france-french-guiana-amerindians-buried-ba673d96190188f6fbc9d45da8132a14"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-05-63074e795390",
+   "more_articles": [],
+   "pub_date": "2026-12-05T00:00:00Z",
+   "title": "The remains of six Amerindians of the Kalina and Arawak peoples, who died in 1892 after being exhibited in a human zoo in Paris, France, are repatriated from the Musée de l'Homme and buried in…"
+  },
+  {
    "article": {
     "extract": "An ongoing insurgency in Pakistan's Balochistan province and Iran's Sistan and Baluchestan province is fought between Baloch nationalist separatist groups, Islamist militants, and the governments of Pakistan and Iran. The conflict is rooted in long-standing grievances over political marginalisation, economic underdevelopment, enforced disappearances, and the control of Balochistan's natural resources.",
     "location": "Pakistani Balochistan, Sistan and Baluchestan",
@@ -125,7 +374,7 @@
    "headlines": [
     {
      "category": "Armed conflicts and attacks",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Balochistan_Liberation_Front\">Balochistan Liberation Front</a> gunmen <a href=\"https://en.wikipedia.org/wiki/Mass_shooting\">open fire</a> and take <a href=\"https://en.wikipedia.org/wiki/Hostage\">hostages</a> at the <a href=\"https://en.wikipedia.org/wiki/Rikodiq_Mine\">Rikodiq Mine</a> in <a href=\"https://en.wikipedia.org/wiki/Balochistan,_Pakistan\">Balochistan</a>, <a href=\"https://en.wikipedia.org/wiki/Pakistan\">Pakistan</a>, killing eight people, including three foreigners, and wounding 14 more. All attackers are killed in the ensuing <a href=\"https://en.wikipedia.org/wiki/Shootout\">shootout</a> with the <a href=\"https://en.wikipedia.org/wiki/Pakistan_Army\">army</a>.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Balochistan_Liberation_Front\">Balochistan Liberation Front</a> gunmen <a href=\"https://en.wikipedia.org/wiki/Mass_shooting\">open fire</a> and take <a href=\"https://en.wikipedia.org/wiki/Hostage\">hostages</a> at the <a href=\"https://en.wikipedia.org/wiki/Rikodiq_Mine\">Rikodiq Mine</a> in <a href=\"https://en.wikipedia.org/wiki/Balochistan,_Pakistan\">Balochistan</a>, <a href=\"https://en.wikipedia.org/wiki/Pakistan\">Pakistan</a>, killing eight people, including three foreigners, and wounding 14 more. All the seven attackers and a <a href=\"https://en.wikipedia.org/wiki/Pakistan_Army\">soldier</a> are also killed in the ensuing <a href=\"https://en.wikipedia.org/wiki/Shootout\">shootout</a>.",
      "id": "2026-12-05-baabc240e574",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_5&action=history",
@@ -322,74 +571,8 @@
   },
   {
    "article": {
-    "extract": "The 2026 FIA Formula One World Championship is a motor racing championship for Formula One cars and the 77th running of the Formula One World Championship. It is recognised by the Fédération Internationale de l'Automobile (FIA), the governing body of international motorsport, as the highest class of competition for open-wheel racing cars.",
-    "title": "2026 Formula One World Championship",
-    "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
-   },
-   "categories": [
-    "Sports"
-   ],
-   "group": "2026-12-05-d745ea4b00dc",
-   "headlines": [
-    {
-     "category": "Sports",
-     "html": "In <a href=\"https://en.wikipedia.org/wiki/Formula_One\">Formula One</a> racing, <a href=\"https://en.wikipedia.org/wiki/Red_Bull_Racing\">Red Bull Racing</a> driver <a href=\"https://en.wikipedia.org/wiki/Isack_Hadjar\">Isack Hadjar</a> wins <a href=\"https://en.wikipedia.org/wiki/Pole_position\">pole position</a> at the 2026 <a href=\"https://en.wikipedia.org/wiki/Abu_Dhabi_Grand_Prix\">Abu Dhabi Grand Prix</a>, the first of his career.",
-     "id": "2026-12-05-d745ea4b00dc",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_5&action=history",
-      "title": "Portal:Current events/2026 December 5",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5"
-     },
-     "sources": [
-      {
-       "name": "Road and Track",
-       "url": "https://www.roadandtrack.com/news/a74619906/isack-hadjar-first-f1-pole-abu-dhabi/"
-      }
-     ],
-     "topics": [
-      {
-       "label": "2026 Formula One World Championship",
-       "links": [
-        {
-         "label": "2026 Formula One World Championship",
-         "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
-      },
-      {
-       "label": "2026 Abu Dhabi Grand Prix",
-       "links": [
-        {
-         "label": "2026 Abu Dhabi Grand Prix",
-         "url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix"
-      }
-     ]
-    }
-   ],
-   "id": "2026-12-05-d745ea4b00dc",
-   "image": {
-    "link": "https://www.roadandtrack.com/news/a74619906/isack-hadjar-first-f1-pole-abu-dhabi/",
-    "source": "Road and Track",
-    "url": "https://hips.hearstapps.com/hmg-prod/images/a0167c17-d548-405e-864c-fff73df187e5.jpeg?crop=1xw:0.749633967789xh;center,top&resize=1200:*"
-   },
-   "more_articles": [
-    {
-     "extract": "The 2026 Abu Dhabi Grand Prix (officially known as the Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026) is a Formula One motor race scheduled to be held on 6 December 2026 at the Yas Marina Circuit in Abu Dhabi, United Arab Emirates. It is the twenty-third and final round of the 2026 Formula One World Championship.",
-     "location": "Yas Marina Circuit; Abu Dhabi, United Arab Emirates",
-     "title": "2026 Abu Dhabi Grand Prix",
-     "url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix"
-    }
-   ],
-   "pub_date": "2026-12-05T00:00:00Z",
-   "title": "2026 Abu Dhabi Grand Prix: In Formula One racing, Red Bull Racing driver Isack Hadjar wins pole position at the 2026 Abu Dhabi Grand Prix, the first of his career."
-  },
-  {
-   "article": {
     "extract": "The 2026 Swedish general election, held on 13 September 2026, resulted in no clear alternative for a government. The Tidö parties – the Moderates (M), Christian Democrats (KD), Liberals (L) and Sweden Democrats (SD) – captured 173 seats, while the opposition – the Social Democrats (S), Left Party (V), Green Party (MP) and Centre Party (C) – captured 176 seats.",
+    "location": "Sweden",
     "title": "2026 Swedish government formation",
     "url": "https://en.wikipedia.org/wiki/2026_Swedish_government_formation"
    },
@@ -432,7 +615,7 @@
    "headlines": [
     {
      "category": "Armed conflicts and attacks",
-     "html": "A <a href=\"https://en.wikipedia.org/wiki/United_States_Air_Force\">United States</a> <a href=\"https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon\">F-16 Fighting Falcon</a> is shot down over the <a href=\"https://en.wikipedia.org/wiki/Strait_of_Hormuz\">Strait of Hormuz</a>. The pilot is rescued by a <a href=\"https://en.wikipedia.org/wiki/Unmanned_surface_vehicle\">drone boat</a>.",
+     "html": "A <a href=\"https://en.wikipedia.org/wiki/United_States_Air_Force\">United States</a> <a href=\"https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon\">F-16 Fighting Falcon</a> crashes near the <a href=\"https://en.wikipedia.org/wiki/Strait_of_Hormuz\">Strait of Hormuz</a>. The pilot is rescued by a <a href=\"https://en.wikipedia.org/wiki/Unmanned_surface_vehicle\">drone boat</a>.",
      "id": "2026-12-04-a4e24a4b6927",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_4&action=history",
@@ -509,7 +692,7 @@
     }
    ],
    "pub_date": "2026-12-04T00:00:00Z",
-   "title": "Aviation shootdowns during the 2026 Iran war: A United States F-16 Fighting Falcon is shot down over the Strait of Hormuz."
+   "title": "Aviation shootdowns during the 2026 Iran war: A United States F-16 Fighting Falcon crashes near the Strait of Hormuz."
   },
   {
    "article": {
@@ -741,7 +924,7 @@
    },
    "more_articles": [
     {
-     "extract": "The 2026 Papua riots are an ongoing series of demonstrations that escalated into riots in Western New Guinea that began on 1 December 2026.",
+     "extract": "The 2026 Papua riots are an ongoing series of demonstrations that escalated into riots in Western New Guinea that began on 2 December 2026.",
      "location": "Various cities and regencies across Western New Guinea",
      "title": "2026 Papua riots",
      "url": "https://en.wikipedia.org/wiki/2026_Papua_riots"
@@ -1470,7 +1653,7 @@
   },
   {
    "article": {
-    "extract": "The 2026–2027 El Niño is the ongoing El Niño event, with its onset declared on 2 June 2026 by the World Meteorological Organization (WMO). It is the strongest El Niño on record, with it being classified as a \"very strong El Niño\", also known as a Super El Niño, and rarely called a \"Behemoth\" El Niño.",
+    "extract": "The 2026–2027 El Niño is the ongoing El Niño event, with its onset declared on 2 June 2026 by the World Meteorological Organization (WMO). It is the strongest El Niño on record, with it being classified as a \"very strong El Niño\", also known as a Super El Niño, and rarely called a \"behemoth\" El Niño.",
     "title": "2026–2027 El Niño event",
     "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event"
    },
@@ -1827,7 +2010,7 @@
   },
   {
    "article": {
-    "extract": "The Constitution (One Hundred and Thirty-second Amendment) Bill, 2026 is a proposed law in India. The bill seeks to increase the number of seats in the lower house of the Indian Parliament, the Lok Sabha, by 54.5% from the current 550 to 850.",
+    "extract": "The Constitution (One Hundred and Thirty-second Amendment) Bill, 2026 is a proposed law in India. The bill seeks to increase the number of seats in the lower house of the Indian Parliament, the Lok Sabha, by 56.5% from the current 543 to 850.",
     "title": "Constitution (132nd Amendment) Bill, 2026",
     "url": "https://en.wikipedia.org/wiki/Constitution_(132nd_Amendment)_Bill,_2026"
    },
@@ -1957,7 +2140,7 @@
   },
   {
    "article": {
-    "extract": "Warren Edward Buffett ( BUFF-it; August 30, 1930 – December 1, 2026) was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. Buffett was dubbed \"the greatest investor of all time.\" According to Forbes, Buffett's estimated net worth made him the richest person in the world for a year (US$62 billion in 2008, equivalent to US$92.7 billion in 2025) and the seventh-richest person in the world at the time of his death (US$157.5 billion in 2026).",
+    "extract": "Warren Edward Buffett ( BUFF-it; August 30, 1930 – December 1, 2026) was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. Buffett was dubbed one of the greatest investors of all time.",
     "title": "Warren Buffett",
     "url": "https://en.wikipedia.org/wiki/Warren_Buffett"
    },
@@ -2594,7 +2777,7 @@
    "id": "2026-12-02-d399ef339966",
    "more_articles": [
     {
-     "extract": "The 2026 Papua riots are an ongoing series of demonstrations that escalated into riots in Western New Guinea that began on 1 December 2026.",
+     "extract": "The 2026 Papua riots are an ongoing series of demonstrations that escalated into riots in Western New Guinea that began on 2 December 2026.",
      "location": "Various cities and regencies across Western New Guinea",
      "title": "2026 Papua riots",
      "url": "https://en.wikipedia.org/wiki/2026_Papua_riots"
@@ -3321,7 +3504,7 @@
   },
   {
    "article": {
-    "extract": "The Constitution (One Hundred and Thirty-second Amendment) Bill, 2026 is a proposed law in India. The bill seeks to increase the number of seats in the lower house of the Indian Parliament, the Lok Sabha, by 54.5% from the current 550 to 850.",
+    "extract": "The Constitution (One Hundred and Thirty-second Amendment) Bill, 2026 is a proposed law in India. The bill seeks to increase the number of seats in the lower house of the Indian Parliament, the Lok Sabha, by 56.5% from the current 543 to 850.",
     "title": "Constitution (132nd Amendment) Bill, 2026",
     "url": "https://en.wikipedia.org/wiki/Constitution_(132nd_Amendment)_Bill,_2026"
    },
@@ -4228,6 +4411,7 @@
    "more_articles": [
     {
      "extract": "The 2026 Swedish general election, held on 13 September 2026, resulted in no clear alternative for a government. The Tidö parties – the Moderates (M), Christian Democrats (KD), Liberals (L) and Sweden Democrats (SD) – captured 173 seats, while the opposition – the Social Democrats (S), Left Party (V), Green Party (MP) and Centre Party (C) – captured 176 seats, with 175 seats required for a majority.",
+     "location": "Sweden",
      "title": "2026 Swedish government formation",
      "url": "https://en.wikipedia.org/wiki/2026_Swedish_government_formation"
     }
@@ -32552,6 +32736,7 @@
   {
    "article": {
     "extract": "In the 2026 Swedish general election, no political group or party won an outright majority, resulting in a hung parliament. The left-wing to centre-right opposition parties (S, V, C, MP) won a narrow parliamentary majority, securing 176 of the Riksdag's 349 seats, compared with 173 for the centre-right to far-right Tidö parties (M, SD, KD, L).",
+    "location": "Sweden",
     "title": "2026 Swedish government formation",
     "url": "https://en.wikipedia.org/wiki/2026_Swedish_government_formation"
    },
@@ -39399,5 +39584,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-06T00:12:24Z"
+ "updated": "2026-12-06T15:46:45Z"
 }
