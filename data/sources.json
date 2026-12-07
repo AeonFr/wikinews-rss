@@ -72,6 +72,12 @@
    "site": "Al Jazeera",
    "title": "Houthis demand evacuation of Saudi Red Sea ports after Sanaa, Hodeidah hit"
   },
+  "https://allafrica.com/stories/202612070242.html": {
+   "description": "The announcement comes 42 days after the evacuation of the country's only confirmed Ebola patient to Switzerland, with no additional infections recorded.",
+   "image": "https://cdn.allafrica.com/download/pic/main/main/csiid/00681795:f2325b1c0c0a3697b1b5ba74509d3839:arc614x376:w1200.jpg",
+   "site": "allAfrica.com",
+   "title": "Nigeria Declares End of Ebola Outbreak"
+  },
   "https://amcostarica.com/Costa%20Rica%20News%20Deadly%20Bus%20Crash%20in%20Costa%20Rica%20Leaves%20Three%20Dead,%2054%20Injured%20102926.html": {
    "title": "Costa Rica News Deadly Bus Crash in Costa Rica Leaves Three Dead, 54 Injured 102926"
   },
@@ -396,6 +402,10 @@
   "https://english.news.cn/20261206/4e51006131c44659a467444582581d9b/c.html": {
    "description": "10 killed, 6 injured in road crash in central Uganda-",
    "title": "10 killed, 6 injured in road crash in central Uganda"
+  },
+  "https://english.news.cn/20261208/c8fbbd1942064c7dbcc6ad46bcec4fe6/c.html": {
+   "description": "6 artisanal gold miners killed in Malawi mine collapse-",
+   "title": "6 artisanal gold miners killed in Malawi mine collapse"
   },
   "https://english.news.cn/africa/20261113/75a689cf03b845409fd909fec59f84ba/c.html": {
    "description": "At least 6 killed as building under construction collapses in Nairobi-",
@@ -1771,6 +1781,12 @@
    "site": "dw.com",
    "title": "US soldier arrested in UK on Russian espionage allegations"
   },
+  "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239": {
+   "description": "No evidence was provided to back up the claim that the boat had been involved in smuggling drugs. Almost 250 people have been killed in similar operations since last year.",
+   "image": "https://static.dw.com/image/74709903_6.jpg",
+   "site": "dw.com",
+   "title": "US military kills 2 in strike on alleged drug smuggling boat in Caribbean"
+  },
   "https://www.dw.com/en/us-russia-and-ukraine-start-talks-in-abu-dhabi/live-79906232": {
    "description": "Peace talks between Russia, Ukraine and the US concluded in the United Arab Emirates. The two day talks were the first such meeting since February. DW has the latest updates.",
    "image": "https://static.dw.com/image/79918459_6.jpg",
@@ -1943,6 +1959,12 @@
    "image": "https://s.france24.com/media/display/bf8c2c76-cdaf-11f1-a5a0-4da0d2c6855d/w:1280/p:16x9/AP26289293740117.jpg",
    "site": "France 24",
    "title": "Ireland votes to end UN approval requirement for overseas peacekeeping missions"
+  },
+  "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election": {
+   "description": "Northern Cyprus’s pro-reunification opposition won Sunday’s parliamentary election, near-complete results showed, boosting prospects for renewed talks with Greek Cypriots. The centre-left Republican…",
+   "image": "https://s.france24.com/media/display/fd310832-f1d4-11f1-8986-6f4f4903fd92/w:1280/p:16x9/aa577967b42db19629f973cfb27a21d1878f7467.jpg",
+   "site": "France 24",
+   "title": "Pro-reunification opposition tops Northern Cyprus parliamentary election"
   },
   "https://www.france24.com/en/france/20261024-live-hundreds-of-protests-expected-in-france-amid-high-tensions-and-heavy-police-presence#post=U0UXw9tBzJKh9utyIIRy": {
    "description": "Nearly 1,000 people were arrested on the sidelines of Saturday's protests, Interior Minister Laurent Nuñez announced, adding that the figure would likely rise. The government said 410,000 took place…",
@@ -2406,6 +2428,12 @@
    "site": "Le Monde.fr",
    "title": "Iran claims attack on US base in Bahrain"
   },
+  "https://www.macombdaily.com/2026/12/07/arkansas-tornado-injures-25/": {
+   "description": "A tornado whipped through a small city in northwestern Arkansas early Sunday, tearing apart buildings, knocking down power lines and leaving more than two dozen people injured.",
+   "image": "https://www.macombdaily.com/wp-content/uploads/2026/12/Louisiana_Extreme_Weather_579_3-1.jpg?w=2000&h=1125",
+   "site": "Macomb Daily",
+   "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South"
+  },
   "https://www.manilatimes.net/2026/11/01/sports/yamaha-pulls-out-of-qatar-motogp-over-middle-east-situation/2458965": {
    "description": "SEPANG, Malaysia — Yamaha said on Sunday it won't participate in next weekend's Qatar MotoGP, citing 'the situation in the Middle East'.",
    "image": "https://manilatimes.net/manilatimes/uploads/images/2026/11/01/1286776.jpg",
@@ -2417,6 +2445,18 @@
    "image": "https://manilatimes.net/manilatimes/uploads/images/2026/11/01/1286814.jpg",
    "site": "The Manila Times",
    "title": "New restrictions kick in as Delhi battles pollution"
+  },
+  "https://www.manilatimes.net/2026/12/05/world/americas-emea/brazil-court-allows-discord-livestreams-suspended-over-teen-death/2484133": {
+   "description": "BRASÍLIA, Brazil — A Brazilian court has conditionally authorized the messaging platform Discord to resume livestreams following a months-long ban over the death of a teenage girl.",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/05/1337371.jpg",
+   "site": "The Manila Times",
+   "title": "Brazil court allows Discord livestreams, suspended over teen death"
+  },
+  "https://www.manilatimes.net/2026/12/05/world/asia-oceania/japan-court-recognizes-overseas-same-sex-marriage/2483950": {
+   "description": "TOKYO — A Japanese court has recognized the overseas marriage of a same-sex couple in what lawyers hailed on Friday as a potential major step forward for marriage equality.",
+   "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/04/1336650.jpg",
+   "site": "The Manila Times",
+   "title": "Japan court recognizes overseas same-sex marriage"
   },
   "https://www.meganoticias.mx/cdmx/noticia/suman-20-muertos-por-enfrentamientos-en-guasave/791118": {
    "description": "El saldo hasta ahora incluye 16 civiles y cuatro elementos del Ejército MexicanoGuasave, Sinaloa.- Los enfrentamientos registrados en Guasave durante ...",
@@ -2967,6 +3007,18 @@
    "site": "The Business Standard",
    "title": "At least 5 injured in clashes between banned AL, BNP activists in Madaripur as over 50 crude bombs exploded"
   },
+  "https://www.tbsnews.net/bangladesh/one-killed-25-injured-clash-between-rival-members-supporters-faridpur-1624496": {
+   "description": "According to local sources, a longstanding dispute had been ongoing between supporters of Kohinur Matubbar and Yusuf Matubbar, president of Ward No 2 Awami League, over onion cultivation on farmland and establishing dominance in the area.",
+   "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2025/12/07/9077771.jpg",
+   "site": "The Business Standard",
+   "title": "One killed, 25 injured in clash over onion cultivation, local dominance in Faridpur"
+  },
+  "https://www.tbsnews.net/bangladesh/police-clash-sher-e-bangla-agricultural-university-students-dhaka-1624816": {
+   "description": "Police used water cannons, sound grenades and tear gas to disperse the students, leaving 20-30 people, including teachers and students, reportedly injured.",
+   "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/06/sau_students_clash.jpg",
+   "site": "The Business Standard",
+   "title": "20-30 injured as police clash with SAU students in Agargaon"
+  },
   "https://www.tbsnews.net/bangladesh/police-garment-workers-clash-kafrul-over-alleged-harassment-female-workers-1606131": {
    "description": "Police personnel from Kafrul Police Station rushed to the scene and attempted to bring the situation under control. At one point, police fired around 10 sound grenades.",
    "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/18/screenshot_2026-11-18_105553_0.png",
@@ -3021,6 +3073,12 @@
    "site": "The Business Standard",
    "title": "RMG workers clash with police despite wage announcement; 400 factories suspend production"
   },
+  "https://www.tbsnews.net/world/south-asia/37-die-95-hospitalised-after-suspected-illicit-liquor-consumption-india-1624016": {
+   "description": "The state government has also directed the Crime Branch to conduct a separate investigation.",
+   "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2024/09/05/alcohol_liquor.jpg",
+   "site": "The Business Standard",
+   "title": "37 die, 95 hospitalised after suspected illicit liquor consumption in India"
+  },
   "https://www.telegraph.co.uk/world-news/2026/11/26/china-golf-courses-ccp-western-elites-xi-jinping-corruption/": {
    "description": "At least 18 facilities shut down in purge of activity Beijing associates with Western elites and corruption",
    "image": "https://www.telegraph.co.uk/content/dam/world-news/2026/11/26/TELEMMGLPICT000513055833_17956995825530_trans_NvBQzQNjv4BqBD7yLMLhszR9S0QoXclNSgNVNGrWqfIvhOPLYRBzybM.jpeg?impolicy=OG-Standard",
@@ -3032,12 +3090,6 @@
    "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/gold%20bars.png",
    "site": "The Daily Star",
    "title": "Singapore launches gold storage service for central banks"
-  },
-  "https://www.thedailystar.net/news/accidents-and-fires/news/youth-injured-sylhet-market-fire-dies-4339906": {
-   "description": "Nurul Islam died at Osmani Medical College Hospital after jumping from the eighth floor to escape the blaze",
-   "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/fire-final.JPG",
-   "site": "The Daily Star",
-   "title": "Youth injured in Sylhet market fire dies"
   },
   "https://www.thedailystar.net/news/bangladesh/news/eight-more-die-measles-symptoms-4324846": {
    "description": "Eight more patients died with measles-like symptoms in the 24 hours till 8:00am yesterday, bringing the country’s combined tally of confirmed and suspected measles-related deaths to 1,314 this year.",

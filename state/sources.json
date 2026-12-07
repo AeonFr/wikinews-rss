@@ -123,6 +123,15 @@
     "title": "Houthis demand evacuation of Saudi Red Sea ports after Sanaa, Hodeidah hit"
    }
   },
+  "https://allafrica.com/stories/202612070242.html": {
+   "checked": "2026-12-07T19:51:42Z",
+   "preview": {
+    "description": "The announcement comes 42 days after the evacuation of the country's only confirmed Ebola patient to Switzerland, with no additional infections recorded.",
+    "image": "https://cdn.allafrica.com/download/pic/main/main/csiid/00681795:f2325b1c0c0a3697b1b5ba74509d3839:arc614x376:w1200.jpg",
+    "site": "allAfrica.com",
+    "title": "Nigeria Declares End of Ebola Outbreak"
+   }
+  },
   "https://amcostarica.com/Costa%20Rica%20News%20Deadly%20Bus%20Crash%20in%20Costa%20Rica%20Leaves%20Three%20Dead,%2054%20Injured%20102926.html": {
    "checked": "2026-11-21T14:45:33Z",
    "preview": {
@@ -278,6 +287,11 @@
    "error": "HTTP 403",
    "fails": 3
   },
+  "https://apnews.com/article/ecuador-weather-rain-killed-landslide-floods-9a8270468783af0cc55ecb676e629dd6": {
+   "checked": "2026-12-07T19:51:42Z",
+   "error": "HTTP 403",
+   "fails": 1
+  },
   "https://apnews.com/article/egypt-train-crash-giza-collision-cairo-injuries-4ad591268ce015d85ae302e22185b235": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
@@ -329,9 +343,9 @@
    "fails": 1
   },
   "https://apnews.com/article/gambia-president-election-marbles-83fafad617e61a00124e8229472a4306": {
-   "checked": "2026-12-06T15:46:45Z",
+   "checked": "2026-12-07T19:51:42Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://apnews.com/article/georgia-governor-lance-bottom-jackson-midterm-election-67c22a38b9a6e4cad5584aa44acf106f": {
    "checked": "2026-11-22T23:39:34Z",
@@ -369,14 +383,19 @@
    "fails": 3
   },
   "https://apnews.com/article/human-zoo-france-french-guiana-amerindians-buried-ba673d96190188f6fbc9d45da8132a14": {
-   "checked": "2026-12-06T15:46:45Z",
+   "checked": "2026-12-07T19:51:42Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://apnews.com/article/india-parliament-delimitation-modi-boundaries-election-gerrymandering-8cc0a99f68b8a9b778668dc35bf1d019": {
    "checked": "2026-12-06T15:46:45Z",
    "error": "HTTP 403",
    "fails": 3
+  },
+  "https://apnews.com/article/indonesia-malang-market-collapse-dfdc4c4d8009dd37ae5d5cd070f2fe23": {
+   "checked": "2026-12-07T19:51:42Z",
+   "error": "HTTP 403",
+   "fails": 1
   },
   "https://apnews.com/article/indonesia-papua-military-separatist-insurgent-clashes-8db42b956da9c91183cb512b4b4fabbe": {
    "checked": "2026-12-05T15:44:43Z",
@@ -483,6 +502,11 @@
    "error": "HTTP 403",
    "fails": 3
   },
+  "https://apnews.com/article/nigeria-violence-armed-groups-attacks-plateau-a27bd454afce7a198d914b284e4707c0": {
+   "checked": "2026-12-07T19:51:42Z",
+   "error": "HTTP 403",
+   "fails": 1
+  },
   "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95": {
    "checked": "2026-12-04T09:44:16Z",
    "error": "HTTP 403",
@@ -534,9 +558,9 @@
    "fails": 3
   },
   "https://apnews.com/article/plane-drops-leaflets-havana-cuba-8991c5f12875641005808e54c48c29de": {
-   "checked": "2026-12-06T15:46:45Z",
+   "checked": "2026-12-07T19:51:42Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://apnews.com/article/poland-european-union-justice-protests-police-tribunal-67eda2e3a151e00038d85a5e894a2a72": {
    "checked": "2026-11-23T18:24:10Z",
@@ -637,6 +661,11 @@
    "checked": "2026-11-29T15:40:17Z",
    "error": "HTTP 403",
    "fails": 3
+  },
+  "https://apnews.com/article/somalia-baidoa-clashes-south-west-state-3f9ac1de3b8a7dc8ef6d35a648807776": {
+   "checked": "2026-12-07T19:51:42Z",
+   "error": "HTTP 403",
+   "fails": 1
   },
   "https://apnews.com/article/somalia-uae-ambassador-expulsion-sovereignty-somaliland-mohamud-3cdeb27a0a08d365d6a04de46500d842": {
    "checked": "2026-11-22T10:14:34Z",
@@ -1283,6 +1312,18 @@
     "title": "10 killed, 6 injured in road crash in central Uganda"
    }
   },
+  "https://english.news.cn/20261207/2ab2652017004a75b8c98d1e49072238/c.html": {
+   "checked": "2026-12-07T19:51:42Z",
+   "error": "no title",
+   "fails": 1
+  },
+  "https://english.news.cn/20261208/c8fbbd1942064c7dbcc6ad46bcec4fe6/c.html": {
+   "checked": "2026-12-07T19:51:42Z",
+   "preview": {
+    "description": "6 artisanal gold miners killed in Malawi mine collapse-",
+    "title": "6 artisanal gold miners killed in Malawi mine collapse"
+   }
+  },
   "https://english.news.cn/africa/20261113/75a689cf03b845409fd909fec59f84ba/c.html": {
    "checked": "2026-11-19T19:33:46Z",
    "preview": {
@@ -1348,9 +1389,9 @@
    }
   },
   "https://ilkha.com/english/world/trnc-voters-to-head-to-polls-for-parliamentary-and-local-elections-580337": {
-   "checked": "2026-12-06T15:46:45Z",
+   "checked": "2026-12-07T19:51:42Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://indianexpress.com/article/explained/explained-culture/miss-universe-2026-controversies-ownership-judging-five-problems-10977410/": {
    "checked": "2026-11-28T15:39:14Z",
@@ -2114,6 +2155,11 @@
    "error": "HTTP 403",
    "fails": 3
   },
+  "https://www.afp.com/en/gunmen-attack-bolivia-clinic-failed-bid-free-brazil-crime-boss": {
+   "checked": "2026-12-07T19:51:42Z",
+   "error": "HTTP 403",
+   "fails": 1
+  },
   "https://www.afp.com/en/hong-kong-activist-joshua-wong-given-10-more-years-collusion": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
@@ -2184,6 +2230,11 @@
    "error": "HTTP 403",
    "fails": 3
   },
+  "https://www.afp.com/en/odermatt-takes-giant-slalom-title-beaver-creek": {
+   "checked": "2026-12-07T19:51:42Z",
+   "error": "HTTP 403",
+   "fails": 1
+  },
   "https://www.afp.com/en/palestinian-activist-khalil-returns-columbia-after-us-detention": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
@@ -2199,6 +2250,11 @@
    "error": "HTTP 403",
    "fails": 3
   },
+  "https://www.afp.com/en/pilot-who-dropped-leaflets-over-cuba-missing-after-crash-us-media": {
+   "checked": "2026-12-07T19:51:42Z",
+   "error": "HTTP 403",
+   "fails": 1
+  },
   "https://www.afp.com/en/polls-close-china-critic-close-election-race-taipei-mayor": {
    "checked": "2026-12-02T02:55:17Z",
    "error": "HTTP 403",
@@ -2210,9 +2266,9 @@
    "fails": 3
   },
   "https://www.afp.com/en/pretorius-completes-full-house-international-centuries-20": {
-   "checked": "2026-12-06T15:46:45Z",
+   "checked": "2026-12-07T19:51:42Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://www.afp.com/en/remains-guatemalan-nobel-laureate-asturias-return-home-france": {
    "checked": "2026-11-22T10:14:34Z",
@@ -2265,9 +2321,9 @@
    "fails": 3
   },
   "https://www.afp.com/en/us-ex-national-security-advisor-bolton-sentenced-six-months-prison": {
-   "checked": "2026-12-06T15:46:45Z",
+   "checked": "2026-12-07T19:51:42Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://www.afp.com/en/us-grant-flavio-bolsonaro-visa-he-flees-brazil-after-election-loss": {
    "checked": "2026-11-23T18:24:10Z",
@@ -3049,6 +3105,11 @@
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
    "fails": 3
+  },
+  "https://www.arabnews.com/world/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown-3015406": {
+   "checked": "2026-12-07T19:51:42Z",
+   "error": "HTTP 403",
+   "fails": 1
   },
   "https://www.arabnews.com/world/uganda-withdrawing-troops-from-somalia-in-blow-to-anti-extremist-mission-3009438": {
    "checked": "2026-11-22T23:39:34Z",
@@ -4001,6 +4062,15 @@
     "title": "US soldier arrested in UK on Russian espionage allegations"
    }
   },
+  "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239": {
+   "checked": "2026-12-07T19:51:42Z",
+   "preview": {
+    "description": "No evidence was provided to back up the claim that the boat had been involved in smuggling drugs. Almost 250 people have been killed in similar operations since last year.",
+    "image": "https://static.dw.com/image/74709903_6.jpg",
+    "site": "dw.com",
+    "title": "US military kills 2 in strike on alleged drug smuggling boat in Caribbean"
+   }
+  },
   "https://www.dw.com/en/us-russia-and-ukraine-start-talks-in-abu-dhabi/live-79906232": {
    "checked": "2026-11-19T19:44:35Z",
    "preview": {
@@ -4334,6 +4404,15 @@
     "image": "https://s.france24.com/media/display/bf8c2c76-cdaf-11f1-a5a0-4da0d2c6855d/w:1280/p:16x9/AP26289293740117.jpg",
     "site": "France 24",
     "title": "Ireland votes to end UN approval requirement for overseas peacekeeping missions"
+   }
+  },
+  "https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election": {
+   "checked": "2026-12-07T19:51:42Z",
+   "preview": {
+    "description": "Northern Cyprus’s pro-reunification opposition won Sunday’s parliamentary election, near-complete results showed, boosting prospects for renewed talks with Greek Cypriots. The centre-left Republican…",
+    "image": "https://s.france24.com/media/display/fd310832-f1d4-11f1-8986-6f4f4903fd92/w:1280/p:16x9/aa577967b42db19629f973cfb27a21d1878f7467.jpg",
+    "site": "France 24",
+    "title": "Pro-reunification opposition tops Northern Cyprus parliamentary election"
    }
   },
   "https://www.france24.com/en/france/20261024-live-hundreds-of-protests-expected-in-france-amid-high-tensions-and-heavy-police-presence#post=U0UXw9tBzJKh9utyIIRy": {
@@ -5084,6 +5163,15 @@
    "error": "HTTP 403",
    "fails": 3
   },
+  "https://www.macombdaily.com/2026/12/07/arkansas-tornado-injures-25/": {
+   "checked": "2026-12-07T19:51:42Z",
+   "preview": {
+    "description": "A tornado whipped through a small city in northwestern Arkansas early Sunday, tearing apart buildings, knocking down power lines and leaving more than two dozen people injured.",
+    "image": "https://www.macombdaily.com/wp-content/uploads/2026/12/Louisiana_Extreme_Weather_579_3-1.jpg?w=2000&h=1125",
+    "site": "Macomb Daily",
+    "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South"
+   }
+  },
   "https://www.manilatimes.net/2026/11/01/sports/yamaha-pulls-out-of-qatar-motogp-over-middle-east-situation/2458965": {
    "checked": "2026-11-21T00:02:07Z",
    "preview": {
@@ -5100,6 +5188,24 @@
     "image": "https://manilatimes.net/manilatimes/uploads/images/2026/11/01/1286814.jpg",
     "site": "The Manila Times",
     "title": "New restrictions kick in as Delhi battles pollution"
+   }
+  },
+  "https://www.manilatimes.net/2026/12/05/world/americas-emea/brazil-court-allows-discord-livestreams-suspended-over-teen-death/2484133": {
+   "checked": "2026-12-07T19:51:42Z",
+   "preview": {
+    "description": "BRASÍLIA, Brazil — A Brazilian court has conditionally authorized the messaging platform Discord to resume livestreams following a months-long ban over the death of a teenage girl.",
+    "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/05/1337371.jpg",
+    "site": "The Manila Times",
+    "title": "Brazil court allows Discord livestreams, suspended over teen death"
+   }
+  },
+  "https://www.manilatimes.net/2026/12/05/world/asia-oceania/japan-court-recognizes-overseas-same-sex-marriage/2483950": {
+   "checked": "2026-12-07T19:51:42Z",
+   "preview": {
+    "description": "TOKYO — A Japanese court has recognized the overseas marriage of a same-sex couple in what lawyers hailed on Friday as a potential major step forward for marriage equality.",
+    "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/04/1336650.jpg",
+    "site": "The Manila Times",
+    "title": "Japan court recognizes overseas same-sex marriage"
    }
   },
   "https://www.meganoticias.mx/cdmx/noticia/suman-20-muertos-por-enfrentamientos-en-guasave/791118": {
@@ -5283,6 +5389,16 @@
    "error": "HTTP 403",
    "fails": 3
   },
+  "https://www.newagebd.net/post/country/325756/20-sau-students-injured-in-clash-with-police": {
+   "checked": "2026-12-07T19:51:42Z",
+   "error": "HTTP 403",
+   "fails": 1
+  },
+  "https://www.newagebd.net/post/country/325782/another-victim-of-sylhet-shopping-mall-fire-dies-death-toll-reaches-three": {
+   "checked": "2026-12-07T19:51:42Z",
+   "error": "HTTP 403",
+   "fails": 1
+  },
   "https://www.newagebd.net/post/law-order/324473/petrol-bomb-hurled-at-residence-of-ma-malek-mp-in-sylhet": {
    "checked": "2026-12-02T02:55:17Z",
    "error": "HTTP 403",
@@ -5454,9 +5570,9 @@
    "fails": 3
   },
   "https://www.politico.com/news/2026/12/04/john-bolton-sentence-classified-information": {
-   "checked": "2026-12-06T15:46:45Z",
+   "checked": "2026-12-07T19:51:42Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://www.prensalibre.com/guatemala/justicia/ejercito-moviliza-hasta-600-soldados-tras-siete-asesinatos-en-zacapa-e-izabal-que-revelan-las-investigaciones-breaking/": {
    "checked": "2026-11-19T19:33:46Z",
@@ -5713,6 +5829,11 @@
    "error": "disallowed by robots.txt",
    "fails": 3
   },
+  "https://www.reuters.com/sports/odermatt-beats-pinheiro-braathen-beaver-creek-giant-slalom-win-sets-swiss-record-2026-12-06/": {
+   "checked": "2026-12-07T19:51:42Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
+  },
   "https://www.reuters.com/sports/tennis/alcaraz-charges-past-world-number-one-zverev-clinch-atp-finals-title-2026-11-22/": {
    "checked": "2026-11-25T18:12:36Z",
    "error": "disallowed by robots.txt",
@@ -5954,9 +6075,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/austria-extend-compulsory-military-service-nine-months-2026-12-04/": {
-   "checked": "2026-12-06T15:46:45Z",
+   "checked": "2026-12-07T19:51:42Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/building-collapse-brooklyn-kills-least-one-injures-10-2026-11-12/": {
    "checked": "2026-11-22T10:14:34Z",
@@ -6049,9 +6170,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/germany-summon-russian-ambassador-after-drone-incident-kyiv-2026-12-03/": {
-   "checked": "2026-12-06T15:46:45Z",
+   "checked": "2026-12-07T19:51:42Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/greeks-strike-over-wages-public-services-2026-11-25/": {
    "checked": "2026-11-28T16:37:09Z",
@@ -6092,6 +6213,11 @@
    "checked": "2026-11-22T10:14:34Z",
    "error": "disallowed by robots.txt",
    "fails": 3
+  },
+  "https://www.reuters.com/world/japan-court-recognises-overseas-same-sex-marriage-first-of-its-kind-ruling-2026-12-04/": {
+   "checked": "2026-12-07T19:51:42Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
   },
   "https://www.reuters.com/world/least-300-italian-schools-evacuated-after-email-bomb-alerts-2026-11-11/": {
    "checked": "2026-11-22T10:14:34Z",
@@ -6688,6 +6814,24 @@
     "title": "At least 5 injured in clashes between banned AL, BNP activists in Madaripur as over 50 crude bombs exploded"
    }
   },
+  "https://www.tbsnews.net/bangladesh/one-killed-25-injured-clash-between-rival-members-supporters-faridpur-1624496": {
+   "checked": "2026-12-07T19:51:42Z",
+   "preview": {
+    "description": "According to local sources, a longstanding dispute had been ongoing between supporters of Kohinur Matubbar and Yusuf Matubbar, president of Ward No 2 Awami League, over onion cultivation on farmland and establishing dominance in the area.",
+    "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2025/12/07/9077771.jpg",
+    "site": "The Business Standard",
+    "title": "One killed, 25 injured in clash over onion cultivation, local dominance in Faridpur"
+   }
+  },
+  "https://www.tbsnews.net/bangladesh/police-clash-sher-e-bangla-agricultural-university-students-dhaka-1624816": {
+   "checked": "2026-12-07T19:51:42Z",
+   "preview": {
+    "description": "Police used water cannons, sound grenades and tear gas to disperse the students, leaving 20-30 people, including teachers and students, reportedly injured.",
+    "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/06/sau_students_clash.jpg",
+    "site": "The Business Standard",
+    "title": "20-30 injured as police clash with SAU students in Agargaon"
+   }
+  },
   "https://www.tbsnews.net/bangladesh/police-garment-workers-clash-kafrul-over-alleged-harassment-female-workers-1606131": {
    "checked": "2026-11-19T19:33:46Z",
    "preview": {
@@ -6769,6 +6913,15 @@
     "title": "RMG workers clash with police despite wage announcement; 400 factories suspend production"
    }
   },
+  "https://www.tbsnews.net/world/south-asia/37-die-95-hospitalised-after-suspected-illicit-liquor-consumption-india-1624016": {
+   "checked": "2026-12-07T19:51:42Z",
+   "preview": {
+    "description": "The state government has also directed the Crime Branch to conduct a separate investigation.",
+    "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2024/09/05/alcohol_liquor.jpg",
+    "site": "The Business Standard",
+    "title": "37 die, 95 hospitalised after suspected illicit liquor consumption in India"
+   }
+  },
   "https://www.telegraph.co.uk/world-news/2026/11/26/china-golf-courses-ccp-western-elites-xi-jinping-corruption/": {
    "checked": "2026-11-27T01:47:24Z",
    "preview": {
@@ -6790,15 +6943,6 @@
     "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/gold%20bars.png",
     "site": "The Daily Star",
     "title": "Singapore launches gold storage service for central banks"
-   }
-  },
-  "https://www.thedailystar.net/news/accidents-and-fires/news/youth-injured-sylhet-market-fire-dies-4339906": {
-   "checked": "2026-12-04T09:44:16Z",
-   "preview": {
-    "description": "Nurul Islam died at Osmani Medical College Hospital after jumping from the eighth floor to escape the blaze",
-    "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/fire-final.JPG",
-    "site": "The Daily Star",
-    "title": "Youth injured in Sylhet market fire dies"
    }
   },
   "https://www.thedailystar.net/news/bangladesh/news/eight-more-die-measles-symptoms-4324846": {
