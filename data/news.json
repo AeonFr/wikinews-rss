@@ -19,7 +19,7 @@
    "headlines": [
     {
      "category": "Armed conflicts and attacks",
-     "html": "Six <a href=\"https://en.wikipedia.org/wiki/Palestinians\">Palestinians</a>, including <a href=\"https://en.wikipedia.org/wiki/Nafez_Sabih\">Nafez Sabih</a> and two children, are killed and nine more injured in an <a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrike</a> against a building in <a href=\"https://en.wikipedia.org/wiki/Gaza_City\">Gaza City</a>, <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip\">Gaza Strip</a>. Sabih is the fifth <a href=\"https://en.wikipedia.org/wiki/Al-Qassam_Brigades\">Al-Qassam Brigades</a>' commander who has been <a href=\"https://en.wikipedia.org/wiki/Targeted_killing_by_Israel\">assassinated</a> since the start of the <a href=\"https://en.wikipedia.org/wiki/Gaza_genocide\">Gaza genocide</a>.",
+     "html": "Six <a href=\"https://en.wikipedia.org/wiki/Palestinians\">Palestinians</a>, including <a href=\"https://en.wikipedia.org/wiki/Nafez_Sabih\">Nafez Sabih</a> and two children, are killed and 9 more are injured in an <a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrike</a> against a building in <a href=\"https://en.wikipedia.org/wiki/Gaza_City\">Gaza City</a>. Sabih is the fifth <a href=\"https://en.wikipedia.org/wiki/Al-Qassam_Brigades\">Al-Qassam Brigades</a>' commander to be <a href=\"https://en.wikipedia.org/wiki/Targeted_killing_by_Israel\">assassinated</a> since the start of the war.",
      "id": "2026-12-06-00b79e4761ec",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_6&action=history",
@@ -42,6 +42,16 @@
         }
        ],
        "url": "https://en.wikipedia.org/wiki/Gaza_war"
+      },
+      {
+       "label": "Gaza genocide",
+       "links": [
+        {
+         "label": "Gaza genocide",
+         "url": "https://en.wikipedia.org/wiki/Gaza_genocide"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Gaza_genocide"
       }
      ]
     }
@@ -52,9 +62,16 @@
     "source": "Al Jazeera",
     "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15463283b3-1796556338.jpg?resize=1920%2C1440"
    },
-   "more_articles": [],
+   "more_articles": [
+    {
+     "extract": "The Gaza genocide is the ongoing, intentional, and systematic destruction of the Palestinian people in the Gaza Strip carried out by Israel during the Gaza war. It encompasses mass killings, including the targeted killing of children (who account for 30% of those killed), deliberate starvation, infliction of serious bodily and mental harm, and prevention of births.",
+     "location": "Israeli-occupied Gaza Strip (Palestine)",
+     "title": "Gaza genocide",
+     "url": "https://en.wikipedia.org/wiki/Gaza_genocide"
+    }
+   ],
    "pub_date": "2026-12-06T15:46:45Z",
-   "title": "Gaza war: Six Palestinians, including Nafez Sabih and two children, are killed and nine more injured in an Israeli airstrike against a building in Gaza City, Gaza Strip."
+   "title": "Gaza genocide: Six Palestinians, including Nafez Sabih and two children, are killed and 9 more are injured in an Israeli airstrike against a building in Gaza City."
   },
   {
    "article": {
@@ -85,14 +102,14 @@
      ],
      "topics": [
       {
-       "label": "Sudanese civil war (2023-present)",
+       "label": "Sudanese civil war",
        "links": [
         {
-         "label": "Sudanese civil war (2023-present)",
-         "url": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023-present)"
+         "label": "Sudanese civil war",
+         "url": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)"
         }
        ],
-       "url": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023-present)"
+       "url": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)"
       }
      ]
     }
@@ -105,11 +122,11 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-06T15:46:45Z",
-   "title": "Sudanese civil war (2023-present): An Ilyushin Il-76TD cargo plane, reportedly belonging to the Rapid Support Forces, is destroyed after landing at Nyala Airport."
+   "title": "Sudanese civil war: An Ilyushin Il-76TD cargo plane, reportedly belonging to the Rapid Support Forces, is destroyed after landing at Nyala Airport."
   },
   {
    "article": {
-    "extract": "Elections for members of the Assembly are being held in Northern Cyprus on 6 December 2026.",
+    "extract": "Elections for members of the Assembly were held in Northern Cyprus on 6 December 2026. The Voters also elected 18 mayors, municipal council members and neighborhood heads.",
     "title": "2026 Northern Cypriot parliamentary election",
     "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election"
    },
@@ -120,7 +137,7 @@
    "headlines": [
     {
      "category": "Politics and elections",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Turkish_Cypriots\">Turkish Cypriots</a> in <a href=\"https://en.wikipedia.org/wiki/Northern_Cyprus\">Northern Cyprus</a> vote in early parliamentary elections for 50 seats of their <a href=\"https://en.wikipedia.org/wiki/Assembly_of_the_Republic_(Northern_Cyprus)\">regional assembly</a>, brought forward due to instability within a <a href=\"https://en.wikipedia.org/wiki/Coalition_government\">coalition government</a> following the <a href=\"https://en.wikipedia.org/wiki/Sinking_of_the_Filo_Jet\">sinking of the <i>Filo Jet</i></a> on 30 August.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Turkish_Cypriots\">Turkish Cypriots</a> in <a href=\"https://en.wikipedia.org/wiki/Northern_Cyprus\">Northern Cyprus</a> vote in early <a href=\"https://en.wikipedia.org/wiki/Elections_in_Northern_Cyprus\">elections</a> for 50 seats of their <a href=\"https://en.wikipedia.org/wiki/Assembly_of_the_Republic_(Northern_Cyprus)\">regional assembly</a>, brought forward due to instability within a <a href=\"https://en.wikipedia.org/wiki/Coalition_government\">coalition government</a> following the <a href=\"https://en.wikipedia.org/wiki/Sinking_of_the_Filo_Jet\">sinking of the <i>Filo Jet</i></a> on 30 August.",
      "id": "2026-12-06-83d1cb70c0aa",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_6&action=history",
@@ -159,7 +176,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-06T15:46:45Z",
-   "title": "2026 Northern Cypriot parliamentary election: Turkish Cypriots in Northern Cyprus vote in early parliamentary elections for 50 seats of their regional assembly, brought forward due to instability within a coalition government following the…"
+   "title": "2026 Northern Cypriot parliamentary election: Turkish Cypriots in Northern Cyprus vote in early elections for 50 seats of their regional assembly, brought forward due to instability within a coalition government following the sinking of the Filo…"
   },
   {
    "article": {
@@ -221,6 +238,272 @@
    "more_articles": [],
    "pub_date": "2026-12-06T15:46:45Z",
    "title": "The parliament of Papua New Guinea rejects the 2019 independence referendum of Bougainville."
+  },
+  {
+   "article": {
+    "extract": "Presidential elections were held in the Gambia on 5 December 2026. Incumbent president Adama Barrow ran for a third term.",
+    "title": "2026 Gambian presidential election",
+    "url": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election"
+   },
+   "categories": [
+    "Politics and elections"
+   ],
+   "group": "2026-12-06-a426ce2cc309",
+   "headlines": [
+    {
+     "category": "Politics and elections",
+     "html": "The electoral commission in <a href=\"https://en.wikipedia.org/wiki/The_Gambia\">the Gambia</a> declares that incumbent <a href=\"https://en.wikipedia.org/wiki/President_of_the_Gambia\">president</a> and <a href=\"https://en.wikipedia.org/wiki/National_People%27s_Party_(The_Gambia)\">National People’s Party</a> leader <a href=\"https://en.wikipedia.org/wiki/Adama_Barrow\">Adama Barrow</a> has won a third term in office, defeating <a href=\"https://en.wikipedia.org/wiki/United_Democratic_Party_(The_Gambia)\">United Democratic Party</a> leader <a href=\"https://en.wikipedia.org/wiki/Ousainou_Darboe\">Ousainou Darboe</a>.",
+     "id": "2026-12-06-a426ce2cc309",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_6&action=history",
+      "title": "Portal:Current events/2026 December 6",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f"
+      },
+      {
+       "name": "APA",
+       "url": "https://apanews.net/barrow-leads-full-gambia-vote-tally-ahead-of-official-declaration/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Gambian presidential election",
+       "links": [
+        {
+         "label": "2026 Gambian presidential election",
+         "url": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Gambian_presidential_election"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-06-a426ce2cc309",
+   "image": {
+    "link": "https://apanews.net/barrow-leads-full-gambia-vote-tally-ahead-of-official-declaration/",
+    "source": "APA",
+    "url": "https://apanews.net/wp-content/uploads/2026/12/900x506_cmsv2_074e2a3a-8d37-50e3-8f44-77b73c0e88d5-10022085.avif"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-06T00:00:00Z",
+   "title": "2026 Gambian presidential election: The electoral commission in the Gambia declares that incumbent president and National People’s Party leader Adama Barrow has won a third term in office, defeating United Democratic Party leader…"
+  },
+  {
+   "article": {
+    "extract": "Legislative elections were held in Israel on 27 October 2026 to elect the 120 members of the 26th Knesset and determine which parties would succeed the 37th government, which is a caretaker government led by Prime Minister Benjamin Netanyahu, and would be replaced by the 38th government. The outgoing 25th Knesset became the first Israeli legislature to complete its full four-year term without early dissolution since 1988, ending the prolonged political crisis of 2018–2022 that saw five consecutive snap elections.",
+    "title": "2026 Israeli legislative election",
+    "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+   },
+   "categories": [
+    "Politics and elections"
+   ],
+   "group": "2026-12-06-8297dbd94e1e",
+   "headlines": [
+    {
+     "category": "Politics and elections",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Yashar_(political_party)\">Yashar</a> politician <a href=\"https://en.wikipedia.org/wiki/Gadi_Eisenkot\">Gadi Eisenkot</a> informs <a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> <a href=\"https://en.wikipedia.org/wiki/President_of_Israel\">president</a> <a href=\"https://en.wikipedia.org/wiki/Isaac_Herzog\">Isaac Herzog</a> that he is in a position to form a <a href=\"https://en.wikipedia.org/wiki/Cabinet_of_Israel\">government</a> in the <a href=\"https://en.wikipedia.org/wiki/Knesset\">Knesset</a> and become <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Israel\">prime minister</a>.",
+     "id": "2026-12-06-8297dbd94e1e",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_6&action=history",
+      "title": "Portal:Current events/2026 December 6",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6"
+     },
+     "sources": [
+      {
+       "name": "Times Now",
+       "url": "https://www.timesnownews.com/world/middle-east/gadi-eisenkot-israel-new-pm-government-formation-confidence-vote-knesset-benjamin-netanyahu-article-156624500"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Israeli legislative election",
+       "links": [
+        {
+         "label": "2026 Israeli legislative election",
+         "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-06-8297dbd94e1e",
+   "image": {
+    "link": "https://www.timesnownews.com/world/middle-east/gadi-eisenkot-israel-new-pm-government-formation-confidence-vote-knesset-benjamin-netanyahu-article-156624500",
+    "source": "Times Now",
+    "url": "https://images.timesnownews.com/thumb/msid-156624502,thumbsize-99347,width-1280,height-720,resizemode-75/156624502.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-06T00:00:00Z",
+   "title": "2026 Israeli legislative election: Yashar politician Gadi Eisenkot informs Israeli president Isaac Herzog that he is in a position to form a government in the Knesset and become prime minister."
+  },
+  {
+   "article": {
+    "extract": "The 2026 FIA Formula One World Championship was a motor racing championship for Formula One cars and the 77th running of the Formula One World Championship. It was recognised by the Fédération Internationale de l'Automobile (FIA), the governing body of international motorsport, as the highest class of competition for open-wheel racing cars.",
+    "title": "2026 Formula One World Championship",
+    "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+   },
+   "categories": [
+    "Sports"
+   ],
+   "group": "2026-12-06-239977daebba",
+   "headlines": [
+    {
+     "category": "Sports",
+     "html": "In <a href=\"https://en.wikipedia.org/wiki/Formula_One_racing\">Formula One racing</a>, <a href=\"https://en.wikipedia.org/wiki/Red_Bull_Racing\">Red Bull Racing</a> driver <a href=\"https://en.wikipedia.org/wiki/Max_Verstappen\">Max Verstappen</a> wins the 2026 <a href=\"https://en.wikipedia.org/wiki/Abu_Dhabi_Grand_Prix\">Abu Dhabi Grand Prix</a> for the sixth time, breaking <a href=\"https://en.wikipedia.org/wiki/Lewis_Hamilton\">Lewis Hamilton</a>'s world record of five wins at the <a href=\"https://en.wikipedia.org/wiki/Yas_Marina_Circuit\">Yas Marina Circuit</a> in <a href=\"https://en.wikipedia.org/wiki/Yas_Island\">Yas Island</a>, <a href=\"https://en.wikipedia.org/wiki/Abu_Dhabi\">Abu Dhabi</a>, <a href=\"https://en.wikipedia.org/wiki/United_Arab_Emirates\">United Arab Emirates</a>.",
+     "id": "2026-12-06-239977daebba",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_6&action=history",
+      "title": "Portal:Current events/2026 December 6",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6"
+     },
+     "sources": [
+      {
+       "name": "ESPN",
+       "url": "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Formula One World Championship",
+       "links": [
+        {
+         "label": "2026 Formula One World Championship",
+         "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      },
+      {
+       "label": "2026 Abu Dhabi Grand Prix",
+       "links": [
+        {
+         "label": "2026 Abu Dhabi Grand Prix",
+         "url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-06-239977daebba",
+   "image": {
+    "link": "https://www.skysports.com/f1/news/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty",
+    "source": "Sky Sports",
+    "url": "https://e0.365dm.com/26/12/1600x900/skysports-max-verstappen-red-bull_7426331.jpg?20261206164025&outputformat=webp"
+   },
+   "more_articles": [
+    {
+     "extract": "The 2026 Abu Dhabi Grand Prix (officially known as the Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026) was a Formula One motor race that was held on 6 December 2026 at the Yas Marina Circuit in Abu Dhabi, United Arab Emirates. It was the twenty-third and final round of the 2026 Formula One World Championship.",
+     "location": "Yas Marina Circuit; Abu Dhabi, United Arab Emirates",
+     "title": "2026 Abu Dhabi Grand Prix",
+     "url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix"
+    }
+   ],
+   "pub_date": "2026-12-06T00:00:00Z",
+   "title": "2026 Abu Dhabi Grand Prix: In Formula One racing, Red Bull Racing driver Max Verstappen wins the 2026 Abu Dhabi Grand Prix for the sixth time, breaking Lewis Hamilton's world record of five wins at the Yas Marina Circuit in…"
+  },
+  {
+   "article": {
+    "extract": "The 2026 FIA Formula One World Championship was a motor racing championship for Formula One cars and the 77th running of the Formula One World Championship. It was recognised by the Fédération Internationale de l'Automobile (FIA), the governing body of international motorsport, as the highest class of competition for open-wheel racing cars.",
+    "title": "2026 Formula One World Championship",
+    "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+   },
+   "categories": [
+    "Sports"
+   ],
+   "group": "2026-12-06-239977daebba",
+   "headlines": [
+    {
+     "category": "Sports",
+     "html": "The 2026 <a href=\"https://en.wikipedia.org/wiki/Formula_One_World_Championship\">Formula One World Championship</a> concludes, with <a href=\"https://en.wikipedia.org/wiki/Mercedes-AMG_Petronas_F1_Team\">Mercedes</a> driver <a href=\"https://en.wikipedia.org/wiki/Kimi_Antonelli\">Kimi Antonelli</a> winning the <a href=\"https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers%27_Champions\">World Drivers' Championship</a> in his second season, the first Italian to do so since <a href=\"https://en.wikipedia.org/wiki/Alberto_Ascari\">Alberto Ascari</a> in 1953. Mercedes also wins the <a href=\"https://en.wikipedia.org/wiki/World_Constructors%27_Championship\">World Constructors' Championship</a>, with <a href=\"https://en.wikipedia.org/wiki/Scuderia_Ferrari\">Ferrari</a> placing second, and Red Bull Racing in third.",
+     "id": "2026-12-06-11c1e4c76886",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_6&action=history",
+      "title": "Portal:Current events/2026 December 6",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6"
+     },
+     "sources": [
+      {
+       "name": "Sky Sports",
+       "url": "https://www.skysports.com/f1/news/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Formula One World Championship",
+       "links": [
+        {
+         "label": "2026 Formula One World Championship",
+         "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-06-11c1e4c76886",
+   "image": {
+    "link": "https://www.skysports.com/f1/news/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty",
+    "source": "Sky Sports",
+    "url": "https://e0.365dm.com/26/12/1600x900/skysports-max-verstappen-red-bull_7426331.jpg?20261206164025&outputformat=webp"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-06T00:00:00Z",
+   "title": "2026 Formula One World Championship: The 2026 Formula One World Championship concludes, with Mercedes driver Kimi Antonelli winning the World Drivers' Championship in his second season, the first Italian to do so since Alberto Ascari in…"
+  },
+  {
+   "article": {
+    "extract": "The 2026 World Aquatics Swimming Championships (25 m) will be the 18th edition of the World Aquatics Swimming Championships (25m), a short course (25-metre pool) swimming competition organized by World Aquatics. The championships are scheduled to take place in Beijing, China from 1 to 6 December 2026.",
+    "title": "2026 World Aquatics Swimming Championships (25 m)",
+    "url": "https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_(25_m)"
+   },
+   "categories": [
+    "Sports"
+   ],
+   "group": "2026-12-06-5a49346ab433",
+   "headlines": [
+    {
+     "category": "Sports",
+     "html": "In <a href=\"https://en.wikipedia.org/wiki/Competitive_swimming\">competitive swimming</a>, <a href=\"https://en.wikipedia.org/wiki/Swimming_in_the_United_States\">American</a> and <a href=\"https://en.wikipedia.org/wiki/Hungary\">Hungarian</a> swimmers break five <a href=\"https://en.wikipedia.org/wiki/List_of_world_records_in_swimming\">world records</a> in <a href=\"https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_(25_m)_%E2%80%93_Women%27s_50_metre_freestyle\">women's 50-metre freestyle</a>, <a href=\"https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_(25_m)_%E2%80%93_Men%27s_200_metre_backstroke\">men's</a> and women's <a href=\"https://en.wikipedia.org/wiki/200_metres_backstroke\">200-metre backstroke</a>, and <a href=\"https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_(25_m)_%E2%80%93_Men%27s_4_%C3%97_100_metre_medley_relay\">men's</a> and <a href=\"https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_(25_m)_%E2%80%93_Women%27s_4_%C3%97_100_metre_medley_relay\">women's 4×100-metre medley relays</a> at the <a href=\"https://en.wikipedia.org/wiki/World_Aquatics_Swimming_Championships_(25m)\">World Aquatics Swimming Championships (25m)</a> in <a href=\"https://en.wikipedia.org/wiki/Beijing\">Beijing</a>, <a href=\"https://en.wikipedia.org/wiki/China\">China</a>.",
+     "id": "2026-12-06-5a49346ab433",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_6&action=history",
+      "title": "Portal:Current events/2026 December 6",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_6"
+     },
+     "sources": [
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/us-sets-four-more-world-short-course-records-dazzling-night-beijing"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 World Aquatics Swimming Championships (25 m)",
+       "links": [
+        {
+         "label": "2026 World Aquatics Swimming Championships (25 m)",
+         "url": "https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_(25_m)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_World_Aquatics_Swimming_Championships_(25_m)"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-06-5a49346ab433",
+   "more_articles": [],
+   "pub_date": "2026-12-06T00:00:00Z",
+   "title": "2026 World Aquatics Swimming Championships (25 m): In competitive swimming, American and Hungarian swimmers break five world records in women's 50-metre freestyle, men's and women's 200-metre backstroke, and men's and women's 4×100-metre medley…"
   },
   {
    "article": {
@@ -419,10 +702,10 @@
    },
    "more_articles": [
     {
-     "extract": "On 4 December 2026, the Reko Diq Mine in Balochistan, Pakistan, was attacked by the Balochistan Liberation Front (BLF).",
+     "extract": "On 4 December 2026, an armed attack was carried out on the workers camp of the Reko Diq copper-gold mining project in Chagai District, Balochistan, Pakistan. The Balochistan Liberation Front (BLF) claimed responsibility for the attack, during which employees, including foreign nationals, were taken hostage.",
      "location": "Reko Diq Mine, Chagai District, Balochistan, Pakistan",
-     "title": "Reko Diq Mine attack",
-     "url": "https://en.wikipedia.org/wiki/Reko_Diq_Mine_attack"
+     "title": "2026 Reko Diq mine attack",
+     "url": "https://en.wikipedia.org/wiki/2026_Reko_Diq_mine_attack"
     }
    ],
    "pub_date": "2026-12-05T00:00:00Z",
@@ -39584,5 +39867,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-06T15:46:45Z"
+ "updated": "2026-12-07T00:20:45Z"
 }

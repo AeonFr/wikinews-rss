@@ -129,6 +129,15 @@
     "title": "Costa Rica News Deadly Bus Crash in Costa Rica Leaves Three Dead, 54 Injured 102926"
    }
   },
+  "https://apanews.net/barrow-leads-full-gambia-vote-tally-ahead-of-official-declaration/": {
+   "checked": "2026-12-07T00:20:45Z",
+   "preview": {
+    "description": "Incumbent President Adama Barrow has been officially declared the winner of The Gambia’s December 5, 2026 Presidential Election by the Independent Electoral Commission (IEC), securing a third term in office.",
+    "image": "https://apanews.net/wp-content/uploads/2026/12/900x506_cmsv2_074e2a3a-8d37-50e3-8f44-77b73c0e88d5-10022085.avif",
+    "site": "APAnews - African Press Agency",
+    "title": "Barrow declared winner of Gambia's presidential elections"
+   }
+  },
   "https://apnews.com/article/afghanistan-school-explosion-843fe51fe82d739eab076b2fbd4d8eb0": {
    "checked": "2026-12-02T02:55:17Z",
    "error": "HTTP 403",
@@ -313,6 +322,11 @@
    "checked": "2026-12-05T15:44:43Z",
    "error": "HTTP 403",
    "fails": 3
+  },
+  "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f": {
+   "checked": "2026-12-07T00:20:45Z",
+   "error": "HTTP 403",
+   "fails": 1
   },
   "https://apnews.com/article/gambia-president-election-marbles-83fafad617e61a00124e8229472a4306": {
    "checked": "2026-12-06T15:46:45Z",
@@ -2036,9 +2050,9 @@
    "fails": 3
   },
   "https://www.afp.com/en/china-tunnel-fire-kills-26-worlds-deadliest-years": {
-   "checked": "2026-12-06T00:12:24Z",
+   "checked": "2026-12-07T00:20:45Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://www.afp.com/en/china-us-russia-issue-declaration-toward-peace-after-first-summit": {
    "checked": "2026-11-22T10:14:34Z",
@@ -2161,9 +2175,9 @@
    "fails": 3
   },
   "https://www.afp.com/en/nauru-imposes-mandatory-hiv-testing-travellers-fiji": {
-   "checked": "2026-12-06T00:12:24Z",
+   "checked": "2026-12-07T00:20:45Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://www.afp.com/en/nvidia-ceo-jensen-huang-resigns": {
    "checked": "2026-11-22T10:14:34Z",
@@ -2259,6 +2273,11 @@
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
    "fails": 3
+  },
+  "https://www.afp.com/en/us-sets-four-more-world-short-course-records-dazzling-night-beijing": {
+   "checked": "2026-12-07T00:20:45Z",
+   "error": "HTTP 403",
+   "fails": 1
   },
   "https://www.afp.com/en/us-withdraws-u17-world-cup-qatar-over-security-fears": {
    "checked": "2026-11-22T10:14:34Z",
@@ -4099,6 +4118,11 @@
    "checked": "2026-12-04T09:44:16Z",
    "error": "no title",
    "fails": 3
+  },
+  "https://www.espn.com/racing/f1/story/_/id/50703550/max-verstappen-abu-dhabi-f1-win": {
+   "checked": "2026-12-07T00:20:45Z",
+   "error": "no title",
+   "fails": 1
   },
   "https://www.espn.com/racing/nascar/story/_/id/50281784/kyle-larson-extends-chase-points-lead-first-nascar-win-talladega-last-lap-scramble": {
    "checked": "2026-11-24T17:54:20Z",
@@ -6100,9 +6124,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-armed-suspects-southern-syria-2026-12-04/": {
-   "checked": "2026-12-06T00:12:24Z",
+   "checked": "2026-12-07T00:20:45Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/middle-east/israeli-strike-kills-three-vehicle-distributing-aid-gaza-witnesses-say-2026-11-21/": {
    "checked": "2026-11-24T17:54:20Z",
@@ -6439,6 +6463,15 @@
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3
+  },
+  "https://www.skysports.com/f1/news/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty": {
+   "checked": "2026-12-07T00:20:45Z",
+   "preview": {
+    "description": "Red Bull and not McLaren secure third place in the teams standings after a five-second penalty for Lando Norris drops him from fourth to fifth place in revised Abu Dhabi result; McLaren say they will explore the possibility of requesting the Right of Review",
+    "image": "https://e0.365dm.com/26/12/1600x900/skysports-max-verstappen-red-bull_7426331.jpg?20261206164025&outputformat=webp",
+    "site": "Sky Sports",
+    "title": "McLaren lose third in 2026 F1 Constructors' Championship to Red Bull after Lando Norris given post-Abu Dhabi GP time penalty"
+   }
   },
   "https://www.skysports.com/racing/video/13605939/sun-goddess-dazzles-in-the-breeders-cup-juvenile-fillies-turf": {
    "checked": "2026-11-21T14:45:33Z",
@@ -7243,6 +7276,15 @@
     "image": "https://images.timesnownews.com/thumb/msid-156612497,thumbsize-1756917,width-1280,height-720,resizemode-75/156612497.jpg",
     "site": "TimesNow",
     "title": "Russia's Shiveluch Volcano Erupts, Sends 10-Km-High Ash Column Into The Sky | Watch"
+   }
+  },
+  "https://www.timesnownews.com/world/middle-east/gadi-eisenkot-israel-new-pm-government-formation-confidence-vote-knesset-benjamin-netanyahu-article-156624500": {
+   "checked": "2026-12-07T00:20:45Z",
+   "preview": {
+    "description": "Gadi Eisenkot plans to present the 38th government to the Knesset for a confidence vote, needing support from 61 lawmakers for a majority., Middle East, Times Now",
+    "image": "https://images.timesnownews.com/thumb/msid-156624502,thumbsize-99347,width-1280,height-720,resizemode-75/156624502.jpg",
+    "site": "TimesNow",
+    "title": "Eisenkot Set To Become Israel's New PM, Ending Netanyahu's 19-Year Rule"
    }
   },
   "https://www.timesofisrael.com/air-force-bombs-entrances-to-underground-hezbollah-missile-site-in-east-lebanon-idf/": {
