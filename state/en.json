@@ -40219,7 +40219,7 @@
    "title": "Balochistan Liberation Front gunmen open fire and take hostages at the Rikodiq Mine in Balochistan, Pakistan, killing eight people, including three foreigners, and wounding 14 more.",
    "topic_articles": [
     {
-     "extract": "On 4 December 2026, an attempted hostage-taking was carried out by the Balochistan Liberation Front (BLF) on the workers' camp of the Reko Diq copper-gold mining project in Chagai District, Balochistan, Pakistan. During the attack, the BLF took employees, including foreign nationals, as hostage.",
+     "extract": "On 4 December 2026, a bombing and attempted hostage-taking were carried out by the Balochistan Liberation Front (BLF) on the workers' camp of the Reko Diq copper-gold mining project in Chagai District, Balochistan, Pakistan. During the attack, the BLF took employees, including foreign nationals, as hostage.",
      "title": "2026 Reko Diq mine attack",
      "url": "https://en.wikipedia.org/wiki/2026_Reko_Diq_mine_attack"
     }
@@ -41580,7 +41580,10 @@
    ]
   },
   "wikipedia:en:2026-12-07:9e87ef00f745": {
+   "article_extract": "The bilateral relations between the neighboring People's Republic of Bangladesh and the Republic of India formally began in 1971 with India's recognition of an independent Bangladesh. Bangladesh and India are common members of SAARC, BIMSTEC, IORA and the Commonwealth.",
+   "article_title": "Bangladesh–India relations",
    "articles": [
+    "Bangladesh–India relations",
     "India",
     "Unmanned aerial vehicle",
     "Airspace",
@@ -41590,15 +41593,18 @@
    "date": "2026-12-07",
    "date_source": "page_date",
    "first_seen": "2026-12-08T18:41:59Z",
+   "group_key": "pageid:3378589",
    "guid": "wikipedia:en:2026-12-07:9e87ef00f745",
    "html": "Nine suspected <a href=\"https://en.wikipedia.org/wiki/India\">Indian</a> <a href=\"https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle\">unmanned aerial vehicles</a> violate <a href=\"https://en.wikipedia.org/wiki/Airspace\">Bangladeshi airspace</a> before retreating following <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Air_Force\">Bangladesh Air Force</a> countermeasures.",
-   "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7",
-   "main_title": null,
+   "link": "https://en.wikipedia.org/wiki/Bangladesh%E2%80%93India_relations",
+   "main_title": "Bangladesh–India relations",
    "order": 20,
    "page": "Portal:Current events/2026 December 7",
    "page_date": "2026-12-07",
+   "pageid": 3378589,
    "pos": 11,
    "pub_date": "2026-12-07T00:00:00Z",
+   "qid": "Q4855501",
    "sources": [
     {
      "name": "The Daily Star",
@@ -41607,16 +41613,29 @@
    ],
    "text": "Nine suspected Indian unmanned aerial vehicles violate Bangladeshi airspace before retreating following Bangladesh Air Force countermeasures.",
    "title": "Nine suspected Indian unmanned aerial vehicles violate Bangladeshi airspace before retreating following Bangladesh Air Force countermeasures.",
-   "topics": []
+   "topics": [
+    {
+     "label": "Bangladesh–India relations",
+     "links": [
+      {
+       "text": "Bangladesh–India relations",
+       "title": "Bangladesh–India relations"
+      }
+     ],
+     "title": "Bangladesh–India relations"
+    }
+   ]
   },
   "wikipedia:en:2026-12-07:ae44d18f7f0d": {
    "article_extract": "The Brazilian drug war is an ongoing conflict fought mainly between police militias, drug cartels and federal (or state) security forces in Brazil.",
    "article_title": "Brazilian drug war",
    "articles": [
     "Brazilian drug war",
+    "Bolivia–Brazil relations",
     "Bolivia",
     "Bolivian National Police",
     "Santa Cruz de la Sierra",
+    "Santa Cruz Department",
     "Brazil",
     "Illegal drug trade",
     "Extradition"
@@ -41627,7 +41646,7 @@
    "first_seen": "2026-12-07T19:51:42Z",
    "group_key": "pageid:70921996",
    "guid": "wikipedia:en:2026-12-07:ae44d18f7f0d",
-   "html": "<a href=\"https://en.wikipedia.org/wiki/Bolivia\">Bolivian</a> <a href=\"https://en.wikipedia.org/wiki/Bolivian_National_Police\">police</a> repel an attack by 32 gunmen on a hospital in <a href=\"https://en.wikipedia.org/wiki/Santa_Cruz_de_la_Sierra\">Santa Cruz de la Sierra</a> aimed at freeing <a href=\"https://en.wikipedia.org/wiki/Brazil\">Brazilian</a> <a href=\"https://en.wikipedia.org/wiki/Illegal_drug_trade\">drug trafficker</a> Engri Junior de Almeida Maia, who remains in police custody pending <a href=\"https://en.wikipedia.org/wiki/Extradition\">extradition</a>.",
+   "html": "<a href=\"https://en.wikipedia.org/wiki/Bolivia\">Bolivian</a> <a href=\"https://en.wikipedia.org/wiki/Bolivian_National_Police\">police</a> repel an attack by 32 gunmen on a hospital in <a href=\"https://en.wikipedia.org/wiki/Santa_Cruz_de_la_Sierra\">Santa Cruz de la Sierra</a>, <a href=\"https://en.wikipedia.org/wiki/Santa_Cruz_Department\">Santa Cruz Department</a>, aimed at freeing <a href=\"https://en.wikipedia.org/wiki/Brazil\">Brazilian</a> <a href=\"https://en.wikipedia.org/wiki/Illegal_drug_trade\">drug trafficker</a> Engri Junior de Almeida Maia, who remains in police custody pending <a href=\"https://en.wikipedia.org/wiki/Extradition\">extradition</a>.",
    "link": "https://en.wikipedia.org/wiki/Brazilian_drug_war",
    "main_title": "Brazilian drug war",
    "order": 11,
@@ -41643,15 +41662,26 @@
      "url": "https://www.afp.com/en/gunmen-attack-bolivia-clinic-failed-bid-free-brazil-crime-boss"
     }
    ],
-   "text": "Bolivian police repel an attack by 32 gunmen on a hospital in Santa Cruz de la Sierra aimed at freeing Brazilian drug trafficker Engri Junior de Almeida Maia, who remains in police custody pending extradition.",
-   "title": "Bolivian police repel an attack by 32 gunmen on a hospital in Santa Cruz de la Sierra aimed at freeing Brazilian drug trafficker Engri Junior de Almeida Maia, who remains in police custody pending…",
+   "text": "Bolivian police repel an attack by 32 gunmen on a hospital in Santa Cruz de la Sierra, Santa Cruz Department, aimed at freeing Brazilian drug trafficker Engri Junior de Almeida Maia, who remains in police custody pending extradition.",
+   "title": "Bolivian police repel an attack by 32 gunmen on a hospital in Santa Cruz de la Sierra, Santa Cruz Department, aimed at freeing Brazilian drug trafficker Engri Junior de Almeida Maia, who remains in…",
+   "topic_articles": [
+    {
+     "extract": "Bolivia–Brazil relations are the bilateral relations between Bolivia and Brazil. Both countries are members of the Latin American Integration Association, Organization of American States and United Nations.",
+     "title": "Bolivia–Brazil relations",
+     "url": "https://en.wikipedia.org/wiki/Bolivia%E2%80%93Brazil_relations"
+    }
+   ],
    "topics": [
     {
-     "label": "Brazilian drug war",
+     "label": "Brazilian drug war, Bolivia–Brazil relations",
      "links": [
       {
        "text": "Brazilian drug war",
        "title": "Brazilian drug war"
+      },
+      {
+       "text": "Bolivia–Brazil relations",
+       "title": "Bolivia–Brazil relations"
       }
      ],
      "title": "Brazilian drug war"
@@ -41744,6 +41774,7 @@
    "articles": [
     "Mexican drug war",
     "Shootout",
+    "National Guard (Mexico)",
     "Concordia, Sinaloa",
     "Sinaloa",
     "Mexico"
@@ -41754,7 +41785,7 @@
    "first_seen": "2026-12-08T18:41:59Z",
    "group_key": "pageid:8442323",
    "guid": "wikipedia:en:2026-12-07:c1275fea75a1",
-   "html": "Eight gunmen of the <i>Los Chapito</i> gang are killed and two more arrested during a <a href=\"https://en.wikipedia.org/wiki/Shootout\">shootout</a> with security forces <a href=\"https://en.wikipedia.org/wiki/Concordia,_Sinaloa\">Concordia</a>, <a href=\"https://en.wikipedia.org/wiki/Sinaloa\">Sinaloa</a>, <a href=\"https://en.wikipedia.org/wiki/Mexico\">Mexico</a>.",
+   "html": "Eight gunmen of the <i>Los Chapito</i> gang are killed and two more arrested during a <a href=\"https://en.wikipedia.org/wiki/Shootout\">shootout</a> with <a href=\"https://en.wikipedia.org/wiki/National_Guard_(Mexico)\">security forces</a> in <a href=\"https://en.wikipedia.org/wiki/Concordia,_Sinaloa\">Concordia</a>, <a href=\"https://en.wikipedia.org/wiki/Sinaloa\">Sinaloa</a>, <a href=\"https://en.wikipedia.org/wiki/Mexico\">Mexico</a>.",
    "link": "https://en.wikipedia.org/wiki/Mexican_drug_war",
    "main_title": "Mexican drug war",
    "order": 14,
@@ -41770,8 +41801,8 @@
      "url": "https://www.elfinanciero.com.mx/estados/2026/12/06/operativo-en-concordia-sinaloa-abaten-a-8-agresores-y-detienen-a-2-personas-ligadas-a-los-chapitos/"
     }
    ],
-   "text": "Eight gunmen of the Los Chapito gang are killed and two more arrested during a shootout with security forces Concordia, Sinaloa, Mexico.",
-   "title": "Eight gunmen of the Los Chapito gang are killed and two more arrested during a shootout with security forces Concordia, Sinaloa, Mexico.",
+   "text": "Eight gunmen of the Los Chapito gang are killed and two more arrested during a shootout with security forces in Concordia, Sinaloa, Mexico.",
+   "title": "Eight gunmen of the Los Chapito gang are killed and two more arrested during a shootout with security forces in Concordia, Sinaloa, Mexico.",
    "topics": [
     {
      "label": "Mexican drug war",
@@ -41894,7 +41925,7 @@
    "date_source": "page_date",
    "first_seen": "2026-12-08T18:41:59Z",
    "guid": "wikipedia:en:2026-12-07:dbfec0417b59",
-   "html": "Seven people are killed, including four children, and another is injured in an <a href=\"https://en.wikipedia.org/wiki/Arson_attack\">arson attack</a> at a <a href=\"https://en.wikipedia.org/wiki/Population_transfer\">resettlement</a> area in <a href=\"https://en.wikipedia.org/wiki/Mabalacat\">Mabalacat</a>, <a href=\"https://en.wikipedia.org/wiki/Pampanga\">Pampanga</a>, <a href=\"https://en.wikipedia.org/wiki/Philippines\">Philippines</a>.",
+   "html": "Seven people, including four children, are killed, and another person is injured in an <a href=\"https://en.wikipedia.org/wiki/Arson_attack\">arson attack</a> at a <a href=\"https://en.wikipedia.org/wiki/Population_transfer\">resettlement</a> area in <a href=\"https://en.wikipedia.org/wiki/Mabalacat\">Mabalacat</a>, <a href=\"https://en.wikipedia.org/wiki/Pampanga\">Pampanga</a>, <a href=\"https://en.wikipedia.org/wiki/Philippines\">Philippines</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7",
    "main_title": null,
    "order": 21,
@@ -41908,8 +41939,8 @@
      "url": "https://newsinfo.inquirer.net/2353960/7-dead-including-4-kids-in-mabalacat-city-arso/"
     }
    ],
-   "text": "Seven people are killed, including four children, and another is injured in an arson attack at a resettlement area in Mabalacat, Pampanga, Philippines.",
-   "title": "Seven people are killed, including four children, and another is injured in an arson attack at a resettlement area in Mabalacat, Pampanga, Philippines.",
+   "text": "Seven people, including four children, are killed, and another person is injured in an arson attack at a resettlement area in Mabalacat, Pampanga, Philippines.",
+   "title": "Seven people, including four children, are killed, and another person is injured in an arson attack at a resettlement area in Mabalacat, Pampanga, Philippines.",
    "topics": []
   },
   "wikipedia:en:2026-12-07:ed2010302923": {
@@ -41929,7 +41960,14 @@
    "date_source": "page_date",
    "first_seen": "2026-12-08T18:41:59Z",
    "guid": "wikipedia:en:2026-12-07:ed2010302923",
-   "html": "<a href=\"https://en.wikipedia.org/wiki/United_States\">American</a> <a href=\"https://en.wikipedia.org/wiki/Mass_media_in_the_United_States\">mass media</a> corporation <a href=\"https://en.wikipedia.org/wiki/The_New_York_Times_Company\">The New York Times</a> agrees to <a href=\"https://en.wikipedia.org/wiki/Mergers_and_acquisitions\">acquire</a> the <a href=\"https://en.wikipedia.org/wiki/New_Zealand\">New Zealand</a>-based online <a href=\"https://en.wikipedia.org/wiki/Social_cataloging_application\">social cataloguing</a> platform <a href=\"https://en.wikipedia.org/wiki/Letterboxd\">Letterboxd</a> for <a href=\"https://en.wikipedia.org/wiki/United_States_dollar\">US$</a>330 million (<a href=\"https://en.wikipedia.org/wiki/New_Zealand_dollar\">NZ$</a>610 million). The transaction is expected to conclude in early 2027.",
+   "highlighted_articles": [
+    {
+     "extract": "The New York Times Company is an American mass media corporation that publishes The New York Times and its associated publications such as The New York Times International Edition and other media properties. The New York Times Company's headquarters are in the New York Times Building, a building in Manhattan, New York City.",
+     "title": "The New York Times Company",
+     "url": "https://en.wikipedia.org/wiki/The_New_York_Times_Company"
+    }
+   ],
+   "html": "<a href=\"https://en.wikipedia.org/wiki/United_States\">American</a> <a href=\"https://en.wikipedia.org/wiki/Mass_media_in_the_United_States\">mass media</a> corporation <i><a href=\"https://en.wikipedia.org/wiki/The_New_York_Times_Company\">The New York Times</a></i> agrees to <a href=\"https://en.wikipedia.org/wiki/Mergers_and_acquisitions\">acquire</a> the <a href=\"https://en.wikipedia.org/wiki/New_Zealand\">New Zealand</a>-based online <a href=\"https://en.wikipedia.org/wiki/Social_cataloging_application\">social cataloguing</a> platform <a href=\"https://en.wikipedia.org/wiki/Letterboxd\">Letterboxd</a> for <a href=\"https://en.wikipedia.org/wiki/United_States_dollar\">US$</a>330 million (<a href=\"https://en.wikipedia.org/wiki/New_Zealand_dollar\">NZ$</a>610 million). The transaction is expected to conclude in early 2027.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7",
    "main_title": null,
    "order": 15,
@@ -42167,7 +42205,7 @@
    "date_source": "page_date",
    "first_seen": "2026-12-08T18:41:59Z",
    "guid": "wikipedia:en:2026-12-08:747fd5d03185",
-   "html": "<a href=\"https://en.wikipedia.org/wiki/Ulrich_Siegmund\">Ulrich Siegmund</a> of <a href=\"https://en.wikipedia.org/wiki/Alternative_for_Germany\">Alternative for Germany</a> is elected <a href=\"https://en.wikipedia.org/wiki/Minister-President_of_Saxony-Anhalt\">Minister-President of Saxony-Anhalt</a>. He is the first AfD politician to lead any German state.",
+   "html": "<a href=\"https://en.wikipedia.org/wiki/Ulrich_Siegmund\">Ulrich Siegmund</a> of <a href=\"https://en.wikipedia.org/wiki/Alternative_for_Germany\">Alternative for Germany</a> is elected <a href=\"https://en.wikipedia.org/wiki/Minister-President_of_Saxony-Anhalt\">Minister-President of Saxony-Anhalt</a>. He is the first far-right politician to lead a German state since 1945.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8",
    "main_title": null,
    "order": 8,
@@ -42181,7 +42219,7 @@
      "url": "https://www.sueddeutsche.de/politik/sachsen-anhalt-wahl-2026-live-news-ministerpraesident-landtag-siegmund-afd-cdu-spd-li.3591920"
     }
    ],
-   "text": "Ulrich Siegmund of Alternative for Germany is elected Minister-President of Saxony-Anhalt. He is the first AfD politician to lead any German state.",
+   "text": "Ulrich Siegmund of Alternative for Germany is elected Minister-President of Saxony-Anhalt. He is the first far-right politician to lead a German state since 1945.",
    "title": "Ulrich Siegmund of Alternative for Germany is elected Minister-President of Saxony-Anhalt.",
    "topics": []
   },
@@ -43091,5 +43129,5 @@
    "topics": []
   }
  },
- "updated": "2026-12-08T18:41:59Z"
+ "updated": "2026-12-08T19:56:14Z"
 }

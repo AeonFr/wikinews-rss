@@ -288,9 +288,9 @@
    "fails": 3
   },
   "https://apnews.com/article/ecuador-weather-rain-killed-landslide-floods-9a8270468783af0cc55ecb676e629dd6": {
-   "checked": "2026-12-07T19:51:42Z",
+   "checked": "2026-12-08T19:56:14Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://apnews.com/article/egypt-train-crash-giza-collision-cairo-injuries-4ad591268ce015d85ae302e22185b235": {
    "checked": "2026-11-22T10:14:34Z",
@@ -383,9 +383,9 @@
    "fails": 3
   },
   "https://apnews.com/article/human-zoo-france-french-guiana-amerindians-buried-ba673d96190188f6fbc9d45da8132a14": {
-   "checked": "2026-12-07T19:51:42Z",
+   "checked": "2026-12-08T19:56:14Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://apnews.com/article/india-parliament-delimitation-modi-boundaries-election-gerrymandering-8cc0a99f68b8a9b778668dc35bf1d019": {
    "checked": "2026-12-06T15:46:45Z",
@@ -393,9 +393,9 @@
    "fails": 3
   },
   "https://apnews.com/article/indonesia-malang-market-collapse-dfdc4c4d8009dd37ae5d5cd070f2fe23": {
-   "checked": "2026-12-07T19:51:42Z",
+   "checked": "2026-12-08T19:56:14Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://apnews.com/article/indonesia-papua-military-separatist-insurgent-clashes-8db42b956da9c91183cb512b4b4fabbe": {
    "checked": "2026-12-05T15:44:43Z",
@@ -503,9 +503,9 @@
    "fails": 3
   },
   "https://apnews.com/article/nigeria-violence-armed-groups-attacks-plateau-a27bd454afce7a198d914b284e4707c0": {
-   "checked": "2026-12-07T19:51:42Z",
+   "checked": "2026-12-08T19:56:14Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95": {
    "checked": "2026-12-04T09:44:16Z",
@@ -663,9 +663,9 @@
    "fails": 3
   },
   "https://apnews.com/article/somalia-baidoa-clashes-south-west-state-3f9ac1de3b8a7dc8ef6d35a648807776": {
-   "checked": "2026-12-07T19:51:42Z",
+   "checked": "2026-12-08T19:56:14Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://apnews.com/article/somalia-clashes-baidoa-shabab-19ad64e111f10a0b29a2f5e74007099e": {
    "checked": "2026-12-08T18:41:59Z",
@@ -1318,9 +1318,11 @@
    }
   },
   "https://english.news.cn/20261207/2ab2652017004a75b8c98d1e49072238/c.html": {
-   "checked": "2026-12-07T19:51:42Z",
-   "error": "no title",
-   "fails": 1
+   "checked": "2026-12-08T19:56:14Z",
+   "preview": {
+    "description": "10 killed, over 40 injured as bus overturns in S. Morocco-",
+    "title": "10 killed, over 40 injured as bus overturns in S. Morocco"
+   }
   },
   "https://english.news.cn/20261208/848cfb59f7fe4e4bab54adf7804228a3/c.html": {
    "checked": "2026-12-08T18:41:59Z",
@@ -1415,9 +1417,9 @@
    }
   },
   "https://ilkha.com/english/world/trnc-voters-to-head-to-polls-for-parliamentary-and-local-elections-580337": {
-   "checked": "2026-12-07T19:51:42Z",
+   "checked": "2026-12-08T19:56:14Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://indianexpress.com/article/explained/explained-culture/miss-universe-2026-controversies-ownership-judging-five-problems-10977410/": {
    "checked": "2026-11-28T15:39:14Z",
@@ -2201,9 +2203,9 @@
    "fails": 3
   },
   "https://www.afp.com/en/gunmen-attack-bolivia-clinic-failed-bid-free-brazil-crime-boss": {
-   "checked": "2026-12-07T19:51:42Z",
+   "checked": "2026-12-08T19:56:14Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://www.afp.com/en/hong-kong-activist-joshua-wong-given-10-more-years-collusion": {
    "checked": "2026-11-22T23:39:34Z",
@@ -2281,9 +2283,9 @@
    "fails": 3
   },
   "https://www.afp.com/en/odermatt-takes-giant-slalom-title-beaver-creek": {
-   "checked": "2026-12-07T19:51:42Z",
+   "checked": "2026-12-08T19:56:14Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://www.afp.com/en/palestinian-activist-khalil-returns-columbia-after-us-detention": {
    "checked": "2026-11-23T18:24:10Z",
@@ -2301,9 +2303,9 @@
    "fails": 3
   },
   "https://www.afp.com/en/pilot-who-dropped-leaflets-over-cuba-missing-after-crash-us-media": {
-   "checked": "2026-12-07T19:51:42Z",
+   "checked": "2026-12-08T19:56:14Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://www.afp.com/en/polls-close-china-critic-close-election-race-taipei-mayor": {
    "checked": "2026-12-02T02:55:17Z",
@@ -3175,9 +3177,9 @@
    "fails": 3
   },
   "https://www.arabnews.com/world/sri-lanka-arrests-120-in-chinese-backed-scam-crackdown-3015406": {
-   "checked": "2026-12-07T19:51:42Z",
+   "checked": "2026-12-08T19:56:14Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://www.arabnews.com/world/uganda-withdrawing-troops-from-somalia-in-blow-to-anti-extremist-mission-3009438": {
    "checked": "2026-11-22T23:39:34Z",
@@ -5494,14 +5496,14 @@
    "fails": 3
   },
   "https://www.newagebd.net/post/country/325756/20-sau-students-injured-in-clash-with-police": {
-   "checked": "2026-12-07T19:51:42Z",
+   "checked": "2026-12-08T19:56:14Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://www.newagebd.net/post/country/325782/another-victim-of-sylhet-shopping-mall-fire-dies-death-toll-reaches-three": {
-   "checked": "2026-12-07T19:51:42Z",
+   "checked": "2026-12-08T19:56:14Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://www.newagebd.net/post/law-order/324473/petrol-bomb-hurled-at-residence-of-ma-malek-mp-in-sylhet": {
    "checked": "2026-12-02T02:55:17Z",
@@ -5939,9 +5941,9 @@
    "fails": 3
   },
   "https://www.reuters.com/sports/odermatt-beats-pinheiro-braathen-beaver-creek-giant-slalom-win-sets-swiss-record-2026-12-06/": {
-   "checked": "2026-12-07T19:51:42Z",
+   "checked": "2026-12-08T19:56:14Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/sports/tennis/alcaraz-charges-past-world-number-one-zverev-clinch-atp-finals-title-2026-11-22/": {
    "checked": "2026-11-25T18:12:36Z",
@@ -6339,9 +6341,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/japan-court-recognises-overseas-same-sex-marriage-first-of-its-kind-ruling-2026-12-04/": {
-   "checked": "2026-12-07T19:51:42Z",
+   "checked": "2026-12-08T19:56:14Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/least-300-italian-schools-evacuated-after-email-bomb-alerts-2026-11-11/": {
    "checked": "2026-11-22T10:14:34Z",
