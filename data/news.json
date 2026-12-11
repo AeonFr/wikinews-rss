@@ -7,6 +7,426 @@
  "stories": [
   {
    "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the \"Axis of Resistance\", which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed attacks and conflicts"
+   ],
+   "group": "2026-12-11-54b086f9ac05",
+   "headlines": [
+    {
+     "category": "Armed attacks and conflicts",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> attacks kill eight people and injure 18 in <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip\">Gaza</a>.",
+     "id": "2026-12-11-54b086f9ac05",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_11&action=history",
+      "title": "Portal:Current events/2026 December 11",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://aje.news/vryjwf?update=5235178"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Gaza war, Gaza genocide",
+       "links": [
+        {
+         "label": "Gaza war",
+         "url": "https://en.wikipedia.org/wiki/Gaza_war"
+        },
+        {
+         "label": "Gaza genocide",
+         "url": "https://en.wikipedia.org/wiki/Gaza_genocide"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Gaza_war"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-11-54b086f9ac05",
+   "image": {
+    "link": "https://aje.news/vryjwf?update=5235178",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26324612330274-1796111802.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [
+    {
+     "extract": "The Gaza war is an armed conflict in the Gaza Strip and Israel, fought as part of the unresolved Israeli–Palestinian and Gaza–Israel conflicts. The war began on 7 October 2023, when Palestinian militant group Hamas led an attack on Israel, in which 1,195 Israelis and foreign nationals were killed and 251 were taken hostage.",
+     "location": "Gaza Strip and Israel",
+     "title": "Gaza war",
+     "url": "https://en.wikipedia.org/wiki/Gaza_war"
+    },
+    {
+     "extract": "The Gaza genocide is the ongoing, intentional, and systematic destruction of the Palestinian people in the Gaza Strip carried out by Israel during the Gaza war. It encompasses mass killings, including the targeted killing of children (who account for 30% of those killed), deliberate starvation, infliction of serious bodily and mental harm, and prevention of births.",
+     "location": "Israeli-occupied Gaza Strip (Palestine)",
+     "title": "Gaza genocide",
+     "url": "https://en.wikipedia.org/wiki/Gaza_genocide"
+    }
+   ],
+   "pub_date": "2026-12-11T19:42:43Z",
+   "title": "Gaza war, Gaza genocide: Israeli attacks kill eight people and injure 18 in Gaza."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-11-f2d24a355006",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "A <a href=\"https://en.wikipedia.org/wiki/Bell_412\">Bell 412</a> helicopter of the Somali Armed Forces crashed near <a href=\"https://en.wikipedia.org/wiki/Baidoa\">Baidoa</a>, Somalia. 13 people were killed.",
+     "id": "2026-12-11-f2d24a355006",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_11&action=history",
+      "title": "Portal:Current events/2026 December 11",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11"
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/africa/thirteen-people-die-somalia-after-helicopter-crash-defence-ministry-says-2026-12-11/"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-11-f2d24a355006",
+   "more_articles": [],
+   "pub_date": "2026-12-11T19:42:43Z",
+   "title": "A Bell 412 helicopter of the Somali Armed Forces crashed near Baidoa, Somalia."
+  },
+  {
+   "article": {
+    "extract": "The 2026 Australian cyberattacks are an ongoing series of cyberattacks and data breaches targeting Australian companies, healthcare providers, and government agencies in late 2026. Between late November and mid-December 2026, more than 20 organisations reported unauthorised data access or service disruptions, affecting millions of residents.",
+    "location": "Australia",
+    "title": "2026 Australian cyberattacks",
+    "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
+   },
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-11-66474aca2fba",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Bunnings\">Bunnings</a> announces 70,000 customers' records have been hacked.",
+     "id": "2026-12-11-66474aca2fba",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_11&action=history",
+      "title": "Portal:Current events/2026 December 11",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11"
+     },
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Australian cyberattacks",
+       "links": [
+        {
+         "label": "2026 Australian cyberattacks",
+         "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-11-66474aca2fba",
+   "image": {
+    "link": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+    "source": "The Guardian",
+    "url": "https://i.guim.co.uk/img/media/2a97f735d6e90e45fd0c7ff8e12a4ea850373cac/110_0_4336_3471/master/4336.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=15e2fdd86764820aa97ea8aca8993900"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-11T19:42:43Z",
+   "title": "2026 Australian cyberattacks: Bunnings announces 70,000 customers' records have been hacked."
+  },
+  {
+   "article": {
+    "extract": "A special election took place on 11 December 2026, during a plenary session of the People's Consultative Assembly (MPR). The election will determine the successor to Vice President Gibran Rakabuming Raka, who submitted his resignation on 12 November 2026, leaving the vice-presidential position vacant for the remainder of the 2024–2029 presidential term.",
+    "title": "2026 Indonesian vice-presidential election",
+    "url": "https://en.wikipedia.org/wiki/2026_Indonesian_vice-presidential_election"
+   },
+   "categories": [
+    "Politics and elections"
+   ],
+   "group": "2026-12-11-ad1659b3034e",
+   "headlines": [
+    {
+     "category": "Politics and elections",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Indonesia\">Indonesian</a> <a href=\"https://en.wikipedia.org/wiki/Ministry_of_Agriculture_(Indonesia)\">agricultural minister</a> <a href=\"https://en.wikipedia.org/wiki/Andi_Amran_Sulaiman\">Andi Amran Sulaiman</a> is elected as <a href=\"https://en.wikipedia.org/wiki/Vice_President_of_Indonesia\">vice president</a> by the <a href=\"https://en.wikipedia.org/wiki/People%27s_Consultative_Assembly\">People's Consultative Assembly</a>.",
+     "id": "2026-12-11-ad1659b3034e",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_11&action=history",
+      "title": "Portal:Current events/2026 December 11",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/indonesia-prabowo-widodo-parliament-raka-943d5190d8b067e78798542813d91e45"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Indonesian vice-presidential election",
+       "links": [
+        {
+         "label": "2026 Indonesian vice-presidential election",
+         "url": "https://en.wikipedia.org/wiki/2026_Indonesian_vice-presidential_election"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Indonesian_vice-presidential_election"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-11-ad1659b3034e",
+   "more_articles": [],
+   "pub_date": "2026-12-11T19:42:43Z",
+   "title": "2026 Indonesian vice-presidential election: Indonesian agricultural minister Andi Amran Sulaiman is elected as vice president by the People's Consultative Assembly."
+  },
+  {
+   "article": {
+    "extract": "In January 2023, Indian wrestlers began protesting for investigation into allegations of sexual harassment of female wrestlers by Brij Bhushan Sharan Singh during his tenure as the president of the Wrestling Federation of India (WFI). The female wrestler complainants accused Bhushan of groping, touching their breasts and navels without consent, stalking, intimidation, and demanding \"sexual favours\" in exchange for professional help, all of which led to a \"shared sense of fear and trauma\" among the women wrestlers.",
+    "location": "Jantar Mantar, New Delhi, India",
+    "title": "2023 Indian wrestlers' protest",
+    "url": "https://en.wikipedia.org/wiki/2023_Indian_wrestlers%27_protest"
+   },
+   "categories": [
+    "Sports"
+   ],
+   "group": "2026-12-11-04026911a0f6",
+   "headlines": [
+    {
+     "category": "Sports",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Wrestling_Federation_of_India\">Wrestling Federation</a> of <a href=\"https://en.wikipedia.org/wiki/India\">India</a> suspends <a href=\"https://en.wikipedia.org/wiki/Wrestling_in_India\">wrestler</a> <a href=\"https://en.wikipedia.org/wiki/Vinesh_Phogat\">Vinesh Phogat</a>, who led protests against its leadership in 2023, for six months over disciplinary matters, including her failure to meet weight requirements at the <a href=\"https://en.wikipedia.org/wiki/2024_Summer_Olympics\">2024 Summer Olympics</a>.",
+     "id": "2026-12-11-04026911a0f6",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_11&action=history",
+      "title": "Portal:Current events/2026 December 11",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11"
+     },
+     "sources": [
+      {
+       "name": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261211-indian-wrestler-who-spearheaded-protests-banned-for-six-months"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2023 Indian wrestlers' protest",
+       "links": [
+        {
+         "label": "2023 Indian wrestlers' protest",
+         "url": "https://en.wikipedia.org/wiki/2023_Indian_wrestlers'_protest"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2023_Indian_wrestlers'_protest"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-11-04026911a0f6",
+   "image": {
+    "link": "https://www.france24.com/en/live-news/20261211-indian-wrestler-who-spearheaded-protests-banned-for-six-months",
+    "source": "AFP via France 24",
+    "url": "https://s.france24.com/media/display/545dd918-f52d-11f1-bfc2-f11af202405b/w:1280/p:16x9/b8f7ec9db78cf728d55d83294de273190e42aacf.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-11T19:42:43Z",
+   "title": "2023 Indian wrestlers' protest: The Wrestling Federation of India suspends wrestler Vinesh Phogat, who led protests against its leadership in 2023, for six months over disciplinary matters, including her failure to meet weight…"
+  },
+  {
+   "article": {
+    "extract": "The 2026–27 Grand Prix of Figure Skating is a series of senior international competitions organized by the International Skating Union that will be held from October 2026 to December 2026. Medals will be awarded in men's singles, women's singles, pair skating, and ice dance.",
+    "title": "2026–27 ISU Grand Prix of Figure Skating",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_ISU_Grand_Prix_of_Figure_Skating"
+   },
+   "categories": [
+    "Sports"
+   ],
+   "group": "2026-12-11-9408832b7075",
+   "headlines": [
+    {
+     "category": "Sports",
+     "html": "In <a href=\"https://en.wikipedia.org/wiki/Figure_skating\">figure skating</a>, <a href=\"https://en.wikipedia.org/wiki/Ilia_Malinin\">Ilia Malinin</a> of the <a href=\"https://en.wikipedia.org/wiki/Figure_skating_in_the_United_States\">United States</a> wins his fourth consecutive <a href=\"https://en.wikipedia.org/wiki/ISU_Grand_Prix_Final\">ISU Grand Prix Final</a> men's singles title in <a href=\"https://en.wikipedia.org/wiki/Chongqing\">Chongqing</a>, <a href=\"https://en.wikipedia.org/wiki/China\">China</a>, with 298.23 points, equalling compatriot <a href=\"https://en.wikipedia.org/wiki/Nathan_Chen\">Nathan Chen</a>'s record of ten consecutive <a href=\"https://en.wikipedia.org/wiki/ISU_Grand_Prix_of_Figure_Skating\">Grand Prix</a> victories.",
+     "id": "2026-12-11-9408832b7075",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_11&action=history",
+      "title": "Portal:Current events/2026 December 11",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11"
+     },
+     "sources": [
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/malinin-reprises-signature-quad-axel-win-isu-grand-prix-final"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026–27 ISU Grand Prix of Figure Skating",
+       "links": [
+        {
+         "label": "2026–27 ISU Grand Prix of Figure Skating",
+         "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_ISU_Grand_Prix_of_Figure_Skating"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_ISU_Grand_Prix_of_Figure_Skating"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-11-9408832b7075",
+   "more_articles": [],
+   "pub_date": "2026-12-11T19:42:43Z",
+   "title": "2026–27 ISU Grand Prix of Figure Skating: In figure skating, Ilia Malinin of the United States wins his fourth consecutive ISU Grand Prix Final men's singles title in Chongqing, China, with 298.23 points, equalling compatriot Nathan Chen's…"
+  },
+  {
+   "article": {
+    "extract": "The World Chess Championship 2026 was a chess match to determine the World Chess Champion. It was played between the defending champion, Gukesh Dommaraju, and the challenger, Javokhir Sindarov, the winner of the Candidates Tournament 2026.",
+    "title": "World Chess Championship 2026",
+    "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-8682d8e48bd7",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Javokhir_Sindarov\">Javokhir Sindarov</a> defeats <a href=\"https://en.wikipedia.org/wiki/Gukesh_Dommaraju\">Gukesh Dommaraju</a> to win <b><a href=\"https://en.wikipedia.org/wiki/World_Chess_Championship_2026\">the World Chess Championship</a></b>.",
+     "id": "topic-8682d8e48bd7",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-8682d8e48bd7",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-11T19:42:43Z",
+   "title": "Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship."
+  },
+  {
+   "article": {
+    "extract": "The Game Awards 2026 was an award show honoring the best video games of 2026. It was the thirteenth show hosted by Geoff Keighley, creator and producer of the Game Awards, and held with a live audience at the Peacock Theater in Los Angeles, California, and live streamed across online platforms globally on December 10, 2026.",
+    "title": "The Game Awards 2026",
+    "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-b96058c01808",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "<i><a href=\"https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI\">Grand Theft Auto VI</a></i> wins eight awards, including <a href=\"https://en.wikipedia.org/wiki/The_Game_Award_for_Game_of_the_Year\">Game of the Year</a>, at <b><a href=\"https://en.wikipedia.org/wiki/The_Game_Awards_2026\">the Game Awards</a></b>.",
+     "id": "topic-b96058c01808",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-b96058c01808",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-11T19:42:43Z",
+   "title": "Grand Theft Auto VI wins eight awards, including Game of the Year, at the Game Awards."
+  },
+  {
+   "article": {
+    "extract": "Gad \"Gadi\" Eisenkot (born 19 May 1960) is an Israeli politician and former military officer who has served as Prime Minister of Israel since 10 December 2026. He was the 21st chief of staff of the Israel Defense Forces (IDF) from 2015 to 2019, before entering politics.",
+    "title": "Gadi Eisenkot",
+    "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-812abd1137e5",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "<b><a href=\"https://en.wikipedia.org/wiki/Gadi_Eisenkot\">Gadi Eisenkot</a></b> becomes <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Israel\">Prime Minister of Israel</a> following <a href=\"https://en.wikipedia.org/wiki/2026_Israeli_legislative_election\">a general election</a> and the formation of <a href=\"https://en.wikipedia.org/wiki/Thirty-eighth_government_of_Israel\">a coalition government</a>.",
+     "id": "topic-812abd1137e5",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-812abd1137e5",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-11T19:42:43Z",
+   "title": "Gadi Eisenkot becomes Prime Minister of Israel following a general election and the formation of a coalition government."
+  },
+  {
+   "article": {
+    "extract": "2001 Mars Odyssey is an inactive robotic spacecraft orbiting the planet Mars. The project was developed by NASA, and contracted out to Lockheed Martin, with an expected cost for the entire mission of US$297 million.",
+    "title": "2001 Mars Odyssey",
+    "url": "https://en.wikipedia.org/wiki/2001_Mars_Odyssey"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-5148cb3b809c",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "The <i><b><a href=\"https://en.wikipedia.org/wiki/2001_Mars_Odyssey\">Mars Odyssey</a></b></i> spacecraft is switched off after running out of <a href=\"https://en.wikipedia.org/wiki/Monopropellant\">propellent</a>, ending its mission after 25 years.",
+     "id": "topic-5148cb3b809c",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-5148cb3b809c",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-11T19:42:43Z",
+   "title": "The Mars Odyssey spacecraft is switched off after running out of propellent, ending its mission after 25 years."
+  },
+  {
+   "article": {
     "extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in early November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
     "location": "Bangladesh",
     "title": "2026 Bangladesh political violence",
@@ -167,7 +587,7 @@
   },
   {
    "article": {
-    "extract": "Legislative elections were held in Israel on 27 October 2026 to elect the 120 members of the 26th Knesset and determine which parties would succeed the 37th government, which is a caretaker government led by Prime Minister Benjamin Netanyahu, and was replaced by the 38th government on 10 December. The outgoing 25th Knesset became the first Israeli legislature to complete its full four-year term without early dissolution since 1988, ending the prolonged political crisis of 2018–2022 that saw five consecutive snap elections.",
+    "extract": "Legislative elections were held in Israel on 27 October 2026 to elect the 120 members of the 26th Knesset and determine which parties would succeed the 37th government, which was led by Benjamin Netanyahu. The 38th government, led by Gadi Eisenkot, passed a confidence vote and was formed on 10 December.",
     "title": "2026 Israeli legislative election",
     "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
    },
@@ -297,7 +717,7 @@
    "headlines": [
     {
      "category": "Sports",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Javokhir_Sindarov\">Javokhir Sindarov</a> defeats <a href=\"https://en.wikipedia.org/wiki/Gukesh_Dommaraju\">Gukesh Dommaraju</a> to win the <a href=\"https://en.wikipedia.org/wiki/World_Chess_Championship\">World Chess Championship</a> with the score 7½-5½, becoming the 19th undisputed chess world champion.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Javokhir_Sindarov\">Javokhir Sindarov</a> defeats <a href=\"https://en.wikipedia.org/wiki/Gukesh_Dommaraju\">Gukesh Dommaraju</a> to win the <a href=\"https://en.wikipedia.org/wiki/World_Chess_Championship\">World Chess Championship</a> with the score 7½-5½, becoming the 19th undisputed <a href=\"https://en.wikipedia.org/wiki/Chess\">chess</a> world champion.",
      "id": "2026-12-10-f70defeb0632",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_10&action=history",
@@ -362,6 +782,7 @@
    "kind": "topic",
    "more_articles": [],
    "pub_date": "2026-12-10T23:00:08Z",
+   "retired": true,
    "title": "American comic book writer Frank Miller dies at the age of 69."
   },
   {
@@ -392,7 +813,58 @@
    "kind": "topic",
    "more_articles": [],
    "pub_date": "2026-12-10T23:00:08Z",
+   "retired": true,
    "title": "The World Meteorological Organization declares the current El Niño as the strongest El Niño since modern records began in 1950."
+  },
+  {
+   "article": {
+    "extract": "The Game Awards 2026 was an award show honoring the best video games of 2026. It was the thirteenth show hosted by Geoff Keighley, creator and producer of the Game Awards, and held with a live audience at the Peacock Theater in Los Angeles, California, and live streamed across online platforms globally on December 10, 2026.",
+    "title": "The Game Awards 2026",
+    "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
+   },
+   "categories": [
+    "Arts and culture"
+   ],
+   "group": "2026-12-10-e958370f7284",
+   "headlines": [
+    {
+     "category": "Arts and culture",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/The_Game_Awards\">The Game Awards</a> takes place at the <a href=\"https://en.wikipedia.org/wiki/Peacock_Theater\">Peacock Theater</a> in <a href=\"https://en.wikipedia.org/wiki/Los_Angeles\">Los Angeles</a>, <a href=\"https://en.wikipedia.org/wiki/California\">California</a>, <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a>, with <a href=\"https://en.wikipedia.org/wiki/Rockstar_Games\">Rockstar Games</a>' <i><a href=\"https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI\">Grand Theft Auto VI</a></i> winning eight awards, including <a href=\"https://en.wikipedia.org/wiki/The_Game_Award_for_Game_of_the_Year\">Game of the Year</a>, from nine nominations.",
+     "id": "2026-12-10-e958370f7284",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_10&action=history",
+      "title": "Portal:Current events/2026 December 10",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10"
+     },
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.com/news/articles/cwz0k2rrz3g3o"
+      }
+     ],
+     "topics": [
+      {
+       "label": "The Game Awards 2026",
+       "links": [
+        {
+         "label": "The Game Awards 2026",
+         "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-10-e958370f7284",
+   "image": {
+    "link": "https://www.bbc.com/news/articles/cwz0k2rrz3g3o",
+    "source": "BBC News",
+    "url": "https://ichef.bbci.co.uk/news/1024/branded_news/84ee/live/6861e370-f53a-11f1-8195-9b194497d3ab.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-10T00:00:00Z",
+   "title": "The Game Awards 2026: The Game Awards takes place at the Peacock Theater in Los Angeles, California, United States, with Rockstar Games' Grand Theft Auto VI winning eight awards, including Game of the Year, from nine…"
   },
   {
    "article": {
@@ -550,7 +1022,7 @@
   },
   {
    "article": {
-    "extract": "The 2026–2027 El Niño is an ongoing El Niño event, with its onset declared on 2 June 2026 by the World Meteorological Organization (WMO). It is the strongest El Niño on record, with it being classified as a \"very strong El Niño\", also known as a Super El Niño, and occasionally called a \"behemoth\" El Niño.",
+    "extract": "The 2026–2027 El Niño is an ongoing El Niño event, with its onset declared on 2 June 2026 by the World Meteorological Organization (WMO). It is the strongest El Niño on record, with it being classified as a \"very strong El Niño\", also known as a Super El Niño.",
     "title": "2026–2027 El Niño event",
     "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event"
    },
@@ -902,7 +1374,110 @@
    "kind": "topic",
    "more_articles": [],
    "pub_date": "2026-12-09T21:16:34Z",
+   "retired": true,
    "title": "Adama Barrow wins re-election to a third consecutive term in the Gambian presidential election."
+  },
+  {
+   "article": {
+    "extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in early November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
+    "location": "Bangladesh",
+    "title": "2026 Bangladesh political violence",
+    "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-09-62467106095a",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Three <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Police\">police</a> officers are injured in a <a href=\"https://en.wikipedia.org/wiki/Brick\">brick</a> and <a href=\"https://en.wikipedia.org/wiki/Stone_throwing\">stone throwing</a> attack by <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Chhatra_League\">Chhatra League</a> and <a href=\"https://en.wikipedia.org/wiki/Awami_League\">Awami League</a> supporters during an arrest raid in <a href=\"https://en.wikipedia.org/wiki/Kanaighat_Upazila\">Kanaighat Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Sylhet_District\">Sylhet District</a>, <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a>.",
+     "id": "2026-12-09-62467106095a",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_9&action=history",
+      "title": "Portal:Current events/2026 December 9",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9"
+     },
+     "sources": [
+      {
+       "name": "The Business Standard",
+       "url": "https://www.tbsnews.net/bangladesh/3-police-injured-attack-during-operation-arrest-chhatra-league-leader-sylhet-1628866"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Bangladesh political violence",
+       "links": [
+        {
+         "label": "2026 Bangladesh political violence",
+         "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-09-62467106095a",
+   "image": {
+    "link": "https://www.tbsnews.net/bangladesh/3-police-injured-attack-during-operation-arrest-chhatra-league-leader-sylhet-1628866",
+    "source": "The Business Standard",
+    "url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/10/sylhet_kanaighat_thana_091226_01.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-09T00:00:00Z",
+   "title": "2026 Bangladesh political violence: Three police officers are injured in a brick and stone throwing attack by Chhatra League and Awami League supporters during an arrest raid in Kanaighat Upazila, Sylhet District, Bangladesh."
+  },
+  {
+   "article": {
+    "extract": "The 2026 Australian cyberattacks are an ongoing series of cyberattacks and data breaches targeting Australian companies, healthcare providers, and government agencies in late 2026. Between late November and mid-December 2026, more than 20 organisations reported unauthorised data access or service disruptions, affecting millions of residents.",
+    "location": "Australia",
+    "title": "2026 Australian cyberattacks",
+    "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
+   },
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-09-690bd4e39ee5",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "Attacks continue with the <a href=\"https://en.wikipedia.org/wiki/National_Australia_Bank\">National Australia Bank</a> brought offline for five hours.",
+     "id": "2026-12-09-690bd4e39ee5",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_9&action=history",
+      "title": "Portal:Current events/2026 December 9",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9"
+     },
+     "sources": [
+      {
+       "name": "The Sydney Morning Herald",
+       "url": "https://www.smh.com.au/national/australia-hacks-live-updates-woolworths-australia-post-nab-all-hit-by-cyberattacks-in-same-week-as-nation-s-online-security-crisis-deepens-20261210-p61lb6.html"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Australian cyberattacks",
+       "links": [
+        {
+         "label": "2026 Australian cyberattacks",
+         "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-09-690bd4e39ee5",
+   "image": {
+    "link": "https://www.smh.com.au/national/australia-hacks-live-updates-woolworths-australia-post-nab-all-hit-by-cyberattacks-in-same-week-as-nation-s-online-security-crisis-deepens-20261210-p61lb6.html",
+    "source": "The Sydney Morning Herald",
+    "url": "https://static.ffx.io/images/$zoom_0.2111%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Cf_auto/cade4d07180e9ef041f12e46db9f360400ab508f"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-09T00:00:00Z",
+   "title": "2026 Australian cyberattacks: Attacks continue with the National Australia Bank brought offline for five hours."
   },
   {
    "article": {
@@ -1148,7 +1723,7 @@
   },
   {
    "article": {
-    "extract": "The 2026–2027 El Niño is an ongoing El Niño event, with its onset declared on 2 June 2026 by the World Meteorological Organization (WMO). It is the strongest El Niño on record, with it being classified as a \"very strong El Niño\", also known as a Super El Niño, and occasionally called a \"behemoth\" El Niño.",
+    "extract": "The 2026–2027 El Niño is an ongoing El Niño event, with its onset declared on 2 June 2026 by the World Meteorological Organization (WMO). It is the strongest El Niño on record, with it being classified as a \"very strong El Niño\", also known as a Super El Niño.",
     "title": "2026–2027 El Niño event",
     "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event"
    },
@@ -1192,7 +1767,12 @@
    "title": "2026–2027 El Niño event: The Japan Meteorological Agency reports central Tokyo's highest annual rainfall since measurements began in 1875, reaching 2,230 mm (88 in) in 2026 and exceeding the previous record set in 1938."
   },
   {
-   "article": null,
+   "article": {
+    "extract": "The 2026 Australian cyberattacks are an ongoing series of cyberattacks and data breaches targeting Australian companies, healthcare providers, and government agencies in late 2026. Between late November and mid-December 2026, more than 20 organisations reported unauthorised data access or service disruptions, affecting millions of residents.",
+    "location": "Australia",
+    "title": "2026 Australian cyberattacks",
+    "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
+   },
    "categories": [
     "Law and crime"
    ],
@@ -1213,7 +1793,18 @@
        "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
       }
      ],
-     "topics": []
+     "topics": [
+      {
+       "label": "2026 Australian cyberattacks",
+       "links": [
+        {
+         "label": "2026 Australian cyberattacks",
+         "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
+      }
+     ]
     }
    ],
    "id": "2026-12-08-cfb068198104",
@@ -1224,10 +1815,15 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-08T18:41:59Z",
-   "title": "Australia Post announces five million customers' and 335,000 employees' details have been leaked in a cyberattack."
+   "title": "2026 Australian cyberattacks: Australia Post announces five million customers' and 335,000 employees' details have been leaked in a cyberattack."
   },
   {
-   "article": null,
+   "article": {
+    "extract": "The 2026 Australian cyberattacks are an ongoing series of cyberattacks and data breaches targeting Australian companies, healthcare providers, and government agencies in late 2026. Between late November and mid-December 2026, more than 20 organisations reported unauthorised data access or service disruptions, affecting millions of residents.",
+    "location": "Australia",
+    "title": "2026 Australian cyberattacks",
+    "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
+   },
    "categories": [
     "Law and crime"
    ],
@@ -1248,7 +1844,18 @@
        "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
       }
      ],
-     "topics": []
+     "topics": [
+      {
+       "label": "2026 Australian cyberattacks",
+       "links": [
+        {
+         "label": "2026 Australian cyberattacks",
+         "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
+      }
+     ]
     }
    ],
    "id": "2026-12-08-99b1556443b5",
@@ -1259,7 +1866,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-08T18:41:59Z",
-   "title": "Australian supermarket chain Woolworths is hit by its second cyberattack in a week, bringing down its website and app."
+   "title": "2026 Australian cyberattacks: Australian supermarket chain Woolworths is hit by its second cyberattack in a week, bringing down its website and app."
   },
   {
    "article": null,
@@ -1826,6 +2433,7 @@
    "kind": "topic",
    "more_articles": [],
    "pub_date": "2026-12-07T19:51:42Z",
+   "retired": true,
    "title": "Riots in Western New Guinea erupt following the killing of a pro-independence protester by a mob in Kendari, leaving 62 people dead."
   },
   {
@@ -2151,7 +2759,7 @@
   },
   {
    "article": {
-    "extract": "The 2026–2027 El Niño is an ongoing El Niño event, with its onset declared on 2 June 2026 by the World Meteorological Organization (WMO). It is the strongest El Niño on record, with it being classified as a \"very strong El Niño\", also known as a Super El Niño, and occasionally called a \"behemoth\" El Niño.",
+    "extract": "The 2026–2027 El Niño is an ongoing El Niño event, with its onset declared on 2 June 2026 by the World Meteorological Organization (WMO). It is the strongest El Niño on record, with it being classified as a \"very strong El Niño\", also known as a Super El Niño.",
     "title": "2026–2027 El Niño event",
     "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event"
    },
@@ -2874,7 +3482,7 @@
   },
   {
    "article": {
-    "extract": "The 2026–2027 El Niño is an ongoing El Niño event, with its onset declared on 2 June 2026 by the World Meteorological Organization (WMO). It is the strongest El Niño on record, with it being classified as a \"very strong El Niño\", also known as a Super El Niño, and occasionally called a \"behemoth\" El Niño.",
+    "extract": "The 2026–2027 El Niño is an ongoing El Niño event, with its onset declared on 2 June 2026 by the World Meteorological Organization (WMO). It is the strongest El Niño on record, with it being classified as a \"very strong El Niño\", also known as a Super El Niño.",
     "title": "2026–2027 El Niño event",
     "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event"
    },
@@ -3193,7 +3801,7 @@
   },
   {
    "article": {
-    "extract": "Legislative elections were held in Israel on 27 October 2026 to elect the 120 members of the 26th Knesset and determine which parties would succeed the 37th government, which is a caretaker government led by Prime Minister Benjamin Netanyahu, and was replaced by the 38th government on 10 December. The outgoing 25th Knesset became the first Israeli legislature to complete its full four-year term without early dissolution since 1988, ending the prolonged political crisis of 2018–2022 that saw five consecutive snap elections.",
+    "extract": "Legislative elections were held in Israel on 27 October 2026 to elect the 120 members of the 26th Knesset and determine which parties would succeed the 37th government, which was led by Benjamin Netanyahu. The 38th government, led by Gadi Eisenkot, passed a confidence vote and was formed on 10 December.",
     "title": "2026 Israeli legislative election",
     "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
    },
@@ -3635,7 +4243,7 @@
    },
    "more_articles": [
     {
-     "extract": "On 4 December 2026, a bombing and attempted hostage-taking were carried out by the Balochistan Liberation Front (BLF) on the workers' camp of the Reko Diq copper-gold mining project in Chagai District, Balochistan, Pakistan. During the attack, the BLF took employees, including foreign nationals, as hostage.",
+     "extract": "On 4 December 2026, a bombing and attempted hostage-taking were carried out by the terrorist group Balochistan Liberation Front (BLF) on the workers' camp of the Reko Diq copper-gold mining project in Chagai District, Balochistan, Pakistan. During the attack, the BLF took employees, including foreign nationals, as hostage.",
      "location": "Reko Diq Mine, Chagai District, Balochistan, Pakistan",
      "title": "2026 Reko Diq mine attack",
      "url": "https://en.wikipedia.org/wiki/2026_Reko_Diq_mine_attack"
@@ -42891,5 +43499,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-10T23:00:08Z"
+ "updated": "2026-12-11T19:42:43Z"
 }
