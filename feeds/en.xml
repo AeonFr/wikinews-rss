@@ -2,7 +2,7 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>Wikipedia Current events</title>
-    <link>https://aeonfr.github.io/wikinews-rss</link>
+    <link>https://wikinews.francanobr.com</link>
     <description>News items from Wikipedia's Portal:Current events, one item per entry of the daily pages. Text from Wikipedia contributors, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). (history: https://en.wikipedia.org/w/index.php?title=Portal:Current_events&amp;action=history)</description>
     <language>en</language>
     <copyright>Text from Wikipedia contributors, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).</copyright>
@@ -10,10 +10,10 @@
     <generator>wikipedia-noticias-rss</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
-    <atom:link href="https://aeonfr.github.io/wikinews-rss/feeds/en.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://wikinews.francanobr.com/feeds/en.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Gaza war, Gaza genocide: Israeli attacks kill eight people and injure 18 in Gaza.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-11-54b086f9ac05/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-11-54b086f9ac05/</link>
       <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Israel"&gt;Israeli&lt;/a&gt; attacks kill eight people and injure 18 in &lt;a href="https://en.wikipedia.org/wiki/Gaza_Strip"&gt;Gaza&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://aje.news/vryjwf?update=5235178"&gt;Al Jazeera&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"&gt;Middle Eastern crisis&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/Gaza_war"&gt;Gaza war&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Gaza_genocide"&gt;Gaza genocide&lt;/a&gt;&lt;/p&gt;
@@ -25,7 +25,7 @@
     </item>
     <item>
       <title>A Bell 412 helicopter of the Somali Armed Forces crashed near Baidoa, Somalia.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-11-f2d24a355006/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-11-f2d24a355006/</link>
       <description>&lt;p&gt;A &lt;a href="https://en.wikipedia.org/wiki/Bell_412"&gt;Bell 412&lt;/a&gt; helicopter of the Somali Armed Forces crashed near &lt;a href="https://en.wikipedia.org/wiki/Baidoa"&gt;Baidoa&lt;/a&gt;, Somalia. 13 people were killed.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.reuters.com/world/africa/thirteen-people-die-somalia-after-helicopter-crash-defence-ministry-says-2026-12-11/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11"&gt;Portal:Current events/2026 December 11&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_11&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
@@ -35,7 +35,7 @@
     </item>
     <item>
       <title>2026 Australian cyberattacks: Bunnings announces 70,000 customers' records have been hacked.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-11-66474aca2fba/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-11-66474aca2fba/</link>
       <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Bunnings"&gt;Bunnings&lt;/a&gt; announces 70,000 customers' records have been hacked.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day"&gt;The Guardian&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"&gt;2026 Australian cyberattacks&lt;/a&gt;&lt;/p&gt;
@@ -47,7 +47,7 @@
     </item>
     <item>
       <title>2026 Indonesian vice-presidential election: Indonesian agricultural minister Andi Amran Sulaiman is elected as vice president by the People's Consultative Assembly.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-11-ad1659b3034e/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-11-ad1659b3034e/</link>
       <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Indonesia"&gt;Indonesian&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Ministry_of_Agriculture_(Indonesia)"&gt;agricultural minister&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Andi_Amran_Sulaiman"&gt;Andi Amran Sulaiman&lt;/a&gt; is elected as &lt;a href="https://en.wikipedia.org/wiki/Vice_President_of_Indonesia"&gt;vice president&lt;/a&gt; by the &lt;a href="https://en.wikipedia.org/wiki/People%27s_Consultative_Assembly"&gt;People's Consultative Assembly&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://apnews.com/article/indonesia-prabowo-widodo-parliament-raka-943d5190d8b067e78798542813d91e45"&gt;AP&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Indonesian_vice-presidential_election"&gt;2026 Indonesian vice-presidential election&lt;/a&gt;&lt;/p&gt;
@@ -59,7 +59,7 @@
     </item>
     <item>
       <title>2023 Indian wrestlers' protest: The Wrestling Federation of India suspends wrestler Vinesh Phogat, who led protests against its leadership in 2023, for six months over disciplinary matters, including her failure to meet weight…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-11-04026911a0f6/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-11-04026911a0f6/</link>
       <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/Wrestling_Federation_of_India"&gt;Wrestling Federation&lt;/a&gt; of &lt;a href="https://en.wikipedia.org/wiki/India"&gt;India&lt;/a&gt; suspends &lt;a href="https://en.wikipedia.org/wiki/Wrestling_in_India"&gt;wrestler&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Vinesh_Phogat"&gt;Vinesh Phogat&lt;/a&gt;, who led protests against its leadership in 2023, for six months over disciplinary matters, including her failure to meet weight requirements at the &lt;a href="https://en.wikipedia.org/wiki/2024_Summer_Olympics"&gt;2024 Summer Olympics&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.france24.com/en/live-news/20261211-indian-wrestler-who-spearheaded-protests-banned-for-six-months"&gt;AFP via France 24&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2023_Indian_wrestlers&amp;#x27;_protest"&gt;2023 Indian wrestlers' protest&lt;/a&gt;&lt;/p&gt;
@@ -71,7 +71,7 @@
     </item>
     <item>
       <title>2026–27 ISU Grand Prix of Figure Skating: In figure skating, Ilia Malinin of the United States wins his fourth consecutive ISU Grand Prix Final men's singles title in Chongqing, China, with 298.23 points, equalling compatriot Nathan Chen's…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-11-9408832b7075/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-11-9408832b7075/</link>
       <description>&lt;p&gt;In &lt;a href="https://en.wikipedia.org/wiki/Figure_skating"&gt;figure skating&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Ilia_Malinin"&gt;Ilia Malinin&lt;/a&gt; of the &lt;a href="https://en.wikipedia.org/wiki/Figure_skating_in_the_United_States"&gt;United States&lt;/a&gt; wins his fourth consecutive &lt;a href="https://en.wikipedia.org/wiki/ISU_Grand_Prix_Final"&gt;ISU Grand Prix Final&lt;/a&gt; men's singles title in &lt;a href="https://en.wikipedia.org/wiki/Chongqing"&gt;Chongqing&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/China"&gt;China&lt;/a&gt;, with 298.23 points, equalling compatriot &lt;a href="https://en.wikipedia.org/wiki/Nathan_Chen"&gt;Nathan Chen&lt;/a&gt;'s record of ten consecutive &lt;a href="https://en.wikipedia.org/wiki/ISU_Grand_Prix_of_Figure_Skating"&gt;Grand Prix&lt;/a&gt; victories.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.afp.com/en/malinin-reprises-signature-quad-axel-win-isu-grand-prix-final"&gt;AFP&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026%E2%80%9327_ISU_Grand_Prix_of_Figure_Skating"&gt;2026–27 ISU Grand Prix of Figure Skating&lt;/a&gt;&lt;/p&gt;
@@ -83,7 +83,7 @@
     </item>
     <item>
       <title>Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/topic-8682d8e48bd7/</link>
+      <link>https://wikinews.francanobr.com/articles/topic-8682d8e48bd7/</link>
       <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Javokhir_Sindarov"&gt;Javokhir Sindarov&lt;/a&gt; defeats &lt;a href="https://en.wikipedia.org/wiki/Gukesh_Dommaraju"&gt;Gukesh Dommaraju&lt;/a&gt; to win &lt;b&gt;&lt;a href="https://en.wikipedia.org/wiki/World_Chess_Championship_2026"&gt;the World Chess Championship&lt;/a&gt;&lt;/b&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events"&gt;Portal:Current events&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">wikipedia:en:topic:8682d8e48bd7</guid>
@@ -92,7 +92,7 @@
     </item>
     <item>
       <title>Grand Theft Auto VI wins eight awards, including Game of the Year, at the Game Awards.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/topic-b96058c01808/</link>
+      <link>https://wikinews.francanobr.com/articles/topic-b96058c01808/</link>
       <description>&lt;p&gt;&lt;i&gt;&lt;a href="https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"&gt;Grand Theft Auto VI&lt;/a&gt;&lt;/i&gt; wins eight awards, including &lt;a href="https://en.wikipedia.org/wiki/The_Game_Award_for_Game_of_the_Year"&gt;Game of the Year&lt;/a&gt;, at &lt;b&gt;&lt;a href="https://en.wikipedia.org/wiki/The_Game_Awards_2026"&gt;the Game Awards&lt;/a&gt;&lt;/b&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events"&gt;Portal:Current events&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">wikipedia:en:topic:b96058c01808</guid>
@@ -101,7 +101,7 @@
     </item>
     <item>
       <title>Gadi Eisenkot becomes Prime Minister of Israel following a general election and the formation of a coalition government.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/topic-812abd1137e5/</link>
+      <link>https://wikinews.francanobr.com/articles/topic-812abd1137e5/</link>
       <description>&lt;p&gt;&lt;b&gt;&lt;a href="https://en.wikipedia.org/wiki/Gadi_Eisenkot"&gt;Gadi Eisenkot&lt;/a&gt;&lt;/b&gt; becomes &lt;a href="https://en.wikipedia.org/wiki/Prime_Minister_of_Israel"&gt;Prime Minister of Israel&lt;/a&gt; following &lt;a href="https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"&gt;a general election&lt;/a&gt; and the formation of &lt;a href="https://en.wikipedia.org/wiki/Thirty-eighth_government_of_Israel"&gt;a coalition government&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events"&gt;Portal:Current events&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">wikipedia:en:topic:812abd1137e5</guid>
@@ -110,7 +110,7 @@
     </item>
     <item>
       <title>The Mars Odyssey spacecraft is switched off after running out of propellent, ending its mission after 25 years.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/topic-5148cb3b809c/</link>
+      <link>https://wikinews.francanobr.com/articles/topic-5148cb3b809c/</link>
       <description>&lt;p&gt;The &lt;i&gt;&lt;b&gt;&lt;a href="https://en.wikipedia.org/wiki/2001_Mars_Odyssey"&gt;Mars Odyssey&lt;/a&gt;&lt;/b&gt;&lt;/i&gt; spacecraft is switched off after running out of &lt;a href="https://en.wikipedia.org/wiki/Monopropellant"&gt;propellent&lt;/a&gt;, ending its mission after 25 years.&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events"&gt;Portal:Current events&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">wikipedia:en:topic:5148cb3b809c</guid>
@@ -119,7 +119,7 @@
     </item>
     <item>
       <title>2026 Bangladesh political violence: A Jubo Dal leader is shot dead, while several vehicles and four houses belonging to Bangladesh Jamaat-e-Islami leaders are looted and set on fire in Ishwardi Upazila, Pabna District, Bangladesh…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-10-bde2d6b758ba/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-10-bde2d6b758ba/</link>
       <description>&lt;p&gt;A &lt;a href="https://en.wikipedia.org/wiki/Bangladesh_Jatiotabadi_Jubo_Dal"&gt;Jubo Dal&lt;/a&gt; leader is shot dead, while several vehicles and four houses belonging to &lt;a href="https://en.wikipedia.org/wiki/Bangladesh_Jamaat-e-Islami"&gt;Bangladesh Jamaat-e-Islami&lt;/a&gt; leaders are &lt;a href="https://en.wikipedia.org/wiki/Looting"&gt;looted&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Arson"&gt;set on fire&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Ishwardi_Upazila"&gt;Ishwardi Upazila&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Pabna_District"&gt;Pabna District&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Bangladesh"&gt;Bangladesh&lt;/a&gt;, following a &lt;a href="https://en.wikipedia.org/wiki/Shootout"&gt;gunfight&lt;/a&gt; over the local &lt;a href="https://en.wikipedia.org/wiki/Sand_mining"&gt;sand business&lt;/a&gt; between &lt;a href="https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party"&gt;Bangladesh Nationalist Party&lt;/a&gt;, Jamaat-e-Islami, and &lt;a href="https://en.wikipedia.org/wiki/Awami_League"&gt;Awami League&lt;/a&gt;-backed groups.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://observerbd.com/news/612590"&gt;The Daily Observer&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"&gt;2026 Bangladesh political violence&lt;/a&gt;&lt;/p&gt;
@@ -131,7 +131,7 @@
     </item>
     <item>
       <title>Gaza humanitarian crisis: Three Palestinians are killed, including a child, and 40 more are rescued after two structures collapse in Gaza City amid heavy rains.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-10-73498f994205/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-10-73498f994205/</link>
       <description>&lt;p&gt;Three &lt;a href="https://en.wikipedia.org/wiki/Palestinians"&gt;Palestinians&lt;/a&gt; are killed, including a child, and 40 more are rescued after two structures collapse in &lt;a href="https://en.wikipedia.org/wiki/Gaza_City"&gt;Gaza City&lt;/a&gt; amid heavy rains.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://aje.news/kmds9h?update=5230940"&gt;Al Jazeera&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Gaza_humanitarian_crisis"&gt;Gaza humanitarian crisis&lt;/a&gt;&lt;/p&gt;
@@ -143,7 +143,7 @@
     </item>
     <item>
       <title>Eritrea–United Kingdom relations, English Channel illegal migrant crossings: British home secretary Shabana Mahmood bans Eritrean nationals from entering the UK after the Eritrean government refused to take back failed asylum seekers.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-10-12a7d64ba9ae/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-10-12a7d64ba9ae/</link>
       <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/United_Kingdom"&gt;British&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Home_secretary"&gt;home secretary&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Shabana_Mahmood"&gt;Shabana Mahmood&lt;/a&gt; bans &lt;a href="https://en.wikipedia.org/wiki/Eritrea"&gt;Eritrean&lt;/a&gt; nationals from entering the UK after the &lt;a href="https://en.wikipedia.org/wiki/Eritrean_government"&gt;Eritrean government&lt;/a&gt; refused to take back failed &lt;a href="https://en.wikipedia.org/wiki/Asylum_seeker"&gt;asylum seekers&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.bbc.co.uk/news/articles/cw772ynrdl03o"&gt;BBC News&lt;/a&gt;, &lt;a href="https://edition.cnn.com/2026/12/10/africa/uk-bans-visitors-from-eritrea-intl"&gt;CNN&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Eritrea%E2%80%93United_Kingdom_relations"&gt;Eritrea–United Kingdom relations&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/English_Channel_illegal_migrant_crossings_(2018%E2%80%93present)"&gt;English Channel illegal migrant crossings&lt;/a&gt;&lt;/p&gt;
@@ -155,7 +155,7 @@
     </item>
     <item>
       <title>2026 Israeli legislative election: Gadi Eisenkot becomes prime minister of Israel, ousting Benjamin Netanyahu in a narrow vote in the Knesset.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-10-7b513e63526e/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-10-7b513e63526e/</link>
       <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Gadi_Eisenkot"&gt;Gadi Eisenkot&lt;/a&gt; becomes &lt;a href="https://en.wikipedia.org/wiki/Prime_minister_of_Israel"&gt;prime minister&lt;/a&gt; of &lt;a href="https://en.wikipedia.org/wiki/Israel"&gt;Israel&lt;/a&gt;, ousting &lt;a href="https://en.wikipedia.org/wiki/Benjamin_Netanyahu"&gt;Benjamin Netanyahu&lt;/a&gt; in a narrow vote in the &lt;a href="https://en.wikipedia.org/wiki/Knesset"&gt;Knesset&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates/"&gt;The Guardian&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"&gt;2026 Israeli legislative election&lt;/a&gt;&lt;/p&gt;
@@ -167,17 +167,19 @@
     </item>
     <item>
       <title>Canadian prime minister Mark Carney announces the establishment of Canada's first foreign intelligence service, expanding the Canadian Security Intelligence Service's mandate to gather intelligence…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-10-3cd0eb6ff954/</link>
-      <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Prime_Minister_of_Canada"&gt;Canadian prime minister&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Mark_Carney"&gt;Mark Carney&lt;/a&gt; announces the establishment of &lt;a href="https://en.wikipedia.org/wiki/Canada"&gt;Canada&lt;/a&gt;'s first foreign &lt;a href="https://en.wikipedia.org/wiki/Intelligence_service"&gt;intelligence service&lt;/a&gt;, expanding the &lt;a href="https://en.wikipedia.org/wiki/Canadian_Security_Intelligence_Service"&gt;Canadian Security Intelligence Service&lt;/a&gt;'s mandate to gather intelligence abroad on geopolitical and economic matters and reduce dependence on the &lt;a href="https://en.wikipedia.org/wiki/United_States"&gt;United States&lt;/a&gt;' &lt;a href="https://en.wikipedia.org/wiki/Central_Intelligence_Agency"&gt;Central Intelligence Agency&lt;/a&gt;.&lt;/p&gt;
+      <link>https://wikinews.francanobr.com/articles/2026-12-10-3cd0eb6ff954/</link>
+      <description>&lt;p&gt;&lt;a href="https://www.afp.com/en/canada-launch-foreign-intel-service-carney-says"&gt;&lt;img src="https://www.afp.com/sites/default/files/afp-stories/0ee20b7c8669b78b3a7bb1d2e2106fac-0-hi.jpg" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: AFP&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Prime_Minister_of_Canada"&gt;Canadian prime minister&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Mark_Carney"&gt;Mark Carney&lt;/a&gt; announces the establishment of &lt;a href="https://en.wikipedia.org/wiki/Canada"&gt;Canada&lt;/a&gt;'s first foreign &lt;a href="https://en.wikipedia.org/wiki/Intelligence_service"&gt;intelligence service&lt;/a&gt;, expanding the &lt;a href="https://en.wikipedia.org/wiki/Canadian_Security_Intelligence_Service"&gt;Canadian Security Intelligence Service&lt;/a&gt;'s mandate to gather intelligence abroad on geopolitical and economic matters and reduce dependence on the &lt;a href="https://en.wikipedia.org/wiki/United_States"&gt;United States&lt;/a&gt;' &lt;a href="https://en.wikipedia.org/wiki/Central_Intelligence_Agency"&gt;Central Intelligence Agency&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.afp.com/en/canada-launch-foreign-intel-service-carney-says"&gt;AFP&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10"&gt;Portal:Current events/2026 December 10&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_10&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">wikipedia:en:2026-12-10:3cd0eb6ff954</guid>
       <pubDate>Thu, 10 Dec 2026 23:00:08 GMT</pubDate>
       <category>Politics and elections</category>
+      <media:content url="https://www.afp.com/sites/default/files/afp-stories/0ee20b7c8669b78b3a7bb1d2e2106fac-0-hi.jpg" medium="image" />
     </item>
     <item>
       <title>The South Korean National Assembly votes 169–4 to impeach the Chief Justice of the Supreme Court Cho Hee-dae due to various allegations such as failure to safeguard judicial independence during the…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-10-c5df249327c5/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-10-c5df249327c5/</link>
       <description>&lt;p&gt;&lt;a href="https://www.rfi.fr/en/international-news/20261210-south-korea-lawmakers-impeach-chief-justice-in-historic-first"&gt;&lt;img src="https://s.rfi.fr/media/display/2d279f80-f485-11f1-b5d2-af8654021c81/w:1280/p:16x9/0fe851218b972178a9c9e8297c689c575b80d80d.jpg" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: AFP via RFI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/South_Korea"&gt;South Korean&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/National_Assembly_(South_Korea)"&gt;National Assembly&lt;/a&gt; votes 169–4 to &lt;a href="https://en.wikipedia.org/wiki/Impeachment_in_South_Korea"&gt;impeach&lt;/a&gt; the &lt;a href="https://en.wikipedia.org/wiki/Chief_Justice_of_the_Supreme_Court_of_Korea"&gt;Chief Justice&lt;/a&gt; of the &lt;a href="https://en.wikipedia.org/wiki/Supreme_Court_of_Korea"&gt;Supreme Court&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Cho_Hee-dae"&gt;Cho Hee-dae&lt;/a&gt; due to various allegations such as failure to safeguard &lt;a href="https://en.wikipedia.org/wiki/Judicial_independence"&gt;judicial independence&lt;/a&gt; during the &lt;a href="https://en.wikipedia.org/wiki/2024_South_Korean_martial_law_crisis"&gt;2024 martial law crisis&lt;/a&gt; and alleged irregularities regarding the handling of an &lt;a href="https://en.wikipedia.org/wiki/Election_law"&gt;election law&lt;/a&gt; case against then-presidential candidate and incumbent &lt;a href="https://en.wikipedia.org/wiki/President_of_South_Korea"&gt;president&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Lee_Jae_Myung"&gt;Lee Jae Myung&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.rfi.fr/en/international-news/20261210-south-korea-lawmakers-impeach-chief-justice-in-historic-first"&gt;AFP via RFI&lt;/a&gt;, &lt;a href="https://www.koreaherald.com/article/10966022"&gt;The Korea Herald&lt;/a&gt;&lt;/p&gt;
@@ -189,7 +191,7 @@
     </item>
     <item>
       <title>World Chess Championship 2026: Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship with the score 7½-5½, becoming the 19th undisputed chess world champion.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-10-f70defeb0632/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-10-f70defeb0632/</link>
       <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Javokhir_Sindarov"&gt;Javokhir Sindarov&lt;/a&gt; defeats &lt;a href="https://en.wikipedia.org/wiki/Gukesh_Dommaraju"&gt;Gukesh Dommaraju&lt;/a&gt; to win the &lt;a href="https://en.wikipedia.org/wiki/World_Chess_Championship"&gt;World Chess Championship&lt;/a&gt; with the score 7½-5½, becoming the 19th undisputed &lt;a href="https://en.wikipedia.org/wiki/Chess"&gt;chess&lt;/a&gt; world champion.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://timesofindia.indiatimes.com/sports/chess/d-gukesh-dethroned-javokhir-sindarov-seals-world-championship-crown-with-draw/articleshow/136635465.cms"&gt;The Times of India&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/World_Chess_Championship_2026"&gt;World Chess Championship 2026&lt;/a&gt;&lt;/p&gt;
@@ -201,7 +203,7 @@
     </item>
     <item>
       <title>The Game Awards 2026: The Game Awards takes place at the Peacock Theater in Los Angeles, California, United States, with Rockstar Games' Grand Theft Auto VI winning eight awards, including Game of the Year, from nine…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-10-e958370f7284/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-10-e958370f7284/</link>
       <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/The_Game_Awards"&gt;The Game Awards&lt;/a&gt; takes place at the &lt;a href="https://en.wikipedia.org/wiki/Peacock_Theater"&gt;Peacock Theater&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Los_Angeles"&gt;Los Angeles&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/California"&gt;California&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/United_States"&gt;United States&lt;/a&gt;, with &lt;a href="https://en.wikipedia.org/wiki/Rockstar_Games"&gt;Rockstar Games&lt;/a&gt;' &lt;i&gt;&lt;a href="https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"&gt;Grand Theft Auto VI&lt;/a&gt;&lt;/i&gt; winning eight awards, including &lt;a href="https://en.wikipedia.org/wiki/The_Game_Award_for_Game_of_the_Year"&gt;Game of the Year&lt;/a&gt;, from nine nominations.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.bbc.com/news/articles/cwz0k2rrz3g3o"&gt;BBC News&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/The_Game_Awards_2026"&gt;The Game Awards 2026&lt;/a&gt;&lt;/p&gt;
@@ -213,7 +215,7 @@
     </item>
     <item>
       <title>2026 Papua riots: Indonesian president Prabowo Subianto directs security forces to prevent further ethnic violence in Papua following riots triggered by an attack on Papuan students in Kendari, Southeast Sulawesi.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-09-e0774f3378db/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-09-e0774f3378db/</link>
       <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Indonesia"&gt;Indonesian&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/President_of_Indonesia"&gt;president&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Prabowo_Subianto"&gt;Prabowo Subianto&lt;/a&gt; directs &lt;a href="https://en.wikipedia.org/wiki/Indonesian_Armed_Forces"&gt;security forces&lt;/a&gt; to prevent further &lt;a href="https://en.wikipedia.org/wiki/Papua_conflict"&gt;ethnic violence&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Papua_(province)"&gt;Papua&lt;/a&gt; following riots triggered by an attack on Papuan students in &lt;a href="https://en.wikipedia.org/wiki/Kendari"&gt;Kendari&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Southeast_Sulawesi"&gt;Southeast Sulawesi&lt;/a&gt;. The &lt;a href="https://en.wikipedia.org/wiki/Indonesian_National_Armed_Forces"&gt;military&lt;/a&gt; evacuates more than 5,100 people from &lt;a href="https://en.wikipedia.org/wiki/Wamena"&gt;Wamena&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Jayawijaya_Regency"&gt;Jayawijaya Regency&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.france24.com/en/live-news/20261209-indonesia-orders-forces-to-prevent-wider-violence-in-papua"&gt;AFP via France 24&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Papua_riots"&gt;2026 Papua riots&lt;/a&gt;&lt;/p&gt;
@@ -225,7 +227,7 @@
     </item>
     <item>
       <title>Houthi–Saudi conflict, Yemeni civil war: The Houthis launch a missile attack on the Kingdom Centre skyscraper in Riyadh, Saudi Arabia, damaging it and injuring 13 people.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-09-56e14c08da4c/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-09-56e14c08da4c/</link>
       <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/Houthis"&gt;Houthis&lt;/a&gt; launch a missile attack on the &lt;a href="https://en.wikipedia.org/wiki/Kingdom_Centre"&gt;Kingdom Centre&lt;/a&gt; skyscraper in &lt;a href="https://en.wikipedia.org/wiki/Riyadh"&gt;Riyadh&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Saudi_Arabia"&gt;Saudi Arabia&lt;/a&gt;, damaging it and injuring 13 people.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"&gt;Houthi–Saudi conflict&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"&gt;Yemeni civil war&lt;/a&gt;&lt;/p&gt;
@@ -237,7 +239,7 @@
     </item>
     <item>
       <title>AI boom: Samsung Electronics agrees to purchase American cooling systems manufacturer Modexus Solutions for US$14.5 billion (₩19.1 trillion) to expand its AI infrastructure business, in what would be the…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-09-0dbd24b1778c/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-09-0dbd24b1778c/</link>
       <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Samsung_Electronics"&gt;Samsung Electronics&lt;/a&gt; agrees to purchase &lt;a href="https://en.wikipedia.org/wiki/Economy_of_the_United_States"&gt;American&lt;/a&gt; cooling systems manufacturer &lt;a href="https://en.wikipedia.org/wiki/Modexus_Solutions"&gt;Modexus Solutions&lt;/a&gt; for &lt;a href="https://en.wikipedia.org/wiki/US$"&gt;US$&lt;/a&gt;14.5 billion (&lt;a href="https://en.wikipedia.org/wiki/South_Korean_won"&gt;₩&lt;/a&gt;19.1 trillion) to expand its &lt;a href="https://en.wikipedia.org/wiki/AI_infrastructure"&gt;AI infrastructure&lt;/a&gt; business, in what would be the largest overseas &lt;a href="https://en.wikipedia.org/wiki/Mergers_and_acquisitions"&gt;acquisition&lt;/a&gt; by a &lt;a href="https://en.wikipedia.org/wiki/Economy_of_South_Korea"&gt;South Korean company&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.afp.com/en/samsung-buy-modexus-solutions-145-bln-ai-data-centre-push"&gt;AFP&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/AI_boom"&gt;AI boom&lt;/a&gt;&lt;/p&gt;
@@ -249,7 +251,7 @@
     </item>
     <item>
       <title>2026–2027 El Niño event: At least eleven people are killed and widespread power outages are reported due to violent storms in Asunción, Paraguay.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-09-b31a0c2c47ce/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-09-b31a0c2c47ce/</link>
       <description>&lt;p&gt;At least eleven people are killed and widespread &lt;a href="https://en.wikipedia.org/wiki/Power_outage"&gt;power outages&lt;/a&gt; are reported due to violent storms in &lt;a href="https://en.wikipedia.org/wiki/Asunci%C3%B3n"&gt;Asunción&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Paraguay"&gt;Paraguay&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://apnews.com/article/paraguay-asuncion-storms-el-nino-extreme-weather-power-outage-alliana-a8c49ac0373811f0172a8c92c8662159"&gt;AP&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event"&gt;2026–2027 El Niño event&lt;/a&gt;&lt;/p&gt;
@@ -261,7 +263,7 @@
     </item>
     <item>
       <title>Corruption in the Philippines: The Philippines' Sandiganbayan appellate court orders the arrest of senator Loren Legarda, her son, representative Leandro Leviste, and former energy secretary Alfonso Cusi on plunder charges…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-09-66023e5e6c72/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-09-66023e5e6c72/</link>
       <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/Philippines"&gt;Philippines&lt;/a&gt;' &lt;a href="https://en.wikipedia.org/wiki/Sandiganbayan"&gt;Sandiganbayan&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Appellate_court"&gt;appellate court&lt;/a&gt; orders the arrest of &lt;a href="https://en.wikipedia.org/wiki/Senator_of_the_Philippines"&gt;senator&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Loren_Legarda"&gt;Loren Legarda&lt;/a&gt;, her son, &lt;a href="https://en.wikipedia.org/wiki/House_of_Representatives_of_the_Philippines"&gt;representative&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Leandro_Leviste"&gt;Leandro Leviste&lt;/a&gt;, and former &lt;a href="https://en.wikipedia.org/wiki/Secretary_of_Energy_(Philippines)"&gt;energy secretary&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Alfonso_Cusi"&gt;Alfonso Cusi&lt;/a&gt; on &lt;a href="https://en.wikipedia.org/wiki/Graft_(politics)"&gt;plunder&lt;/a&gt; charges involving alleged irregularities in &lt;a href="https://en.wikipedia.org/wiki/Government_procurement"&gt;government-awarded&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Renewable_energy_in_the_Philippines"&gt;solar energy&lt;/a&gt; contracts worth &lt;a href="https://en.wikipedia.org/wiki/Philippine_peso"&gt;₱&lt;/a&gt;35.8 billion (US$557 million).&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.reuters.com/world/asia-pacific/philippine-court-orders-senators-arrest-ahead-duterte-impeachment-verdict-2026-12-09/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Corruption_in_the_Philippines"&gt;Corruption in the Philippines&lt;/a&gt;&lt;/p&gt;
@@ -273,7 +275,7 @@
     </item>
     <item>
       <title>Crime in Argentina: The departmental headquarters of the Justicialist Party in Rosario, Argentina, is targeted in an arson attack involving an improvised incendiary device which damaged its entrance doors but resulted…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-09-222e0e212abf/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-09-222e0e212abf/</link>
       <description>&lt;p&gt;The departmental headquarters of the &lt;a href="https://en.wikipedia.org/wiki/Justicialist_Party"&gt;Justicialist Party&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Rosario"&gt;Rosario&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Argentina"&gt;Argentina&lt;/a&gt;, is targeted in an &lt;a href="https://en.wikipedia.org/wiki/Arson"&gt;arson attack&lt;/a&gt; involving an improvised &lt;a href="https://en.wikipedia.org/wiki/Incendiary_device"&gt;incendiary device&lt;/a&gt; which damaged its entrance doors but resulted in no injuries.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.clarin.com/videos/ataque-incendiario-quemaron-puerta-pj-rosario_3_bIVgpwQa3o.html"&gt;Diario El Clarín in Spanish&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Crime_in_Argentina"&gt;Crime in Argentina&lt;/a&gt;&lt;/p&gt;
@@ -285,7 +287,7 @@
     </item>
     <item>
       <title>Legal affairs of the Tate brothers: The Crown Prosecution Service of England and Wales announces that manosphere influencer Andrew Tate has been charged with four counts of sexual activity with a 15-year-old girl in 2012.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-09-bc261f274925/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-09-bc261f274925/</link>
       <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/Crown_Prosecution_Service"&gt;Crown Prosecution Service&lt;/a&gt; of &lt;a href="https://en.wikipedia.org/wiki/England_and_Wales"&gt;England and Wales&lt;/a&gt; announces that &lt;a href="https://en.wikipedia.org/wiki/Manosphere"&gt;manosphere&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Influencer"&gt;influencer&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Andrew_Tate"&gt;Andrew Tate&lt;/a&gt; has been charged with four counts of &lt;a href="https://en.wikipedia.org/wiki/Sexual_offences_in_the_United_Kingdom"&gt;sexual activity&lt;/a&gt; with a 15-year-old girl in 2012.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.bbc.com/news/articles/c6jeqpj7zvwjo"&gt;BBC News&lt;/a&gt;, &lt;a href="https://edition.cnn.com/2026/12/09/uk/andrew-tate-further-charges-uk-intl"&gt;CNN&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Legal_affairs_of_the_Tate_brothers"&gt;Legal affairs of the Tate brothers&lt;/a&gt;&lt;/p&gt;
@@ -297,7 +299,7 @@
     </item>
     <item>
       <title>Palestinians in Israeli custody: Israeli forces rearrest Palestinian legislator and Popular Front for the Liberation of Palestine member Khalida Jarrar in Ramallah, West Bank, following her release from Israeli custody in January…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-09-0dada46b6491/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-09-0dada46b6491/</link>
       <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Israel"&gt;Israeli&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Israel_Defense_Forces"&gt;forces&lt;/a&gt; rearrest &lt;a href="https://en.wikipedia.org/wiki/Palestine"&gt;Palestinian&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Palestinian_Legislative_Council"&gt;legislator&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Popular_Front_for_the_Liberation_of_Palestine"&gt;Popular Front for the Liberation of Palestine&lt;/a&gt; member &lt;a href="https://en.wikipedia.org/wiki/Khalida_Jarrar"&gt;Khalida Jarrar&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Ramallah"&gt;Ramallah&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/West_Bank"&gt;West Bank&lt;/a&gt;, following her release from Israeli custody in January 2025 under a &lt;a href="https://en.wikipedia.org/wiki/January_2025_Gaza_war_ceasefire"&gt;Gaza ceasefire agreement&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.rfi.fr/en/international-news/20261209-israel-re-arrests-prominent-palestinian-leftist-academic"&gt;AFP via RFI&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Palestinians_in_Israeli_custody"&gt;Palestinians in Israeli custody&lt;/a&gt;&lt;/p&gt;
@@ -309,7 +311,7 @@
     </item>
     <item>
       <title>2026 Swiss Federal Council election: Vice president Ignazio Cassis is elected president to succeed Parmelin. / The United Federal Assembly of Switzerland elects CoS member Marco Chiesa as a Federal Councillor, replacing president Guy Parmelin, who is retiring from his seat at the end of the year.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-09-fd3439c80395/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-09-fd3439c80395/</link>
       <description>&lt;p&gt;&lt;a href="https://www.swissinfo.ch/eng/swiss-politics/ignazio-cassis-elected-as-next-swiss-president/92512400"&gt;&lt;img src="https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/3a13290a81284f15171c15e9a08d11d0fc7006fe-92512018.jpg?ver=13f59cbf&amp;amp;fit=1200,900" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: Swissinfo&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Vice_President_of_Switzerland"&gt;Vice president&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Ignazio_Cassis"&gt;Ignazio Cassis&lt;/a&gt; is elected president to succeed Parmelin.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.swissinfo.ch/eng/swiss-politics/ignazio-cassis-elected-as-next-swiss-president/92512400"&gt;Swissinfo&lt;/a&gt;&lt;/p&gt;
@@ -325,7 +327,7 @@
     </item>
     <item>
       <title>2026 Bangladesh political violence: Three police officers are injured in a brick and stone throwing attack by Chhatra League and Awami League supporters during an arrest raid in Kanaighat Upazila, Sylhet District, Bangladesh.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-09-62467106095a/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-09-62467106095a/</link>
       <description>&lt;p&gt;Three &lt;a href="https://en.wikipedia.org/wiki/Bangladesh_Police"&gt;police&lt;/a&gt; officers are injured in a &lt;a href="https://en.wikipedia.org/wiki/Brick"&gt;brick&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Stone_throwing"&gt;stone throwing&lt;/a&gt; attack by &lt;a href="https://en.wikipedia.org/wiki/Bangladesh_Chhatra_League"&gt;Chhatra League&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Awami_League"&gt;Awami League&lt;/a&gt; supporters during an arrest raid in &lt;a href="https://en.wikipedia.org/wiki/Kanaighat_Upazila"&gt;Kanaighat Upazila&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Sylhet_District"&gt;Sylhet District&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Bangladesh"&gt;Bangladesh&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.tbsnews.net/bangladesh/3-police-injured-attack-during-operation-arrest-chhatra-league-leader-sylhet-1628866"&gt;The Business Standard&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"&gt;2026 Bangladesh political violence&lt;/a&gt;&lt;/p&gt;
@@ -337,7 +339,7 @@
     </item>
     <item>
       <title>2026 Australian cyberattacks: Attacks continue with the National Australia Bank brought offline for five hours.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-09-690bd4e39ee5/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-09-690bd4e39ee5/</link>
       <description>&lt;p&gt;Attacks continue with the &lt;a href="https://en.wikipedia.org/wiki/National_Australia_Bank"&gt;National Australia Bank&lt;/a&gt; brought offline for five hours.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.smh.com.au/national/australia-hacks-live-updates-woolworths-australia-post-nab-all-hit-by-cyberattacks-in-same-week-as-nation-s-online-security-crisis-deepens-20261210-p61lb6.html"&gt;The Sydney Morning Herald&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"&gt;2026 Australian cyberattacks&lt;/a&gt;&lt;/p&gt;
@@ -349,7 +351,7 @@
     </item>
     <item>
       <title>Colombian conflict: One person is killed and another injured in an attempted drone attack on the helicopter of Colombian president Abelardo de la Espriella in Pasto, Nariño Department.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-09-1960e2004b43/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-09-1960e2004b43/</link>
       <description>&lt;p&gt;One person is killed and another injured in an attempted drone attack on the helicopter of &lt;a href="https://en.wikipedia.org/wiki/Colombia"&gt;Colombian&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/President_of_Colombia"&gt;president&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Abelardo_de_la_Espriella"&gt;Abelardo de la Espriella&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Pasto"&gt;Pasto&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Nari%C3%B1o_Department"&gt;Nariño Department&lt;/a&gt;. The president is unharmed.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09"&gt;Reuters&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Colombian_conflict"&gt;Colombian conflict&lt;/a&gt;&lt;/p&gt;
@@ -361,7 +363,7 @@
     </item>
     <item>
       <title>Australia–United States relations, Prosecution of Daniel Duggan: The Federal Court of Australia lifts an injunction blocking the extradition of Australian citizen and former United States Marine Corps pilot Daniel Duggan to the United States over allegations of…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-09-10c3d20c7208/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-09-10c3d20c7208/</link>
       <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/Federal_Court_of_Australia"&gt;Federal Court&lt;/a&gt; of &lt;a href="https://en.wikipedia.org/wiki/Australia"&gt;Australia&lt;/a&gt; lifts an &lt;a href="https://en.wikipedia.org/wiki/Injunction"&gt;injunction&lt;/a&gt; blocking the &lt;a href="https://en.wikipedia.org/wiki/Extradition"&gt;extradition&lt;/a&gt; of &lt;a href="https://en.wikipedia.org/wiki/Australian_citizen"&gt;Australian citizen&lt;/a&gt; and former &lt;a href="https://en.wikipedia.org/wiki/United_States_Marine_Corps"&gt;United States Marine Corps&lt;/a&gt; pilot Daniel Duggan to the &lt;a href="https://en.wikipedia.org/wiki/United_States"&gt;United States&lt;/a&gt; over allegations of providing unauthorized training to &lt;a href="https://en.wikipedia.org/wiki/China"&gt;Chinese&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/People%27s_Liberation_Army"&gt;military&lt;/a&gt; pilots.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.afp.com/en/australian-court-clears-way-extradition-ex-us-marines-pilot"&gt;AFP&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Australia%E2%80%93United_States_relations"&gt;Australia–United States relations&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Prosecution_of_Daniel_Duggan"&gt;Prosecution of Daniel Duggan&lt;/a&gt;&lt;/p&gt;
@@ -373,7 +375,7 @@
     </item>
     <item>
       <title>The United States Department of Education revokes the American Bar Association's status as the federally-recognized accrediting organization of law schools in the country.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-09-7c554590e1ba/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-09-7c554590e1ba/</link>
       <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/United_States"&gt;United States&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/United_States_Department_of_Education"&gt;Department of Education&lt;/a&gt; revokes the &lt;a href="https://en.wikipedia.org/wiki/American_Bar_Association"&gt;American Bar Association&lt;/a&gt;'s status as the federally-recognized accrediting organization of &lt;a href="https://en.wikipedia.org/wiki/Law_school_in_the_United_States"&gt;law schools in the country&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.reuters.com/world/american-bar-association-stripped-ability-accredit-law-schools-wsj-reports-2026-12-09/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9"&gt;Portal:Current events/2026 December 9&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_9&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
@@ -383,7 +385,7 @@
     </item>
     <item>
       <title>2026 Bangladesh political violence: Clashes break out in Jamalpur, Bangladesh, after Awami League members broadcast robbery alerts over loudspeakers to incite crowds, leading police to team up with Bangladesh Nationalist Party…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-08-60b6afea9c73/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-08-60b6afea9c73/</link>
       <description>&lt;p&gt;Clashes break out in &lt;a href="https://en.wikipedia.org/wiki/Jamalpur,_Bangladesh"&gt;Jamalpur&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Bangladesh"&gt;Bangladesh&lt;/a&gt;, after &lt;a href="https://en.wikipedia.org/wiki/Awami_League"&gt;Awami League&lt;/a&gt; members broadcast &lt;a href="https://en.wikipedia.org/wiki/Robbery"&gt;robbery&lt;/a&gt; alerts over &lt;a href="https://en.wikipedia.org/wiki/Loudspeaker"&gt;loudspeakers&lt;/a&gt; to incite crowds, leading &lt;a href="https://en.wikipedia.org/wiki/Bangladesh_Police"&gt;police&lt;/a&gt; to team up with &lt;a href="https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party"&gt;Bangladesh Nationalist Party&lt;/a&gt; supporters and fire &lt;a href="https://en.wikipedia.org/wiki/Tear_gas"&gt;tear gas&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Rubber_bullet"&gt;rubber bullets&lt;/a&gt;, and &lt;a href="https://en.wikipedia.org/wiki/Stun_grenade"&gt;stun grenades&lt;/a&gt; at protesters.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.thedailystar.net/news/crime-justice/news/6-arrested-after-clashes-between-police-al-activists-jamalpur-4355656"&gt;The Daily Star&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"&gt;2026 Bangladesh political violence&lt;/a&gt;&lt;/p&gt;
@@ -395,7 +397,7 @@
     </item>
     <item>
       <title>Nine people, including five children, are killed as a boat overturns in a river in Bihar, India.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-08-3fc716b70206/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-08-3fc716b70206/</link>
       <description>&lt;p&gt;Nine people, including five children, are killed as a boat overturns in a river in &lt;a href="https://en.wikipedia.org/wiki/Bihar"&gt;Bihar&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/India"&gt;India&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://english.news.cn/20261209/82487595da214ae1a2b0b27e82f72ccc/c.html"&gt;Xinhua&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8"&gt;Portal:Current events/2026 December 8&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_8&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
@@ -405,7 +407,7 @@
     </item>
     <item>
       <title>A passenger bus plunges into a ravine in Lower Kohistan District, Khyber Pakhtunkhwa, Pakistan, killing nine people and injuring three others.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-08-8a8cb5dfc869/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-08-8a8cb5dfc869/</link>
       <description>&lt;p&gt;A passenger bus plunges into a ravine in &lt;a href="https://en.wikipedia.org/wiki/Lower_Kohistan_District"&gt;Lower Kohistan District&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Khyber_Pakhtunkhwa"&gt;Khyber Pakhtunkhwa&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Pakistan"&gt;Pakistan&lt;/a&gt;, killing nine people and injuring three others. The vehicle was carrying a wedding party on their way to a wedding ceremony in &lt;a href="https://en.wikipedia.org/wiki/Kohat_District"&gt;Kohat District&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://english.news.cn/20261208/f16909463f9c40359b0460b3dfa07e30/c.html"&gt;Xinhua&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8"&gt;Portal:Current events/2026 December 8&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_8&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
@@ -415,7 +417,7 @@
     </item>
     <item>
       <title>2026–2027 El Niño event: The Japan Meteorological Agency reports central Tokyo's highest annual rainfall since measurements began in 1875, reaching 2,230 mm (88 in) in 2026 and exceeding the previous record set in 1938.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-08-b870ad177240/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-08-b870ad177240/</link>
       <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/Japan_Meteorological_Agency"&gt;Japan Meteorological Agency&lt;/a&gt; reports central &lt;a href="https://en.wikipedia.org/wiki/Tokyo"&gt;Tokyo&lt;/a&gt;'s &lt;a href="https://en.wikipedia.org/wiki/Climate_of_Japan"&gt;highest annual rainfall&lt;/a&gt; since measurements began in 1875, reaching 2,230 mm (88 in) in 2026 and exceeding the previous record set in 1938.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.afp.com/en/central-tokyo-logs-record-annual-rainfall-japan-weather-agency"&gt;AFP&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event"&gt;2026–2027 El Niño event&lt;/a&gt;&lt;/p&gt;
@@ -427,7 +429,7 @@
     </item>
     <item>
       <title>2026 Australian cyberattacks: Australia Post announces five million customers' and 335,000 employees' details have been leaked in a cyberattack.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-08-cfb068198104/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-08-cfb068198104/</link>
       <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Australia_Post"&gt;Australia Post&lt;/a&gt; announces five million customers' and 335,000 employees' details have been leaked in a &lt;a href="https://en.wikipedia.org/wiki/Cyberattack"&gt;cyberattack&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"&gt;The Guardian&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"&gt;2026 Australian cyberattacks&lt;/a&gt;&lt;/p&gt;
@@ -439,7 +441,7 @@
     </item>
     <item>
       <title>2026 Australian cyberattacks: Australian supermarket chain Woolworths is hit by its second cyberattack in a week, bringing down its website and app.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-08-99b1556443b5/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-08-99b1556443b5/</link>
       <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Australia"&gt;Australian&lt;/a&gt; supermarket chain &lt;a href="https://en.wikipedia.org/wiki/Woolworths_(Australia)"&gt;Woolworths&lt;/a&gt; is hit by its second cyberattack in a week, bringing down its website and app.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"&gt;The Guardian&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"&gt;2026 Australian cyberattacks&lt;/a&gt;&lt;/p&gt;
@@ -451,7 +453,7 @@
     </item>
     <item>
       <title>Philippine police arrests two suspects during a manhunt operation in Quezon City, in relation to an arson attack that killed seven people in Mabalacat the previous day.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-08-ca5a5368f563/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-08-ca5a5368f563/</link>
       <description>&lt;p&gt;&lt;a href="https://tribune.net.ph/2026/12/08/suspected-mabalacat-arsonist-arrested-in-quezon-city"&gt;&lt;img src="https://images.assettype.com/tribune/2026-12-08/6w01glyl/26172.jpg?w=1200&amp;amp;auto=format&amp;amp;q=70&amp;amp;rect=0%2C192%2C2048%2C1152&amp;amp;h=675&amp;amp;fit=crop" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: Daily Tribune&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Philippines"&gt;Philippine&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Philippine_National_Police"&gt;police&lt;/a&gt; arrests two suspects during a &lt;a href="https://en.wikipedia.org/wiki/Manhunt_(law_enforcement)"&gt;manhunt operation&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Quezon_City"&gt;Quezon City&lt;/a&gt;, in relation to an &lt;a href="https://en.wikipedia.org/wiki/Arson"&gt;arson attack&lt;/a&gt; that killed seven people in &lt;a href="https://en.wikipedia.org/wiki/Mabalacat"&gt;Mabalacat&lt;/a&gt; the previous day.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://tribune.net.ph/2026/12/08/suspected-mabalacat-arsonist-arrested-in-quezon-city"&gt;Daily Tribune&lt;/a&gt;&lt;/p&gt;
@@ -463,7 +465,7 @@
     </item>
     <item>
       <title>Several municipality officials are arrested in Istanbul, Turkey, as part of an investigation into alleged illicit overseas transfers made via cryptocurrency platforms.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-08-6f7a09edf2b0/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-08-6f7a09edf2b0/</link>
       <description>&lt;p&gt;&lt;a href="https://www.hurriyetdailynews.com/istanbul-officials-detained-in-money-laundering-probe-230296"&gt;&lt;img src="https://image.hurimg.com/i/hurriyet/75/200x200/6a798da22f1329bc8150fe9e.jpg" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: Hürriyet Daily News&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;Several municipality officials are arrested in &lt;a href="https://en.wikipedia.org/wiki/Istanbul"&gt;Istanbul&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Turkey"&gt;Turkey&lt;/a&gt;, as part of an investigation into alleged illicit overseas transfers made via &lt;a href="https://en.wikipedia.org/wiki/Cryptocurrency"&gt;cryptocurrency&lt;/a&gt; platforms.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.hurriyetdailynews.com/istanbul-officials-detained-in-money-laundering-probe-230296"&gt;Hürriyet Daily News&lt;/a&gt;&lt;/p&gt;
@@ -475,7 +477,7 @@
     </item>
     <item>
       <title>2026 Bangladesh garment workers protests: Around 2,500 garment workers across up to 25 factories in Bangladesh are dismissed or suspended, and over 30 workers and trade union leaders are arrested, following weeks of minumum wage protests.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-08-93a9a8780708/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-08-93a9a8780708/</link>
       <description>&lt;p&gt;Around 2,500 &lt;a href="https://en.wikipedia.org/wiki/Garment"&gt;garment&lt;/a&gt; workers across up to 25 &lt;a href="https://en.wikipedia.org/wiki/Textile_industry_in_Bangladesh"&gt;factories&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Bangladesh"&gt;Bangladesh&lt;/a&gt; are &lt;a href="https://en.wikipedia.org/wiki/Dismissal_(employment)"&gt;dismissed&lt;/a&gt; or &lt;a href="https://en.wikipedia.org/wiki/Suspension_(punishment)"&gt;suspended&lt;/a&gt;, and over 30 workers and &lt;a href="https://en.wikipedia.org/wiki/Trade_union"&gt;trade union&lt;/a&gt; leaders are arrested, following weeks of &lt;a href="https://en.wikipedia.org/wiki/Minumum_wage"&gt;minumum wage&lt;/a&gt; protests.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.tbsnews.net/economy/rmg/labour-leaders-say-2500-garment-workers-dismissed-suspended-after-wage-protests-1626906"&gt;The Business Standard&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Bangladesh_garment_workers_protests"&gt;2026 Bangladesh garment workers protests&lt;/a&gt;&lt;/p&gt;
@@ -487,7 +489,7 @@
     </item>
     <item>
       <title>Brazilian military police detain a man who threatened to blow up his car outside the Ministry of Foreign Affairs headquarters in Brasília, prompting the evacuation of the Itamaraty Palace and the…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-08-ac14710afede/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-08-ac14710afede/</link>
       <description>&lt;p&gt;&lt;a href="https://www.channelnewsasia.com/world/man-threatens-blow-up-car-in-front-brazils-foreign-ministry-police-6641531"&gt;&lt;img src="https://dam.mediacorp.sg/image/upload/s--NGg_s2D3--/c_crop,h_449,w_799,x_1,y_10/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-08T153530Z_1_LYNXMPEMB71DT_RTROPTP_3_BRAZIL-VIOLENCE.JPG?itok=HjsjtBHe" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: AFP via CNA&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Brazil"&gt;Brazilian&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Military_Police_(Brazil)"&gt;military police&lt;/a&gt; detain a man who threatened to blow up his car outside the &lt;a href="https://en.wikipedia.org/wiki/Ministry_of_Foreign_Affairs_(Brazil)"&gt;Ministry of Foreign Affairs&lt;/a&gt; headquarters in &lt;a href="https://en.wikipedia.org/wiki/Bras%C3%ADlia"&gt;Brasília&lt;/a&gt;, prompting the evacuation of the &lt;a href="https://en.wikipedia.org/wiki/Itamaraty_Palace"&gt;Itamaraty Palace&lt;/a&gt; and the temporary closure of the &lt;a href="https://en.wikipedia.org/wiki/Monumental_Axis"&gt;Monumental Axis&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.channelnewsasia.com/world/man-threatens-blow-up-car-in-front-brazils-foreign-ministry-police-6641531"&gt;AFP via CNA&lt;/a&gt;, &lt;a href="https://www.reuters.com/world/americas/brazil-police-shut-down-key-brasilia-avenue-after-man-threatens-blow-up-car-2026-12-08/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;
@@ -499,7 +501,7 @@
     </item>
     <item>
       <title>2025–2026 Iranian protests: Students at Amirkabir University of Technology in Tehran, Iran, stage an anti-government demonstration during government spokesperson Fatemeh Mohajerani's visit.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-08-25ddeed34c2c/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-08-25ddeed34c2c/</link>
       <description>&lt;p&gt;Students at &lt;a href="https://en.wikipedia.org/wiki/Amirkabir_University_of_Technology"&gt;Amirkabir University of Technology&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Tehran"&gt;Tehran&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Iran"&gt;Iran&lt;/a&gt;, stage an &lt;a href="https://en.wikipedia.org/wiki/Iranian_opposition"&gt;anti-government&lt;/a&gt; demonstration during &lt;a href="https://en.wikipedia.org/wiki/Government_of_Iran"&gt;government&lt;/a&gt; spokesperson &lt;a href="https://en.wikipedia.org/wiki/Fatemeh_Mohajerani"&gt;Fatemeh Mohajerani&lt;/a&gt;'s visit.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.france24.com/en/live-news/20261208-rare-protest-at-tehran-university-over-government-official-s-visit-reports"&gt;AFP via France 24&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2025%E2%80%932026_Iranian_protests"&gt;2025–2026 Iranian protests&lt;/a&gt;&lt;/p&gt;
@@ -511,7 +513,7 @@
     </item>
     <item>
       <title>Workers' rights in Turkey: Over 350 Nepali workers protest at an electrical appliances factory in Ankara, Turkey, accusing the factory owner of underpaying them, denying overtime wages, and failing to provide benefits in their…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-08-21961976d684/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-08-21961976d684/</link>
       <description>&lt;p&gt;Over 350 &lt;a href="https://en.wikipedia.org/wiki/Labour_migration_from_Nepal"&gt;Nepali workers&lt;/a&gt; protest at an electrical appliances factory in &lt;a href="https://en.wikipedia.org/wiki/Ankara"&gt;Ankara&lt;/a&gt;, Turkey, accusing the factory owner of &lt;a href="https://en.wikipedia.org/wiki/Wage_theft"&gt;underpaying&lt;/a&gt; them, denying &lt;a href="https://en.wikipedia.org/wiki/Overtime"&gt;overtime wages&lt;/a&gt;, and failing to provide benefits in their contracts.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://kathmandupost.com/national/2026/12/08/350-nepali-workers-protest-alleged-exploitation-at-turkish-factory"&gt;Kathmandu Post&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Human_rights_in_Turkey"&gt;Workers' rights in Turkey&lt;/a&gt;&lt;/p&gt;
@@ -523,19 +525,19 @@
     </item>
     <item>
       <title>Thousands of people, led by Indigenous groups, demonstrate in Ottawa, Canada, against Prime Minister Mark Carney's bill that would accelerate major infrastructure project approvals, citing concerns…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-08-1c77b87ccb8f/</link>
-      <description>&lt;p&gt;&lt;a href="https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects"&gt;&lt;img src="https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b18b8d9b88a-1796782297.jpg?resize=1920%2C1440" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: Al Jazeera&lt;/small&gt;&lt;/p&gt;
+      <link>https://wikinews.francanobr.com/articles/2026-12-08-1c77b87ccb8f/</link>
+      <description>&lt;p&gt;&lt;a href="https://www.afp.com/en/thousands-protest-canada-pms-controversial-major-projects-bill"&gt;&lt;img src="https://www.afp.com/sites/default/files/afp-stories/79a2ee6081d84f81c4445128e0e00f86-0-hi.jpg" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: AFP&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;Thousands of people, led by &lt;a href="https://en.wikipedia.org/wiki/Indigenous_peoples_in_Canada"&gt;Indigenous groups&lt;/a&gt;, demonstrate in &lt;a href="https://en.wikipedia.org/wiki/Ottawa"&gt;Ottawa&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Canada"&gt;Canada&lt;/a&gt;, against &lt;a href="https://en.wikipedia.org/wiki/Prime_Minister_of_Canada"&gt;Prime Minister&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Mark_Carney"&gt;Mark Carney&lt;/a&gt;'s bill that would accelerate major infrastructure project approvals, citing concerns over &lt;a href="https://en.wikipedia.org/wiki/Environmental_issues_in_Canada"&gt;environmental assessments&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Duty_to_consult_and_accommodate"&gt;Indigenous consultation rights&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.afp.com/en/thousands-protest-canada-pms-controversial-major-projects-bill"&gt;AFP&lt;/a&gt;, &lt;a href="https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects"&gt;Al Jazeera&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8"&gt;Portal:Current events/2026 December 8&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_8&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">wikipedia:en:2026-12-08:1c77b87ccb8f</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <category>Politics and elections</category>
-      <media:content url="https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b18b8d9b88a-1796782297.jpg?resize=1920%2C1440" medium="image" />
+      <media:content url="https://www.afp.com/sites/default/files/afp-stories/79a2ee6081d84f81c4445128e0e00f86-0-hi.jpg" medium="image" />
     </item>
     <item>
       <title>Ulrich Siegmund of the Alternative for Germany party is elected Minister-President of Saxony-Anhalt, becoming the first far-right politician to lead a German state since World War II.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-08-9d06d22a0b7e/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-08-9d06d22a0b7e/</link>
       <description>&lt;p&gt;&lt;a href="https://edition.cnn.com/2026/12/08/europe/afd-leader-wins-germany-ulrich-siegmund-intl"&gt;&lt;img src="https://media.cnn.com/api/v1/images/stellar/prod/2026-12-08t115630z-1827617243-rc2n3pamukec-rtrmadp-3-germany-politics-saxony-anhalt.JPG?c=16x9&amp;amp;q=w_800,c_fill" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: CNN&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Ulrich_Siegmund"&gt;Ulrich Siegmund&lt;/a&gt; of the &lt;a href="https://en.wikipedia.org/wiki/Alternative_for_Germany"&gt;Alternative for Germany&lt;/a&gt; party is elected &lt;a href="https://en.wikipedia.org/wiki/Minister-President_of_Saxony-Anhalt"&gt;Minister-President&lt;/a&gt; of &lt;a href="https://en.wikipedia.org/wiki/Saxony-Anhalt"&gt;Saxony-Anhalt&lt;/a&gt;, becoming the first &lt;a href="https://en.wikipedia.org/wiki/Far-right_politics_in_Germany"&gt;far-right politician&lt;/a&gt; to lead a &lt;a href="https://en.wikipedia.org/wiki/States_of_Germany"&gt;German state&lt;/a&gt; since &lt;a href="https://en.wikipedia.org/wiki/World_War_II"&gt;World War II&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://edition.cnn.com/2026/12/08/europe/afd-leader-wins-germany-ulrich-siegmund-intl"&gt;CNN&lt;/a&gt;&lt;/p&gt;
@@ -547,7 +549,7 @@
     </item>
     <item>
       <title>Brazilian drug war, Bolivia–Brazil relations: Bolivian police repel an attack by 32 gunmen on a hospital in Santa Cruz de la Sierra, Santa Cruz Department, aimed at freeing Brazilian drug trafficker Engri Junior de Almeida Maia, who remains in…</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-07-ae44d18f7f0d/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-07-ae44d18f7f0d/</link>
       <description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Bolivia"&gt;Bolivian&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Bolivian_National_Police"&gt;police&lt;/a&gt; repel an attack by 32 gunmen on a hospital in &lt;a href="https://en.wikipedia.org/wiki/Santa_Cruz_de_la_Sierra"&gt;Santa Cruz de la Sierra&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Santa_Cruz_Department"&gt;Santa Cruz Department&lt;/a&gt;, aimed at freeing &lt;a href="https://en.wikipedia.org/wiki/Brazil"&gt;Brazilian&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Illegal_drug_trade"&gt;drug trafficker&lt;/a&gt; Engri Junior de Almeida Maia, who remains in police custody pending &lt;a href="https://en.wikipedia.org/wiki/Extradition"&gt;extradition&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.afp.com/en/gunmen-attack-bolivia-clinic-failed-bid-free-brazil-crime-boss"&gt;AFP&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Brazilian_drug_war"&gt;Brazilian drug war&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Bolivia%E2%80%93Brazil_relations"&gt;Bolivia–Brazil relations&lt;/a&gt;&lt;/p&gt;
@@ -559,7 +561,7 @@
     </item>
     <item>
       <title>An illegal gold mine collapses in Lilongwe, Malawi, killing six people, including two minors, and wounding three more.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-07-2dd6c55879bf/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-07-2dd6c55879bf/</link>
       <description>&lt;p&gt;An &lt;a href="https://en.wikipedia.org/wiki/Illegal_mining"&gt;illegal&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Gold_mining"&gt;gold mine&lt;/a&gt; collapses in &lt;a href="https://en.wikipedia.org/wiki/Lilongwe"&gt;Lilongwe&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Malawi"&gt;Malawi&lt;/a&gt;, killing six people, including two minors, and wounding three more.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://english.news.cn/20261208/c8fbbd1942064c7dbcc6ad46bcec4fe6/c.html"&gt;Xinhua&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7"&gt;Portal:Current events/2026 December 7&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_7&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
@@ -569,7 +571,7 @@
     </item>
     <item>
       <title>2026 Ebola epidemic, Ebola in Nigeria: The Nigerian government declares the country Ebola-free after its only confirmed patient was medically evacuated to Switzerland in October.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-07-97f8e9f09667/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-07-97f8e9f09667/</link>
       <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/Nigeria"&gt;Nigerian&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Government_of_Nigeria"&gt;government&lt;/a&gt; declares the country &lt;a href="https://en.wikipedia.org/wiki/Ebola_fever"&gt;Ebola&lt;/a&gt;-free after its only confirmed patient was &lt;a href="https://en.wikipedia.org/wiki/Medical_evacuation"&gt;medically evacuated&lt;/a&gt; to &lt;a href="https://en.wikipedia.org/wiki/Switzerland"&gt;Switzerland&lt;/a&gt; in October.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection"&gt;Al Jazeera&lt;/a&gt;, &lt;a href="https://allafrica.com/stories/202612070242.html"&gt;AllAfrica&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Ebola_epidemic"&gt;2026 Ebola epidemic&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Ebola_in_Nigeria"&gt;Ebola in Nigeria&lt;/a&gt;&lt;/p&gt;
@@ -581,7 +583,7 @@
     </item>
     <item>
       <title>2026 Northern Cypriot parliamentary election: Results from yesterday's election in Northern Cyprus indicate that the Republican Turkish Party won 25 out of 50 seats, falling one seat short of a majority.</title>
-      <link>https://aeonfr.github.io/wikinews-rss/articles/2026-12-07-bcc455eca322/</link>
+      <link>https://wikinews.francanobr.com/articles/2026-12-07-bcc455eca322/</link>
       <description>&lt;p&gt;Results from yesterday's election in &lt;a href="https://en.wikipedia.org/wiki/Northern_Cyprus"&gt;Northern Cyprus&lt;/a&gt; indicate that the &lt;a href="https://en.wikipedia.org/wiki/Republican_Turkish_Party"&gt;Republican Turkish Party&lt;/a&gt; won 25 out of 50 seats, falling one seat short of a &lt;a href="https://en.wikipedia.org/wiki/Plurality_block_voting"&gt;majority&lt;/a&gt;. The &lt;a href="https://en.wikipedia.org/wiki/National_Unity_Party_(Northern_Cyprus)"&gt;National Unity Party&lt;/a&gt; goes into &lt;a href="https://en.wikipedia.org/wiki/Opposition_(politics)"&gt;opposition&lt;/a&gt; with 18 seats.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.france24.com/en/europe/20261207-pro-reunification-opposition-tops-northern-cyprus-parliamentary-election"&gt;AFP via France 24&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election"&gt;2026 Northern Cypriot parliamentary election&lt;/a&gt;&lt;/p&gt;
