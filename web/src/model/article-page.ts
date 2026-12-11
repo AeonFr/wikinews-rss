@@ -27,9 +27,12 @@ export interface SourceCard {
   url: string;
   /** The site, else the outlet's name, else the host. */
   site: string;
-  title: string;
+  /** null when no preview could be fetched: the card is then text only (outlet and address). */
+  title: string | null;
   description: string | null;
   image: string | null;
+  /** The link without scheme, `www.`, query or fragment, shortened: what a card without title shows instead of one. */
+  address: string;
 }
 
 /** The "About the article" column. */
@@ -72,26 +75,48 @@ const isHttp = (url: string) => /^https?:\/\//i.test(url);
 
 const hostOf = (url: string) => url.replace(/^https?:\/\/(www\.)?/i, "").split("/")[0];
 
-/** A card per cited source that has a preview; links to the same page or with the same (site, title, image) once. */
+const ADDRESS_LIMIT = 70;
+
+/** "host/path" of a link, for display only. */
+export function addressOf(url: string): string {
+  const address = url.replace(/^https?:\/\/(www\.)?/i, "").replace(/[?#].*$/, "").replace(/\/+$/, "");
+  return address.length > ADDRESS_LIMIT ? `${address.slice(0, ADDRESS_LIMIT - 1)}…` : address;
+}
+
+/**
+ * A card per cited http(s) source, once per page. A source with a preview gets a full card (and several links with the same
+ * (site, title, image) share one); any other gets a text-only one (`title: null`) with the outlet's name, since the news sites
+ * that block bots, or forbid them in robots.txt, are exactly the ones cited most. Cards with a preview come first.
+ */
 export function sourceCards(headlines: Headline[], previews: SourcePreviews): SourceCard[] {
   const seen = new Set<string>();
-  const cards: SourceCard[] = [];
+  const full: SourceCard[] = [];
+  const textOnly: SourceCard[] = [];
   for (const source of headlines.flatMap((headline) => headline.sources)) {
-    const preview = previews[source.url];
-    if (!preview?.title || !isHttp(source.url)) continue;
-    const key = `${preview.site ?? ""}\n${preview.title}\n${preview.image ?? ""}`;
-    if (seen.has(source.url) || seen.has(key)) continue;
+    if (!isHttp(source.url) || seen.has(source.url)) continue;
     seen.add(source.url);
+    const preview = previews[source.url];
+    const address = addressOf(source.url);
+    if (!preview?.title) {
+      const key = `\n${source.name}\n${address}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      textOnly.push({ url: source.url, site: source.name || hostOf(source.url), title: null, description: null, image: null, address });
+      continue;
+    }
+    const key = `${preview.site ?? ""}\n${preview.title}\n${preview.image ?? ""}`;
+    if (seen.has(key)) continue;
     seen.add(key);
-    cards.push({
+    full.push({
       url: source.url,
       site: preview.site || source.name || hostOf(source.url),
       title: preview.title,
       description: preview.description || null,
       image: preview.image && isHttp(preview.image) ? preview.image : null,
+      address,
     });
   }
-  return cards;
+  return [...full, ...textOnly];
 }
 
 // ---- Where it sits ---------------------------------------------------------------------------

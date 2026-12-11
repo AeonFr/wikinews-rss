@@ -90,6 +90,14 @@
   line-clamp: 3;
 }
 
+/* A card without preview (text only) shows the address of the link under its title. */
+.address {
+  margin: 0;
+  font: 400 0.8125rem/1.4 var(--sans);
+  color: var(--soft);
+  overflow-wrap: anywhere;
+}
+
 @container source-cards (min-width: 30rem) {
   .card {
     flex-direction: row;

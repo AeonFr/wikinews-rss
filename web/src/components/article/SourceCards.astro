@@ -30,10 +30,11 @@ const { cards } = Astro.props;
               <p class={styles.site}>{card.site}</p>
               <p class={styles.title}>
                 <a class={styles.link} href={card.url} rel="noopener">
-                  {card.title}
+                  {card.title ?? `Read the article at ${card.site}`}
                 </a>
               </p>
               {card.description && <p class={styles.description}>{card.description}</p>}
+              {card.title === null && <p class={styles.address}>{card.address}</p>}
             </div>
           </li>
         ))}

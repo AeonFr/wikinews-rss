@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildArticlePage, sourceCards } from "./article-page";
+import { addressOf, buildArticlePage, sourceCards } from "./article-page";
 import { entryBlocks, outletsOf } from "./entry";
 import { article, headline, news, story, topic, wiki } from "./testing";
 
@@ -47,9 +47,34 @@ describe("sources and entries", () => {
       "https://n/1": { title: "" },
     };
     expect(sourceCards(hs, previews)).toEqual([
-      { url: "https://ap/1", site: "AP News", title: "Live", description: "d", image: "https://i/1.jpg" },
-      { url: "https://bbc/1", site: "BBC", title: "BBC story", description: null, image: null },
+      { url: "https://ap/1", site: "AP News", title: "Live", description: "d", image: "https://i/1.jpg", address: "ap/1" },
+      { url: "https://bbc/1", site: "BBC", title: "BBC story", description: null, image: null, address: "bbc/1" },
+      { url: "https://n/1", site: "No preview", title: null, description: null, image: null, address: "n/1" },
     ]);
+  });
+
+  it("makes a text-only card, after the full ones, for a source without preview", () => {
+    const hs = [
+      headline("a", [], {
+        sources: [
+          src("AP", "https://www.apnews.com/article/serbia-election-abc123?utm=x#top"),
+          src("BBC", "https://bbc.com/1"),
+          src("AP", "https://www.apnews.com/article/serbia-election-abc123"),
+          src("Odd", "ftp://odd/1"),
+          src("", "https://nameless.example/a/"),
+        ],
+      }),
+    ];
+    expect(sourceCards(hs, { "https://bbc.com/1": { title: "BBC story" } })).toEqual([
+      { url: "https://bbc.com/1", site: "BBC", title: "BBC story", description: null, image: null, address: "bbc.com/1" },
+      { url: "https://www.apnews.com/article/serbia-election-abc123?utm=x#top", site: "AP", title: null, description: null, image: null, address: "apnews.com/article/serbia-election-abc123" },
+      { url: "https://nameless.example/a/", site: "nameless.example", title: null, description: null, image: null, address: "nameless.example/a" },
+    ]);
+  });
+
+  it("shortens a long address", () => {
+    expect(addressOf("https://x.example/" + "a".repeat(100))).toHaveLength(70);
+    expect(addressOf("https://x.example/" + "a".repeat(100)).endsWith("…")).toBe(true);
   });
 });
 
