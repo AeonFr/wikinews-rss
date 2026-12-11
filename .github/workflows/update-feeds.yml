@@ -75,6 +75,10 @@ jobs:
         id: generate
         env:
           SITE: ${{ steps.site.outputs.site }}
+          # Opcional: sin el secreto IFRAMELY_API_KEY (Settings > Secrets and variables > Actions > Secrets)
+          # no se usa Iframely. IFRAMELY_MONTHLY_LIMIT (variable) cambia el tope mensual (por defecto 1800).
+          IFRAMELY_API_KEY: ${{ secrets.IFRAMELY_API_KEY }}
+          IFRAMELY_MONTHLY_LIMIT: ${{ vars.IFRAMELY_MONTHLY_LIMIT }}
         run: |
           # Si la generación falla, el script sale con código 1. No cortamos aquí:
           # primero se hace commit de lo que se haya escrito, luego se despliega la web
@@ -101,6 +105,9 @@ jobs:
       - name: Commit y push
         env:
           SITE: ${{ steps.site.outputs.site }}
+          # Para la regeneración tras un push rechazado (ver arriba).
+          IFRAMELY_API_KEY: ${{ secrets.IFRAMELY_API_KEY }}
+          IFRAMELY_MONTHLY_LIMIT: ${{ vars.IFRAMELY_MONTHLY_LIMIT }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

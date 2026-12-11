@@ -3,13 +3,23 @@ from dataclasses import dataclass, field
 from typing import Dict, List
 from urllib.parse import quote
 
-DEFAULT_USER_AGENT = "wikipedia-noticias-rss/0.1 (francanobr@gmail.com)"
+DEFAULT_USER_AGENT = "wikipedia-noticias-rss/0.1 (your_email_here)"
 USER_AGENT_ENV = "WIKIPEDIA_RSS_USER_AGENT"
 
 # Used to fetch the news sites' pages (link previews). Deliberately generic, with no
 # contact details: those belong to the Wikipedia user agent above, not to third parties.
 SOURCES_USER_AGENT = "Mozilla/5.0 (compatible; wikipedia-noticias-link-preview/0.1)"
 SOURCES_USER_AGENT_ENV = "WIKIPEDIA_RSS_SOURCES_USER_AGENT"
+
+# Iframely (https://iframely.com) is an optional second chance for the sources whose page can't be fetched
+# directly (bots blocked, paywalls...). Everything works without it: with no key, or once the limit is
+# reached, the failing sources simply have no preview. The key is a secret: only ever read from the
+# environment (a GitHub Actions secret). The limit is kept under the plan's (2,000 requests a month on the
+# free plan) to leave room for the requests we can't see; the budget spent is committed in state/iframely.json.
+IFRAMELY_KEY_ENV = "IFRAMELY_API_KEY"
+IFRAMELY_LIMIT_ENV = "IFRAMELY_MONTHLY_LIMIT"
+IFRAMELY_MONTHLY_LIMIT = 1800
+IFRAMELY_RUN_LIMIT = 60     # requests per run, so a bad run can't spend the month
 
 # Map and location of the stories' articles (their infobox): one request per article, at most this
 # many per run (the rest waits for the next run), and an article is looked at again after this many

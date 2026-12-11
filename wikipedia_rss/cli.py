@@ -5,9 +5,10 @@ import os
 import sys
 
 from .client import WikiClient
-from .config import (DEFAULT_USER_AGENT, RETENTION_DAYS, SOURCES_USER_AGENT, SOURCES_USER_AGENT_ENV,
-                     USER_AGENT_ENV, WIKI)
+from .config import (DEFAULT_USER_AGENT, IFRAMELY_KEY_ENV, IFRAMELY_LIMIT_ENV, IFRAMELY_MONTHLY_LIMIT,
+                     RETENTION_DAYS, SOURCES_USER_AGENT, SOURCES_USER_AGENT_ENV, USER_AGENT_ENV, WIKI)
 from .feed import run
+from .iframely import Iframely
 from .limits import ARTICLE_FETCH_DELAY
 from .sources import Fetcher
 from .state import MAX_GROUP
@@ -34,6 +35,9 @@ def main(argv=None, now=None):
                     help="máximo de titulares sobre el mismo artículo agrupados en un item (1 desactiva la agrupación)")
     ap.add_argument("--no-source-previews", action="store_true",
                     help="no descarga título, descripción e imagen de las fuentes citadas (data/sources.json)")
+    ap.add_argument("--no-iframely", action="store_true",
+                    help="no usa Iframely como segunda opción para las fuentes que no se pueden leer (por defecto, "
+                         "solo si está la variable %s)" % IFRAMELY_KEY_ENV)
     ap.add_argument("--no-article-maps", action="store_true",
                     help="no lee el mapa ni la ubicación del infobox de los artículos (state/articles.json)")
     ap.add_argument("--dry-run", action="store_true", help="no escribe feed, datos ni estado; muestra un resumen")
@@ -50,17 +54,29 @@ def main(argv=None, now=None):
     fetch_source = None
     if not args.no_source_previews:
         fetch_source = Fetcher(os.environ.get(SOURCES_USER_AGENT_ENV) or SOURCES_USER_AGENT)
+    fallback = None
+    api_key = os.environ.get(IFRAMELY_KEY_ENV, "").strip()
+    if fetch_source and api_key and not args.no_iframely:
+        try:
+            limit = int(os.environ.get(IFRAMELY_LIMIT_ENV) or IFRAMELY_MONTHLY_LIMIT)
+        except ValueError:
+            limit = IFRAMELY_MONTHLY_LIMIT
+            log.warning("%s is not a number: using %d", IFRAMELY_LIMIT_ENV, limit)
+        fallback = Iframely(api_key, os.path.join(args.state, "iframely.json"), now, monthly_limit=limit)
     try:
         res = run(WIKI, client, now, days=args.days, max_items=args.max_items,
                   state_dir=args.state, out_dir=args.out, data_dir=args.data, site_url=args.site_url,
                   dry_run=args.dry_run, retention_days=args.retention_days, max_group=args.max_group,
-                  fetch_source=fetch_source, article_maps=not args.no_article_maps,
+                  fetch_source=fetch_source, fallback_source=fallback, article_maps=not args.no_article_maps,
                   article_delay=ARTICLE_FETCH_DELAY)
     except Exception as e:
         log.error("%s: failed: %s", WIKI.code, e, exc_info=args.verbose)
         return 1
     log.info("%s: %d items parsed, %d new, %d in feed, %d HTTP requests",
              WIKI.code, res["scraped"], res["new"], res["in_feed"], res["requests"])
+    if fallback:
+        log.info("iframely: %d of %d requests of %s used (%d in this run)",
+                 fallback.used, fallback.monthly_limit, fallback.month, fallback.run_used)
     if args.dry_run:
         for it in res["items"][:10]:
             print("%s  %s" % (it["pub_date"], it["title"]))

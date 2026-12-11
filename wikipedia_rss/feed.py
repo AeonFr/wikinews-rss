@@ -222,12 +222,14 @@ def finalize(cfg, raw_items, pages):
 
 def run(cfg, client, now, days=7, max_items=50, state_dir="state", out_dir="feeds", data_dir="data",
         site_url=None, dry_run=False, retention_days=RETENTION_DAYS, max_group=st.MAX_GROUP, fetch_source=None,
-        article_maps=True, max_article_fetches=MAX_ARTICLE_FETCHES, article_delay=0,
+        fallback_source=None, article_maps=True, max_article_fetches=MAX_ARTICLE_FETCHES, article_delay=0,
         article_budget=ARTICLE_FETCH_BUDGET, article_clock=time.monotonic):
     """Scrape, update the state and write the RSS feed (out_dir) and the website data (data_dir).
 
     `fetch_source(url) -> (preview, reason)` (see sources.Fetcher) turns on the link previews
     of the cited sources; without it nothing is fetched (previews already cached are kept).
+    `fallback_source(url) -> (preview, reason)` (see sources.update_cache and iframely.Iframely) is a second
+    chance for the sources `fetch_source` fails with; it is optional and the run never depends on it.
     `article_maps` turns on reading the map and location from the infobox of the stories' articles
     (at most `max_article_fetches` requests per run, `article_delay` seconds apart, within `article_budget`
     seconds of `article_clock()`, without retries; see infobox.update_cache); without it
@@ -258,9 +260,12 @@ def run(cfg, client, now, days=7, max_items=50, state_dir="state", out_dir="feed
     sources_cache = sources.load_cache(sources_path)
     if fetch_source and not dry_run:
         try:
-            stats = sources.update_cache(sources_cache, source_urls, now, fetch_source)
+            stats = sources.update_cache(sources_cache, source_urls, now, fetch_source, fallback=fallback_source)
             log.info("%s: source previews: %d fetched, %d found, %d failed",
                      cfg.code, stats["fetched"], stats["found"], stats["failed"])
+            if "fallback" in stats:
+                log.info("%s: second chance (iframely): %d tried, %d found",
+                         cfg.code, stats["fallback"]["tried"], stats["fallback"]["found"])
         except Exception as e:  # previews are optional: never fail the run because of them
             log.warning("%s: source previews skipped: %s", cfg.code, e)
     articles_path = os.path.join(state_dir, "articles.json")

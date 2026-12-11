@@ -37,6 +37,20 @@ MAX_FETCH = 150            # fetches per run; the rest waits for the next one
 DEADLINE = 300             # seconds; a run stops starting new fetches after this
 WORKERS = 8
 
+# Contract of the optional `fallback` of update_cache (see iframely.py): `fallback(url)` -> (preview, reason).
+# A reason that is SKIPPED means that nothing was asked (no budget left, disabled): update_cache then stops
+# asking. A Transient reason is a failure worth trying again later; any other, a final one.
+SKIPPED = "skipped"
+FALLBACK_MAX_ATTEMPTS = 2   # transient failures of the fallback: this many in total, RETRY_AFTER apart
+FALLBACK_DEADLINE = 180     # seconds for the whole fallback phase of a run
+# Direct failures that a fallback can't fix (or must not try): robots.txt is the site's wish, not a bot block.
+NO_FALLBACK = ("disallowed by robots.txt", "not html", "not an http(s) url", "HTTP 404", "HTTP 410", "HTTP 451")
+
+
+class Transient(str):
+    """A failure reason that may go away: the fallback is tried again later."""
+
+
 # Titles that sites serve to bots instead of the real page.
 BLOCK_TITLES = ("just a moment", "attention required", "access denied", "are you a robot",
                 "robot or human", "captcha", "403 forbidden", "404 not found", "page not found",
@@ -245,17 +259,57 @@ def _due(entry, now):
         return True
     if "preview" in entry or entry.get("fails", 0) >= MAX_ATTEMPTS:
         return False
-    checked = datetime.datetime.strptime(entry["checked"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc)
-    return now - checked >= RETRY_AFTER
+    return now - _parse_iso(entry["checked"]) >= RETRY_AFTER
+
+
+def _parse_iso(text):
+    return datetime.datetime.strptime(text, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc)
+
+
+def _fallback_due(entry, now):
+    """A source whose direct fetch failed (for a reason a fallback can help with) and that the fallback hasn't settled."""
+    if not entry or "preview" in entry or "error" not in entry or entry["error"] in NO_FALLBACK:
+        return False
+    if entry.get("fallback_fails", 0) >= FALLBACK_MAX_ATTEMPTS:
+        return False
+    checked = entry.get("fallback_checked")
+    return not checked or now - _parse_iso(checked) >= RETRY_AFTER
+
+
+def _run_fallback(cache, urls, now, fallback, deadline, stats):
+    """Ask `fallback` for the preview of the failed sources (newest first), until it says it can't go on."""
+    stop_at = time.monotonic() + deadline
+    stats["fallback"] = {"tried": 0, "found": 0}
+    for u in urls:
+        if not _fallback_due(cache.get(u), now):
+            continue
+        if time.monotonic() > stop_at:
+            break
+        preview, reason = fallback(u)
+        if reason == SKIPPED:
+            break
+        stats["fallback"]["tried"] += 1
+        entry = cache[u]
+        if preview:
+            cache[u] = {"preview": preview, "checked": _iso(now), "via": "fallback"}
+            stats["fallback"]["found"] += 1
+            continue
+        # A final failure is never asked again; a transient one only once more.
+        entry["fallback_fails"] = entry.get("fallback_fails", 0) + 1 if isinstance(reason, Transient) else FALLBACK_MAX_ATTEMPTS
+        entry["fallback_checked"] = _iso(now)
+        entry["fallback_error"] = str(reason)
+        log.debug("no fallback preview for %s (%s)", u, reason)
 
 
 def update_cache(cache, urls, now, fetch, max_fetch=MAX_FETCH, workers=WORKERS, deadline=DEADLINE,
-                 host_delay=HOST_DELAY, sleep=time.sleep):
+                 host_delay=HOST_DELAY, sleep=time.sleep, fallback=None, fallback_deadline=FALLBACK_DEADLINE):
     """Fetch the previews that are due, newest `urls` first; update `cache` in place.
 
     Entries for URLs not in `urls` (news that was deleted) are dropped. Requests go to
     different sites in parallel, but to one site one at a time, `host_delay` apart.
-    Returns {"fetched", "found", "failed"}.
+    With a `fallback` (see SKIPPED), the sources that failed, in this run or before, get a second chance
+    through it, once.
+    Returns {"fetched", "found", "failed"}, plus {"fallback": {"tried", "found"}} when there is a fallback.
     """
     urls = list(dict.fromkeys(urls))
     for gone in set(cache) - set(urls):
@@ -286,7 +340,11 @@ def update_cache(cache, urls, now, fetch, max_fetch=MAX_FETCH, workers=WORKERS, 
                 cache[u] = {"preview": preview, "checked": _iso(now)}
                 stats["found"] += 1
             else:
-                cache[u] = {"fails": cache.get(u, {}).get("fails", 0) + 1, "checked": _iso(now), "error": reason}
+                old = cache.get(u, {})
+                cache[u] = {"fails": old.get("fails", 0) + 1, "checked": _iso(now), "error": reason,
+                            **{k: v for k, v in old.items() if k.startswith("fallback_")}}
                 stats["failed"] += 1
                 log.debug("no preview for %s (%s)", u, reason)
+    if fallback is not None:
+        _run_fallback(cache, urls, now, fallback, fallback_deadline, stats)
     return stats
