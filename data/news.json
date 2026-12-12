@@ -7,6 +7,139 @@
  "stories": [
   {
    "article": {
+    "extract": "The Gaza war is an armed conflict in the Gaza Strip and Israel, fought as part of the unresolved Israeli–Palestinian and Gaza–Israel conflicts. The war began on 7 October 2023, when Palestinian militant group Hamas led an attack on Israel, in which 1,195 Israelis and foreign nationals were killed and 251 were taken hostage.",
+    "location": "Gaza Strip and Israel",
+    "title": "Gaza war",
+    "url": "https://en.wikipedia.org/wiki/Gaza_war"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-12-2aea58123c7f",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> attacks across the <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip\">Gaza Strip</a> kill at least six <a href=\"https://en.wikipedia.org/wiki/Palestinians\">Palestinians</a>, including a pregnant woman and her husband.",
+     "id": "2026-12-12-2aea58123c7f",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_12&action=history",
+      "title": "Portal:Current events/2026 December 12",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_12"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Gaza war",
+       "links": [
+        {
+         "label": "Gaza war",
+         "url": "https://en.wikipedia.org/wiki/Gaza_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Gaza_war"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-12-2aea58123c7f",
+   "image": {
+    "link": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ced59595d-1797057881.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-12T13:13:11Z",
+   "title": "Gaza war: Israeli attacks across the Gaza Strip kill at least six Palestinians, including a pregnant woman and her husband."
+  },
+  {
+   "article": {
+    "extract": "On 12 December 2026, an explosion occurred at the Prva Iskra explosives manufacturing plant in Barič, a suburb of Belgrade, Serbia. The explosion caused significant damage to the plant and to residential buildings in the area.",
+    "location": "Barič, Belgrade, Serbia",
+    "map": {
+     "height": 200,
+     "url": "https://maps.wikimedia.org/img/osm-intl,10,a,a,270x200.png?lang=en&domain=en.wikipedia.org&title=2026_Bari%C4%8D_explosion&groups=_f8108707dc7934572090d83aa8664fd308776396&parser=legacy",
+     "url2x": "https://maps.wikimedia.org/img/osm-intl,10,a,a,270x200@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Bari%C4%8D_explosion&groups=_f8108707dc7934572090d83aa8664fd308776396&parser=legacy",
+     "width": 270
+    },
+    "title": "2026 Barič explosion",
+    "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosion"
+   },
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-12-df08a51ffc4c",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "A series of explosions at the Prva Iskra munitions factory in the <a href=\"https://en.wikipedia.org/wiki/Bari%C4%8D\">Barič</a> settlement of <a href=\"https://en.wikipedia.org/wiki/Belgrade\">Belgrade</a>, <a href=\"https://en.wikipedia.org/wiki/Serbia\">Serbia</a>, kills an unspecified number of people, wounds over 700, and causes damage to several buildings.",
+     "id": "2026-12-12-df08a51ffc4c",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_12&action=history",
+      "title": "Portal:Current events/2026 December 12",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_12"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Barič explosion",
+       "links": [
+        {
+         "label": "2026 Barič explosion",
+         "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosion"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosion"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-12-df08a51ffc4c",
+   "more_articles": [],
+   "pub_date": "2026-12-12T13:13:11Z",
+   "title": "2026 Barič explosion: A series of explosions at the Prva Iskra munitions factory in the Barič settlement of Belgrade, Serbia, kills an unspecified number of people, wounds over 700, and causes damage to several buildings."
+  },
+  {
+   "article": {
+    "extract": "2001 Mars Odyssey is an inactive robotic spacecraft orbiting the planet Mars. The project was developed by NASA, and contracted out to Lockheed Martin, with an expected cost for the entire mission of US$297 million.",
+    "title": "2001 Mars Odyssey",
+    "url": "https://en.wikipedia.org/wiki/2001_Mars_Odyssey"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-69473e4e3063",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "The <i><b><a href=\"https://en.wikipedia.org/wiki/2001_Mars_Odyssey\">Mars Odyssey</a></b></i> spacecraft is switched off after running out of <a href=\"https://en.wikipedia.org/wiki/Monopropellant\">propellant</a>, ending its 25-year mission.",
+     "id": "topic-69473e4e3063",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-69473e4e3063",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-12T13:13:11Z",
+   "title": "The Mars Odyssey spacecraft is switched off after running out of propellant, ending its 25-year mission."
+  },
+  {
+   "article": {
     "extract": "On 24 February 2022, Russia invaded Ukraine, starting the largest and deadliest war in Europe since World War II, in a major escalation of the existing war between the two countries that began when Russia attacked Ukraine in 2014. The fighting has caused hundreds of thousands of military casualties and tens of thousands of Ukrainian civilian casualties.",
     "location": "Ukraine, Russia, Black Sea",
     "title": "Russo-Ukrainian war (2022–present)",
@@ -19,7 +152,7 @@
    "headlines": [
     {
      "category": "Armed attacks and conflicts",
-     "html": "A Russian strike on a bus in <a href=\"https://en.wikipedia.org/wiki/Zaporizhzhia\">Zaporizhzhia</a> leaves 20 people dead.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Russia\">Russian</a> strikes on two buses kill 25 people in <a href=\"https://en.wikipedia.org/wiki/Zaporizhzhia\">Zaporizhzhia</a>, <a href=\"https://en.wikipedia.org/wiki/Ukraine\">Ukraine</a>.",
      "id": "2026-12-11-e1a49ef653af",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_11&action=history",
@@ -28,7 +161,7 @@
      },
      "sources": [
       {
-       "name": "BBC",
+       "name": "BBC News",
        "url": "https://www.bbc.com/news/articles/cm782y0v445do"
       }
      ],
@@ -42,12 +175,52 @@
         }
        ],
        "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
+      },
+      {
+       "label": "Zaporizhzhia strikes",
+       "links": [
+        {
+         "label": "Zaporizhzhia strikes",
+         "url": "https://en.wikipedia.org/wiki/Zaporizhzhia_strikes_(2022%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Zaporizhzhia_strikes_(2022%E2%80%93present)"
       }
      ]
-    },
+    }
+   ],
+   "id": "2026-12-11-e1a49ef653af",
+   "image": {
+    "link": "https://www.bbc.com/news/articles/cm782y0v445do",
+    "source": "BBC News",
+    "url": "https://ichef.bbci.co.uk/news/1024/branded_news/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg"
+   },
+   "more_articles": [
+    {
+     "extract": "From 27 February 2022, as part of the Russo-Ukrainian war (2022–present), the Zaporizhzhia Oblast has been repeatedly hit by Russian munitions as part of the Southern Ukraine campaign. In the administrative centre of Zaporizhzhia, significant proportions of civilian infrastructure and housing have been damaged or destroyed.",
+     "location": "Zaporizhzhia, Zaporizhzhia Oblast, Ukraine",
+     "title": "Zaporizhzhia strikes (2022–present)",
+     "url": "https://en.wikipedia.org/wiki/Zaporizhzhia_strikes_(2022%E2%80%93present)"
+    }
+   ],
+   "pub_date": "2026-12-11T23:41:54Z",
+   "title": "Zaporizhzhia strikes: Russian strikes on two buses kill 25 people in Zaporizhzhia, Ukraine."
+  },
+  {
+   "article": {
+    "extract": "On 24 February 2022, Russia invaded Ukraine, starting the largest and deadliest war in Europe since World War II, in a major escalation of the existing war between the two countries that began when Russia attacked Ukraine in 2014. The fighting has caused hundreds of thousands of military casualties and tens of thousands of Ukrainian civilian casualties.",
+    "location": "Ukraine, Russia, Black Sea",
+    "title": "Russo-Ukrainian war (2022–present)",
+    "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
+   },
+   "categories": [
+    "Armed attacks and conflicts"
+   ],
+   "group": "2026-12-11-36da0455390a",
+   "headlines": [
     {
      "category": "Armed attacks and conflicts",
-     "html": "A <a href=\"https://en.wikipedia.org/wiki/Car_bomb\">car bomb</a> in <a href=\"https://en.wikipedia.org/wiki/Kyiv\">Kyiv</a> explodes and kills four people, including three high ranking officers in the <a href=\"https://en.wikipedia.org/wiki/Ukrainian_army\">Ukrainian army</a>.",
+     "html": "A <a href=\"https://en.wikipedia.org/wiki/Car_bomb\">car bomb</a> in <a href=\"https://en.wikipedia.org/wiki/Kyiv\">Kyiv</a>, Ukraine, explodes and kills four people, including three high ranking officers in the <a href=\"https://en.wikipedia.org/wiki/Ukrainian_Ground_Forces\">Ukrainian Army</a>.",
      "id": "2026-12-11-36da0455390a",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_11&action=history",
@@ -56,7 +229,7 @@
      },
      "sources": [
       {
-       "name": "BBC",
+       "name": "BBC News",
        "url": "https://www.bbc.com/news/videos/cqp86rd69d7ko"
       }
      ],
@@ -77,63 +250,12 @@
    "id": "2026-12-11-36da0455390a",
    "image": {
     "link": "https://www.bbc.com/news/articles/cm782y0v445do",
-    "source": "BBC",
+    "source": "BBC News",
     "url": "https://ichef.bbci.co.uk/news/1024/branded_news/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg"
    },
    "more_articles": [],
    "pub_date": "2026-12-11T23:41:54Z",
-   "title": "Russo-Ukrainian war: A Russian strike on a bus in Zaporizhzhia leaves 20 people dead. / A car bomb in Kyiv explodes and kills four people, including three high ranking officers in the Ukrainian army."
-  },
-  {
-   "article": {
-    "extract": "On December 11, 2026, a shooting occurred outside the Islamic Dawa Center, a mosque and community hub on North Teutonia Avenue in Milwaukee, Wisconsin, United States. During Friday prayers, a 19-year-old killed one person and wounded another before being critically injured by an armed security guard immediately after.",
-    "location": "Islamic Dawa Center, Milwaukee, Wisconsin, US",
-    "title": "2026 Milwaukee Islamic Dawa Center shooting",
-    "url": "https://en.wikipedia.org/wiki/2026_Milwaukee_Islamic_Dawa_Center_shooting"
-   },
-   "categories": [
-    "Law and crime"
-   ],
-   "group": "2026-12-11-893c2e900e55",
-   "headlines": [
-    {
-     "category": "Law and crime",
-     "html": "Two people are killed, including the perpetrator, and another is injured after a shooting at an Islamic center in <a href=\"https://en.wikipedia.org/wiki/Milwaukee\">Milwaukee</a>, <a href=\"https://en.wikipedia.org/wiki/Wisconsin\">Wisconsin</a>, United States.",
-     "id": "2026-12-11-893c2e900e55",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_11&action=history",
-      "title": "Portal:Current events/2026 December 11",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11"
-     },
-     "sources": [
-      {
-       "name": "ABC News",
-       "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329"
-      }
-     ],
-     "topics": [
-      {
-       "label": "2026 Milwaukee Islamic Dawa Center shooting",
-       "links": [
-        {
-         "label": "2026 Milwaukee Islamic Dawa Center shooting",
-         "url": "https://en.wikipedia.org/wiki/2026_Milwaukee_Islamic_Dawa_Center_shooting"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/2026_Milwaukee_Islamic_Dawa_Center_shooting"
-      }
-     ]
-    }
-   ],
-   "id": "2026-12-11-893c2e900e55",
-   "image": {
-    "link": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329",
-    "source": "ABC News",
-    "url": "https://i.abcnewsfe.com/a/f1f1dc2a-8ab3-4fb4-8f69-142a978a4a73/muslim-center-ap-jt-261211_1797029600772_hpMain_16x9.jpg?w=1600"
-   },
-   "more_articles": [],
-   "pub_date": "2026-12-11T23:41:54Z",
-   "title": "2026 Milwaukee Islamic Dawa Center shooting: Two people are killed, including the perpetrator, and another is injured after a shooting at an Islamic center in Milwaukee, Wisconsin, United States."
+   "title": "Russo-Ukrainian war: A car bomb in Kyiv, Ukraine, explodes and kills four people, including three high ranking officers in the Ukrainian Army."
   },
   {
    "article": {
@@ -148,7 +270,7 @@
    "headlines": [
     {
      "category": "Topics in the news",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Gadi_Eisenkot\">Gadi Eisenkot</a> <b><a href=\"https://en.wikipedia.org/wiki/2026_Israeli_government_formation\">becomes the prime minister of Israel</a></b> following <a href=\"https://en.wikipedia.org/wiki/2026_Israeli_legislative_election\">a general election</a> and the formation of <a href=\"https://en.wikipedia.org/wiki/Thirty-eighth_government_of_Israel\">a coalition government</a>.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Gadi_Eisenkot\">Gadi Eisenkot</a> <b><a href=\"https://en.wikipedia.org/wiki/2026_Israeli_government_formation\">becomes</a></b> the <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Israel\">prime minister of Israel</a> following <a href=\"https://en.wikipedia.org/wiki/2026_Israeli_legislative_election\">a general election</a> and the formation of <a href=\"https://en.wikipedia.org/wiki/Thirty-eighth_government_of_Israel\">a coalition government</a>.",
      "id": "topic-1c11c7d06231",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
@@ -193,14 +315,15 @@
    "kind": "topic",
    "more_articles": [],
    "pub_date": "2026-12-11T23:41:54Z",
+   "retired": true,
    "title": "The Mars Odyssey spacecraft is switched off after running out of propellent, ending its 25-year mission."
   },
   {
    "article": {
-    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the \"Axis of Resistance\", which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
-    "location": "Middle East",
-    "title": "Middle Eastern crisis (2023–present)",
-    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+    "extract": "The Gaza war is an armed conflict in the Gaza Strip and Israel, fought as part of the unresolved Israeli–Palestinian and Gaza–Israel conflicts. The war began on 7 October 2023, when Palestinian militant group Hamas led an attack on Israel, in which 1,195 Israelis and foreign nationals were killed and 251 were taken hostage.",
+    "location": "Gaza Strip and Israel",
+    "title": "Gaza war",
+    "url": "https://en.wikipedia.org/wiki/Gaza_war"
    },
    "categories": [
     "Armed attacks and conflicts"
@@ -209,7 +332,7 @@
    "headlines": [
     {
      "category": "Armed attacks and conflicts",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> attacks kill eight people and injure 18 in <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip\">Gaza</a>.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> attacks kill eight people and injure 18 others in <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip\">Gaza</a>.",
      "id": "2026-12-11-54b086f9ac05",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_11&action=history",
@@ -224,25 +347,11 @@
      ],
      "topics": [
       {
-       "label": "Middle Eastern crisis",
-       "links": [
-        {
-         "label": "Middle Eastern crisis",
-         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
-      },
-      {
-       "label": "Gaza war, Gaza genocide",
+       "label": "Gaza war",
        "links": [
         {
          "label": "Gaza war",
          "url": "https://en.wikipedia.org/wiki/Gaza_war"
-        },
-        {
-         "label": "Gaza genocide",
-         "url": "https://en.wikipedia.org/wiki/Gaza_genocide"
         }
        ],
        "url": "https://en.wikipedia.org/wiki/Gaza_war"
@@ -256,22 +365,9 @@
     "source": "Al Jazeera",
     "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26324612330274-1796111802.jpg?resize=1920%2C1440"
    },
-   "more_articles": [
-    {
-     "extract": "The Gaza war is an armed conflict in the Gaza Strip and Israel, fought as part of the unresolved Israeli–Palestinian and Gaza–Israel conflicts. The war began on 7 October 2023, when Palestinian militant group Hamas led an attack on Israel, in which 1,195 Israelis and foreign nationals were killed and 251 were taken hostage.",
-     "location": "Gaza Strip and Israel",
-     "title": "Gaza war",
-     "url": "https://en.wikipedia.org/wiki/Gaza_war"
-    },
-    {
-     "extract": "The Gaza genocide is the ongoing, intentional, and systematic destruction of the Palestinian people in the Gaza Strip carried out by Israel during the Gaza war. It encompasses mass killings, including the targeted killing of children (who account for 30% of those killed), deliberate starvation, infliction of serious bodily and mental harm, and prevention of births.",
-     "location": "Israeli-occupied Gaza Strip (Palestine)",
-     "title": "Gaza genocide",
-     "url": "https://en.wikipedia.org/wiki/Gaza_genocide"
-    }
-   ],
+   "more_articles": [],
    "pub_date": "2026-12-11T19:42:43Z",
-   "title": "Gaza war, Gaza genocide: Israeli attacks kill eight people and injure 18 in Gaza."
+   "title": "Gaza war: Israeli attacks kill eight people and injure 18 others in Gaza."
   },
   {
    "article": null,
@@ -282,7 +378,7 @@
    "headlines": [
     {
      "category": "Disasters and accidents",
-     "html": "A <a href=\"https://en.wikipedia.org/wiki/Bell_412\">Bell 412</a> helicopter of the Somali Armed Forces crashed near <a href=\"https://en.wikipedia.org/wiki/Baidoa\">Baidoa</a>, Somalia. 13 people were killed.",
+     "html": "A <a href=\"https://en.wikipedia.org/wiki/Somali_Armed_Forces\">Somali Armed Forces</a> helicopter crashes near <a href=\"https://en.wikipedia.org/wiki/Baidoa\">Baidoa</a>, <a href=\"https://en.wikipedia.org/wiki/South_West_State_of_Somalia\">South West State</a>, <a href=\"https://en.wikipedia.org/wiki/Somalia\">Somalia</a>, killing thirteen people.",
      "id": "2026-12-11-f2d24a355006",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_11&action=history",
@@ -301,11 +397,11 @@
    "id": "2026-12-11-f2d24a355006",
    "more_articles": [],
    "pub_date": "2026-12-11T19:42:43Z",
-   "title": "A Bell 412 helicopter of the Somali Armed Forces crashed near Baidoa, Somalia."
+   "title": "A Somali Armed Forces helicopter crashes near Baidoa, South West State, Somalia, killing thirteen people."
   },
   {
    "article": {
-    "extract": "The 2026 Australian cyberattacks are an ongoing series of cyberattacks and data breaches targeting Australian companies, healthcare providers, and government agencies in late 2026. Between late November and mid-December 2026, more than 20 organisations reported unauthorised data access or service disruptions, affecting millions of residents.",
+    "extract": "Since November 2026, several Australian companies, healthcare providers, and government agencies have been affected by an ongoing series of cyberattacks and data breaches. More than 20 organisations reported unauthorised data access or service disruptions, affecting millions of residents.",
     "location": "Australia",
     "title": "2026 Australian cyberattacks",
     "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
@@ -317,7 +413,7 @@
    "headlines": [
     {
      "category": "Law and crime",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Bunnings\">Bunnings</a> announces 70,000 customers' records have been hacked.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Australia\">Australian</a> hardware chain <a href=\"https://en.wikipedia.org/wiki/Bunnings\">Bunnings</a> announces 70,000 customers' records have been hacked.",
      "id": "2026-12-11-66474aca2fba",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_11&action=history",
@@ -352,7 +448,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-11T19:42:43Z",
-   "title": "2026 Australian cyberattacks: Bunnings announces 70,000 customers' records have been hacked."
+   "title": "2026 Australian cyberattacks: Australian hardware chain Bunnings announces 70,000 customers' records have been hacked."
   },
   {
    "article": {
@@ -463,7 +559,7 @@
    "headlines": [
     {
      "category": "Sports",
-     "html": "In <a href=\"https://en.wikipedia.org/wiki/Figure_skating\">figure skating</a>, <a href=\"https://en.wikipedia.org/wiki/Ilia_Malinin\">Ilia Malinin</a> of the <a href=\"https://en.wikipedia.org/wiki/Figure_skating_in_the_United_States\">United States</a> wins his fourth consecutive <a href=\"https://en.wikipedia.org/wiki/ISU_Grand_Prix_Final\">ISU Grand Prix Final</a> men's singles title in <a href=\"https://en.wikipedia.org/wiki/Chongqing\">Chongqing</a>, <a href=\"https://en.wikipedia.org/wiki/China\">China</a>, with 298.23 points, equalling compatriot <a href=\"https://en.wikipedia.org/wiki/Nathan_Chen\">Nathan Chen</a>'s record of ten consecutive <a href=\"https://en.wikipedia.org/wiki/ISU_Grand_Prix_of_Figure_Skating\">Grand Prix</a> victories.",
+     "html": "In <a href=\"https://en.wikipedia.org/wiki/Figure_skating\">figure skating</a>, <a href=\"https://en.wikipedia.org/wiki/Figure_skating_in_the_United_States\">American</a> skater <a href=\"https://en.wikipedia.org/wiki/Ilia_Malinin\">Ilia Malinin</a> wins his fourth consecutive <a href=\"https://en.wikipedia.org/wiki/ISU_Grand_Prix_Final\">ISU Grand Prix Final</a> men's singles title in <a href=\"https://en.wikipedia.org/wiki/Chongqing\">Chongqing</a>, <a href=\"https://en.wikipedia.org/wiki/China\">China</a>, with 298.23 points, equalling compatriot <a href=\"https://en.wikipedia.org/wiki/Nathan_Chen\">Nathan Chen</a>'s record of ten consecutive <a href=\"https://en.wikipedia.org/wiki/ISU_Grand_Prix_of_Figure_Skating\">Grand Prix</a> victories.",
      "id": "2026-12-11-9408832b7075",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_11&action=history",
@@ -498,7 +594,37 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-11T19:42:43Z",
-   "title": "2026–27 ISU Grand Prix of Figure Skating: In figure skating, Ilia Malinin of the United States wins his fourth consecutive ISU Grand Prix Final men's singles title in Chongqing, China, with 298.23 points, equalling compatriot Nathan Chen's…"
+   "title": "2026–27 ISU Grand Prix of Figure Skating: In figure skating, American skater Ilia Malinin wins his fourth consecutive ISU Grand Prix Final men's singles title in Chongqing, China, with 298.23 points, equalling compatriot Nathan Chen's record…"
+  },
+  {
+   "article": {
+    "extract": "The World Chess Championship 2026 was a chess match to determine the World Chess Champion. It was played between the defending champion, Gukesh Dommaraju, and the challenger, Javokhir Sindarov, the winner of the Candidates Tournament 2026.",
+    "title": "World Chess Championship 2026",
+    "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-8682d8e48bd7",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Javokhir_Sindarov\">Javokhir Sindarov</a> defeats <a href=\"https://en.wikipedia.org/wiki/Gukesh_Dommaraju\">Gukesh Dommaraju</a> to win <b><a href=\"https://en.wikipedia.org/wiki/World_Chess_Championship_2026\">the World Chess Championship</a></b>.",
+     "id": "topic-8682d8e48bd7",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-8682d8e48bd7",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-11T19:42:43Z",
+   "title": "Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship."
   },
   {
    "article": {
@@ -533,6 +659,36 @@
   },
   {
    "article": {
+    "extract": "The Game Awards 2026 was an award show honoring the best video games of 2026. It was the thirteenth show hosted by Geoff Keighley, creator and producer of the Game Awards, and held with a live audience at the Peacock Theater in Los Angeles, California, and live streamed across online platforms globally on December 10, 2026.",
+    "title": "The Game Awards 2026",
+    "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-b96058c01808",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "<i><a href=\"https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI\">Grand Theft Auto VI</a></i> wins eight awards, including <a href=\"https://en.wikipedia.org/wiki/The_Game_Award_for_Game_of_the_Year\">Game of the Year</a>, at <b><a href=\"https://en.wikipedia.org/wiki/The_Game_Awards_2026\">the Game Awards</a></b>.",
+     "id": "topic-b96058c01808",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-b96058c01808",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-11T19:42:43Z",
+   "title": "Grand Theft Auto VI wins eight awards, including Game of the Year, at the Game Awards."
+  },
+  {
+   "article": {
     "extract": "2001 Mars Odyssey is an inactive robotic spacecraft orbiting the planet Mars. The project was developed by NASA, and contracted out to Lockheed Martin, with an expected cost for the entire mission of US$297 million.",
     "title": "2001 Mars Odyssey",
     "url": "https://en.wikipedia.org/wiki/2001_Mars_Odyssey"
@@ -564,63 +720,152 @@
   },
   {
    "article": {
-    "extract": "The World Chess Championship 2026 was a chess match to determine the World Chess Champion. It was played between the defending champion, Gukesh Dommaraju, and the challenger, Javokhir Sindarov, the winner of the Candidates Tournament 2026.",
-    "title": "World Chess Championship 2026",
-    "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
+    "extract": "On December 11, 2026, a shooting occurred outside the Islamic Dawa Center, a mosque and community hub on North Teutonia Avenue in Milwaukee, Wisconsin, United States. During Friday prayers, a 19-year-old allegedly killed one person and wounded a security guard before being fatally shot by the security guard immediately after.",
+    "location": "Islamic Dawa Center, Milwaukee, Wisconsin, US",
+    "title": "2026 Milwaukee Islamic Dawa Center shooting",
+    "url": "https://en.wikipedia.org/wiki/2026_Milwaukee_Islamic_Dawa_Center_shooting"
    },
    "categories": [
-    "Topics in the news"
+    "Armed attacks and conflicts"
    ],
-   "group": "topic-8682d8e48bd7",
+   "group": "2026-12-11-0dc931de99a3",
    "headlines": [
     {
-     "category": "Topics in the news",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Javokhir_Sindarov\">Javokhir Sindarov</a> defeats <a href=\"https://en.wikipedia.org/wiki/Gukesh_Dommaraju\">Gukesh Dommaraju</a> to win <b><a href=\"https://en.wikipedia.org/wiki/World_Chess_Championship_2026\">the World Chess Championship</a></b>.",
-     "id": "topic-8682d8e48bd7",
+     "category": "Armed attacks and conflicts",
+     "html": "A <a href=\"https://en.wikipedia.org/wiki/Neo-Nazism\">neo-Nazi</a> opens fire at an <a href=\"https://en.wikipedia.org/wiki/Mosque\">Islamic center</a> in <a href=\"https://en.wikipedia.org/wiki/Milwaukee\">Milwaukee</a>, <a href=\"https://en.wikipedia.org/wiki/Wisconsin\">Wisconsin</a>, <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a>, killing a 21-year-old man and injuring another person. The perpetrator, a 19-year-old man, is shot dead by an armed civilian.",
+     "id": "2026-12-11-0dc931de99a3",
      "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_11&action=history",
+      "title": "Portal:Current events/2026 December 11",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11"
      },
-     "sources": [],
-     "topics": []
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Milwaukee Islamic Dawa Center shooting",
+       "links": [
+        {
+         "label": "2026 Milwaukee Islamic Dawa Center shooting",
+         "url": "https://en.wikipedia.org/wiki/2026_Milwaukee_Islamic_Dawa_Center_shooting"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Milwaukee_Islamic_Dawa_Center_shooting"
+      }
+     ]
     }
    ],
-   "id": "topic-8682d8e48bd7",
-   "kind": "topic",
+   "id": "2026-12-11-0dc931de99a3",
+   "image": {
+    "link": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1cd98ab8a13-1797052810.jpg?resize=1920%2C1440"
+   },
    "more_articles": [],
-   "pub_date": "2026-12-11T19:42:43Z",
-   "title": "Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship."
+   "pub_date": "2026-12-11T00:00:00Z",
+   "title": "2026 Milwaukee Islamic Dawa Center shooting: A neo-Nazi opens fire at an Islamic center in Milwaukee, Wisconsin, United States, killing a 21-year-old man and injuring another person."
   },
   {
    "article": {
-    "extract": "The Game Awards 2026 was an award show honoring the best video games of 2026. It was the thirteenth show hosted by Geoff Keighley, creator and producer of the Game Awards, and held with a live audience at the Peacock Theater in Los Angeles, California, and live streamed across online platforms globally on December 10, 2026.",
-    "title": "The Game Awards 2026",
-    "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
+    "extract": "Operation Southern Spear is a United States military and surveillance campaign launched in 2025 by the administration of US president Donald Trump with the declared aims of \"detecting, disrupting, and degrading transnational criminal and illicit maritime networks\". Some analysts say the operation is a hybridization of the war on terror and the war on drugs.",
+    "location": "Caribbean Sea, Pacific Ocean, Venezuela, Ecuador",
+    "title": "Operation Southern Spear",
+    "url": "https://en.wikipedia.org/wiki/Operation_Southern_Spear"
    },
    "categories": [
-    "Topics in the news"
+    "Armed attacks and conflicts"
    ],
-   "group": "topic-b96058c01808",
+   "group": "2026-12-11-512757039ba9",
    "headlines": [
     {
-     "category": "Topics in the news",
-     "html": "<i><a href=\"https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI\">Grand Theft Auto VI</a></i> wins eight awards, including <a href=\"https://en.wikipedia.org/wiki/The_Game_Award_for_Game_of_the_Year\">Game of the Year</a>, at <b><a href=\"https://en.wikipedia.org/wiki/The_Game_Awards_2026\">the Game Awards</a></b>.",
-     "id": "topic-b96058c01808",
+     "category": "Armed attacks and conflicts",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a> <a href=\"https://en.wikipedia.org/wiki/U.S._military\">military</a> launches an <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrike</a> on a small boat allegedly linked to <a href=\"https://en.wikipedia.org/wiki/Illegal_drug_trade_in_Latin_America\">drug smuggling</a> in the <a href=\"https://en.wikipedia.org/wiki/Pacific_Ocean\">Pacific Ocean</a>, killing the two people on board.",
+     "id": "2026-12-11-512757039ba9",
      "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_11&action=history",
+      "title": "Portal:Current events/2026 December 11",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11"
      },
-     "sources": [],
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/drug-traffickers-trump-military-strikes-boat-smuggling-171e6c11ec4aa4860a022bc265879d5f"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Operation Southern Spear",
+       "links": [
+        {
+         "label": "Operation Southern Spear",
+         "url": "https://en.wikipedia.org/wiki/Operation_Southern_Spear"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Operation_Southern_Spear"
+      },
+      {
+       "label": "United States strikes on alleged drug traffickers during Operation Southern Spear",
+       "links": [
+        {
+         "label": "United States strikes on alleged drug traffickers during Operation Southern Spear",
+         "url": "https://en.wikipedia.org/wiki/United_States_strikes_on_alleged_drug_traffickers_during_Operation_Southern_Spear"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/United_States_strikes_on_alleged_drug_traffickers_during_Operation_Southern_Spear"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-11-512757039ba9",
+   "more_articles": [
+    {
+     "extract": "The United States military began executing airstrikes on vessels in the Caribbean Sea in September 2025, described by the administration of President Donald Trump as part of an effort to fight the flow of illicit drugs from Latin America to the US. In October, the strikes expanded to include vessels in the Eastern Pacific Ocean. The Trump administration has alleged, without producing public evidence, that the vessels were operated by groups it designated as narcoterrorists, including the Venezuelan organization Tren de Aragua and the Colombian far-left guerilla group National Liberation Army.",
+     "location": "Caribbean Sea; Pacific Ocean; Venezuela; Ecuador (disputed)",
+     "title": "United States strikes on alleged drug traffickers during Operation Southern Spear",
+     "url": "https://en.wikipedia.org/wiki/United_States_strikes_on_alleged_drug_traffickers_during_Operation_Southern_Spear"
+    }
+   ],
+   "pub_date": "2026-12-11T00:00:00Z",
+   "title": "United States strikes on alleged drug traffickers during Operation Southern Spear: The United States military launches an airstrike on a small boat allegedly linked to drug smuggling in the Pacific Ocean, killing the two people on board."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Health and environment"
+   ],
+   "group": "2026-12-11-f954c000002a",
+   "headlines": [
+    {
+     "category": "Health and environment",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Peru\">Peruvian</a> <a href=\"https://en.wikipedia.org/wiki/Ministry_of_Health_(Peru)\">health ministry</a> reports 154,415 <a href=\"https://en.wikipedia.org/wiki/Dengue\">dengue</a> cases and 193 deaths in 2026, more than triple the 2025 figures. The <a href=\"https://en.wikipedia.org/wiki/Government_of_Peru\">government</a> plans to declare a public health emergency.",
+     "id": "2026-12-11-f954c000002a",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_11&action=history",
+      "title": "Portal:Current events/2026 December 11",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_11"
+     },
+     "sources": [
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/peru-dengue-deaths-surge-amid-el-nino-fueled-heat-and-rain"
+      }
+     ],
      "topics": []
     }
    ],
-   "id": "topic-b96058c01808",
-   "kind": "topic",
+   "id": "2026-12-11-f954c000002a",
+   "image": {
+    "link": "https://www.afp.com/en/peru-dengue-deaths-surge-amid-el-nino-fueled-heat-and-rain",
+    "source": "AFP",
+    "url": "https://www.afp.com/sites/default/files/afp-stories/56613279839e83f538140e6d73254f80-0-hi.jpg"
+   },
    "more_articles": [],
-   "pub_date": "2026-12-11T19:42:43Z",
-   "title": "Grand Theft Auto VI wins eight awards, including Game of the Year, at the Game Awards."
+   "pub_date": "2026-12-11T00:00:00Z",
+   "title": "The Peruvian health ministry reports 154,415 dengue cases and 193 deaths in 2026, more than triple the 2025 figures."
   },
   {
    "article": {
@@ -636,7 +881,7 @@
    "headlines": [
     {
      "category": "Armed conflicts and attacks",
-     "html": "A <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Jatiotabadi_Jubo_Dal\">Jubo Dal</a> leader is shot dead, while several vehicles and four houses belonging to <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Jamaat-e-Islami\">Bangladesh Jamaat-e-Islami</a> leaders are <a href=\"https://en.wikipedia.org/wiki/Looting\">looted</a> and <a href=\"https://en.wikipedia.org/wiki/Arson\">set on fire</a> in <a href=\"https://en.wikipedia.org/wiki/Ishwardi_Upazila\">Ishwardi Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Pabna_District\">Pabna District</a>, <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a>, following a <a href=\"https://en.wikipedia.org/wiki/Shootout\">gunfight</a> over the local <a href=\"https://en.wikipedia.org/wiki/Sand_mining\">sand business</a> between <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party\">Bangladesh Nationalist Party</a>, Jamaat-e-Islami, and <a href=\"https://en.wikipedia.org/wiki/Awami_League\">Awami League</a>-backed groups.",
+     "html": "A <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Jatiotabadi_Jubo_Dal\">Jubodal</a> leader is shot dead, while several vehicles and four houses belonging to <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Jamaat-e-Islami\">Bangladesh Jamaat-e-Islami</a> leaders are <a href=\"https://en.wikipedia.org/wiki/Looting\">looted</a> and <a href=\"https://en.wikipedia.org/wiki/Arson\">set on fire</a> in <a href=\"https://en.wikipedia.org/wiki/Ishwardi_Upazila\">Ishwardi Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Pabna_District\">Pabna District</a>, <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a>, following a <a href=\"https://en.wikipedia.org/wiki/Shootout\">gunfight</a> over the local <a href=\"https://en.wikipedia.org/wiki/Sand_mining\">sand business</a> between <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party\">Bangladesh Nationalist Party</a>, Jamaat-e-Islami, and <a href=\"https://en.wikipedia.org/wiki/Awami_League\">Awami League</a>-backed groups.",
      "id": "2026-12-10-bde2d6b758ba",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_10&action=history",
@@ -671,7 +916,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-10T23:00:08Z",
-   "title": "2026 Bangladesh political violence: A Jubo Dal leader is shot dead, while several vehicles and four houses belonging to Bangladesh Jamaat-e-Islami leaders are looted and set on fire in Ishwardi Upazila, Pabna District, Bangladesh…"
+   "title": "2026 Bangladesh political violence: A Jubodal leader is shot dead, while several vehicles and four houses belonging to Bangladesh Jamaat-e-Islami leaders are looted and set on fire in Ishwardi Upazila, Pabna District, Bangladesh…"
   },
   {
    "article": {
@@ -800,7 +1045,7 @@
    "headlines": [
     {
      "category": "Politics and elections",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Gadi_Eisenkot\">Gadi Eisenkot</a> becomes <a href=\"https://en.wikipedia.org/wiki/Prime_minister_of_Israel\">prime minister</a> of <a href=\"https://en.wikipedia.org/wiki/Israel\">Israel</a>, ousting <a href=\"https://en.wikipedia.org/wiki/Benjamin_Netanyahu\">Benjamin Netanyahu</a> in a narrow vote in the <a href=\"https://en.wikipedia.org/wiki/Knesset\">Knesset</a>.",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Knesset\">Knesset</a> votes 58–50 with 11 abstentions to confirm <a href=\"https://en.wikipedia.org/wiki/Gadi_Eisenkot\">Gadi Eisenkot</a> as <a href=\"https://en.wikipedia.org/wiki/Prime_minister_of_Israel\">prime minister</a> of <a href=\"https://en.wikipedia.org/wiki/Israel\">Israel</a>, ousting <a href=\"https://en.wikipedia.org/wiki/Benjamin_Netanyahu\">Benjamin Netanyahu</a>.",
      "id": "2026-12-10-7b513e63526e",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_10&action=history",
@@ -835,7 +1080,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-10T23:00:08Z",
-   "title": "2026 Israeli legislative election: Gadi Eisenkot becomes prime minister of Israel, ousting Benjamin Netanyahu in a narrow vote in the Knesset."
+   "title": "2026 Israeli legislative election: The Knesset votes 58–50 with 11 abstentions to confirm Gadi Eisenkot as prime minister of Israel, ousting Benjamin Netanyahu."
   },
   {
    "article": null,
@@ -924,7 +1169,7 @@
    "headlines": [
     {
      "category": "Sports",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Javokhir_Sindarov\">Javokhir Sindarov</a> defeats <a href=\"https://en.wikipedia.org/wiki/Gukesh_Dommaraju\">Gukesh Dommaraju</a> to win the <a href=\"https://en.wikipedia.org/wiki/World_Chess_Championship\">World Chess Championship</a> with the score 7½-5½, becoming the 19th undisputed <a href=\"https://en.wikipedia.org/wiki/Chess\">chess</a> world champion.",
+     "html": "In <a href=\"https://en.wikipedia.org/wiki/Chess\">chess</a>, <a href=\"https://en.wikipedia.org/wiki/Javokhir_Sindarov\">Javokhir Sindarov</a> defeats <a href=\"https://en.wikipedia.org/wiki/Gukesh_Dommaraju\">Gukesh Dommaraju</a> to win the <a href=\"https://en.wikipedia.org/wiki/World_Chess_Championship\">World Chess Championship</a> with the score 7½-5½, becoming the 19th undisputed <a href=\"https://en.wikipedia.org/wiki/Chess\">chess</a> world champion.",
      "id": "2026-12-10-f70defeb0632",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_10&action=history",
@@ -959,7 +1204,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-10T23:00:08Z",
-   "title": "World Chess Championship 2026: Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship with the score 7½-5½, becoming the 19th undisputed chess world champion."
+   "title": "World Chess Championship 2026: In chess, Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship with the score 7½-5½, becoming the 19th undisputed chess world champion."
   },
   {
    "article": {
@@ -1022,6 +1267,45 @@
    "pub_date": "2026-12-10T23:00:08Z",
    "retired": true,
    "title": "The World Meteorological Organization declares the current El Niño as the strongest El Niño since modern records began in 1950."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Arts and culture"
+   ],
+   "group": "2026-12-10-73ee1299ed4b",
+   "headlines": [
+    {
+     "category": "Arts and culture",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Ethel_Caterham\">Ethel Caterham</a> dies at age 117, making American woman <a href=\"https://en.wikipedia.org/wiki/Naomi_Whitehead\">Naomi Whitehead</a> the oldest living person.",
+     "id": "2026-12-10-73ee1299ed4b",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_10&action=history",
+      "title": "Portal:Current events/2026 December 10",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10"
+     },
+     "sources": [
+      {
+       "name": "Al Arabiya",
+       "url": "https://english.alarabiya.net/News/world/2026/12/12/world-s-oldest-person-ethel-caterham-dies-at-117"
+      },
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/pittsburgh/news/mercer-county-woman-named-oldest-living-person-on-earth/"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-10-73ee1299ed4b",
+   "image": {
+    "link": "https://english.alarabiya.net/News/world/2026/12/12/world-s-oldest-person-ethel-caterham-dies-at-117",
+    "source": "Al Arabiya",
+    "url": "https://vid.alarabiya.net/images/2025/05/01/c03fd24f-4cbf-4e98-a171-7acf30f2b01a/c03fd24f-4cbf-4e98-a171-7acf30f2b01a_16x9_600x338.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-10T00:00:00Z",
+   "title": "Ethel Caterham dies at age 117, making American woman Naomi Whitehead the oldest living person."
   },
   {
    "article": null,
@@ -1681,7 +1965,7 @@
   },
   {
    "article": {
-    "extract": "The 2026 Australian cyberattacks are an ongoing series of cyberattacks and data breaches targeting Australian companies, healthcare providers, and government agencies in late 2026. Between late November and mid-December 2026, more than 20 organisations reported unauthorised data access or service disruptions, affecting millions of residents.",
+    "extract": "Since November 2026, several Australian companies, healthcare providers, and government agencies have been affected by an ongoing series of cyberattacks and data breaches. More than 20 organisations reported unauthorised data access or service disruptions, affecting millions of residents.",
     "location": "Australia",
     "title": "2026 Australian cyberattacks",
     "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
@@ -2029,7 +2313,7 @@
   },
   {
    "article": {
-    "extract": "The 2026 Australian cyberattacks are an ongoing series of cyberattacks and data breaches targeting Australian companies, healthcare providers, and government agencies in late 2026. Between late November and mid-December 2026, more than 20 organisations reported unauthorised data access or service disruptions, affecting millions of residents.",
+    "extract": "Since November 2026, several Australian companies, healthcare providers, and government agencies have been affected by an ongoing series of cyberattacks and data breaches. More than 20 organisations reported unauthorised data access or service disruptions, affecting millions of residents.",
     "location": "Australia",
     "title": "2026 Australian cyberattacks",
     "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
@@ -2080,7 +2364,7 @@
   },
   {
    "article": {
-    "extract": "The 2026 Australian cyberattacks are an ongoing series of cyberattacks and data breaches targeting Australian companies, healthcare providers, and government agencies in late 2026. Between late November and mid-December 2026, more than 20 organisations reported unauthorised data access or service disruptions, affecting millions of residents.",
+    "extract": "Since November 2026, several Australian companies, healthcare providers, and government agencies have been affected by an ongoing series of cyberattacks and data breaches. More than 20 organisations reported unauthorised data access or service disruptions, affecting millions of residents.",
     "location": "Australia",
     "title": "2026 Australian cyberattacks",
     "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
@@ -3398,6 +3682,38 @@
   },
   {
    "article": {
+    "extract": "The 2026 Papua riots are an ongoing series of demonstrations that escalated into riots in Western New Guinea that began on 2 December 2026.",
+    "location": "Various cities and regencies across Western New Guinea",
+    "title": "2026 Papua riots",
+    "url": "https://en.wikipedia.org/wiki/2026_Papua_riots"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-ce3f3c46c601",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "<b><a href=\"https://en.wikipedia.org/wiki/2026_Papua_riots\">Riots</a></b> in <a href=\"https://en.wikipedia.org/wiki/Western_New_Guinea\">Western New Guinea</a> after a <a href=\"https://en.wikipedia.org/wiki/Papua_conflict\">pro-independence</a> protester is killed by a mob in <a href=\"https://en.wikipedia.org/wiki/Kendari\">Kendari</a> leave 62 people dead.",
+     "id": "topic-ce3f3c46c601",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-ce3f3c46c601",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-06T15:46:45Z",
+   "retired": true,
+   "title": "Riots in Western New Guinea after a pro-independence protester is killed by a mob in Kendari leave 62 people dead."
+  },
+  {
+   "article": {
     "extract": "Elections for members of the Assembly were held in Northern Cyprus on 6 December 2026. Voters also selected 18 mayors, municipal council members and neighborhood heads.",
     "title": "2026 Northern Cypriot parliamentary election",
     "url": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election"
@@ -3449,38 +3765,6 @@
    "more_articles": [],
    "pub_date": "2026-12-06T15:46:45Z",
    "title": "2026 Northern Cypriot parliamentary election: Turkish Cypriots in Northern Cyprus vote in early elections for 50 seats of their regional assembly, brought forward due to instability within a coalition government following the sinking of the Filo…"
-  },
-  {
-   "article": {
-    "extract": "The 2026 Papua riots are an ongoing series of demonstrations that escalated into riots in Western New Guinea that began on 2 December 2026.",
-    "location": "Various cities and regencies across Western New Guinea",
-    "title": "2026 Papua riots",
-    "url": "https://en.wikipedia.org/wiki/2026_Papua_riots"
-   },
-   "categories": [
-    "Topics in the news"
-   ],
-   "group": "topic-ce3f3c46c601",
-   "headlines": [
-    {
-     "category": "Topics in the news",
-     "html": "<b><a href=\"https://en.wikipedia.org/wiki/2026_Papua_riots\">Riots</a></b> in <a href=\"https://en.wikipedia.org/wiki/Western_New_Guinea\">Western New Guinea</a> after a <a href=\"https://en.wikipedia.org/wiki/Papua_conflict\">pro-independence</a> protester is killed by a mob in <a href=\"https://en.wikipedia.org/wiki/Kendari\">Kendari</a> leave 62 people dead.",
-     "id": "topic-ce3f3c46c601",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
-     },
-     "sources": [],
-     "topics": []
-    }
-   ],
-   "id": "topic-ce3f3c46c601",
-   "kind": "topic",
-   "more_articles": [],
-   "pub_date": "2026-12-06T15:46:45Z",
-   "retired": true,
-   "title": "Riots in Western New Guinea after a pro-independence protester is killed by a mob in Kendari leave 62 people dead."
   },
   {
    "article": {
@@ -26312,6 +26596,11 @@
     }
    ],
    "id": "2026-11-12-f754e92ba8cd",
+   "image": {
+    "link": "https://www.bssnews.net/news/445020",
+    "source": "BSS",
+    "url": "https://img.bssnews.net/resize/600x315x0/assets/news_photos/2026/11/12/image-445020-1794479170.webp"
+   },
    "more_articles": [],
    "pub_date": "2026-11-12T15:17:14Z",
    "title": "2026 Bangladesh measles outbreak: Four more children in Bangladesh are reported to have died from measles, bringing the death toll past 1,299."
@@ -26517,6 +26806,11 @@
     }
    ],
    "id": "2026-11-12-ab91bc39eb87",
+   "image": {
+    "link": "https://www.afp.com/en/remains-guatemalan-nobel-laureate-asturias-return-home-france",
+    "source": "AFP",
+    "url": "https://www.afp.com/sites/default/files/afp-stories/afa87c2e7b4c391850d2204733a848e2-0-hi.jpg"
+   },
    "more_articles": [],
    "pub_date": "2026-11-12T00:00:00Z",
    "title": "Guatemala receives the remains of 1967 Nobel Prize in Literature recipient Miguel Ángel Asturias from France, 52 years after his death."
@@ -26560,6 +26854,11 @@
     }
    ],
    "id": "2026-11-12-9172e19cdc33",
+   "image": {
+    "link": "https://www.afp.com/en/nvidia-ceo-jensen-huang-resigns",
+    "source": "AFP",
+    "url": "https://www.afp.com/sites/default/files/afp-stories/357d72b85eb8b0cd0ac90b334a932436-0-hi.jpg"
+   },
    "more_articles": [],
    "pub_date": "2026-11-12T00:00:00Z",
    "title": "Jensen Huang spying scandal: Jensen Huang resigns as chief executive officer (CEO) and president of Nvidia and leaves the company's board following reports of two extramarital affairs, including one involving a suspected Chinese…"
@@ -26792,6 +27091,11 @@
     }
    ],
    "id": "2026-11-12-ca0414622caa",
+   "image": {
+    "link": "https://www.afp.com/en/global-police-crackdown-dark-web-nets-350-arrests",
+    "source": "AFP",
+    "url": "https://www.afp.com/sites/default/files/afp-stories/f4a6c517d7135b299fac4adaa4746e82-0-hi.jpg"
+   },
    "more_articles": [],
    "pub_date": "2026-11-12T00:00:00Z",
    "title": "Europol announces that Operation TorNado, an international investigation into illegal dark web marketplaces, resulted in 354 arrests across 14 countries and the seizure of approximately 5.7 tonnes of…"
@@ -27456,6 +27760,11 @@
     }
    ],
    "id": "2026-11-11-cf775077a222",
+   "image": {
+    "link": "https://www.afp.com/en/eight-dead-new-york-building-collapse",
+    "source": "AFP",
+    "url": "https://www.afp.com/sites/default/files/afp-stories/368cbe8dc143ce92d7018a8a456c6a73-0-hi.jpg"
+   },
    "more_articles": [],
    "pub_date": "2026-11-11T00:00:00Z",
    "title": "2026 New York City building collapse: A 3-story apartment building collapses near a construction site in Brooklyn, New York City, United States, killing eight people and wounding 19 more."
@@ -27557,6 +27866,11 @@
     }
    ],
    "id": "2026-11-11-72385f625488",
+   "image": {
+    "link": "https://www.pnj.com/story/news/local/escambia-county/2026/11/11/ss-united-states-sinking-nov-11-timeline-and-where-to-watch/92713208007/",
+    "source": "Pensacola News Journal",
+    "url": "https://www.pnj.com/gcdn/authoring/authoring-images/2026/11/10/PPEN/92713661007-ssu-stug-3.jpg?crop=3307,1860,x0,y335&width=3200&height=1800&format=pjpg&auto=webp"
+   },
    "more_articles": [],
    "pub_date": "2026-11-11T00:00:00Z",
    "title": "The American ocean liner SS United States is sunk off the coast of Destin–Fort Walton Beach, Florida, United States, to become the world's largest artificial reef."
@@ -27825,9 +28139,9 @@
    ],
    "id": "2026-11-11-3a2f7086efb0",
    "image": {
-    "link": "https://www.cnn.com/2026/11/11/politics/live-news/hegseth-impeachment-congress",
-    "source": "CNN",
-    "url": "https://media.cnn.com/api/v1/images/stellar/prod/scott-colom-lcl-111026.jpg?c=16x9&q=w_800,c_fill"
+    "link": "https://www.afp.com/en/mississippi-democrat-flips-us-senate-seat-stunning-upset",
+    "source": "AFP",
+    "url": "https://www.afp.com/sites/default/files/afp-stories/a3fd485400918a810ed6d556702f598d-0-hi.jpg"
    },
    "more_articles": [],
    "pub_date": "2026-11-11T00:00:00Z",
@@ -28127,9 +28441,9 @@
    ],
    "id": "2026-11-11-31cd5441439d",
    "image": {
-    "link": "https://www.espn.com/soccer/story/_/id/50455133/usa-fifa-mens-u17-world-cup-qatar-safety",
-    "source": "ESPN",
-    "url": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2018%2F0204%2Fr323375_1296x729_16%2D9.png"
+    "link": "https://www.afp.com/en/us-withdraws-u17-world-cup-qatar-over-security-fears",
+    "source": "AFP",
+    "url": "https://www.afp.com/sites/default/files/afp-stories/cfeb7560f909d58eac61e4c169cf4a80-0-hi.jpg"
    },
    "more_articles": [],
    "pub_date": "2026-11-11T00:00:00Z",
@@ -28458,6 +28772,11 @@
     }
    ],
    "id": "2026-11-10-41c46ce309c7",
+   "image": {
+    "link": "https://aa.com.tr/en/africa/suspected-al-shabaab-militants-kill-8-in-northeastern-kenya-ambush/4119429",
+    "source": "AFP via AA",
+    "url": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/10/thumbs_b_c_a17e68a58c03bd2967161e22401cedb6.jpg"
+   },
    "more_articles": [],
    "pub_date": "2026-11-10T00:00:00Z",
    "title": "Terrorism in Kenya, Somali Civil War: Eight people, including five workers and two police reservists, are killed by suspected al-Shabaab militants in Mandera County, Kenya, near the border with Somalia, during an ambush against a vehicle."
@@ -28661,9 +28980,9 @@
    ],
    "id": "2026-11-10-435d4b167292",
    "image": {
-    "link": "https://www.bbc.com/news/articles/cwg5r8zrm11mo",
-    "source": "BBC News",
-    "url": "https://ichef.bbci.co.uk/news/1024/branded_news/3ce6/live/65c341e0-ddcf-11f1-a701-fddedf244c16.jpg"
+    "link": "https://www.abs-cbn.com/news/world/2026/11/11/four-bears-blamed-and-put-down-after-fatal-mauling-in-canada-0852",
+    "source": "AFP via ABS-CBN News",
+    "url": "https://od2-image-api.abs-cbn.com/prod/20261111001148/df3c5447ae9963b172586772ca6a163efa3f53ddf30651f15be333b8a348c95f.jpg?w=1200&h=800"
    },
    "more_articles": [],
    "pub_date": "2026-11-10T00:00:00Z",
@@ -29743,6 +30062,11 @@
     }
    ],
    "id": "2026-11-08-cd1525934878",
+   "image": {
+    "link": "https://www.scmp.com/news/china/politics/article/3373750/fire-northern-china-high-rise-building-kills-14-injures-dozens-more",
+    "source": "South China Morning Post",
+    "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/11/09/bf76ef25-79fc-4e1b-933e-f6ba8b7165e6_122c7eac.jpg?itok=7Ekazn8B&v=1794199455"
+   },
    "more_articles": [],
    "pub_date": "2026-11-08T00:00:00Z",
    "title": "A fire at a high-rise apartment building in Taiyuan, Shanxi, China, kills 14 people and leaves 25 others hospitalized."
@@ -30034,6 +30358,11 @@
     }
    ],
    "id": "2026-11-08-fa1126cfa3cb",
+   "image": {
+    "link": "https://www.scmp.com/news/world/middle-east/article/3373721/attack-iraq-gas-complex-disrupts-supply-regions-power-plants-authorities-say",
+    "source": "AFP via South China Morning Post",
+    "url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/11/09/e3423188-fa11-48d5-b8ea-0d665ccc3331_bf7ce915.jpg?itok=7ivWll-x&v=1794175736"
+   },
    "more_articles": [],
    "pub_date": "2026-11-08T00:00:00Z",
    "title": "Middle Eastern crisis: Production is temporarily suspended at the Khor Mor gas field in Iraqi Kurdistan after a liquefied petroleum gas storage tank at the site is hit by a drone."
@@ -30818,6 +31147,11 @@
     }
    ],
    "id": "2026-11-07-5455b2372911",
+   "image": {
+    "link": "https://sudantribune.com/article/320981",
+    "source": "Sudan Tribune",
+    "url": "https://sudantribune.com/wp-content/uploads/2026/11/Sudanese-army-troops-celebrate-the-capture-of-Iyal-Bakhit-in-West-Kordofan-state-on-Nov7-2026.jpeg"
+   },
    "more_articles": [],
    "pub_date": "2026-11-07T00:00:00Z",
    "title": "Kordofan campaign: Sudanese Armed Forces (SAF) says that they have recaptured the town of Iyal Bakhit in West Kordofan, Sudan."
@@ -31344,6 +31678,11 @@
     }
    ],
    "id": "2026-11-06-e7f5d89c0e5b",
+   "image": {
+    "link": "https://www.aa.com.tr/en/africa/death-toll-from-adf-attack-in-dr-congo-rises-to-33/4114820",
+    "source": "AA",
+    "url": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/07/thumbs_b_c_190c4d2d40b5fd941de997c4cfd1d17a.jpg"
+   },
    "more_articles": [],
    "pub_date": "2026-11-06T00:00:00Z",
    "title": "Allied Democratic Forces insurgency: The death toll from an armed attack yesterday by suspected Allied Democratic Forces militants on several villages in North Kivu, eastern Democratic Republic of Congo, rises to 33."
@@ -31882,6 +32221,11 @@
     }
    ],
    "id": "2026-11-06-44ad0f239587",
+   "image": {
+    "link": "https://www.upi.com/Top_News/World-News/2026/11/06/latam-paraguay-president-impached-arrested/1841794018965/",
+    "source": "UPI",
+    "url": "https://cdnph.upi.com/sv/ph/og/i/1841794018965/2026/1/17940195001421/v1.5/Paraguay-president-impeached-under-house-arrest-amid-banking-crisis.jpg"
+   },
    "more_articles": [],
    "pub_date": "2026-11-06T00:00:00Z",
    "title": "2026 Paraguay banking crisis: Vice President Pedro Alliana is sworn in as the interim president of Paraguay. / The Public Prosecutor's Office orders the arrest of Santiago Peña, who is placed under house arrest. / The Paraguayan Senate unanimously removes Santiago Peña as the country's president over alleged conflicts of interest involving Ueno Bank, whose accounts the central bank froze."
@@ -32302,6 +32646,11 @@
     }
    ],
    "id": "2026-11-05-fa964b989d4b",
+   "image": {
+    "link": "https://news.sky.com/story/new-york-fire-kills-six-and-injures-nine-including-firefighters-and-police-officers-13608446",
+    "source": "Sky News",
+    "url": "https://e3.365dm.com/26/11/2048x1152/skynews-fire-brooklyn_7398228.jpg"
+   },
    "more_articles": [],
    "pub_date": "2026-11-05T00:00:00Z",
    "title": "Six people are killed and nine more injured after a fire at a two-story home in Brooklyn, New York City, United States."
@@ -44145,5 +44494,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-11T23:41:54Z"
+ "updated": "2026-12-12T13:13:11Z"
 }

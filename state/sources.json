@@ -10,9 +10,14 @@
    }
   },
   "https://aa.com.tr/en/africa/suspected-al-shabaab-militants-kill-8-in-northeastern-kenya-ambush/4119429": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "no title",
-   "fails": 3
+   "checked": "2026-12-12T13:13:11Z",
+   "preview": {
+    "description": "5 road workers, 2 police reservists, driver killed in attack near porous Somalia border | Anadolu",
+    "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/10/thumbs_b_c_a17e68a58c03bd2967161e22401cedb6.jpg",
+    "site": "Anadolu Ajansı",
+    "title": "Suspected Al-Shabaab militants kill 8 in northeastern Kenya ambush"
+   },
+   "via": "fallback"
   },
   "https://aa.com.tr/en/middle-east/isis-attack-on-military-headquarters-kills-2-in-northeastern-syria-official-says/4138076": {
    "checked": "2026-12-11T19:57:21Z",
@@ -28,15 +33,6 @@
    "checked": "2026-11-24T17:54:20Z",
    "error": "no title",
    "fails": 3
-  },
-  "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329": {
-   "checked": "2026-12-11T23:41:54Z",
-   "preview": {
-    "description": "The shooting occurred at the Milwaukee Islamic Dawah Center on Friday.",
-    "image": "https://i.abcnewsfe.com/a/f1f1dc2a-8ab3-4fb4-8f69-142a978a4a73/muslim-center-ap-jt-261211_1797029600772_hpMain_16x9.jpg?w=1600",
-    "site": "ABC News",
-    "title": "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police"
-   }
   },
   "https://aje.news/0x4p9q?update=5187000": {
    "checked": "2026-11-26T01:49:12Z",
@@ -239,7 +235,10 @@
   "https://apnews.com/article/britain-iran-spying-tehran-sepahvand-manesh-journalists-273c38362d3c0a0e8ece8a2075442dd0": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/britain-israel-sanctions-west-bank-construction-8e4de81ef0b6fdbf0fd5f687e95de163": {
    "checked": "2026-11-22T10:14:34Z",
@@ -273,7 +272,10 @@
   "https://apnews.com/article/cambodia-traffic-accidents-school-bus-e0c3e6316356dcbe3c4ff9fbed68a62b": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/cape-verde-presidential-election-rosa-neves-b066358194132f21ea91bcbd6699d5e0": {
    "checked": "2026-11-22T10:14:34Z",
@@ -299,7 +301,10 @@
   "https://apnews.com/article/colombia-drone-attack-military-base-7eb8bd82e98900f790b6d4e35eb702ec": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/colombia-eln-army-guerrilla-killed-leaders-marcos-7ad9b570a1b6a12ddfd3d50dbcd1cbc4": {
    "checked": "2026-11-23T18:24:10Z",
@@ -322,32 +327,55 @@
   "https://apnews.com/article/congo-islamic-state-group-mambasa-attack-kidnapping-c1c568db3a670679818aa426cf28fc80": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/croatia-bus-crash-highway-4943f3e00b96d73414eeff6b8fc39eb8": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/david-walliams-uk-police-investigation-84a5d758f0b9a2b3e67d6a6fe01b5dca": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/dc-shooting-logan-circle-3cee6a4ada875fcc18e932e536c63dcd": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/doordash-instacart-delivery-d6f30f5d18c288eeba6babcb49260e06": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
    "fails": 3
   },
+  "https://apnews.com/article/drug-traffickers-trump-military-strikes-boat-smuggling-171e6c11ec4aa4860a022bc265879d5f": {
+   "checked": "2026-12-12T13:13:11Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
   "https://apnews.com/article/earthquake-japan-170119b720b08d9f40028e5bc40feb17": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/ecuador-weather-rain-killed-landslide-floods-9a8270468783af0cc55ecb676e629dd6": {
    "checked": "2026-12-09T21:16:34Z",
@@ -360,7 +388,10 @@
   "https://apnews.com/article/egypt-train-crash-giza-collision-cairo-injuries-4ad591268ce015d85ae302e22185b235": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/el-salvador-haiti-special-forces-gangs-03ec2bf89616d8b313c54da34c24eab1": {
    "checked": "2026-11-24T17:54:20Z",
@@ -394,7 +425,10 @@
   "https://apnews.com/article/fatal-fire-brooklyn-new-york-bb3c0c9753d0e64ec994cc892f32170e": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/ford-recall-bronco-carbon-monoxide-nhtsa-b7e699e04c274f19ba66128dc5473bd1": {
    "checked": "2026-12-06T15:46:45Z",
@@ -407,7 +441,10 @@
   "https://apnews.com/article/france-bus-crash-e024a5428966dd6c3415c881bc503811": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/french-runners-chile-tarapaca-atacama-desert-geoglyph-shinzo-paris-15b5b2e3d115ef50d48cfe65ac2fd4f4": {
    "checked": "2026-12-05T15:44:43Z",
@@ -446,7 +483,10 @@
   "https://apnews.com/article/germany-military-chinese-drones-replaced-01cc05bde8132f468da742193fcbc489": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/grenada-election-mitchell-david-slavery-e1b1b344507f5c6180983e0271c463ad": {
    "checked": "2026-11-22T23:39:34Z",
@@ -456,7 +496,10 @@
   "https://apnews.com/article/guinea-illegal-mining-clashes-3bf55251d4da7159b04e031c8783d7a4": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/haiti-bukele-jeff-canaan-gangs-attack-home-4397ab6847be1d1dcc9c5bc600a4953f": {
    "checked": "2026-11-22T10:14:34Z",
@@ -469,7 +512,10 @@
   "https://apnews.com/article/helicopter-crash-s70-malatya-3f86266878442b826fc592e49fe2caee": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/human-zoo-france-french-guiana-amerindians-buried-ba673d96190188f6fbc9d45da8132a14": {
    "checked": "2026-12-08T19:56:14Z",
@@ -540,7 +586,10 @@
   "https://apnews.com/article/kenya-building-collapse-nairobi-death-toll-5c66ab1fdf995e92dad8aabae5358ba9": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/kenya-bus-crash-mombasa-road-879107e49e932de208f47caeb04904cb": {
    "checked": "2026-11-23T18:24:10Z",
@@ -603,7 +652,10 @@
   "https://apnews.com/article/nascar-championship-kyle-larson-chase-b684d52d336492b1ab3f17c21c1fa5e8": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/nations-league-england-spain-kane-france-7e32be3d9b49ad4d7f6ed0b59ca7410c": {
    "checked": "2026-11-22T10:14:34Z",
@@ -616,7 +668,10 @@
   "https://apnews.com/article/nepal-van-accident-tihar-mountain-road-5a40f5b0091d0189f9185fbb833eb652": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/netherlands-boat-rescue-migration-f9541a0b4a67d8bcc26034f7a4302183": {
    "checked": "2026-11-23T18:24:10Z",
@@ -631,7 +686,10 @@
   "https://apnews.com/article/new-zealand-election-results-luxon-hipkins-voting-8c1728ae2533201f68d5a5e75fc9e907": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/nigeria-gunmen-attack-ecc5e9432b73275371b8490c775320dc": {
    "checked": "2026-11-23T18:24:10Z",
@@ -689,7 +747,10 @@
   "https://apnews.com/article/pakistan-militants-attack-kohat-afghanistan-police-ttp-260c8876601c767a4111b17fa9dd255c": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/pakistan-oxygen-cylinder-explosion-ambulance-sindh-f8e4e6dae32b237f1ea45e4e66f56fa5": {
    "checked": "2026-11-23T18:24:10Z",
@@ -699,12 +760,18 @@
   "https://apnews.com/article/pakistan-passenger-bus-river-gilgit-baltistan-1f7616e4b3ed9420cbf0bd4d5b4fde9f": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/pakistan-passenger-bus-truck-accident-punjab-province-6fdc57a6e561f283c48cded6759956ea": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/paraguay-asuncion-storms-el-nino-extreme-weather-power-outage-alliana-a8c49ac0373811f0172a8c92c8662159": {
    "checked": "2026-12-11T23:41:54Z",
@@ -735,7 +802,10 @@
   "https://apnews.com/article/portugal-storm-charles-wind-rain-schools-462f7dfd9a5abb0ea0a21d5163d49f37": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/protests-europe-youth-france-germany-spain-362a7cb69871ab21bd894290dad639f5": {
    "checked": "2026-11-23T18:24:10Z",
@@ -795,7 +865,10 @@
   "https://apnews.com/article/russia-ukraine-war-putin-zelenskyy-uae-3d878a3e56d5df5bd198a6d20c824d18": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/russia-ukraine-war-us-sanctions-oil-lukoil-8d5df1befb2ebb2a0ce4f6b259fcdf14": {
    "checked": "2026-11-29T15:40:17Z",
@@ -816,7 +889,10 @@
   "https://apnews.com/article/russian-newspaper-media-novaya-gazeta-closure-01cca444cb9636ee74a57979b0dcd604": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937": {
    "checked": "2026-12-06T15:46:45Z",
@@ -851,6 +927,14 @@
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
    "fails": 3
+  },
+  "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d": {
+   "checked": "2026-12-12T13:13:11Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/serbia-presidential-election-students-vucic-b069d30d098006f9d4ed21e6b82731c4": {
    "checked": "2026-11-29T15:40:17Z",
@@ -916,7 +1000,10 @@
   "https://apnews.com/article/spain-police-killed-explosive-e16086184fbee0e74f9e4b8e9992e075": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/sudan-power-outage-capital-drone-0798818d82bc79ed10300687a514c693": {
    "checked": "2026-11-23T18:24:10Z",
@@ -955,7 +1042,10 @@
   "https://apnews.com/article/trinidad-tobago-boat-accident-63915335673045954c5580f00cb8d617": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/trump-cartels-boat-strikes-caribbean-5cf921063b8ed2273810e115c97bbae1": {
    "checked": "2026-12-04T09:44:16Z",
@@ -973,7 +1063,10 @@
   "https://apnews.com/article/turkey-attacker-shooting-spree-8-dead-17a03eb1f79183017eb35016f60c8a98": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/turkey-cappadocia-rock-formation-collapse-climbers-tourism-701991bfabd99898df47e8eba0fbd9fd": {
    "checked": "2026-11-23T18:24:10Z",
@@ -983,7 +1076,10 @@
   "https://apnews.com/article/turkey-ex-minister-arrested-fund-scandal-f8e9cbd71d20cce682ac2e3461b9e13a": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/turkey-military-helicopter-crash-eskisehir-d807011ff565dcfbce78fcf44d338994": {
    "checked": "2026-11-28T01:29:16Z",
@@ -1011,17 +1107,26 @@
   "https://apnews.com/article/yemen-airstrikes-market-houthis-bcc2409ada0398125173d84261bd1fff": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/yemen-houthi-saudi-attacks-1b5aef5b86be2e96e1cd8a18165afaf6": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/live/trump-congress-midterm-elections-politics-news-updates-11-11-2026": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://aristeguinoticias.com/1411/mexico/abaten-a-seis-presuntos-integrantes-del-cjng-durante-enfrentamiento-en-silao-guanajuato/": {
    "checked": "2026-11-19T19:33:46Z",
@@ -1419,6 +1524,16 @@
     "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-11/1888709.jpeg.webp?VersionId=MZQ5rbuhtNb6.TkCgXzmg6iQpWMBt5Ky",
     "title": "Landmine Blast Kills 5 Children in Northwest Syria"
    }
+  },
+  "https://english.alarabiya.net/News/world/2026/12/12/world-s-oldest-person-ethel-caterham-dies-at-117": {
+   "checked": "2026-12-12T13:13:11Z",
+   "preview": {
+    "description": "The world’s oldest person has died at the age of 117, researchers said on Friday, having lived",
+    "image": "https://vid.alarabiya.net/images/2025/05/01/c03fd24f-4cbf-4e98-a171-7acf30f2b01a/c03fd24f-4cbf-4e98-a171-7acf30f2b01a_16x9_600x338.jpg",
+    "site": "Al Arabiya English",
+    "title": "World’s oldest person Ethel Caterham dies at 117"
+   },
+   "via": "fallback"
   },
   "https://english.elpais.com/international/2026-11-04/the-us-takes-its-anti-narcotics-war-onto-venezuelan-soil-with-a-drone-strike-against-the-eln.html?outputType=amp": {
    "checked": "2026-11-20T15:34:54Z",
@@ -1818,9 +1933,14 @@
    }
   },
   "https://news.sky.com/story/new-york-fire-kills-six-and-injures-nine-including-firefighters-and-police-officers-13608446": {
-   "checked": "2026-11-22T23:39:34Z",
-   "error": "HTTP 403",
-   "fails": 3
+   "checked": "2026-12-12T13:13:11Z",
+   "preview": {
+    "description": "More than 200 members of the emergency services were sent to the blaze, which tore through a two-story house in Brooklyn, New York, early on Thursday morning.",
+    "image": "https://e3.365dm.com/26/11/2048x1152/skynews-fire-brooklyn_7398228.jpg",
+    "site": "Sky News",
+    "title": "New York fire kills six and injures nine - including firefighters and police officers"
+   },
+   "via": "fallback"
   },
   "https://news.sky.com/story/spain-train-crash-latest-numerous-injuries-reported-after-high-speed-collision-on-madrid-andalusia-line-13604696": {
    "checked": "2026-11-23T18:24:10Z",
@@ -2023,9 +2143,14 @@
    "fails": 3
   },
   "https://sudantribune.com/article/320981": {
-   "checked": "2026-11-22T23:39:34Z",
-   "error": "HTTP 403",
-   "fails": 3
+   "checked": "2026-12-12T13:13:11Z",
+   "preview": {
+    "description": "The Sudanese army has captured the strategic town of Iyal Bakhit in West Kordofan and shot down a long-range RSF drone, advancing toward El Khuwei.",
+    "image": "https://sudantribune.com/wp-content/uploads/2026/11/Sudanese-army-troops-celebrate-the-capture-of-Iyal-Bakhit-in-West-Kordofan-state-on-Nov7-2026.jpeg",
+    "site": "Sudan Tribune",
+    "title": "Sudan Army Captures Iyal Bakhit, Downs RSF Drone"
+   },
+   "via": "fallback"
   },
   "https://sudantribune.com/article/321241": {
    "checked": "2026-12-11T23:41:54Z",
@@ -2296,9 +2421,14 @@
    }
   },
   "https://www.aa.com.tr/en/africa/death-toll-from-adf-attack-in-dr-congo-rises-to-33/4114820": {
-   "checked": "2026-11-22T23:39:34Z",
-   "error": "no title",
-   "fails": 3
+   "checked": "2026-12-12T13:13:11Z",
+   "preview": {
+    "description": "Victims killed with machetes, firearms in Beni territory, North Kivu province | Anadolu",
+    "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/07/thumbs_b_c_190c4d2d40b5fd941de997c4cfd1d17a.jpg",
+    "site": "Anadolu Ajansı",
+    "title": "Death toll from ADF attack in DR Congo rises to 33"
+   },
+   "via": "fallback"
   },
   "https://www.aa.com.tr/en/americas/car-bomb-explodes-near-colombia-s-meta-government-headquarters/4135229": {
    "checked": "2026-12-11T19:57:21Z",
@@ -2444,9 +2574,14 @@
    "fails": 3
   },
   "https://www.abs-cbn.com/news/world/2026/11/11/four-bears-blamed-and-put-down-after-fatal-mauling-in-canada-0852": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3
+   "checked": "2026-12-12T13:13:11Z",
+   "preview": {
+    "description": "Four grizzly bears have been identified as the culprits in the death of a mother and her daughter near a hiking trail in western Canada, authorities said Tuesday.",
+    "image": "https://od2-image-api.abs-cbn.com/prod/20261111001148/df3c5447ae9963b172586772ca6a163efa3f53ddf30651f15be333b8a348c95f.jpg?w=1200&h=800",
+    "site": "ABS-CBN",
+    "title": "Four bears blamed, and put down, after fatal mauling in Canada | ABS-CBN News"
+   },
+   "via": "fallback"
   },
   "https://www.abs-cbn.com/news/world/2026/12/1/canada-says-it-was-targeted-by-ai-enabled-cyberattack-1252": {
    "checked": "2026-12-11T19:57:21Z",
@@ -2471,12 +2606,18 @@
   "https://www.afp.com/en/australia-adopt-mandatory-ai-safeguards": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.404",
+   "fallback_fails": 2
   },
   "https://www.afp.com/en/australia-sends-military-aircraft-help-fight-indonesia-fires": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.404",
+   "fallback_fails": 2
   },
   "https://www.afp.com/en/australian-court-clears-way-extradition-ex-us-marines-pilot": {
    "checked": "2026-12-11T19:48:16Z",
@@ -2654,9 +2795,14 @@
    "via": "fallback"
   },
   "https://www.afp.com/en/eight-dead-new-york-building-collapse": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3
+   "checked": "2026-12-12T13:13:11Z",
+   "preview": {
+    "description": "New York authorities said Thursday that eight people, including two children, were killed after a residential building collapsed a day earlier, prompting a frantic overnight search by firefighters to...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/368cbe8dc143ce92d7018a8a456c6a73-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "Two children among eight killed in New York building collapse"
+   },
+   "via": "fallback"
   },
   "https://www.afp.com/en/former-togo-pm-re-elected-un-labour-agency-chief": {
    "checked": "2026-12-11T23:41:54Z",
@@ -2691,12 +2837,20 @@
   "https://www.afp.com/en/france-braces-protests-yellow-vests-urge-mass-disobedience": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.404",
+   "fallback_fails": 2
   },
   "https://www.afp.com/en/global-police-crackdown-dark-web-nets-350-arrests": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3
+   "checked": "2026-12-12T13:13:11Z",
+   "preview": {
+    "description": "Police have arrested 354 people and seized large quantities of drugs, guns and cash in a major global crackdown on users of the \"dark web,\"...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/f4a6c517d7135b299fac4adaa4746e82-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "Global police crackdown on dark web nets 350 arrests"
+   },
+   "via": "fallback"
   },
   "https://www.afp.com/en/gunmen-attack-bolivia-clinic-failed-bid-free-brazil-crime-boss": {
    "checked": "2026-12-11T19:48:16Z",
@@ -2741,7 +2895,10 @@
   "https://www.afp.com/en/journalist-yoani-sanchez-activists-released-detention-cuba": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.404",
+   "fallback_fails": 2
   },
   "https://www.afp.com/en/kenya-becomes-oil-producing-nation-turkana-launch": {
    "checked": "2026-12-11T19:48:16Z",
@@ -2761,7 +2918,10 @@
   "https://www.afp.com/en/laperche-wins-route-du-rhum-record-time": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.404",
+   "fallback_fails": 2
   },
   "https://www.afp.com/en/malinin-reprises-signature-quad-axel-win-isu-grand-prix-final": {
    "checked": "2026-12-11T19:48:16Z",
@@ -2784,9 +2944,14 @@
    "via": "fallback"
   },
   "https://www.afp.com/en/mississippi-democrat-flips-us-senate-seat-stunning-upset": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3
+   "checked": "2026-12-12T13:13:11Z",
+   "preview": {
+    "description": "In a historic upset, Democrat Scott Colom has won his US Senate race in traditionally conservative Mississippi, networks projected Wednesday, making him the first African American elected to the chamber from the...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/a3fd485400918a810ed6d556702f598d-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "Mississippi Democrat flips US Senate seat in stunning upset"
+   },
+   "via": "fallback"
   },
   "https://www.afp.com/en/more-100-feared-dead-migrant-boat-mauritania": {
    "checked": "2026-12-11T19:48:16Z",
@@ -2839,9 +3004,14 @@
    "via": "fallback"
   },
   "https://www.afp.com/en/nvidia-ceo-jensen-huang-resigns": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3
+   "checked": "2026-12-12T13:13:11Z",
+   "preview": {
+    "description": "Jensen Huang, the leather-jacketed architect of the artificial intelligence boom, resigned as chief executive of Nvidia on Thursday after revelations of two extramarital affairs, including one with a...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/357d72b85eb8b0cd0ac90b334a932436-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "Nvidia CEO Huang quits after affair with suspected China spy"
+   },
+   "via": "fallback"
   },
   "https://www.afp.com/en/odermatt-takes-giant-slalom-title-beaver-creek": {
    "checked": "2026-12-11T19:48:16Z",
@@ -2861,7 +3031,20 @@
   "https://www.afp.com/en/paraguay-senate-begins-president-impeachment-trial": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.404",
+   "fallback_fails": 2
+  },
+  "https://www.afp.com/en/peru-dengue-deaths-surge-amid-el-nino-fueled-heat-and-rain": {
+   "checked": "2026-12-12T13:13:11Z",
+   "preview": {
+    "description": "Dengue has killed 193 people in Peru so far this year, more than triple last year's death toll, health officials said Friday, linking the increase to unusually high temperatures and rains brought...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/56613279839e83f538140e6d73254f80-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "Peru dengue deaths surge amid El Nino-fueled heat and rain"
+   },
+   "via": "fallback"
   },
   "https://www.afp.com/en/philippines-wins-eurovisions-first-asia-contest": {
    "checked": "2026-12-11T23:41:54Z",
@@ -2909,9 +3092,14 @@
    "via": "fallback"
   },
   "https://www.afp.com/en/remains-guatemalan-nobel-laureate-asturias-return-home-france": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3
+   "checked": "2026-12-12T13:13:11Z",
+   "preview": {
+    "description": "The ashes of Nobel laureate Miguel Angel Asturias returned to his homeland Guatemala from France on Thursday, half a...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/afa87c2e7b4c391850d2204733a848e2-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "Remains of Guatemalan Nobel laureate Asturias return home from France"
+   },
+   "via": "fallback"
   },
   "https://www.afp.com/en/reversal-us-fund-un-military-support-somalia-another-year": {
    "checked": "2026-12-11T23:41:54Z",
@@ -3034,9 +3222,14 @@
    "via": "fallback"
   },
   "https://www.afp.com/en/us-withdraws-u17-world-cup-qatar-over-security-fears": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3
+   "checked": "2026-12-12T13:13:11Z",
+   "preview": {
+    "description": "The United States withdrew Wednesday from the upcoming Under-17 soccer World Cup in Qatar due to concerns about security...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/cfeb7560f909d58eac61e4c169cf4a80-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "US withdraws from U17 World Cup in Qatar over security fears"
+   },
+   "via": "fallback"
   },
   "https://www.afp.com/en/usa-joint-bid-host-2031-womens-world-cup-uk-host-2035": {
    "checked": "2026-12-11T19:57:21Z",
@@ -3673,6 +3866,24 @@
     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T134631Z_292020638_RC2CYOABG57M_RTRMADP_3_ISRAEL-POLITICS-1796135876.jpg?resize=1920%2C1440",
     "site": "Al Jazeera",
     "title": "Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid"
+   }
+  },
+  "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre": {
+   "checked": "2026-12-12T13:13:11Z",
+   "preview": {
+    "description": "Survivors describe terror during Friday prayers as mosques across the US step up security measures.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1cd98ab8a13-1797052810.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Gunman bearing swastika kills one in ‘targeted attack’ on Milwaukee mosque"
+   }
+  },
+  "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza": {
+   "checked": "2026-12-12T13:13:11Z",
+   "preview": {
+    "description": "Israeli attacks on the enclave continue on second day of Eisenkot taking power.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ced59595d-1797057881.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Pregnant woman and husband among six killed in Israeli attacks on Gaza"
    }
   },
   "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement": {
@@ -4450,9 +4661,14 @@
    "via": "fallback"
   },
   "https://www.bssnews.net/news/445020": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3
+   "checked": "2026-12-12T13:13:11Z",
+   "preview": {
+    "description": "DHAKA, Nov 12, 2026 (BSS) - Four more children died with measles symptoms in the past 24 hours, ending at",
+    "image": "https://img.bssnews.net/resize/600x315x0/assets/news_photos/2026/11/12/image-445020-1794479170.webp",
+    "site": "BSS",
+    "title": "Four more children die with measles symptoms | News"
+   },
+   "via": "fallback"
   },
   "https://www.bssnews.net/others/445684": {
    "checked": "2026-12-11T23:41:54Z",
@@ -4543,6 +4759,15 @@
     "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/10/6a0c2914-3831-4480-961b-f102afcea97a/thumbnail/1200x630g2/6648ea02b0a4eda9e0e4463cac5e624d/gettyimages-2301126335.jpg",
     "site": "CBS News",
     "title": "Duchess Meghan's father, Thomas Markle Sr., arrested in Florida in child pornography probe"
+   }
+  },
+  "https://www.cbsnews.com/pittsburgh/news/mercer-county-woman-named-oldest-living-person-on-earth/": {
+   "checked": "2026-12-12T13:13:11Z",
+   "preview": {
+    "description": "Guinness World Records confirmed that Naomi Whitehead, who currently lives in Mercer County, is the world's oldest person.",
+    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2024/10/30/dc53e96e-e83d-4386-bc0d-de28866e8dc6/thumbnail/1200x630/6c2587c03ab326fa368fc9dca87e7a3a/default-83.png",
+    "site": "CBS News",
+    "title": "116-year-old Pennsylvania woman officially confirmed as the world's oldest living person"
    }
   },
   "https://www.cbssports.com/mlb/news/mlb-lockout-owners-mlbpa-salary-cap/": {
@@ -6403,7 +6628,10 @@
   "https://www.newagebd.net/post/country/322211/over-200-rmg-units-suspend-production-amid-worker-protests": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://www.newagebd.net/post/country/323243/341-factories-shut-amid-rmg-wage-protests": {
    "checked": "2026-11-22T23:39:34Z",
@@ -6619,9 +6847,14 @@
    }
   },
   "https://www.pnj.com/story/news/local/escambia-county/2026/11/11/ss-united-states-sinking-nov-11-timeline-and-where-to-watch/92713208007/": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3
+   "checked": "2026-12-12T13:13:11Z",
+   "preview": {
+    "description": "The SS United States will be sunk off Destin on Nov. 11. Here's the timeline, how to watch live and when divers can explore the wreck.",
+    "image": "https://www.pnj.com/gcdn/authoring/authoring-images/2026/11/10/PPEN/92713661007-ssu-stug-3.jpg?crop=3307,1860,x0,y335&width=3200&height=1800&format=pjpg&auto=webp",
+    "site": "Pensacola News Journal",
+    "title": "SS United States sinking Nov. 11: Timeline and where to watch"
+   },
+   "via": "fallback"
   },
   "https://www.politico.com/news/2026/12/04/john-bolton-sentence-classified-information": {
    "checked": "2026-12-11T19:48:16Z",
@@ -7723,14 +7956,24 @@
    "via": "fallback"
   },
   "https://www.scmp.com/news/china/politics/article/3373750/fire-northern-china-high-rise-building-kills-14-injures-dozens-more": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3
+   "checked": "2026-12-12T13:13:11Z",
+   "preview": {
+    "description": "The building in downtown Taiyuan, the capital of Shanxi province, contained flats, a hotel and children’s education centres.",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/11/09/bf76ef25-79fc-4e1b-933e-f6ba8b7165e6_122c7eac.jpg?itok=7Ekazn8B&v=1794199455",
+    "site": "South China Morning Post",
+    "title": "14 dead, dozens injured in northern China high-rise building fire"
+   },
+   "via": "fallback"
   },
   "https://www.scmp.com/news/world/middle-east/article/3373721/attack-iraq-gas-complex-disrupts-supply-regions-power-plants-authorities-say": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3
+   "checked": "2026-12-12T13:13:11Z",
+   "preview": {
+    "description": "Strike damages UAE-owned Khor Mor site as authorities scramble to protect Kurdistan’s electricity grid.",
+    "image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/11/09/e3423188-fa11-48d5-b8ea-0d665ccc3331_bf7ce915.jpg?itok=7ivWll-x&v=1794175736",
+    "site": "South China Morning Post",
+    "title": "Drone attack on Iraq gas complex causes power outages"
+   },
+   "via": "fallback"
   },
   "https://www.skysports.com/f1/news/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty": {
    "checked": "2026-12-07T00:20:45Z",
@@ -8683,9 +8926,14 @@
    "via": "fallback"
   },
   "https://www.timesofisrael.com/liveblog_entry/herzog-announces-he-will-task-eisenkot-tomorrow-with-forming-new-government-after-meeting-him-and-netanyahu/": {
-   "checked": "2026-11-22T23:39:34Z",
-   "error": "HTTP 403",
-   "fails": 3
+   "checked": "2026-12-12T13:13:11Z",
+   "preview": {
+    "description": "* * *",
+    "image": "https://static-cdn.toi-media.com/www/uploads/2026/11/10004f39-5b96-491b-bd7f-56f87d3d1a93-e1794080733661.jpg",
+    "site": "The Times of Israel",
+    "title": "Herzog announces he will task Eisenkot tomorrow with forming new government"
+   },
+   "via": "fallback"
   },
   "https://www.turkiyetoday.com/nation/coal-mine-explosion-in-northern-turkiye-injures-14-rescue-operations-underway-3234048": {
    "checked": "2026-12-08T18:41:59Z",
@@ -8756,9 +9004,14 @@
    "fails": 3
   },
   "https://www.upi.com/Top_News/World-News/2026/11/06/latam-paraguay-president-impached-arrested/1841794018965/": {
-   "checked": "2026-11-22T23:39:34Z",
-   "error": "HTTP 403",
-   "fails": 3
+   "checked": "2026-12-12T13:13:11Z",
+   "preview": {
+    "description": "Paraguayan President Santiago Peña was removed from office and placed under house arrest Friday amid a banking crisis.",
+    "image": "https://cdnph.upi.com/sv/ph/og/i/1841794018965/2026/1/17940195001421/v1.5/Paraguay-president-impeached-under-house-arrest-amid-banking-crisis.jpg",
+    "site": "UPI",
+    "title": "Paraguay president impeached, under house arrest amid banking crisis - UPI.com"
+   },
+   "via": "fallback"
   },
   "https://www.upi.com/Top_News/World-News/2026/12/03/latam-haiti-regains-control-from-gangs/3621796309771/": {
    "checked": "2026-12-11T19:48:16Z",
@@ -8841,7 +9094,10 @@
   "https://www3.nhk.or.jp/nhkworld/news/20261108de72261/": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "timeout",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.404",
+   "fallback_fails": 2
   },
   "https://zero.pl/news/narodowe-swieto-niepodleglosci-obchody-i-marsz-niepodleglosci": {
    "checked": "2026-11-19T19:44:35Z",
