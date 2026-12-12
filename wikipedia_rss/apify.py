@@ -167,19 +167,21 @@ class ApifyArticles:
 
     # -- the API -------------------------------------------------------------------------
 
-    def _request(self, method, path, params=None, body=None):
-        """(status, parsed JSON or None). Raises only for network errors."""
+    def _request(self, method, path, params=None, body=None, text=False):
+        """(status, parsed JSON or None; with `text`, the body as text). Raises only for network errors."""
         url = API + path + ("?" + urllib.parse.urlencode(params) if params else "")
         req = urllib.request.Request(url, method=method, data=None if body is None else json.dumps(body).encode(), headers={
             "Authorization": "Bearer " + self._token, "Accept": "application/json",
             "Content-Type": "application/json", "User-Agent": SOURCES_USER_AGENT})
         try:
             with self.urlopen(req, timeout=self.timeout) as resp:
-                status, raw = getattr(resp, "status", 200), resp.read(MAX_BYTES)
+                status, payload = getattr(resp, "status", 200), resp.read(MAX_BYTES)
         except urllib.error.HTTPError as e:
-            status, raw = e.code, e.read(MAX_BYTES)
+            status, payload = e.code, e.read(MAX_BYTES)
+        if text:
+            return status, payload.decode("utf-8", "replace")
         try:
-            return status, json.loads(raw) if raw else None
+            return status, json.loads(payload) if payload else None
         except ValueError:
             return status, None
 
@@ -240,14 +242,29 @@ class ApifyArticles:
                  run.get("statusMessage"), len(urls), len(items),
                  "%.3f" % run["usageTotalUsd"] if isinstance(run.get("usageTotalUsd"), (int, float)) else "?",
                  "%.2f" % self.remaining if self.remaining is not None else "?")
-        if items:  # the names only, never the values: what the Actor returns, to adjust parse_item
-            log.info("apify: item fields: %s", ", ".join(sorted({k for i in items if isinstance(i, dict) for k in i})))
+        if not items:
+            # Nothing at all: the Actor itself failed, not these URLs. They are not marked, and no more is asked in this run.
+            self._log_tail(run)
+            self._disable("the Actor returned nothing (%s)" % run.get("status"))
+            return skipped
+        # The names only, never the values: what the Actor returns, to adjust parse_item.
+        log.info("apify: item fields: %s", ", ".join(sorted({k for i in items if isinstance(i, dict) for k in i})))
         results = self._match(urls, items, run)
         reasons = {}
         for _, reason in results.values():
             reasons[str(reason) or "found"] = reasons.get(str(reason) or "found", 0) + 1
         log.info("apify: results: %s", ", ".join("%s=%d" % kv for kv in sorted(reasons.items())))
         return results
+
+    def _log_tail(self, run, lines=25, chars=2500):
+        """The end of the Actor's own log, to see why it failed (it holds the pages it visited, not the token)."""
+        try:
+            status, text = self._request("GET", "/actor-runs/%s/log" % run.get("id"), text=True)
+        except Exception:
+            return
+        if status == 200 and text:
+            tail = "\n".join(text.strip().splitlines()[-lines:])[-chars:]
+            log.warning("apify: end of the Actor's log:\n%s", tail)
 
     def _start_failed(self, status, data, skipped):
         error = (data or {}).get("error") if isinstance(data, dict) else None

@@ -142,11 +142,21 @@ class RunTest(unittest.TestCase):
         self.assertEqual([c for c in api.calls if c["method"] == "POST"][0]["query"]["maxTotalChargeUsd"], ["0.60"])
 
     def test_a_missing_item_is_a_transient_failure_and_one_without_title_is_final(self):
-        api = FakeApi(routes(**{"GET__/datasets/DS1/items": [(200, [{"url": AP2, "title": ""}])]}))
+        api = FakeApi(routes(**{"GET__/datasets/DS1/items": [(200, [{"url": AP2, "title": ""}])]}))   # the Actor works, AP1 is missing
         results = make(None, api).fetch_many([AP1, AP2])
         self.assertIsInstance(results[AP1][1], sources.Transient)
         self.assertEqual(results[AP2], (None, "apify no title"))
         self.assertNotIsInstance(results[AP2][1], sources.Transient)
+
+    def test_a_run_without_items_is_the_actors_failure_not_the_urls(self):
+        api = FakeApi(routes(**{"GET__/actor-runs/RUN1": [finished("FAILED", 0.003)], "GET__/datasets/DS1/items": [(200, [])],
+                                "GET__/actor-runs/RUN1/log": [(200, "line 1\nERROR boom\n")]}))
+        a = make(None, api)
+        with self.assertLogs("wikipedia_rss.apify", "WARNING") as logs:
+            results = a.fetch_many([AP1, AP2])
+        self.assertEqual(results, {AP1: (None, sources.SKIPPED), AP2: (None, sources.SKIPPED)})
+        self.assertIn("ERROR boom", "\n".join(logs.output))
+        self.assertFalse(a.available())     # no second run in this run
 
     def test_a_run_that_takes_too_long_is_aborted_and_its_items_used(self):
         ticks = iter(range(0, 10000, 300))
