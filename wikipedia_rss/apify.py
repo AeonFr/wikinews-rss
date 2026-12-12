@@ -249,6 +249,12 @@ class ApifyArticles:
             return skipped
         # The names only, never the values: what the Actor returns, to adjust parse_item.
         log.info("apify: item fields: %s", ", ".join(sorted({k for i in items if isinstance(i, dict) for k in i})))
+        where = {}
+        for i in items:
+            if isinstance(i, dict):
+                key = "%s/depth %s" % (i.get("domain") or _key(i.get("url") or "") or "?", i.get("depth", "?"))
+                where[key] = where.get(key, 0) + 1
+        log.info("apify: items by domain: %s", ", ".join("%s=%d" % kv for kv in sorted(where.items())))
         results = self._match(urls, items, run)
         reasons = {}
         for _, reason in results.values():
@@ -310,7 +316,10 @@ class ApifyArticles:
         for item in items:
             if not isinstance(item, dict):
                 continue
-            for field in ("url", "loadedUrl", "canonicalLink"):
+            fields = ["url", "loadedUrl", "canonicalLink"]
+            if not item.get("depth"):   # the page asked for (a redirect may have changed its URL), not one the crawler followed
+                fields.append("startUrl")
+            for field in fields:
                 url = wanted.get(_key(item.get(field)))
                 if url and url not in found:
                     found[url] = item

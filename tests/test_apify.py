@@ -122,6 +122,14 @@ class RunTest(unittest.TestCase):
         self.assertEqual(post["query"]["timeout"], ["420"])
         self.assertEqual(sum(c["method"] == "POST" for c in api.calls), 1)
 
+    def test_a_redirected_page_is_matched_by_its_start_url_but_a_followed_page_is_not(self):
+        api = FakeApi(routes(**{"GET__/datasets/DS1/items": [(200, [
+            item("https://apnews.com/article/new-slug-1", startUrl=AP1, depth=0, title="Redirected"),
+            item("https://apnews.com/article/linked-page", startUrl=AP2, depth=1, title="Followed link")])]}))
+        results = make(None, api).fetch_many([AP1, AP2])
+        self.assertEqual(results[AP1][0]["title"], "Redirected")
+        self.assertIsNone(results[AP2][0])      # its start URL gave nothing, the item is another page
+
     def test_the_token_goes_in_a_header_never_in_the_url_or_repr(self):
         api = FakeApi(routes())
         a = make(None, api)
