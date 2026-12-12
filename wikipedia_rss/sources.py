@@ -292,7 +292,7 @@ def _run_site_fallbacks(cache, urls, now, site_fallbacks, stats):
             if not sf.available():
                 continue
             todo = [u for u in urls if sf.handles(u) and _site_due(cache.get(u), now, sf)][:sf.max_batch]
-            results = sf.fetch_many(todo) if todo else {}
+            results = sf.fetch_many(todo, {u: cache[u].get(sf.name + "_fails", 0) for u in todo}) if todo else {}
         except Exception as e:  # optional: never fail the run because of it
             log.warning("%s: skipped: %s", sf.name, e)
             continue

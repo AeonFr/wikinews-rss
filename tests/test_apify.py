@@ -14,6 +14,7 @@ T0 = datetime.datetime(2026, 12, 12, 9, 0, tzinfo=UTC)
 CYCLE_END = "2026-12-31T23:59:59.999Z"
 AP1 = "https://apnews.com/article/serbia-election-students-vucic-fdf5def8a20aebc8ae139fd719478775"
 AP2 = "https://apnews.com/article/thailand-bangkok-explosion-oil-facility-e8098146bfb994dffc14448b1027c5d1"
+AP3 = "https://apnews.com/article/uk-palestine-action-us-embassy-protest-arrests-181ab108a671bcabf5433863608949bc"
 TOKEN = "apify_api_SECRET"
 
 
@@ -121,6 +122,7 @@ class RunTest(unittest.TestCase):
         self.assertEqual(post["body"]["maxArticlesPerCrawl"], 3)
         self.assertEqual(post["body"]["proxyConfiguration"], {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"]})
         self.assertEqual(post["query"]["maxTotalChargeUsd"], ["0.50"])
+        self.assertNotIn("useBrowser", post["body"])
         self.assertEqual(post["query"]["timeout"], ["420"])
         self.assertEqual(sum(c["method"] == "POST" for c in api.calls), 1)
 
@@ -131,6 +133,37 @@ class RunTest(unittest.TestCase):
         results = make(None, api).fetch_many([AP1, AP2])
         self.assertEqual(results[AP1][0]["title"], "Redirected")
         self.assertIsNone(results[AP2][0])      # its start URL gave nothing, the item is another page
+
+    def test_the_first_attempt_uses_the_proxy_only_and_the_retries_the_browser(self):
+        api = FakeApi(routes())
+        results = make(None, api).fetch_many([AP1, AP2, AP3], {AP1: 0, AP2: 1, AP3: 2})
+        posts = [c for c in api.calls if c["method"] == "POST"]
+        self.assertEqual(len(posts), 2)
+        fresh, retry = posts
+        self.assertEqual([u["url"] for u in fresh["body"]["articleUrls"]], [AP1])
+        self.assertNotIn("useBrowser", fresh["body"])
+        self.assertEqual(fresh["query"]["timeout"], ["420"])
+        self.assertEqual([u["url"] for u in retry["body"]["articleUrls"]], [AP2, AP3])
+        self.assertTrue(retry["body"]["useBrowser"])
+        self.assertEqual(retry["body"]["proxyConfiguration"], {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"]})
+        self.assertEqual(retry["query"]["timeout"], ["600"])
+        self.assertEqual(set(results), {AP1, AP2, AP3})
+
+    def test_a_call_only_takes_what_fits_and_leaves_the_rest_for_the_next(self):
+        many = ["https://apnews.com/article/n%d" % i for i in range(25)]
+        old = ["https://apnews.com/article/o%d" % i for i in range(14)]
+        api = FakeApi(routes())
+        results = make(None, api).fetch_many(many + old, {u: 1 for u in old})
+        fresh, retry = [c["body"]["articleUrls"] for c in api.calls if c["method"] == "POST"]
+        self.assertEqual((len(fresh), len(retry)), (apify.BATCH_FRESH, apify.BATCH_RETRY))
+        left_out = [u for u in many + old if u not in {x["url"] for x in fresh + retry}]
+        self.assertEqual(len(left_out), 5 + 4)
+        self.assertTrue(all(results[u] == (None, sources.SKIPPED) for u in left_out))
+
+    def test_a_single_batch_needs_a_single_run(self):
+        api = FakeApi(routes())
+        make(None, api).fetch_many([AP1, AP2])           # attempts not given: both are first attempts
+        self.assertEqual(sum(c["method"] == "POST" for c in api.calls), 1)
 
     def test_the_token_goes_in_a_header_never_in_the_url_or_repr(self):
         api = FakeApi(routes())
@@ -287,7 +320,7 @@ class SiteFallbackTest(unittest.TestCase):
         def handles(self, url):
             return "apnews.com" in url
 
-        def fetch_many(self, urls):
+        def fetch_many(self, urls, attempts=None):
             self.asked.append(list(urls))
             return {u: ({"title": "AP " + u[-3:]}, "") if self.ok else (None, "apify no title") for u in urls}
 
@@ -328,7 +361,7 @@ class SiteFallbackTest(unittest.TestCase):
             max_attempts = 3
             retry_after = datetime.timedelta(hours=11)
 
-            def fetch_many(self, urls):
+            def fetch_many(self, urls, attempts=None):
                 self.asked.append(list(urls))
                 return {u: (None, sources.Transient("apify no item")) for u in urls}
         url, site, cache, when = "https://apnews.com/article/1", Persistent(), {}, self.NOW
@@ -345,11 +378,11 @@ class SiteFallbackTest(unittest.TestCase):
 
     def test_a_skipped_batch_leaves_no_trace_and_a_broken_service_does_not_break_the_run(self):
         class Skipping(self.Stub):
-            def fetch_many(self, urls):
+            def fetch_many(self, urls, attempts=None):
                 return {u: (None, sources.SKIPPED) for u in urls}
 
         class Broken(self.Stub):
-            def fetch_many(self, urls):
+            def fetch_many(self, urls, attempts=None):
                 raise RuntimeError("boom")
         for stub in (Skipping(), Broken()):
             cache = {}

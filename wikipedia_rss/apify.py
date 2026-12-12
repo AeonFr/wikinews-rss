@@ -31,7 +31,6 @@ log = logging.getLogger(__name__)
 API = "https://api.apify.com/v2"
 TIMEOUT = 30                # seconds per API request
 MAX_BYTES = 5_000_000
-MAX_BATCH = 20              # URLs per Actor run
 MIN_REMAINING_USD = 0.50    # under this, the month is considered over
 RUN_BUDGET_USD = 0.50       # cap of what a run may cost
 # The Actor is published with full permissions: the account owner has to approve it once in the Apify Console
@@ -47,6 +46,14 @@ SITE = "AP News"
 MAX_ATTEMPTS = 3
 RETRY_AFTER = datetime.timedelta(hours=11)
 PROXY = {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"]}
+# Tested on the same 20 AP articles (found / cost of the batch): default proxy 2 of 40; residential proxy 23 of 40 (~$0.05);
+# residential + the Actor's own browser mode 18 of 20 (~$0.49, slower); with a page wait of 3 s, no better (16 of 20).
+# So the first attempt is the cheap one, and the browser (slower, ten times the price) only for what that missed.
+BROWSER = {"useBrowser": True}
+BATCH_FRESH = 20            # URLs of the first attempt per call
+BATCH_RETRY = 10            # URLs of the browser attempts per call
+RETRY_TIMEOUT = 600         # seconds the Actor may run in browser mode (Apify stops it)
+RETRY_DEADLINE = 660        # seconds we wait for it
 
 
 def _key(url):
@@ -115,12 +122,13 @@ class ApifyArticles:
     """A site fallback for apnews.com: `fetch_many(urls)` -> {url: (preview, reason)}, in one Actor run."""
 
     name = "apify"
-    max_batch = MAX_BATCH
+    max_batch = BATCH_FRESH + BATCH_RETRY
     max_attempts = MAX_ATTEMPTS
     retry_after = RETRY_AFTER
 
     def __init__(self, token, state_path, now, urlopen=urllib.request.urlopen, timeout=TIMEOUT, clock=time.monotonic,
-                 run_budget=RUN_BUDGET_USD, run_timeout=RUN_TIMEOUT, run_deadline=RUN_DEADLINE):
+                 run_budget=RUN_BUDGET_USD, run_timeout=RUN_TIMEOUT, run_deadline=RUN_DEADLINE,
+                 retry_timeout=RETRY_TIMEOUT, retry_deadline=RETRY_DEADLINE):
         self._token = token
         self.state_path = state_path
         self.now = now
@@ -130,6 +138,8 @@ class ApifyArticles:
         self.run_budget = run_budget
         self.run_timeout = run_timeout
         self.run_deadline = run_deadline
+        self.retry_timeout = retry_timeout
+        self.retry_deadline = retry_deadline
         self.disabled = None      # why nothing is asked any more in this run
         self.blocked_until = None
         self.cycle_end = None
@@ -216,15 +226,26 @@ class ApifyArticles:
 
     # -- a run ---------------------------------------------------------------------------
 
-    def fetch_many(self, urls):
-        """{url: (preview, reason)} for the given apnews.com URLs. Never raises."""
-        try:
-            return self._fetch_many(list(urls))
-        except Exception as e:
-            log.warning("apify: failed (%s)", type(e).__name__)
-            return {u: (None, SKIPPED) for u in urls}
+    def fetch_many(self, urls, attempts=None):
+        """{url: (preview, reason)} for the given apnews.com URLs. Never raises.
 
-    def _fetch_many(self, urls):
+        `attempts` is how many times each URL has been tried already: those never tried go through the residential proxy
+        (BATCH_FRESH at most), the others, which it didn't get through, through the Actor's browser mode too (BATCH_RETRY at most).
+        What doesn't fit in a call is left out (SKIPPED) for the next one.
+        """
+        urls = list(urls)
+        attempts = attempts or {}
+        fresh = [u for u in urls if not attempts.get(u)][:BATCH_FRESH]
+        retry = [u for u in urls if attempts.get(u)][:BATCH_RETRY]
+        results = {u: (None, SKIPPED) for u in urls}
+        for batch, browser in ((fresh, False), (retry, True)):
+            try:
+                results.update(self._run_batch(batch, browser))
+            except Exception as e:
+                log.warning("apify: failed (%s)", type(e).__name__)
+        return results
+
+    def _run_batch(self, urls, browser):
         skipped = {u: (None, SKIPPED) for u in urls}
         if self.disabled or not urls:
             return skipped
@@ -235,18 +256,19 @@ class ApifyArticles:
             return skipped
         cap = self.run_budget if self.remaining is None else min(self.run_budget, self.remaining)
         status, data = self._request("POST", "/actors/%s/runs" % APIFY_ACTOR, {
-            "timeout": self.run_timeout, "maxTotalChargeUsd": "%.2f" % cap}, self._input(urls))
+            "timeout": self.retry_timeout if browser else self.run_timeout, "maxTotalChargeUsd": "%.2f" % cap},
+            self._input(urls, browser))
         if status != 201 and status != 200:
             return self._start_failed(status, data, skipped)
         run = (data or {}).get("data") or {}
-        run = self._wait(run)
+        run = self._wait(run, self.retry_deadline if browser else self.run_deadline)
         items = self._items(run, len(urls))
         self.last_run, self.last_items = run, items
         self._read_limits()    # what it cost; also how much is left
         if self.remaining is not None and self.remaining < MIN_REMAINING_USD:
             self._block("the monthly allowance is spent ($%.2f left)" % self.remaining)
-        log.info("apify: run %s (%s), %d urls asked, %d items, cost $%s, $%s left", run.get("status"),
-                 run.get("statusMessage"), len(urls), len(items),
+        log.info("apify: %s run %s (%s), %d urls asked, %d items, cost $%s, $%s left",
+                 "browser" if browser else "proxy", run.get("status"), run.get("statusMessage"), len(urls), len(items),
                  "%.3f" % run["usageTotalUsd"] if isinstance(run.get("usageTotalUsd"), (int, float)) else "?",
                  "%.2f" % self.remaining if self.remaining is not None else "?")
         if not items:
@@ -280,14 +302,14 @@ class ApifyArticles:
             log.warning("apify: end of the Actor's log:\n%s", tail)
 
     @staticmethod
-    def _input(urls):
+    def _input(urls, browser=False):
         """The Actor's input. It is a crawler: `startUrls` are pages to crawl for articles, so the articles themselves go
         in `articleUrls` (of the Smart Article Extractor it hands over to: "direct URLs of the articles, no extra pages are
         crawled"). The wrapper's own schema asks for `startUrls`, so one is given, with at most one article taken from it.
         """
         return {"startUrls": [{"url": urls[0]}], "articleUrls": [{"url": u} for u in urls],
                 "maxArticlesPerStartUrl": 1, "maxArticlesPerCrawl": len(urls) + 1, "onlyNewArticlesPerDomain": False,
-                "proxyConfiguration": PROXY}
+                "proxyConfiguration": PROXY, **(BROWSER if browser else {})}
 
     def _start_failed(self, status, data, skipped):
         error = (data or {}).get("error") if isinstance(data, dict) else None
@@ -303,14 +325,14 @@ class ApifyArticles:
             log.warning("apify: the run did not start (HTTP %s %s); skipped this time", status, kind)
         return skipped
 
-    def _wait(self, run):
-        """Poll the run until it ends; abort it if it takes longer than the deadline."""
+    def _wait(self, run, deadline):
+        """Poll the run until it ends; abort it if it takes longer than the deadline (seconds)."""
         run_id = run.get("id")
-        stop_at = self.clock() + self.run_deadline
+        stop_at = self.clock() + deadline
         while run_id and run.get("status") not in TERMINAL:
             if self.clock() > stop_at:
                 self._request("POST", "/actor-runs/%s/abort" % run_id)
-                log.warning("apify: the run took more than %d s; aborted", self.run_deadline)
+                log.warning("apify: the run took more than %d s; aborted", deadline)
                 break
             status, data = self._request("GET", "/actor-runs/%s" % run_id, {"waitForFinish": 60})
             if status == 200 and isinstance(data, dict) and data.get("data"):
