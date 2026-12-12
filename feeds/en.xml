@@ -6,11 +6,30 @@
     <description>News items from Wikipedia's Portal:Current events, one item per entry of the daily pages. Text from Wikipedia contributors, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). (history: https://en.wikipedia.org/w/index.php?title=Portal:Current_events&amp;action=history)</description>
     <language>en</language>
     <copyright>Text from Wikipedia contributors, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 13:59:34 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 17:04:57 GMT</lastBuildDate>
     <generator>wikipedia-noticias-rss</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
     <atom:link href="https://wikinews.francanobr.com/feeds/en.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The resignation of Belgian prime minister Bart De Wever, following the failure of budget negotiations, is accepted by King Philippe.</title>
+      <link>https://wikinews.francanobr.com/articles/2026-12-12-173d0895bb9a/</link>
+      <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/Resignation"&gt;resignation&lt;/a&gt; of &lt;a href="https://en.wikipedia.org/wiki/Belgium"&gt;Belgian&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Prime_Minister_of_Belgium"&gt;prime minister&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Bart_De_Wever"&gt;Bart De Wever&lt;/a&gt;, following the failure of budget negotiations, is accepted by &lt;a href="https://en.wikipedia.org/wiki/Monarchy_of_Belgium"&gt;King&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Philippe_of_Belgium"&gt;Philippe&lt;/a&gt;. De Wever assumes a &lt;a href="https://en.wikipedia.org/wiki/Caretaker_government"&gt;caretaker&lt;/a&gt; position until a new prime minister is appointed.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://apnews.com/article/belgium-prime-minister-resigns-budget-economy-7387c2c0395712eb8b83150719cc2684"&gt;AP&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_12"&gt;Portal:Current events/2026 December 12&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_12&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-12:173d0895bb9a</guid>
+      <pubDate>Sat, 12 Dec 2026 17:04:57 GMT</pubDate>
+      <category>Politics and elections</category>
+    </item>
+    <item>
+      <title>The first public images from the Nancy Grace Roman Space Telescope are released.</title>
+      <link>https://wikinews.francanobr.com/articles/topic-36f407347746/</link>
+      <description>&lt;p&gt;The first public images from the &lt;b&gt;&lt;a href="https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope"&gt;Nancy Grace Roman Space Telescope&lt;/a&gt;&lt;/b&gt; are released.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events"&gt;Portal:Current events&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:topic:36f407347746</guid>
+      <pubDate>Sat, 12 Dec 2026 17:04:57 GMT</pubDate>
+      <category>Topics in the news</category>
+    </item>
     <item>
       <title>Gaza war: Israeli attacks across the Gaza Strip kill at least six Palestinians, including a pregnant woman and her husband.</title>
       <link>https://wikinews.francanobr.com/articles/2026-12-12-2aea58123c7f/</link>
@@ -36,15 +55,6 @@
       <pubDate>Sat, 12 Dec 2026 13:13:11 GMT</pubDate>
       <category>Disasters and accidents</category>
       <category>2026 Barič explosion</category>
-    </item>
-    <item>
-      <title>The Mars Odyssey spacecraft is switched off after running out of propellant, ending its 25-year mission.</title>
-      <link>https://wikinews.francanobr.com/articles/topic-69473e4e3063/</link>
-      <description>&lt;p&gt;The &lt;i&gt;&lt;b&gt;&lt;a href="https://en.wikipedia.org/wiki/2001_Mars_Odyssey"&gt;Mars Odyssey&lt;/a&gt;&lt;/b&gt;&lt;/i&gt; spacecraft is switched off after running out of &lt;a href="https://en.wikipedia.org/wiki/Monopropellant"&gt;propellant&lt;/a&gt;, ending its 25-year mission.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events"&gt;Portal:Current events&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:topic:69473e4e3063</guid>
-      <pubDate>Sat, 12 Dec 2026 13:13:11 GMT</pubDate>
-      <category>Topics in the news</category>
     </item>
     <item>
       <title>Zaporizhzhia strikes: Russian strikes on two buses kill 25 people in Zaporizhzhia, Ukraine.</title>
@@ -634,20 +644,6 @@
       <pubDate>Tue, 08 Dec 2026 18:41:59 GMT</pubDate>
       <category>Law and crime</category>
       <media:content url="https://image.hurimg.com/i/hurriyet/75/200x200/6a798da22f1329bc8150fe9e.jpg" medium="image" />
-    </item>
-    <item>
-      <title>2026 Bangladesh garment workers protests: Around 2,500 garment workers across up to 25 factories in Bangladesh are dismissed or suspended, and over 30 workers and trade union leaders are arrested, following weeks of minumum wage protests.</title>
-      <link>https://wikinews.francanobr.com/articles/2026-12-08-93a9a8780708/</link>
-      <description>&lt;p&gt;&lt;a href="https://www.tbsnews.net/economy/rmg/labour-leaders-say-2500-garment-workers-dismissed-suspended-after-wage-protests-1626906"&gt;&lt;img src="https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/02/screenshot_2026-11-02_144828.png" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: The Business Standard&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;Around 2,500 &lt;a href="https://en.wikipedia.org/wiki/Garment"&gt;garment&lt;/a&gt; workers across up to 25 &lt;a href="https://en.wikipedia.org/wiki/Textile_industry_in_Bangladesh"&gt;factories&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Bangladesh"&gt;Bangladesh&lt;/a&gt; are &lt;a href="https://en.wikipedia.org/wiki/Dismissal_(employment)"&gt;dismissed&lt;/a&gt; or &lt;a href="https://en.wikipedia.org/wiki/Suspension_(punishment)"&gt;suspended&lt;/a&gt;, and over 30 workers and &lt;a href="https://en.wikipedia.org/wiki/Trade_union"&gt;trade union&lt;/a&gt; leaders are arrested, following weeks of &lt;a href="https://en.wikipedia.org/wiki/Minumum_wage"&gt;minumum wage&lt;/a&gt; protests.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.tbsnews.net/economy/rmg/labour-leaders-say-2500-garment-workers-dismissed-suspended-after-wage-protests-1626906"&gt;The Business Standard&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Bangladesh_garment_workers_protests"&gt;2026 Bangladesh garment workers protests&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8"&gt;Portal:Current events/2026 December 8&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_8&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-12-08:93a9a8780708</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Business and economy</category>
-      <category>2026 Bangladesh garment workers protests</category>
-      <media:content url="https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/02/screenshot_2026-11-02_144828.png" medium="image" />
     </item>
   </channel>
 </rss>

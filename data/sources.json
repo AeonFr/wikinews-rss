@@ -117,17 +117,59 @@
    "site": "APAnews - African Press Agency",
    "title": "Barrow declared winner of Gambia's presidential elections"
   },
+  "https://apnews.com/article/ao3-fandom-archive-transformative-9e752c2cf91409434fcde7188140d066": {
+   "description": "The Archive of Our Own, a popular global fandom site, is making a limited return after a security incident led to a shutdown on Oct. 29.",
+   "image": "https://dims.apnews.com/dims4/default/f18de30/2147483647/strip/true/crop/7502x5004+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fb7%2F2c%2F616cfb37f593913de98b0ae92edc%2F33420b908e444a18b1689827c23cc703",
+   "site": "AP News",
+   "title": "Fans cheer as popular online platform for spinoff stories nears full return after security incident"
+  },
+  "https://apnews.com/article/britain-iran-spying-tehran-sepahvand-manesh-journalists-273c38362d3c0a0e8ece8a2075442dd0": {
+   "description": "Two Iranian men have been found guilty of spying on journalists in London for Tehran. Jurors at Woolwich Crown Court convicted Mostafa Sepahvand and Farhad Javadi Manesh of assisting a foreign intelligence service.",
+   "image": "https://dims.apnews.com/dims4/default/8ba0f7e/2147483647/strip/true/crop/6932x4621+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Ff0%2F8e%2F2191fcc6f3a05c8a3fb0cbb308d8%2F489a16c32f8d417ea661f047ce7b09e8",
+   "site": "AP News",
+   "title": "London court finds 2 Iranian men guilty of spying for Iran"
+  },
   "https://apnews.com/article/britain-israel-sanctions-west-bank-construction-8e4de81ef0b6fdbf0fd5f687e95de163": {
    "description": "The U.K. has sanctioned Israeli construction and property development companies it says are involved in building settlements in the West Bank.",
    "image": "https://dims.apnews.com/dims4/default/d809c69/2147483647/strip/true/crop/8436x5624+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fa6%2Fc1%2F857a1825a5a91edd9d7601c2c47b%2F831312552431474bb15436586f533ad9",
    "site": "AP News",
    "title": "UK sanctions Israeli companies building West Bank settlements"
   },
+  "https://apnews.com/article/cambodia-traffic-accidents-school-bus-e0c3e6316356dcbe3c4ff9fbed68a62b": {
+   "description": "Five girls died Tuesday morning in Cambodia when a school bus veered off the road and plunged into a pond.",
+   "image": "https://dims.apnews.com/dims4/default/5107351/2147483647/strip/true/crop/5616x3744+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F07%2F47%2Ff8726855bae7d441a2f494ca1396%2F224d223336d24d94a6a9d8f73820106f",
+   "site": "AP News",
+   "title": "5 Cambodian schoolgirls killed as a bus skids off a road into a pond"
+  },
+  "https://apnews.com/article/congo-islamic-state-group-mambasa-attack-kidnapping-c1c568db3a670679818aa426cf28fc80": {
+   "description": "A rebel group affiliated with the Islamic State group has killed at least 22 people in Congo's eastern Ituri province.",
+   "image": "https://dims.apnews.com/dims4/default/813e45c/2147483647/strip/true/crop/1281x854+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F0c%2F94%2Fcbc970464ba8bfbc6042dd7cdd78%2Fthe-ap-default-image-2026.png",
+   "site": "AP News",
+   "title": "Islamic State group-affiliated rebels kill at least 22 in Congo's eastern region"
+  },
+  "https://apnews.com/article/david-walliams-uk-police-investigation-84a5d758f0b9a2b3e67d6a6fe01b5dca": {
+   "description": "London police say they are investigating children’s author and TV personality David Walliams for serious sexual offenses after news outlets reported allegations of misconduct.",
+   "image": "https://dims.apnews.com/dims4/default/30db4c7/2147483647/strip/true/crop/8640x5760+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F69%2F3c%2F987643de25b7390781803b43c1c6%2Fea95170cd24e46749592ab9dea84f3c1",
+   "site": "AP News",
+   "title": "UK police launch sex offense investigation into children’s author and TV personality David Walliams"
+  },
+  "https://apnews.com/article/dc-shooting-logan-circle-3cee6a4ada875fcc18e932e536c63dcd": {
+   "description": "Police say the man who was shot and killed at a Washington, D.C., gym during his morning workout was the manager of a condo building.",
+   "image": "https://dims.apnews.com/dims4/default/deec08c/2147483647/strip/true/crop/4939x3293+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fe9%2Fce%2Fed106b35a50b5d03d5cdeb1ddb06%2F62fd950d50c94fdab17c8f97a62c13eb",
+   "site": "AP News",
+   "title": "5 people are shot in DC, including 1 killed at a gym, and then suspect kills himself"
+  },
   "https://apnews.com/article/el-salvador-president-nayib-bukele-reelection-gangs-fbbf0ec3bba7966fa1a5d71d04e04e29": {
    "description": "El Salvador’s President Nayib Bukele has officially launched his bid for reelection in the February elections.",
    "image": "https://dims.apnews.com/dims4/default/5b6e58e/2147483647/strip/true/crop/3214x2142+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F50%2Fa2%2F62d862c19dca102f5eccd722dc4e%2Fa424b671a80b4de9927eff35654233a8",
    "site": "AP News",
    "title": "El Salvador President Nayib Bukele seeks third term at home while fighting gangs in Haiti"
+  },
+  "https://apnews.com/article/germany-military-chinese-drones-replaced-01cc05bde8132f468da742193fcbc489": {
+   "description": "The German government says its military will stop using Chinese-made drones for training purposes and replace them with German or other European models.",
+   "image": "https://dims.apnews.com/dims4/default/feb63e0/2147483647/strip/true/crop/6000x3790+0+0/resize/1200x758!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F06%2F34%2F8bb11af952b96dbd092208e85eb2%2F4aa15b3a262f48fab97143a3f5e11883",
+   "site": "AP News",
+   "title": "Germany's military will stop using Chinese-made drones for training purposes"
   },
   "https://apnews.com/article/haiti-bukele-jeff-canaan-gangs-attack-home-4397ab6847be1d1dcc9c5bc600a4953f": {
    "description": "El Salvador’s president says that his troops have demolished the lavish home of a prominent gang leader in Haiti known as Jeff.",
@@ -147,6 +189,12 @@
    "site": "AP News",
    "title": "Little Mercury gets its first visitor in years as a pair of spacecraft loop into orbit"
   },
+  "https://apnews.com/article/nepal-van-accident-tihar-mountain-road-5a40f5b0091d0189f9185fbb833eb652": {
+   "description": "A passenger van veered off a mountain road in Nepal on Thursday, killing at least 10 people. Police say another five people were injured in the crash.",
+   "image": "https://dims.apnews.com/dims4/default/cf50e16/2147483647/strip/true/crop/5000x3750+0+0/resize/1200x900!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fd7%2F0b%2Fd64cb0091ae25d6c8bec9fee637a%2F52311449f2f249279daabd9ca8f592a8",
+   "site": "AP News",
+   "title": "Van crashes on mountain road in Nepal, killing 10 and injuring 5"
+  },
   "https://apnews.com/article/north-macedonia-iran-greece-arrests-449228844460fe264a7a0da5f50b3fd1": {
    "description": "Authorities in North Macedonia say five people have been detained for questioning over an alleged Iran-linked assassination plot in neighboring Greece.",
    "image": "https://dims.apnews.com/dims4/default/12aa251/2147483647/strip/true/crop/4670x3114+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F15%2F94%2Fbaead4c8ff0cdf07138a4c559cc7%2Fb7a83753a15c4a3ea1a7c62437a89ee6",
@@ -158,6 +206,12 @@
    "image": "https://dims.apnews.com/dims4/default/e1714ef/2147483647/strip/true/crop/1200x792+0+0/resize/1200x792!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F52%2F26%2Fd008251db7bdb6a6a1d084f5636d%2F0f2801ecd19941e59f059385b6e37225",
    "site": "AP News",
    "title": "Building collapse in Pakistan kills 4, with 17 still missing"
+  },
+  "https://apnews.com/article/pakistan-militants-attack-kohat-afghanistan-police-ttp-260c8876601c767a4111b17fa9dd255c": {
+   "description": "Police say militants have ambushed vehicles carrying police officers in northwestern Pakistan, triggering a gunbattle that killed at least 10 officers and 18 militants.",
+   "image": "https://dims.apnews.com/dims4/default/813e45c/2147483647/strip/true/crop/1281x854+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F0c%2F94%2Fcbc970464ba8bfbc6042dd7cdd78%2Fthe-ap-default-image-2026.png",
+   "site": "AP News",
+   "title": "Militants ambush police in Pakistan, sparking gunbattle that kills 10 officers and 18 militants"
   },
   "https://apnews.com/article/plane-drops-leaflets-havana-cuba-8991c5f12875641005808e54c48c29de": {
    "description": "A Canadian man with his dog in tow flew a small plane over Havana and dropped leaflets demanding rights like free elections and free speech.",
@@ -176,6 +230,12 @@
    "image": "https://dims.apnews.com/dims4/default/f6a195f/2147483647/strip/true/crop/6000x4000+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F66%2Fe3%2F898a9432e8154baab6b08211aa25%2F04074540c22c46cc925b529d7086a972",
    "site": "AP News",
    "title": "Libyan army vows retaliation after 2 naval officers die of wounds from Ukrainian drone attack"
+  },
+  "https://apnews.com/article/russia-ukraine-war-putin-zelenskyy-uae-3d878a3e56d5df5bd198a6d20c824d18": {
+   "description": "Russia, Ukraine, and the United States have started three-way talks in the United Arab Emirates to address the ongoing conflict. The discussions on Tuesday mark the first meeting since February.",
+   "image": "https://dims.apnews.com/dims4/default/df826da/2147483647/strip/true/crop/7854x5236+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F46%2F14%2Fc8c9979ced9d730eede3d28c2521%2Feee8df224adf4a0facafd41669da06c4",
+   "site": "AP News",
+   "title": "Russia and Ukraine hold nearly 4 hours of US-mediated talks in Abu Dhabi"
   },
   "https://apnews.com/article/russia-ukraine-zelenskyy-kyiv-missile-drones-moscow-d5fbe5175ca3b5deb4baa7a6e61319d5": {
    "description": "Russia has fired drones and missiles at Kyiv and other Ukrainian cities, killing six people and wounded dozens of others. U.K.",
@@ -201,11 +261,23 @@
    "site": "AP News",
    "title": "Court upholds 5-year prison sentence for former South Korean first lady over luxury gifts"
   },
+  "https://apnews.com/article/thailand-eurovision-asia-2026-carmelle-winner-099ca558c4638949e637d3a8f8061d6d": {
+   "description": "Filipino singer Carmelle won the first Asian edition of the Eurovision Song Contest with a fiery performance of “Sobra-Sobra,” beating 10 other acts in the grand final in Bangkok.",
+   "image": "https://dims.apnews.com/dims4/default/095107d/2147483647/strip/true/crop/6428x4286+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Ffc%2F83%2Fd280e0648d1c6df0839f646dd2cc%2Faf6ca9afb9cf4b9a9b0c73a48ded4279",
+   "site": "AP News",
+   "title": "Filipino singer Carmelle storms to victory in Eurovision Asia debut in Bangkok"
+  },
   "https://apnews.com/article/trump-cartels-boat-strikes-caribbean-5cf921063b8ed2273810e115c97bbae1": {
    "description": "The U.S. military says it has blown up a boat accused of smuggling drugs in the Caribbean Sea. The strike Monday killed six people as the Trump administration wages a campaign against alleged traffickers in Latin America.",
    "image": "https://dims.apnews.com/dims4/default/545b6dc/2147483647/strip/true/crop/2635x1756+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fed%2F47%2F26ff3c2ed92e85f3260492800c00%2F3e360767eff649fcaf16f15648cf9148",
    "site": "AP News",
    "title": "US military kills 6 in strike on alleged drug boat in Caribbean Sea"
+  },
+  "https://apnews.com/live/trump-congress-midterm-elections-politics-news-updates-11-11-2026": {
+   "description": "Democrat Scott Colom won Mississippi's U.S. Senate race, beating Republican incumbent Cindy Hyde-Smith. Colom will be Mississippi’s first Black senator since the post-Civil War Reconstruction era.",
+   "image": "https://dims.apnews.com/dims4/default/9c69ef7/2147483647/strip/true/crop/8301x5534+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F7f%2F0f%2Fbaa642b7474284697920f2904fa8%2Fap26315710849283.jpg",
+   "site": "AP News",
+   "title": "Scott Colom’s win in Mississippi widens Democrats’ US Senate majority"
   },
   "https://aristeguinoticias.com/1411/mexico/abaten-a-seis-presuntos-integrantes-del-cjng-durante-enfrentamiento-en-silao-guanajuato/": {
    "site": "Aristegui Noticias",

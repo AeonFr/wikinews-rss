@@ -214,12 +214,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/ao3-fandom-archive-transformative-9e752c2cf91409434fcde7188140d066": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T23:41:54Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T17:04:57Z",
+   "preview": {
+    "description": "The Archive of Our Own, a popular global fandom site, is making a limited return after a security incident led to a shutdown on Oct. 29.",
+    "image": "https://dims.apnews.com/dims4/default/f18de30/2147483647/strip/true/crop/7502x5004+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fb7%2F2c%2F616cfb37f593913de98b0ae92edc%2F33420b908e444a18b1689827c23cc703",
+    "site": "AP News",
+    "title": "Fans cheer as popular online platform for spinoff stories nears full return after security incident"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/athens-greece-protest-student-education-cost-living-55e0df1ba0be02ae573bd0a55a520b3a": {
    "checked": "2026-11-25T02:34:34Z",
@@ -236,6 +238,14 @@
    "fallback_checked": "2026-12-12T13:20:17Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
+  },
+  "https://apnews.com/article/belgium-prime-minister-resigns-budget-economy-7387c2c0395712eb8b83150719cc2684": {
+   "apify_checked": "2026-12-12T17:04:57Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
+   "checked": "2026-12-12T17:04:57Z",
+   "error": "HTTP 403",
+   "fails": 1
   },
   "https://apnews.com/article/boat-strikes-alleged-drug-boat-latin-america-cartels-trump-ef5e229630e00f370e0d1772edc34dd9": {
    "checked": "2026-11-23T18:24:10Z",
@@ -262,12 +272,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/britain-iran-spying-tehran-sepahvand-manesh-journalists-273c38362d3c0a0e8ece8a2075442dd0": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-12T13:13:11Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T17:04:57Z",
+   "preview": {
+    "description": "Two Iranian men have been found guilty of spying on journalists in London for Tehran. Jurors at Woolwich Crown Court convicted Mostafa Sepahvand and Farhad Javadi Manesh of assisting a foreign intelligence service.",
+    "image": "https://dims.apnews.com/dims4/default/8ba0f7e/2147483647/strip/true/crop/6932x4621+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Ff0%2F8e%2F2191fcc6f3a05c8a3fb0cbb308d8%2F489a16c32f8d417ea661f047ce7b09e8",
+    "site": "AP News",
+    "title": "London court finds 2 Iranian men guilty of spying for Iran"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/britain-israel-sanctions-west-bank-construction-8e4de81ef0b6fdbf0fd5f687e95de163": {
    "checked": "2026-12-12T14:40:00Z",
@@ -310,12 +322,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/cambodia-traffic-accidents-school-bus-e0c3e6316356dcbe3c4ff9fbed68a62b": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-12T13:13:11Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T17:04:57Z",
+   "preview": {
+    "description": "Five girls died Tuesday morning in Cambodia when a school bus veered off the road and plunged into a pond.",
+    "image": "https://dims.apnews.com/dims4/default/5107351/2147483647/strip/true/crop/5616x3744+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F07%2F47%2Ff8726855bae7d441a2f494ca1396%2F224d223336d24d94a6a9d8f73820106f",
+    "site": "AP News",
+    "title": "5 Cambodian schoolgirls killed as a bus skids off a road into a pond"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/cape-verde-presidential-election-rosa-neves-b066358194132f21ea91bcbd6699d5e0": {
    "apify_checked": "2026-12-12T14:40:00Z",
@@ -337,6 +351,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/colombia-bus-crash-caqueta-driver-sleep-083df4d921603bc7566ce9299174b20d": {
+   "apify_checked": "2026-12-12T17:04:57Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -361,6 +378,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/colombia-mine-explosion-chita-bodies-77de9fe1831a8c03696e617149bb92d9": {
+   "apify_checked": "2026-12-12T17:04:57Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -377,12 +397,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/congo-islamic-state-group-mambasa-attack-kidnapping-c1c568db3a670679818aa426cf28fc80": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-12T13:13:11Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T17:04:57Z",
+   "preview": {
+    "description": "A rebel group affiliated with the Islamic State group has killed at least 22 people in Congo's eastern Ituri province.",
+    "image": "https://dims.apnews.com/dims4/default/813e45c/2147483647/strip/true/crop/1281x854+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F0c%2F94%2Fcbc970464ba8bfbc6042dd7cdd78%2Fthe-ap-default-image-2026.png",
+    "site": "AP News",
+    "title": "Islamic State group-affiliated rebels kill at least 22 in Congo's eastern region"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/croatia-bus-crash-highway-4943f3e00b96d73414eeff6b8fc39eb8": {
    "checked": "2026-11-22T10:14:34Z",
@@ -393,20 +415,24 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/david-walliams-uk-police-investigation-84a5d758f0b9a2b3e67d6a6fe01b5dca": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-12T13:13:11Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T17:04:57Z",
+   "preview": {
+    "description": "London police say they are investigating children’s author and TV personality David Walliams for serious sexual offenses after news outlets reported allegations of misconduct.",
+    "image": "https://dims.apnews.com/dims4/default/30db4c7/2147483647/strip/true/crop/8640x5760+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F69%2F3c%2F987643de25b7390781803b43c1c6%2Fea95170cd24e46749592ab9dea84f3c1",
+    "site": "AP News",
+    "title": "UK police launch sex offense investigation into children’s author and TV personality David Walliams"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/dc-shooting-logan-circle-3cee6a4ada875fcc18e932e536c63dcd": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-12T13:13:11Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T17:04:57Z",
+   "preview": {
+    "description": "Police say the man who was shot and killed at a Washington, D.C., gym during his morning workout was the manager of a condo building.",
+    "image": "https://dims.apnews.com/dims4/default/deec08c/2147483647/strip/true/crop/4939x3293+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fe9%2Fce%2Fed106b35a50b5d03d5cdeb1ddb06%2F62fd950d50c94fdab17c8f97a62c13eb",
+    "site": "AP News",
+    "title": "5 people are shot in DC, including 1 killed at a gym, and then suspect kills himself"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/doordash-instacart-delivery-d6f30f5d18c288eeba6babcb49260e06": {
    "checked": "2026-11-23T18:24:10Z",
@@ -571,12 +597,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/germany-military-chinese-drones-replaced-01cc05bde8132f468da742193fcbc489": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-12T13:13:11Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T17:04:57Z",
+   "preview": {
+    "description": "The German government says its military will stop using Chinese-made drones for training purposes and replace them with German or other European models.",
+    "image": "https://dims.apnews.com/dims4/default/feb63e0/2147483647/strip/true/crop/6000x3790+0+0/resize/1200x758!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F06%2F34%2F8bb11af952b96dbd092208e85eb2%2F4aa15b3a262f48fab97143a3f5e11883",
+    "site": "AP News",
+    "title": "Germany's military will stop using Chinese-made drones for training purposes"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/grenada-election-mitchell-david-slavery-e1b1b344507f5c6180983e0271c463ad": {
    "checked": "2026-11-22T23:39:34Z",
@@ -587,6 +615,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/guinea-illegal-mining-clashes-3bf55251d4da7159b04e031c8783d7a4": {
+   "apify_checked": "2026-12-12T17:04:57Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -605,6 +636,9 @@
    "via": "apify"
   },
   "https://apnews.com/article/helicopter-crash-s70-malatya-3f86266878442b826fc592e49fe2caee": {
+   "apify_checked": "2026-12-12T17:04:57Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -802,6 +836,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/nations-league-england-spain-kane-france-7e32be3d9b49ad4d7f6ed0b59ca7410c": {
+   "apify_checked": "2026-12-12T17:04:57Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -810,12 +847,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/nepal-van-accident-tihar-mountain-road-5a40f5b0091d0189f9185fbb833eb652": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-12T13:13:11Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T17:04:57Z",
+   "preview": {
+    "description": "A passenger van veered off a mountain road in Nepal on Thursday, killing at least 10 people. Police say another five people were injured in the crash.",
+    "image": "https://dims.apnews.com/dims4/default/cf50e16/2147483647/strip/true/crop/5000x3750+0+0/resize/1200x900!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fd7%2F0b%2Fd64cb0091ae25d6c8bec9fee637a%2F52311449f2f249279daabd9ca8f592a8",
+    "site": "AP News",
+    "title": "Van crashes on mountain road in Nepal, killing 10 and injuring 5"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/netherlands-boat-rescue-migration-f9541a0b4a67d8bcc26034f7a4302183": {
    "checked": "2026-11-23T18:24:10Z",
@@ -914,12 +953,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/pakistan-militants-attack-kohat-afghanistan-police-ttp-260c8876601c767a4111b17fa9dd255c": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-12T13:13:11Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T17:04:57Z",
+   "preview": {
+    "description": "Police say militants have ambushed vehicles carrying police officers in northwestern Pakistan, triggering a gunbattle that killed at least 10 officers and 18 militants.",
+    "image": "https://dims.apnews.com/dims4/default/813e45c/2147483647/strip/true/crop/1281x854+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F0c%2F94%2Fcbc970464ba8bfbc6042dd7cdd78%2Fthe-ap-default-image-2026.png",
+    "site": "AP News",
+    "title": "Militants ambush police in Pakistan, sparking gunbattle that kills 10 officers and 18 militants"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/pakistan-oxygen-cylinder-explosion-ambulance-sindh-f8e4e6dae32b237f1ea45e4e66f56fa5": {
    "checked": "2026-11-23T18:24:10Z",
@@ -930,6 +971,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/pakistan-passenger-bus-river-gilgit-baltistan-1f7616e4b3ed9420cbf0bd4d5b4fde9f": {
+   "apify_checked": "2026-12-12T17:04:57Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -983,6 +1027,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/portugal-storm-charles-wind-rain-schools-462f7dfd9a5abb0ea0a21d5163d49f37": {
+   "apify_checked": "2026-12-12T17:04:57Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1068,12 +1115,14 @@
    "via": "apify"
   },
   "https://apnews.com/article/russia-ukraine-war-putin-zelenskyy-uae-3d878a3e56d5df5bd198a6d20c824d18": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-12T13:13:11Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T17:04:57Z",
+   "preview": {
+    "description": "Russia, Ukraine, and the United States have started three-way talks in the United Arab Emirates to address the ongoing conflict. The discussions on Tuesday mark the first meeting since February.",
+    "image": "https://dims.apnews.com/dims4/default/df826da/2147483647/strip/true/crop/7854x5236+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F46%2F14%2Fc8c9979ced9d730eede3d28c2521%2Feee8df224adf4a0facafd41669da06c4",
+    "site": "AP News",
+    "title": "Russia and Ukraine hold nearly 4 hours of US-mediated talks in Abu Dhabi"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/russia-ukraine-war-us-sanctions-oil-lukoil-8d5df1befb2ebb2a0ce4f6b259fcdf14": {
    "apify_checked": "2026-12-12T14:29:27Z",
@@ -1293,12 +1342,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/thailand-eurovision-asia-2026-carmelle-winner-099ca558c4638949e637d3a8f8061d6d": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T23:41:54Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T17:04:57Z",
+   "preview": {
+    "description": "Filipino singer Carmelle won the first Asian edition of the Eurovision Song Contest with a fiery performance of “Sobra-Sobra,” beating 10 other acts in the grand final in Bangkok.",
+    "image": "https://dims.apnews.com/dims4/default/095107d/2147483647/strip/true/crop/6428x4286+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Ffc%2F83%2Fd280e0648d1c6df0839f646dd2cc%2Faf6ca9afb9cf4b9a9b0c73a48ded4279",
+    "site": "AP News",
+    "title": "Filipino singer Carmelle storms to victory in Eurovision Asia debut in Bangkok"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/trinidad-tobago-boat-accident-63915335673045954c5580f00cb8d617": {
    "checked": "2026-11-22T10:14:34Z",
@@ -1402,12 +1453,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/live/trump-congress-midterm-elections-politics-news-updates-11-11-2026": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-12T13:13:11Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T17:04:57Z",
+   "preview": {
+    "description": "Democrat Scott Colom won Mississippi's U.S. Senate race, beating Republican incumbent Cindy Hyde-Smith. Colom will be Mississippi’s first Black senator since the post-Civil War Reconstruction era.",
+    "image": "https://dims.apnews.com/dims4/default/9c69ef7/2147483647/strip/true/crop/8301x5534+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F7f%2F0f%2Fbaa642b7474284697920f2904fa8%2Fap26315710849283.jpg",
+    "site": "AP News",
+    "title": "Scott Colom’s win in Mississippi widens Democrats’ US Senate majority"
+   },
+   "via": "apify"
   },
   "https://aristeguinoticias.com/1411/mexico/abaten-a-seis-presuntos-integrantes-del-cjng-durante-enfrentamiento-en-silao-guanajuato/": {
    "checked": "2026-11-19T19:33:46Z",

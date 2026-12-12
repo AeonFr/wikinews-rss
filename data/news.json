@@ -6,6 +6,66 @@
  "retention_days": 183,
  "stories": [
   {
+   "article": null,
+   "categories": [
+    "Politics and elections"
+   ],
+   "group": "2026-12-12-173d0895bb9a",
+   "headlines": [
+    {
+     "category": "Politics and elections",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Resignation\">resignation</a> of <a href=\"https://en.wikipedia.org/wiki/Belgium\">Belgian</a> <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Belgium\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Bart_De_Wever\">Bart De Wever</a>, following the failure of budget negotiations, is accepted by <a href=\"https://en.wikipedia.org/wiki/Monarchy_of_Belgium\">King</a> <a href=\"https://en.wikipedia.org/wiki/Philippe_of_Belgium\">Philippe</a>. De Wever assumes a <a href=\"https://en.wikipedia.org/wiki/Caretaker_government\">caretaker</a> position until a new prime minister is appointed.",
+     "id": "2026-12-12-173d0895bb9a",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_12&action=history",
+      "title": "Portal:Current events/2026 December 12",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_12"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/belgium-prime-minister-resigns-budget-economy-7387c2c0395712eb8b83150719cc2684"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-12-173d0895bb9a",
+   "more_articles": [],
+   "pub_date": "2026-12-12T17:04:57Z",
+   "title": "The resignation of Belgian prime minister Bart De Wever, following the failure of budget negotiations, is accepted by King Philippe."
+  },
+  {
+   "article": {
+    "extract": "The Nancy Grace Roman Space Telescope is a NASA infrared space telescope that was launched on a trajectory toward a Sun–Earth L2 orbit on 30 August 2026. It is named after NASA's first female executive and first Chief of Astronomy, Nancy Grace Roman.",
+    "title": "Nancy Grace Roman Space Telescope",
+    "url": "https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-36f407347746",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "The first public images from the <b><a href=\"https://en.wikipedia.org/wiki/Nancy_Grace_Roman_Space_Telescope\">Nancy Grace Roman Space Telescope</a></b> are released.",
+     "id": "topic-36f407347746",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-36f407347746",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-12T17:04:57Z",
+   "title": "The first public images from the Nancy Grace Roman Space Telescope are released."
+  },
+  {
    "article": {
     "extract": "The Gaza war is an armed conflict in the Gaza Strip and Israel, fought as part of the unresolved Israeli–Palestinian and Gaza–Israel conflicts. The war began on 7 October 2023, when Palestinian militant group Hamas led an attack on Israel, in which 1,195 Israelis and foreign nationals were killed and 251 were taken hostage.",
     "location": "Gaza Strip and Israel",
@@ -58,7 +118,7 @@
   },
   {
    "article": {
-    "extract": "On 12 December 2026, an explosion occurred at the Prva Iskra explosives manufacturing plant in Barič, a suburb of Belgrade, Serbia. The explosion caused significant damage to the plant and to residential buildings in the area.",
+    "extract": "On 12 December 2026, an explosion occurred at the Prva Iskra explosives manufacturing plant in Barič, a suburb of Belgrade, Serbia. The plant makes high end explosives such as TNT for military and civilian use.",
     "location": "Barič, Belgrade, Serbia",
     "map": {
      "height": 200,
@@ -136,6 +196,7 @@
    "kind": "topic",
    "more_articles": [],
    "pub_date": "2026-12-12T13:13:11Z",
+   "retired": true,
    "title": "The Mars Odyssey spacecraft is switched off after running out of propellant, ending its 25-year mission."
   },
   {
@@ -548,7 +609,7 @@
   },
   {
    "article": {
-    "extract": "The 2026–27 Grand Prix of Figure Skating is a series of senior international competitions organized by the International Skating Union that will be held from October 2026 to December 2026. Medals will be awarded in men's singles, women's singles, pair skating, and ice dance.",
+    "extract": "The 2026–27 Grand Prix of Figure Skating was a series of senior international competitions organized by the International Skating Union that were held from October to December 2026. Medals were awarded in men's singles, women's singles, pair skating, and ice dance.",
     "title": "2026–27 ISU Grand Prix of Figure Skating",
     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_ISU_Grand_Prix_of_Figure_Skating"
    },
@@ -598,36 +659,6 @@
   },
   {
    "article": {
-    "extract": "The World Chess Championship 2026 was a chess match to determine the World Chess Champion. It was played between the defending champion, Gukesh Dommaraju, and the challenger, Javokhir Sindarov, the winner of the Candidates Tournament 2026.",
-    "title": "World Chess Championship 2026",
-    "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
-   },
-   "categories": [
-    "Topics in the news"
-   ],
-   "group": "topic-8682d8e48bd7",
-   "headlines": [
-    {
-     "category": "Topics in the news",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Javokhir_Sindarov\">Javokhir Sindarov</a> defeats <a href=\"https://en.wikipedia.org/wiki/Gukesh_Dommaraju\">Gukesh Dommaraju</a> to win <b><a href=\"https://en.wikipedia.org/wiki/World_Chess_Championship_2026\">the World Chess Championship</a></b>.",
-     "id": "topic-8682d8e48bd7",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
-     },
-     "sources": [],
-     "topics": []
-    }
-   ],
-   "id": "topic-8682d8e48bd7",
-   "kind": "topic",
-   "more_articles": [],
-   "pub_date": "2026-12-11T19:42:43Z",
-   "title": "Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship."
-  },
-  {
-   "article": {
     "extract": "Gad \"Gadi\" Eisenkot (born 19 May 1960) is an Israeli politician and former military officer who has served as Prime Minister of Israel since 10 December 2026. He was the 21st chief of staff of the Israel Defense Forces (IDF) from 2015 to 2019, before entering politics.",
     "title": "Gadi Eisenkot",
     "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
@@ -659,19 +690,19 @@
   },
   {
    "article": {
-    "extract": "The Game Awards 2026 was an award show honoring the best video games of 2026. It was the thirteenth show hosted by Geoff Keighley, creator and producer of the Game Awards, and held with a live audience at the Peacock Theater in Los Angeles, California, and live streamed across online platforms globally on December 10, 2026.",
-    "title": "The Game Awards 2026",
-    "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
+    "extract": "The World Chess Championship 2026 was a chess match to determine the World Chess Champion. It was played between the defending champion, Gukesh Dommaraju, and the challenger, Javokhir Sindarov, the winner of the Candidates Tournament 2026.",
+    "title": "World Chess Championship 2026",
+    "url": "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
    },
    "categories": [
     "Topics in the news"
    ],
-   "group": "topic-b96058c01808",
+   "group": "topic-8682d8e48bd7",
    "headlines": [
     {
      "category": "Topics in the news",
-     "html": "<i><a href=\"https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI\">Grand Theft Auto VI</a></i> wins eight awards, including <a href=\"https://en.wikipedia.org/wiki/The_Game_Award_for_Game_of_the_Year\">Game of the Year</a>, at <b><a href=\"https://en.wikipedia.org/wiki/The_Game_Awards_2026\">the Game Awards</a></b>.",
-     "id": "topic-b96058c01808",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Javokhir_Sindarov\">Javokhir Sindarov</a> defeats <a href=\"https://en.wikipedia.org/wiki/Gukesh_Dommaraju\">Gukesh Dommaraju</a> to win <b><a href=\"https://en.wikipedia.org/wiki/World_Chess_Championship_2026\">the World Chess Championship</a></b>.",
+     "id": "topic-8682d8e48bd7",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
       "title": "Portal:Current events",
@@ -681,11 +712,11 @@
      "topics": []
     }
    ],
-   "id": "topic-b96058c01808",
+   "id": "topic-8682d8e48bd7",
    "kind": "topic",
    "more_articles": [],
    "pub_date": "2026-12-11T19:42:43Z",
-   "title": "Grand Theft Auto VI wins eight awards, including Game of the Year, at the Game Awards."
+   "title": "Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship."
   },
   {
    "article": {
@@ -717,6 +748,36 @@
    "pub_date": "2026-12-11T19:42:43Z",
    "retired": true,
    "title": "The Mars Odyssey spacecraft is switched off after running out of propellent, ending its mission after 25 years."
+  },
+  {
+   "article": {
+    "extract": "The Game Awards 2026 was an award show honoring the best video games of 2026. It was the thirteenth show hosted by Geoff Keighley, creator and producer of the Game Awards, and held with a live audience at the Peacock Theater in Los Angeles, California, and live streamed across online platforms globally on December 10, 2026.",
+    "title": "The Game Awards 2026",
+    "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-b96058c01808",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "<i><a href=\"https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI\">Grand Theft Auto VI</a></i> wins eight awards, including <a href=\"https://en.wikipedia.org/wiki/The_Game_Award_for_Game_of_the_Year\">Game of the Year</a>, at <b><a href=\"https://en.wikipedia.org/wiki/The_Game_Awards_2026\">the Game Awards</a></b>.",
+     "id": "topic-b96058c01808",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-b96058c01808",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-11T19:42:43Z",
+   "title": "Grand Theft Auto VI wins eight awards, including Game of the Year, at the Game Awards."
   },
   {
    "article": {
@@ -3075,7 +3136,7 @@
    },
    "more_articles": [
     {
-     "extract": "On 3 September 2026, the Iran-backed Houthis launched an offensive against the Saudi-backed Presidential Leadership Council (PLC), the internationally recognized government of Yemen, amid the ongoing Yemeni civil war. Clashes began in Taiz Governorate, prompting a PLC counter-offensive against the Houthis in the Al-Jawf and Al-Bayda governorates.",
+     "extract": "On 3 September 2026, the Iran-backed Houthis, officially known as Ansar Allah, launched an offensive against the Saudi-backed Presidential Leadership Council (PLC), the internationally recognized government of Yemen, amid the ongoing Yemeni civil war. Clashes began in Taiz Governorate, prompting a PLC counter-offensive against the Houthis in the Al-Jawf and Al-Bayda governorates.",
      "location": "Al-Bayda, Al-Hudaydah, Al-Jawf, Dhale, Marib, Taiz, and Lahej Governorates, Yemen",
      "title": "2026 Yemen offensives",
      "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
@@ -24865,6 +24926,11 @@
     }
    ],
    "id": "2026-11-15-b9aa33d1094c",
+   "image": {
+    "link": "https://apnews.com/article/ao3-fandom-archive-transformative-9e752c2cf91409434fcde7188140d066",
+    "source": "AP",
+    "url": "https://dims.apnews.com/dims4/default/f18de30/2147483647/strip/true/crop/7502x5004+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fb7%2F2c%2F616cfb37f593913de98b0ae92edc%2F33420b908e444a18b1689827c23cc703"
+   },
    "more_articles": [],
    "pub_date": "2026-11-15T00:00:00Z",
    "title": "Non-profit fanfiction repository website Archive of Our Own is restored to limited functionality 17 days after being targeted in a cyberattack."
@@ -26536,9 +26602,9 @@
    ],
    "id": "2026-11-13-54c13421b2ea",
    "image": {
-    "link": "https://www.bbc.com/news/articles/cwx2emg4xe72o",
-    "source": "BBC News",
-    "url": "https://ichef.bbci.co.uk/news/1024/branded_news/2d86/live/54377b90-df86-11f1-b441-2b33b063138f.jpg"
+    "link": "https://apnews.com/article/david-walliams-uk-police-investigation-84a5d758f0b9a2b3e67d6a6fe01b5dca",
+    "source": "AP",
+    "url": "https://dims.apnews.com/dims4/default/30db4c7/2147483647/strip/true/crop/8640x5760+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F69%2F3c%2F987643de25b7390781803b43c1c6%2Fea95170cd24e46749592ab9dea84f3c1"
    },
    "more_articles": [
     {
@@ -27003,6 +27069,11 @@
     }
    ],
    "id": "2026-11-12-b950e73bd0e4",
+   "image": {
+    "link": "https://apnews.com/article/nepal-van-accident-tihar-mountain-road-5a40f5b0091d0189f9185fbb833eb652",
+    "source": "AP",
+    "url": "https://dims.apnews.com/dims4/default/cf50e16/2147483647/strip/true/crop/5000x3750+0+0/resize/1200x900!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fd7%2F0b%2Fd64cb0091ae25d6c8bec9fee637a%2F52311449f2f249279daabd9ca8f592a8"
+   },
    "more_articles": [],
    "pub_date": "2026-11-12T00:00:00Z",
    "title": "A bus veers off a mountain road in Bhimphedi, Nepal, killing ten people and wounding five more."
@@ -27290,6 +27361,11 @@
     }
    ],
    "id": "2026-11-11-0be2961550e2",
+   "image": {
+    "link": "https://apnews.com/article/pakistan-militants-attack-kohat-afghanistan-police-ttp-260c8876601c767a4111b17fa9dd255c",
+    "source": "AP",
+    "url": "https://dims.apnews.com/dims4/default/813e45c/2147483647/strip/true/crop/1281x854+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F0c%2F94%2Fcbc970464ba8bfbc6042dd7cdd78%2Fthe-ap-default-image-2026.png"
+   },
    "more_articles": [],
    "pub_date": "2026-11-11T14:24:36Z",
    "title": "Insurgency in Khyber Pakhtunkhwa: Pakistani Taliban carries out an ambush against police personnel in Kohat District, Khyber Pakhtunkhwa, Pakistan, killing ten officers."
@@ -27376,6 +27452,11 @@
     }
    ],
    "id": "2026-11-11-6f54d3b9e5a0",
+   "image": {
+    "link": "https://apnews.com/article/germany-military-chinese-drones-replaced-01cc05bde8132f468da742193fcbc489",
+    "source": "AP",
+    "url": "https://dims.apnews.com/dims4/default/feb63e0/2147483647/strip/true/crop/6000x3790+0+0/resize/1200x758!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F06%2F34%2F8bb11af952b96dbd092208e85eb2%2F4aa15b3a262f48fab97143a3f5e11883"
+   },
    "more_articles": [],
    "pub_date": "2026-11-11T14:24:36Z",
    "title": "China–Germany relations: Germany announces that its military will discontinue using Chinese-made drones for military training and exercises, replacing them with German or other European models to address security concerns."
@@ -27692,6 +27773,11 @@
     }
    ],
    "id": "2026-11-11-0d0345c10dfa",
+   "image": {
+    "link": "https://apnews.com/article/congo-islamic-state-group-mambasa-attack-kidnapping-c1c568db3a670679818aa426cf28fc80",
+    "source": "AP",
+    "url": "https://dims.apnews.com/dims4/default/813e45c/2147483647/strip/true/crop/1281x854+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F0c%2F94%2Fcbc970464ba8bfbc6042dd7cdd78%2Fthe-ap-default-image-2026.png"
+   },
    "more_articles": [],
    "pub_date": "2026-11-11T00:00:00Z",
    "title": "Allied Democratic Forces insurgency, Ituri war: At least 22 people are killed by Islamic State-affiliated Allied Democratic Forces rebels across eight locations in Mambasa Territory, Ituri Province, Democratic Republic of the Congo."
@@ -28705,9 +28791,9 @@
    ],
    "id": "2026-11-10-267783a59209",
    "image": {
-    "link": "https://www.dw.com/en/us-russia-and-ukraine-start-talks-in-abu-dhabi/live-79906232",
-    "source": "DW",
-    "url": "https://static.dw.com/image/79918459_6.jpg"
+    "link": "https://apnews.com/article/russia-ukraine-war-putin-zelenskyy-uae-3d878a3e56d5df5bd198a6d20c824d18",
+    "source": "AP",
+    "url": "https://dims.apnews.com/dims4/default/df826da/2147483647/strip/true/crop/7854x5236+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F46%2F14%2Fc8c9979ced9d730eede3d28c2521%2Feee8df224adf4a0facafd41669da06c4"
    },
    "more_articles": [],
    "pub_date": "2026-11-10T00:00:00Z",
@@ -29020,6 +29106,11 @@
     }
    ],
    "id": "2026-11-10-8072ebda6e2b",
+   "image": {
+    "link": "https://apnews.com/article/cambodia-traffic-accidents-school-bus-e0c3e6316356dcbe3c4ff9fbed68a62b",
+    "source": "AP",
+    "url": "https://dims.apnews.com/dims4/default/5107351/2147483647/strip/true/crop/5616x3744+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F07%2F47%2Ff8726855bae7d441a2f494ca1396%2F224d223336d24d94a6a9d8f73820106f"
+   },
    "more_articles": [],
    "pub_date": "2026-11-10T00:00:00Z",
    "title": "Five schoolgirls are killed and 21 others are injured when a school bus plunges into a pond in Kandal province, Cambodia."
@@ -44689,5 +44780,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-12T13:59:34Z"
+ "updated": "2026-12-12T17:04:57Z"
 }
