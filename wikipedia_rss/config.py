@@ -21,6 +21,13 @@ IFRAMELY_LIMIT_ENV = "IFRAMELY_MONTHLY_LIMIT"
 IFRAMELY_MONTHLY_LIMIT = 1800
 IFRAMELY_RUN_LIMIT = 60     # requests per run, so a bad run can't spend the month
 
+# Apify (https://apify.com) runs the "theo/ap-news-scraper" Actor for the one site that blocks both us and
+# Iframely: apnews.com. Optional too. The token is a secret read only from the environment (the name keeps
+# the spelling of the GitHub secret). The free plan has a monthly allowance in USD, read from the API; the
+# state (state/apify.json) only remembers that it ran out, until the end of the billing cycle.
+APIFY_TOKEN_ENV = "AP_NEWS_SCRAPPER_API_TOKEN"
+APIFY_ACTOR = "theo~ap-news-scraper"
+
 # Map and location of the stories' articles (their infobox): one request per article, at most this
 # many per run (the rest waits for the next run), and an article is looked at again after this many
 # days (sooner if it had nothing, since an editor may add a map). The feature is optional, so it is

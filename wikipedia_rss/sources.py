@@ -276,12 +276,59 @@ def _fallback_due(entry, now):
     return not checked or now - _parse_iso(checked) >= RETRY_AFTER
 
 
-def _run_fallback(cache, urls, now, fallback, deadline, stats):
-    """Ask `fallback` for the preview of the failed sources (newest first), until it says it can't go on."""
+def _site_due(entry, now, name):
+    """Like _fallback_due, for the fields `<name>_*` of a site fallback."""
+    if not entry or "preview" in entry or "error" not in entry or entry["error"] in NO_FALLBACK:
+        return False
+    if entry.get(name + "_fails", 0) >= FALLBACK_MAX_ATTEMPTS:
+        return False
+    checked = entry.get(name + "_checked")
+    return not checked or now - _parse_iso(checked) >= RETRY_AFTER
+
+
+def _run_site_fallbacks(cache, urls, now, site_fallbacks, stats):
+    """Second chance through the services made for one site (see apify.py), a batch of URLs at a time.
+
+    A site fallback has `name`, `max_batch`, `available()`, `handles(url)` and `fetch_many(urls)` -> {url: (preview, reason)}
+    (a url missing, or a SKIPPED reason: nothing asked; Transient or final failures are recorded like the fallback's).
+    """
+    stats["site"] = {"tried": 0, "found": 0}
+    for sf in site_fallbacks:
+        try:
+            if not sf.available():
+                continue
+            todo = [u for u in urls if sf.handles(u) and _site_due(cache.get(u), now, sf.name)][:sf.max_batch]
+            results = sf.fetch_many(todo) if todo else {}
+        except Exception as e:  # optional: never fail the run because of it
+            log.warning("%s: skipped: %s", sf.name, e)
+            continue
+        for u in todo:
+            preview, reason = results.get(u, (None, SKIPPED))
+            if not preview and reason == SKIPPED:
+                continue
+            stats["site"]["tried"] += 1
+            if preview:
+                cache[u] = {"preview": preview, "checked": _iso(now), "via": sf.name}
+                stats["site"]["found"] += 1
+                continue
+            entry = cache[u]
+            entry[sf.name + "_fails"] = entry.get(sf.name + "_fails", 0) + 1 if isinstance(reason, Transient) else FALLBACK_MAX_ATTEMPTS
+            entry[sf.name + "_checked"] = _iso(now)
+            entry[sf.name + "_error"] = str(reason)
+            log.debug("no %s preview for %s (%s)", sf.name, u, reason)
+
+
+def _run_fallback(cache, urls, now, fallback, deadline, stats, site_fallbacks=()):
+    """Ask `fallback` for the preview of the failed sources (newest first), until it says it can't go on.
+
+    Not for the sources that a site fallback is in charge of (it is available, or it has already tried).
+    """
     stop_at = time.monotonic() + deadline
     stats["fallback"] = {"tried": 0, "found": 0}
     for u in urls:
         if not _fallback_due(cache.get(u), now):
+            continue
+        if any(sf.handles(u) and (sf.available() or sf.name + "_checked" in cache[u]) for sf in site_fallbacks):
             continue
         if time.monotonic() > stop_at:
             break
@@ -302,14 +349,16 @@ def _run_fallback(cache, urls, now, fallback, deadline, stats):
 
 
 def update_cache(cache, urls, now, fetch, max_fetch=MAX_FETCH, workers=WORKERS, deadline=DEADLINE,
-                 host_delay=HOST_DELAY, sleep=time.sleep, fallback=None, fallback_deadline=FALLBACK_DEADLINE):
+                 host_delay=HOST_DELAY, sleep=time.sleep, fallback=None, fallback_deadline=FALLBACK_DEADLINE,
+                 site_fallbacks=()):
     """Fetch the previews that are due, newest `urls` first; update `cache` in place.
 
     Entries for URLs not in `urls` (news that was deleted) are dropped. Requests go to
     different sites in parallel, but to one site one at a time, `host_delay` apart.
     With a `fallback` (see SKIPPED), the sources that failed, in this run or before, get a second chance
-    through it, once.
-    Returns {"fetched", "found", "failed"}, plus {"fallback": {"tried", "found"}} when there is a fallback.
+    through it, once; `site_fallbacks` (see _run_site_fallbacks) go first, for the sites they are made for.
+    Returns {"fetched", "found", "failed"}, plus {"fallback": {"tried", "found"}} when there is a fallback and
+    {"site": {"tried", "found"}} when there are site fallbacks.
     """
     urls = list(dict.fromkeys(urls))
     for gone in set(cache) - set(urls):
@@ -342,9 +391,11 @@ def update_cache(cache, urls, now, fetch, max_fetch=MAX_FETCH, workers=WORKERS, 
             else:
                 old = cache.get(u, {})
                 cache[u] = {"fails": old.get("fails", 0) + 1, "checked": _iso(now), "error": reason,
-                            **{k: v for k, v in old.items() if k.startswith("fallback_")}}
+                            **{k: v for k, v in old.items() if k not in ("fails", "checked", "error", "via")}}
                 stats["failed"] += 1
                 log.debug("no preview for %s (%s)", u, reason)
+    if site_fallbacks:
+        _run_site_fallbacks(cache, urls, now, site_fallbacks, stats)
     if fallback is not None:
-        _run_fallback(cache, urls, now, fallback, fallback_deadline, stats)
+        _run_fallback(cache, urls, now, fallback, fallback_deadline, stats, site_fallbacks)
     return stats

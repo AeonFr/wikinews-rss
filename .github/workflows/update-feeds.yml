@@ -31,7 +31,8 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # Las fuentes opcionales (Iframely hasta 3 min, Apify hasta 8) caben holgadamente.
+    timeout-minutes: 30
     permissions:
       contents: write
     outputs:
@@ -79,6 +80,8 @@ jobs:
           # no se usa Iframely. IFRAMELY_MONTHLY_LIMIT (variable) cambia el tope mensual (por defecto 1800).
           IFRAMELY_API_KEY: ${{ secrets.IFRAMELY_API_KEY }}
           IFRAMELY_MONTHLY_LIMIT: ${{ vars.IFRAMELY_MONTHLY_LIMIT }}
+          # Opcional: sin el secreto AP_NEWS_SCRAPPER_API_TOKEN no se usa Apify (fuentes de apnews.com).
+          AP_NEWS_SCRAPPER_API_TOKEN: ${{ secrets.AP_NEWS_SCRAPPER_API_TOKEN }}
         run: |
           # Si la generación falla, el script sale con código 1. No cortamos aquí:
           # primero se hace commit de lo que se haya escrito, luego se despliega la web
@@ -108,6 +111,7 @@ jobs:
           # Para la regeneración tras un push rechazado (ver arriba).
           IFRAMELY_API_KEY: ${{ secrets.IFRAMELY_API_KEY }}
           IFRAMELY_MONTHLY_LIMIT: ${{ vars.IFRAMELY_MONTHLY_LIMIT }}
+          AP_NEWS_SCRAPPER_API_TOKEN: ${{ secrets.AP_NEWS_SCRAPPER_API_TOKEN }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

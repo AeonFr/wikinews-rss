@@ -5,8 +5,9 @@ import os
 import sys
 
 from .client import WikiClient
-from .config import (DEFAULT_USER_AGENT, IFRAMELY_KEY_ENV, IFRAMELY_LIMIT_ENV, IFRAMELY_MONTHLY_LIMIT,
+from .config import (APIFY_TOKEN_ENV, DEFAULT_USER_AGENT, IFRAMELY_KEY_ENV, IFRAMELY_LIMIT_ENV, IFRAMELY_MONTHLY_LIMIT,
                      RETENTION_DAYS, SOURCES_USER_AGENT, SOURCES_USER_AGENT_ENV, USER_AGENT_ENV, WIKI)
+from .apify import ApifyArticles
 from .feed import run
 from .iframely import Iframely
 from .limits import ARTICLE_FETCH_DELAY
@@ -38,6 +39,8 @@ def main(argv=None, now=None):
     ap.add_argument("--no-iframely", action="store_true",
                     help="no usa Iframely como segunda opción para las fuentes que no se pueden leer (por defecto, "
                          "solo si está la variable %s)" % IFRAMELY_KEY_ENV)
+    ap.add_argument("--no-apify", action="store_true",
+                    help="no usa Apify para las fuentes de apnews.com (por defecto, solo si está la variable %s)" % APIFY_TOKEN_ENV)
     ap.add_argument("--no-article-maps", action="store_true",
                     help="no lee el mapa ni la ubicación del infobox de los artículos (state/articles.json)")
     ap.add_argument("--dry-run", action="store_true", help="no escribe feed, datos ni estado; muestra un resumen")
@@ -63,11 +66,16 @@ def main(argv=None, now=None):
             limit = IFRAMELY_MONTHLY_LIMIT
             log.warning("%s is not a number: using %d", IFRAMELY_LIMIT_ENV, limit)
         fallback = Iframely(api_key, os.path.join(args.state, "iframely.json"), now, monthly_limit=limit)
+    site_fallbacks = []
+    apify_token = os.environ.get(APIFY_TOKEN_ENV, "").strip()
+    if fetch_source and apify_token and not args.no_apify:
+        site_fallbacks.append(ApifyArticles(apify_token, os.path.join(args.state, "apify.json"), now))
     try:
         res = run(WIKI, client, now, days=args.days, max_items=args.max_items,
                   state_dir=args.state, out_dir=args.out, data_dir=args.data, site_url=args.site_url,
                   dry_run=args.dry_run, retention_days=args.retention_days, max_group=args.max_group,
-                  fetch_source=fetch_source, fallback_source=fallback, article_maps=not args.no_article_maps,
+                  fetch_source=fetch_source, fallback_source=fallback, site_fallbacks=site_fallbacks,
+                  article_maps=not args.no_article_maps,
                   article_delay=ARTICLE_FETCH_DELAY)
     except Exception as e:
         log.error("%s: failed: %s", WIKI.code, e, exc_info=args.verbose)
