@@ -232,12 +232,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/belarus-catholic-priest-crackdown-lukashenko-ukraine-war-0cbca46fc4d8125dfa53ec626232b11e": {
-   "checked": "2026-11-22T23:39:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-12T13:20:17Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T22:24:52Z",
+   "preview": {
+    "description": "A Roman Catholic priest, who has opposed Russia’s invasion of Ukraine and helped Ukrainian refugees, has been sentenced to three years in prison in Belarus.",
+    "image": "https://dims.apnews.com/dims4/default/c86c319/2147483647/strip/true/crop/7184x4828+0+0/resize/1200x806!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fc9%2Fa1%2Fe6abfcb223a562ba35b9a4728ea6%2F4c40b0dd60df491d84fb26756a624a7c",
+    "site": "AP News",
+    "title": "Belarus sentences Catholic priest to 3 years after he opposed the Ukraine war"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/belgium-prime-minister-resigns-budget-economy-7387c2c0395712eb8b83150719cc2684": {
    "apify_checked": "2026-12-12T17:04:57Z",
@@ -362,6 +364,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/colombia-drone-attack-military-base-7eb8bd82e98900f790b6d4e35eb702ec": {
+   "apify_checked": "2026-12-12T22:24:52Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -407,12 +412,14 @@
    "via": "apify"
   },
   "https://apnews.com/article/croatia-bus-crash-highway-4943f3e00b96d73414eeff6b8fc39eb8": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-12T13:13:11Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T22:24:52Z",
+   "preview": {
+    "description": "Croatian police say that at least two people were killed and several were injured when a bus overturned on a highway.",
+    "image": "https://dims.apnews.com/dims4/default/813e45c/2147483647/strip/true/crop/1281x854+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F0c%2F94%2Fcbc970464ba8bfbc6042dd7cdd78%2Fthe-ap-default-image-2026.png",
+    "site": "AP News",
+    "title": "Bus overturns on a highway in Croatia, killing at least 2 people and injuring scores"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/david-walliams-uk-police-investigation-84a5d758f0b9a2b3e67d6a6fe01b5dca": {
    "checked": "2026-12-12T17:04:57Z",
@@ -454,12 +461,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/earthquake-japan-170119b720b08d9f40028e5bc40feb17": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-12T13:13:11Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T22:24:52Z",
+   "preview": {
+    "description": "A strong earthquake with a preliminary magnitude 5.7 has struck central Japan. That's according to the Japan Meteorological Agency.",
+    "image": "https://dims.apnews.com/dims4/default/8b6a513/2147483647/strip/true/crop/5000x2852+0+0/resize/1200x684!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F71%2F16%2F1e70e03af15647767a62be6a92a3%2Fb13c3d68200b4953be46a62ac722f05c",
+    "site": "AP News",
+    "title": "Strong earthquake shakes central Japan, shattering store windows and injuring at least 22"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/ecuador-weather-rain-killed-landslide-floods-9a8270468783af0cc55ecb676e629dd6": {
    "apify_checked": "2026-12-12T14:23:48Z",
@@ -473,12 +482,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/egypt-train-crash-giza-collision-cairo-injuries-4ad591268ce015d85ae302e22185b235": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-12T13:13:11Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T22:24:52Z",
+   "preview": {
+    "description": "Authorities say two trains collided south of Cairo, killing seven people and injuring at least 125 others.",
+    "image": "https://dims.apnews.com/dims4/default/a76a2c8/2147483647/strip/true/crop/2157x1438+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F9e%2F2f%2F2848518b2ed7ec6f59891c4e669c%2F5fe48adf60f0487ebe2693e472efd411",
+    "site": "AP News",
+    "title": "Collision between 2 trains in Egypt kills 7 and injures at least 125"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/el-salvador-haiti-special-forces-gangs-03ec2bf89616d8b313c54da34c24eab1": {
    "checked": "2026-11-24T17:54:20Z",
@@ -521,6 +532,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/fatal-fire-brooklyn-new-york-bb3c0c9753d0e64ec994cc892f32170e": {
+   "apify_checked": "2026-12-12T22:24:52Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -540,6 +554,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/france-bus-crash-e024a5428966dd6c3415c881bc503811": {
+   "apify_checked": "2026-12-12T22:24:52Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -607,6 +624,9 @@
    "via": "apify"
   },
   "https://apnews.com/article/grenada-election-mitchell-david-slavery-e1b1b344507f5c6180983e0271c463ad": {
+   "apify_checked": "2026-12-12T22:24:52Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -693,9 +713,9 @@
    "apify_checked": "2026-12-12T14:23:48Z",
    "apify_error": "apify no item (SUCCEEDED)",
    "apify_fails": 1,
-   "checked": "2026-12-11T19:42:43Z",
+   "checked": "2026-12-12T22:24:52Z",
    "error": "HTTP 403",
-   "fails": 1,
+   "fails": 2,
    "fallback_checked": "2026-12-11T19:48:16Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -739,6 +759,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/kenya-building-collapse-nairobi-death-toll-5c66ab1fdf995e92dad8aabae5358ba9": {
+   "apify_checked": "2026-12-12T22:24:52Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -828,6 +851,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/nascar-championship-kyle-larson-chase-b684d52d336492b1ab3f17c21c1fa5e8": {
+   "apify_checked": "2026-12-12T22:24:52Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -873,6 +899,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/new-zealand-election-results-luxon-hipkins-voting-8c1728ae2533201f68d5a5e75fc9e907": {
+   "apify_checked": "2026-12-12T22:24:52Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -982,6 +1011,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/pakistan-passenger-bus-truck-accident-punjab-province-6fdc57a6e561f283c48cded6759956ea": {
+   "apify_checked": "2026-12-12T22:24:52Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1146,12 +1178,14 @@
    "via": "apify"
   },
   "https://apnews.com/article/russian-newspaper-media-novaya-gazeta-closure-01cca444cb9636ee74a57979b0dcd604": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-12T13:13:11Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T22:24:52Z",
+   "preview": {
+    "description": "Russia’s most celebrated independent newspaper, Novaya Gazeta, has closed its Moscow offices, citing relentless pressure from the government.",
+    "image": "https://dims.apnews.com/dims4/default/b8eb7d0/2147483647/strip/true/crop/5296x3531+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F5e%2F0f%2F8312a2b5e5bdcff1404e57c609eb%2Fcbac231f82314034a4a43e010c4fd4e7",
+    "site": "AP News",
+    "title": "Russia's top independent newspaper closes its office after three decades, citing official pressure"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937": {
    "apify_checked": "2026-12-12T14:23:48Z",
@@ -1296,6 +1330,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/spain-police-killed-explosive-e16086184fbee0e74f9e4b8e9992e075": {
+   "apify_checked": "2026-12-12T22:24:52Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1352,12 +1389,14 @@
    "via": "apify"
   },
   "https://apnews.com/article/trinidad-tobago-boat-accident-63915335673045954c5580f00cb8d617": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-12T13:13:11Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T22:24:52Z",
+   "preview": {
+    "description": "Authorities in Trinidad and Tobago are conducting search and rescue operations for several people missing after a boating accident.",
+    "image": "https://dims.apnews.com/dims4/default/813e45c/2147483647/strip/true/crop/1281x854+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F0c%2F94%2Fcbc970464ba8bfbc6042dd7cdd78%2Fthe-ap-default-image-2026.png",
+    "site": "AP News",
+    "title": "Trinidad and Tobago Coast Guard searches for at least 5 missing after boat crash"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/trump-cartels-boat-strikes-caribbean-5cf921063b8ed2273810e115c97bbae1": {
    "checked": "2026-12-12T14:29:27Z",
@@ -1378,6 +1417,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/turkey-attacker-shooting-spree-8-dead-17a03eb1f79183017eb35016f60c8a98": {
+   "apify_checked": "2026-12-12T22:24:52Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1394,12 +1436,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/turkey-ex-minister-arrested-fund-scandal-f8e9cbd71d20cce682ac2e3461b9e13a": {
-   "checked": "2026-11-22T23:39:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-12T13:13:11Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T22:24:52Z",
+   "preview": {
+    "description": "Authorities in Turkey have arrested a former minister and deputy chair of President Erdogan’s ruling party.",
+    "image": "https://dims.apnews.com/dims4/default/cc2b8cd/2147483647/strip/true/crop/4776x3160+0+0/resize/1200x794!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fe3%2Fab%2Fdd14b4c3f9878167ac650cdd3e4e%2Fc5f045ebc80941b3a922845de8e97c9a",
+    "site": "AP News",
+    "title": "Turkey arrests ex-minister as part of a widening fund manipulation scandal"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/turkey-military-helicopter-crash-eskisehir-d807011ff565dcfbce78fcf44d338994": {
    "apify_checked": "2026-12-12T14:40:00Z",
@@ -1413,12 +1457,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/ueno-bank-collapse-paraguay-banking-crisis-santiago-pena-impeachment-eccea1c9a64808b5cd7e6e1d5542084f": {
-   "checked": "2026-11-22T23:39:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-12T13:20:17Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T22:24:52Z",
+   "preview": {
+    "description": "Paraguayan President Santiago Peña is under criminal investigation following the collapse of a major digital bank, as the South American leader prepares to defend himself before the Senate against possible removal from office on Friday.",
+    "image": "https://dims.apnews.com/dims4/default/ee6a9e2/2147483647/strip/true/crop/5850x3900+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fd2%2F77%2F603e2552790e9548ac91e07f514f%2Fd8ed3765a25d4b9baab09892e0009044",
+    "site": "AP News",
+    "title": "Paraguay President Peña under investigation, faces removal from office over bank collapse"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/uk-palestine-action-us-embassy-protest-arrests-181ab108a671bcabf5433863608949bc": {
    "checked": "2026-11-23T18:24:10Z",
@@ -1437,20 +1483,24 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/yemen-airstrikes-market-houthis-bcc2409ada0398125173d84261bd1fff": {
-   "checked": "2026-11-22T23:39:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-12T13:13:11Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T22:24:52Z",
+   "preview": {
+    "description": "Iran-backed Houthi rebels say airstrikes have hit a market in southwestern Yemen, killing at least 30 people.",
+    "image": "https://dims.apnews.com/dims4/default/222dbac/2147483647/strip/true/crop/1200x792+0+0/resize/1200x792!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F08%2Fd0%2F2e821827e5fec32e50640ceffea6%2Fbf53bedd4f184267b9ed5837ac6c9ec1",
+    "site": "AP News",
+    "title": "Airstrikes on a market in southwestern Yemen kill at least 30, Houthis say"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/yemen-houthi-saudi-attacks-1b5aef5b86be2e96e1cd8a18165afaf6": {
-   "checked": "2026-11-22T23:39:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-12T13:13:11Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T22:24:52Z",
+   "preview": {
+    "description": "Houthi rebels say airstrikes have hit homes in a village near Yemen's capital, Sanaa, killing at least 27 people and wounding dozens.",
+    "image": "https://dims.apnews.com/dims4/default/c3558f5/2147483647/strip/true/crop/6000x4000+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F92%2F86%2Ff747ebb3c383831013769d1a198d%2F03e5fd4a3e654bce9a4df7479d8d0d59",
+    "site": "AP News",
+    "title": "Airstrikes kill more than 2 dozen people near Yemen's capital, Houthis say"
+   },
+   "via": "apify"
   },
   "https://apnews.com/live/trump-congress-midterm-elections-politics-news-updates-11-11-2026": {
    "checked": "2026-12-12T17:04:57Z",
@@ -3605,6 +3655,16 @@
    },
    "via": "fallback"
   },
+  "https://www.afp.com/en/teenager-shimada-shines-win-isu-grand-prix-final-gold": {
+   "checked": "2026-12-12T22:24:52Z",
+   "preview": {
+    "description": "Teenage star Mao Shimada executed a dazzling free skate to win the ISU Grand Prix Final on Saturday in Chongqing, China, extending her...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/d953d795a50b809a029c5376a4890787-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "Teenager Shimada shines to win ISU Grand Prix Final gold"
+   },
+   "via": "fallback"
+  },
   "https://www.afp.com/en/thousands-protest-canada-pms-controversial-major-projects-bill": {
    "checked": "2026-12-11T19:48:16Z",
    "preview": {
@@ -5387,6 +5447,16 @@
    },
    "via": "fallback"
   },
+  "https://www.daily-sun.com/bangladesh/914449/air-force-downs-unidentified-flying-object-ispr": {
+   "checked": "2026-12-12T22:24:52Z",
+   "preview": {
+    "description": "The Bangladesh Air Force (BAF) has shot down an unidentified flying object in its airspace, the Inter-Services Public Relations (ISPR) said",
+    "image": "https://dscdn.daily-sun.com/english/uploads/news_photos/2026/12/12/ispr-6b1d4ddd412e6.png",
+    "site": "Daily Sun",
+    "title": "Air Force downs unidentified flying object: ISPR"
+   },
+   "via": "fallback"
+  },
   "https://www.daily-sun.com/index.php/world/906308/report-2": {
    "checked": "2026-12-12T13:16:48Z",
    "preview": {
@@ -5490,6 +5560,16 @@
     "image": "https://ecdn.dhakatribune.net/contents/cache/images/1200x630x1xxxxx1x694528/uploads/media/2026/11/29/2275e0a5a52a9af3d06b0e071685a952-6b0b304c6d6cd.jpg?watermark=media%2F2023%2F05%2F28%2F1280px-Dhaka_Tribune_Logo.svg-1-a9e61c86dded62d74300fef48fee558f.png",
     "site": "Dhaka Tribune",
     "title": "Awami League men clash with police, BNP, Jamaat in Comilla"
+   },
+   "via": "fallback"
+  },
+  "https://www.dhakatribune.com/bangladesh/nation/427370/child-killed-two-injured-in-faridpur-explosions?hl=en-US": {
+   "checked": "2026-12-12T22:24:52Z",
+   "preview": {
+    "description": "A 12-year-old boy was killed and two women injured after bomb-like objects exploded at five locations in Char Kumari village of Dheukhali Union in Faridpur’s Sadar­pur Upazila on Saturday. The incident occurred around noon, triggering panic among residents. Locals...",
+    "image": "https://ecdn.dhakatribune.net/contents/cache/images/1200x630x1xxxxx1x694528/uploads/media/2026/12/12/8047ff4f2b0117dcbdc250c1e1de7e50-6b1d4a8dbdc2b.png?watermark=media%2F2023%2F05%2F28%2F1280px-Dhaka_Tribune_Logo.svg-1-a9e61c86dded62d74300fef48fee558f.png",
+    "site": "Dhaka Tribune",
+    "title": "Boy killed in Faridpur blasts, locals claim objects dropped from helicopter"
    },
    "via": "fallback"
   },
@@ -7731,9 +7811,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/africa/thirteen-people-die-somalia-after-helicopter-crash-defence-ministry-says-2026-12-11/": {
-   "checked": "2026-12-11T19:42:43Z",
+   "checked": "2026-12-12T22:24:52Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/africa/us-imposes-sanctions-rwandas-ministry-defense-2026-10-28/": {
    "checked": "2026-11-23T18:24:10Z",
