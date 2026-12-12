@@ -117,11 +117,41 @@
    "site": "APAnews - African Press Agency",
    "title": "Barrow declared winner of Gambia's presidential elections"
   },
+  "https://apnews.com/article/britain-israel-sanctions-west-bank-construction-8e4de81ef0b6fdbf0fd5f687e95de163": {
+   "description": "The U.K. has sanctioned Israeli construction and property development companies it says are involved in building settlements in the West Bank.",
+   "image": "https://dims.apnews.com/dims4/default/d809c69/2147483647/strip/true/crop/8436x5624+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fa6%2Fc1%2F857a1825a5a91edd9d7601c2c47b%2F831312552431474bb15436586f533ad9",
+   "site": "AP News",
+   "title": "UK sanctions Israeli companies building West Bank settlements"
+  },
+  "https://apnews.com/article/el-salvador-president-nayib-bukele-reelection-gangs-fbbf0ec3bba7966fa1a5d71d04e04e29": {
+   "description": "El Salvador’s President Nayib Bukele has officially launched his bid for reelection in the February elections.",
+   "image": "https://dims.apnews.com/dims4/default/5b6e58e/2147483647/strip/true/crop/3214x2142+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F50%2Fa2%2F62d862c19dca102f5eccd722dc4e%2Fa424b671a80b4de9927eff35654233a8",
+   "site": "AP News",
+   "title": "El Salvador President Nayib Bukele seeks third term at home while fighting gangs in Haiti"
+  },
+  "https://apnews.com/article/haiti-bukele-jeff-canaan-gangs-attack-home-4397ab6847be1d1dcc9c5bc600a4953f": {
+   "description": "El Salvador’s president says that his troops have demolished the lavish home of a prominent gang leader in Haiti known as Jeff.",
+   "image": "https://dims.apnews.com/dims4/default/8c00d82/2147483647/strip/true/crop/6720x4480+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F8a%2F60%2Fddf28684e248affac8e3a3b648c4%2F6ab1ea25c8a1456483d1de42664010f7",
+   "site": "AP News",
+   "title": "El Salvador's president confirms and celebrates attack on home of key Haitian gang leader"
+  },
   "https://apnews.com/article/indonesia-malang-market-collapse-dfdc4c4d8009dd37ae5d5cd070f2fe23": {
    "description": "A section of a market building in Indonesia's East Java province collapses, killing two people. The western side of the two-story Singosari Market in Malang regency collapsed early Sunday, sending concrete and debris crashing onto people and vehicles below.",
    "image": "https://dims.apnews.com/dims4/default/121cd23/2147483647/strip/true/crop/3240x2160+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F5b%2F1d%2F2e012cff6713dbe89abc5198c05b%2F194edf1dcc6e488680720bdb0d94e2d0",
    "site": "AP News",
    "title": "2 die after a market building collapses in Indonesia’s East Java"
+  },
+  "https://apnews.com/article/mercury-bepicolombo-space-planet-esa-0c80bbf2039ed4f6ee4a34426b3594a0": {
+   "description": "A pair of spacecraft have slipped into orbit around Mercury after an eight-year cruise through the inner solar system.",
+   "image": "https://dims.apnews.com/dims4/default/2d9b87c/2147483647/strip/true/crop/1025x1024+0+0/resize/1025x1024!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F5d%2F74%2Fca253a3758d2c488cf5699b2d768%2Fa45c313a313f469ebbb02f1b13d9355c",
+   "site": "AP News",
+   "title": "Little Mercury gets its first visitor in years as a pair of spacecraft loop into orbit"
+  },
+  "https://apnews.com/article/north-macedonia-iran-greece-arrests-449228844460fe264a7a0da5f50b3fd1": {
+   "description": "Authorities in North Macedonia say five people have been detained for questioning over an alleged Iran-linked assassination plot in neighboring Greece.",
+   "image": "https://dims.apnews.com/dims4/default/12aa251/2147483647/strip/true/crop/4670x3114+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F15%2F94%2Fbaead4c8ff0cdf07138a4c559cc7%2Fb7a83753a15c4a3ea1a7c62437a89ee6",
+   "site": "AP News",
+   "title": "North Macedonia arrests 5 over foiled terror plot in Greece linked to Iranian wanted by FBI"
   },
   "https://apnews.com/article/pakistan-construction-building-collapse-karachi-3b1555a055cfee2e3299edde37c821b9": {
    "description": "A six-story building under construction collapsed in Karachi on Wednesday, killing at least four people.",
@@ -134,6 +164,18 @@
    "image": "https://dims.apnews.com/dims4/default/3c2c06c/2147483647/strip/true/crop/7134x4756+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fef%2F76%2F002d5418e3bfb8dea242917e61ea%2Ff79175d4d1f54ee086a7ce6cc518f981",
    "site": "AP News",
    "title": "Canadian pilot flying with dog drops leaflets over Havana calling for free elections"
+  },
+  "https://apnews.com/article/russia-ukraine-war-bridge-crimea-drones-missiles-df4b867cf8f70e88843d8fefea5d643c": {
+   "description": "Ukrainian drones and missiles struck the vital Kerch Bridge linking Russia to the occupied Crimean Peninsula.",
+   "image": "https://dims.apnews.com/dims4/default/d4e3c7b/2147483647/strip/true/crop/8192x5464+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F20%2Fb2%2Fe801ba931c2f7524fe7b5c569b5b%2F01f80c54101640db99be5cf6fabf5642",
+   "site": "AP News",
+   "title": "Ukrainian drones and missiles strike Kerch Bridge that links Russia with Crimea"
+  },
+  "https://apnews.com/article/russia-ukraine-war-libya-drone-attack-warship-officers-5719d6750c0619695c7f23a373cecd7b": {
+   "description": "Two Libyan naval officers have died from wounds sustained in a Ukrainian sea drone attack on a Russian warship docked at a port in Libya.",
+   "image": "https://dims.apnews.com/dims4/default/f6a195f/2147483647/strip/true/crop/6000x4000+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F66%2Fe3%2F898a9432e8154baab6b08211aa25%2F04074540c22c46cc925b529d7086a972",
+   "site": "AP News",
+   "title": "Libyan army vows retaliation after 2 naval officers die of wounds from Ukrainian drone attack"
   },
   "https://apnews.com/article/russia-ukraine-zelenskyy-kyiv-missile-drones-moscow-d5fbe5175ca3b5deb4baa7a6e61319d5": {
    "description": "Russia has fired drones and missiles at Kyiv and other Ukrainian cities, killing six people and wounded dozens of others. U.K.",

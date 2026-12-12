@@ -192,6 +192,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/africa-cup-final-afcon-senegal-morocco-cas-d3804e3923ec1b7e5ca846806e8d6040": {
+   "apify_checked": "2026-12-12T14:40:00Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-27T01:47:24Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -267,12 +270,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/britain-israel-sanctions-west-bank-construction-8e4de81ef0b6fdbf0fd5f687e95de163": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T23:41:54Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T14:40:00Z",
+   "preview": {
+    "description": "The U.K. has sanctioned Israeli construction and property development companies it says are involved in building settlements in the West Bank.",
+    "image": "https://dims.apnews.com/dims4/default/d809c69/2147483647/strip/true/crop/8436x5624+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fa6%2Fc1%2F857a1825a5a91edd9d7601c2c47b%2F831312552431474bb15436586f533ad9",
+    "site": "AP News",
+    "title": "UK sanctions Israeli companies building West Bank settlements"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/britain-train-stabbings-williams-guilty-attempted-murder-4d8ae19ba73ed8b556417abd910812cf": {
    "apify_checked": "2026-12-12T14:29:27Z",
@@ -313,6 +318,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/cape-verde-presidential-election-rosa-neves-b066358194132f21ea91bcbd6699d5e0": {
+   "apify_checked": "2026-12-12T14:40:00Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -455,6 +463,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/el-salvador-haiti-troops-killed-injured-bukele-c3192c1276fd235b727666a05062db00": {
+   "apify_checked": "2026-12-12T14:40:00Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -463,12 +474,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/el-salvador-president-nayib-bukele-reelection-gangs-fbbf0ec3bba7966fa1a5d71d04e04e29": {
-   "checked": "2026-11-22T23:39:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T23:41:54Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T14:40:00Z",
+   "preview": {
+    "description": "El Salvador’s President Nayib Bukele has officially launched his bid for reelection in the February elections.",
+    "image": "https://dims.apnews.com/dims4/default/5b6e58e/2147483647/strip/true/crop/3214x2142+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F50%2Fa2%2F62d862c19dca102f5eccd722dc4e%2Fa424b671a80b4de9927eff35654233a8",
+    "site": "AP News",
+    "title": "El Salvador President Nayib Bukele seeks third term at home while fighting gangs in Haiti"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b": {
    "apify_checked": "2026-12-12T14:29:27Z",
@@ -582,12 +595,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/haiti-bukele-jeff-canaan-gangs-attack-home-4397ab6847be1d1dcc9c5bc600a4953f": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T23:41:54Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T14:40:00Z",
+   "preview": {
+    "description": "El Salvador’s president says that his troops have demolished the lavish home of a prominent gang leader in Haiti known as Jeff.",
+    "image": "https://dims.apnews.com/dims4/default/8c00d82/2147483647/strip/true/crop/6720x4480+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F8a%2F60%2Fddf28684e248affac8e3a3b648c4%2F6ab1ea25c8a1456483d1de42664010f7",
+    "site": "AP News",
+    "title": "El Salvador's president confirms and celebrates attack on home of key Haitian gang leader"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/helicopter-crash-s70-malatya-3f86266878442b826fc592e49fe2caee": {
    "checked": "2026-11-22T10:14:34Z",
@@ -652,6 +667,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/iran-protests-workers-death-war-7c35c26b338bcae409e5c5c5200b88e5": {
+   "apify_checked": "2026-12-12T14:40:00Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -676,6 +694,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/kashmir-india-pakistan-fighting-militant-4c8bb73e494d85b769d85a8c98ea1baf": {
+   "apify_checked": "2026-12-12T14:40:00Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -711,6 +732,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/marc-marquez-motogp-99638bd5dcc6a86106edba209851ad8f": {
+   "apify_checked": "2026-12-12T14:40:00Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-25T18:12:36Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -719,12 +743,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/mercury-bepicolombo-space-planet-esa-0c80bbf2039ed4f6ee4a34426b3594a0": {
-   "checked": "2026-11-25T02:34:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T23:41:54Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T14:40:00Z",
+   "preview": {
+    "description": "A pair of spacecraft have slipped into orbit around Mercury after an eight-year cruise through the inner solar system.",
+    "image": "https://dims.apnews.com/dims4/default/2d9b87c/2147483647/strip/true/crop/1025x1024+0+0/resize/1025x1024!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F5d%2F74%2Fca253a3758d2c488cf5699b2d768%2Fa45c313a313f469ebbb02f1b13d9355c",
+    "site": "AP News",
+    "title": "Little Mercury gets its first visitor in years as a pair of spacecraft loop into orbit"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/mideast-iran-saudi-yemen-israel-palestinians-october-282026-c032db4b09725fea0f6320eec49de5d4": {
    "checked": "2026-11-23T18:24:10Z",
@@ -735,6 +761,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/mongolia-president-corruption-allegations-9542b2bf7536db6ae65b371aac07bbf4": {
+   "apify_checked": "2026-12-12T14:40:00Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -743,6 +772,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/mongolia-president-resignation-corruption-accusation-226d15f2b1421c00b37266f49cef46f7": {
+   "apify_checked": "2026-12-12T14:40:00Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -840,12 +872,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/north-macedonia-iran-greece-arrests-449228844460fe264a7a0da5f50b3fd1": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T23:41:54Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T14:40:00Z",
+   "preview": {
+    "description": "Authorities in North Macedonia say five people have been detained for questioning over an alleged Iran-linked assassination plot in neighboring Greece.",
+    "image": "https://dims.apnews.com/dims4/default/12aa251/2147483647/strip/true/crop/4670x3114+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F15%2F94%2Fbaead4c8ff0cdf07138a4c559cc7%2Fb7a83753a15c4a3ea1a7c62437a89ee6",
+    "site": "AP News",
+    "title": "North Macedonia arrests 5 over foiled terror plot in Greece linked to Iranian wanted by FBI"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/pakistan-building-collapse-karachi-933e70b96f643eff9964b1001d6643e4": {
    "apify_checked": "2026-12-12T14:29:27Z",
@@ -981,6 +1015,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/russia-military-air-crash-siberia-an12-bb68e35e985a5e72786d813cf0ce598d": {
+   "apify_checked": "2026-12-12T14:40:00Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1000,12 +1037,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/russia-ukraine-war-bridge-crimea-drones-missiles-df4b867cf8f70e88843d8fefea5d643c": {
-   "checked": "2026-11-22T10:14:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T23:41:54Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T14:40:00Z",
+   "preview": {
+    "description": "Ukrainian drones and missiles struck the vital Kerch Bridge linking Russia to the occupied Crimean Peninsula.",
+    "image": "https://dims.apnews.com/dims4/default/d4e3c7b/2147483647/strip/true/crop/8192x5464+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F20%2Fb2%2Fe801ba931c2f7524fe7b5c569b5b%2F01f80c54101640db99be5cf6fabf5642",
+    "site": "AP News",
+    "title": "Ukrainian drones and missiles strike Kerch Bridge that links Russia with Crimea"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/russia-ukraine-war-daylight-attacks-c46876006df0b3579938a48d934652c6": {
    "apify_checked": "2026-12-12T14:23:48Z",
@@ -1019,12 +1058,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/russia-ukraine-war-libya-drone-attack-warship-officers-5719d6750c0619695c7f23a373cecd7b": {
-   "checked": "2026-11-28T16:37:09Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T19:57:21Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T14:40:00Z",
+   "preview": {
+    "description": "Two Libyan naval officers have died from wounds sustained in a Ukrainian sea drone attack on a Russian warship docked at a port in Libya.",
+    "image": "https://dims.apnews.com/dims4/default/f6a195f/2147483647/strip/true/crop/6000x4000+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F66%2Fe3%2F898a9432e8154baab6b08211aa25%2F04074540c22c46cc925b529d7086a972",
+    "site": "AP News",
+    "title": "Libyan army vows retaliation after 2 naval officers die of wounds from Ukrainian drone attack"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/russia-ukraine-war-putin-zelenskyy-uae-3d878a3e56d5df5bd198a6d20c824d18": {
    "checked": "2026-11-22T10:14:34Z",
@@ -1075,6 +1116,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/saudi-yemen-war-iran-iraq-november-20-2026-16c39c487a23b53b73c5eabb7f0fd57a": {
+   "apify_checked": "2026-12-12T14:40:00Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1152,6 +1196,9 @@
    "via": "apify"
   },
   "https://apnews.com/article/somalia-uae-ambassador-expulsion-sovereignty-somaliland-mohamud-3cdeb27a0a08d365d6a04de46500d842": {
+   "apify_checked": "2026-12-12T14:40:00Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1160,6 +1207,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/south-africa-shootings-pretoria-1d8c73c660ebe7feda8d4c3848f6ac4f": {
+   "apify_checked": "2026-12-12T14:40:00Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1301,6 +1351,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/turkey-military-helicopter-crash-eskisehir-d807011ff565dcfbce78fcf44d338994": {
+   "apify_checked": "2026-12-12T14:40:00Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-28T01:29:16Z",
    "error": "HTTP 403",
    "fails": 3,
