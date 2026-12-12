@@ -181,6 +181,9 @@
    }
   },
   "https://apnews.com/article/afghanistan-school-explosion-843fe51fe82d739eab076b2fbd4d8eb0": {
+   "apify_checked": "2026-12-12T14:29:27Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-12-02T02:55:17Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -197,6 +200,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/albania-antigovernment-protest-rama-6f9308aae6e5919cdd8b921c1e1287e3": {
+   "apify_checked": "2026-12-12T14:29:27Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-12-02T02:55:17Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -269,6 +275,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/britain-train-stabbings-williams-guilty-attempted-murder-4d8ae19ba73ed8b556417abd910812cf": {
+   "apify_checked": "2026-12-12T14:29:27Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-29T15:40:17Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -285,6 +294,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/cairo-highway-fire-ring-road-89e4cd3d3d53016c9c35440b57c5ea1e": {
+   "apify_checked": "2026-12-12T14:29:27Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-29T15:40:17Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -459,6 +471,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b": {
+   "apify_checked": "2026-12-12T14:29:27Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-12-04T09:44:16Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -494,6 +509,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/french-runners-chile-tarapaca-atacama-desert-geoglyph-shinzo-paris-15b5b2e3d115ef50d48cfe65ac2fd4f4": {
+   "apify_checked": "2026-12-12T14:29:27Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-12-05T15:44:43Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -682,6 +700,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/kenya-cult-leader-paul-mackenzie-conviction-e4024cd1ff2e2ddce24b89ee0756b2c4": {
+   "apify_checked": "2026-12-12T14:29:27Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-29T15:40:17Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -730,6 +751,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/myanmar-bus-crash-0d2dd80892b9ab7737399fc9092134e4": {
+   "apify_checked": "2026-12-12T14:29:27Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-12-04T09:44:16Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -805,6 +829,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95": {
+   "apify_checked": "2026-12-12T14:29:27Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-12-04T09:44:16Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -821,6 +848,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/pakistan-building-collapse-karachi-933e70b96f643eff9964b1001d6643e4": {
+   "apify_checked": "2026-12-12T14:29:27Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-12-02T02:55:17Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -829,14 +859,19 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/pakistan-construction-building-collapse-karachi-3b1555a055cfee2e3299edde37c821b9": {
-   "checked": "2026-11-29T15:40:17Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T19:57:21Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T14:29:27Z",
+   "preview": {
+    "description": "A six-story building under construction collapsed in Karachi on Wednesday, killing at least four people.",
+    "image": "https://dims.apnews.com/dims4/default/e1714ef/2147483647/strip/true/crop/1200x792+0+0/resize/1200x792!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F52%2F26%2Fd008251db7bdb6a6a1d084f5636d%2F0f2801ecd19941e59f059385b6e37225",
+    "site": "AP News",
+    "title": "Building collapse in Pakistan kills 4, with 17 still missing"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/pakistan-karachi-building-collapse-death-toll-rises-0b6870d2da0b352655c3703afee02aab": {
+   "apify_checked": "2026-12-12T14:29:27Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-12-03T07:43:13Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -954,6 +989,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/russia-ukraine-libya-sea-drone-attacks-bfff959fb4c7415f9473b34e78a4f750": {
+   "apify_checked": "2026-12-12T14:29:27Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-27T01:47:24Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -997,6 +1035,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/russia-ukraine-war-us-sanctions-oil-lukoil-8d5df1befb2ebb2a0ce4f6b259fcdf14": {
+   "apify_checked": "2026-12-12T14:29:27Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-29T15:40:17Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1005,12 +1046,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/russia-ukraine-zelenskyy-kyiv-missile-drones-moscow-d5fbe5175ca3b5deb4baa7a6e61319d5": {
-   "checked": "2026-12-04T09:44:16Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T19:48:16Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T14:29:27Z",
+   "preview": {
+    "description": "Russia has fired drones and missiles at Kyiv and other Ukrainian cities, killing six people and wounded dozens of others. U.K.",
+    "image": "https://dims.apnews.com/dims4/default/2725b10/2147483647/strip/true/crop/7458x4972+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fd8%2F3b%2F7f3c1c86bd28112608ef4d36c791%2F6e1d62cbcbcc42e38d464f24fab469ad",
+    "site": "AP News",
+    "title": "UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/russian-newspaper-media-novaya-gazeta-closure-01cca444cb9636ee74a57979b0dcd604": {
    "checked": "2026-11-22T10:14:34Z",
@@ -1077,6 +1120,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/serbia-presidential-election-students-vucic-b069d30d098006f9d4ed21e6b82731c4": {
+   "apify_checked": "2026-12-12T14:29:27Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-29T15:40:17Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1140,6 +1186,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c": {
+   "apify_checked": "2026-12-12T14:29:27Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-12-03T07:43:13Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1164,6 +1213,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/sweden-government-4f34d81527cdd5419b84eca32bc09f17": {
+   "apify_checked": "2026-12-12T14:29:27Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-12-03T07:43:13Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1180,6 +1232,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/thailand-bangkok-explosion-oil-facility-e8098146bfb994dffc14448b1027c5d1": {
+   "apify_checked": "2026-12-12T14:29:27Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
    "checked": "2026-11-29T15:40:17Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1204,12 +1259,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/trump-cartels-boat-strikes-caribbean-5cf921063b8ed2273810e115c97bbae1": {
-   "checked": "2026-12-04T09:44:16Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T19:57:21Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-12T14:29:27Z",
+   "preview": {
+    "description": "The U.S. military says it has blown up a boat accused of smuggling drugs in the Caribbean Sea. The strike Monday killed six people as the Trump administration wages a campaign against alleged traffickers in Latin America.",
+    "image": "https://dims.apnews.com/dims4/default/545b6dc/2147483647/strip/true/crop/2635x1756+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fed%2F47%2F26ff3c2ed92e85f3260492800c00%2F3e360767eff649fcaf16f15648cf9148",
+    "site": "AP News",
+    "title": "US military kills 6 in strike on alleged drug boat in Caribbean Sea"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/turkey-antalya-tornado-workers-killed-65ab84be64dc686752d231fb0b778dac": {
    "checked": "2026-11-23T18:24:10Z",
