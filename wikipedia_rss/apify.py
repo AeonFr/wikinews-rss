@@ -41,6 +41,12 @@ RUN_TIMEOUT = 420           # seconds the Actor may run (Apify stops it)
 RUN_DEADLINE = 480          # seconds we wait for it (then we abort it)
 TERMINAL = ("SUCCEEDED", "FAILED", "TIMED-OUT", "ABORTED")
 SITE = "AP News"
+# AP's Cloudflare lets only some of the Actor's requests through (about one in five from the default proxies), so a URL
+# that got nothing is asked again, in the next run, up to MAX_ATTEMPTS times in total; and the Actor goes through
+# Apify's residential proxy group, a setting of the Actor's own input. (No browser, and no Googlebot headers.)
+MAX_ATTEMPTS = 3
+RETRY_AFTER = datetime.timedelta(hours=11)
+PROXY = {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"]}
 
 
 def _key(url):
@@ -110,6 +116,8 @@ class ApifyArticles:
 
     name = "apify"
     max_batch = MAX_BATCH
+    max_attempts = MAX_ATTEMPTS
+    retry_after = RETRY_AFTER
 
     def __init__(self, token, state_path, now, urlopen=urllib.request.urlopen, timeout=TIMEOUT, clock=time.monotonic,
                  run_budget=RUN_BUDGET_USD, run_timeout=RUN_TIMEOUT, run_deadline=RUN_DEADLINE):
@@ -278,7 +286,8 @@ class ApifyArticles:
         crawled"). The wrapper's own schema asks for `startUrls`, so one is given, with at most one article taken from it.
         """
         return {"startUrls": [{"url": urls[0]}], "articleUrls": [{"url": u} for u in urls],
-                "maxArticlesPerStartUrl": 1, "maxArticlesPerCrawl": len(urls) + 1, "onlyNewArticlesPerDomain": False}
+                "maxArticlesPerStartUrl": 1, "maxArticlesPerCrawl": len(urls) + 1, "onlyNewArticlesPerDomain": False,
+                "proxyConfiguration": PROXY}
 
     def _start_failed(self, status, data, skipped):
         error = (data or {}).get("error") if isinstance(data, dict) else None

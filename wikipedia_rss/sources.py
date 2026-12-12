@@ -266,20 +266,24 @@ def _fallback_due(entry, now):
     return not checked or now - _parse_iso(checked) >= RETRY_AFTER
 
 
-def _site_due(entry, now, name):
-    """Like _fallback_due, for the fields `<name>_*` of a site fallback."""
+def _attempts(sf):
+    return getattr(sf, "max_attempts", FALLBACK_MAX_ATTEMPTS)
+
+
+def _site_due(entry, now, sf):
+    """Like _fallback_due, for the fields `<name>_*` of a site fallback (its `max_attempts` and `retry_after`, if it has them)."""
     if not entry or "preview" in entry or "error" not in entry or entry["error"] in NO_FALLBACK:
         return False
-    if entry.get(name + "_fails", 0) >= FALLBACK_MAX_ATTEMPTS:
+    if entry.get(sf.name + "_fails", 0) >= _attempts(sf):
         return False
-    checked = entry.get(name + "_checked")
-    return not checked or now - _parse_iso(checked) >= RETRY_AFTER
+    checked = entry.get(sf.name + "_checked")
+    return not checked or now - _parse_iso(checked) >= getattr(sf, "retry_after", RETRY_AFTER)
 
 
 def _run_site_fallbacks(cache, urls, now, site_fallbacks, stats):
     """Second chance through the services made for one site (see apify.py), a batch of URLs at a time.
 
-    A site fallback has `name`, `max_batch`, `available()`, `handles(url)` and `fetch_many(urls)` -> {url: (preview, reason)}
+    A site fallback has `name`, `max_batch`, optionally `max_attempts` and `retry_after`, `available()`, `handles(url)` and `fetch_many(urls)` -> {url: (preview, reason)}
     (a url missing, or a SKIPPED reason: nothing asked; Transient or final failures are recorded like the fallback's).
     """
     stats["site"] = {"tried": 0, "found": 0}
@@ -287,7 +291,7 @@ def _run_site_fallbacks(cache, urls, now, site_fallbacks, stats):
         try:
             if not sf.available():
                 continue
-            todo = [u for u in urls if sf.handles(u) and _site_due(cache.get(u), now, sf.name)][:sf.max_batch]
+            todo = [u for u in urls if sf.handles(u) and _site_due(cache.get(u), now, sf)][:sf.max_batch]
             results = sf.fetch_many(todo) if todo else {}
         except Exception as e:  # optional: never fail the run because of it
             log.warning("%s: skipped: %s", sf.name, e)
@@ -302,7 +306,7 @@ def _run_site_fallbacks(cache, urls, now, site_fallbacks, stats):
                 stats["site"]["found"] += 1
                 continue
             entry = cache[u]
-            entry[sf.name + "_fails"] = entry.get(sf.name + "_fails", 0) + 1 if isinstance(reason, Transient) else FALLBACK_MAX_ATTEMPTS
+            entry[sf.name + "_fails"] = entry.get(sf.name + "_fails", 0) + 1 if isinstance(reason, Transient) else _attempts(sf)
             entry[sf.name + "_checked"] = _iso(now)
             entry[sf.name + "_error"] = str(reason)
             log.debug("no %s preview for %s (%s)", sf.name, u, reason)

@@ -119,6 +119,7 @@ class RunTest(unittest.TestCase):
         self.assertEqual(post["body"]["articleUrls"], [{"url": AP1}, {"url": AP2}])
         self.assertEqual(post["body"]["startUrls"], [{"url": AP1}])
         self.assertEqual(post["body"]["maxArticlesPerCrawl"], 3)
+        self.assertEqual(post["body"]["proxyConfiguration"], {"useApifyProxy": True, "apifyProxyGroups": ["RESIDENTIAL"]})
         self.assertEqual(post["query"]["maxTotalChargeUsd"], ["0.50"])
         self.assertEqual(post["query"]["timeout"], ["420"])
         self.assertEqual(sum(c["method"] == "POST" for c in api.calls), 1)
@@ -321,6 +322,26 @@ class SiteFallbackTest(unittest.TestCase):
             day += datetime.timedelta(days=1, hours=1)
         self.assertEqual(len(site.asked), 1)                     # a final failure: once
         self.assertEqual((cache[url]["apify_error"], cache[url]["apify_fails"]), ("apify no title", sources.FALLBACK_MAX_ATTEMPTS))
+
+    def test_a_service_can_set_its_own_attempts_and_delay(self):
+        class Persistent(self.Stub):
+            max_attempts = 3
+            retry_after = datetime.timedelta(hours=11)
+
+            def fetch_many(self, urls):
+                self.asked.append(list(urls))
+                return {u: (None, sources.Transient("apify no item")) for u in urls}
+        url, site, cache, when = "https://apnews.com/article/1", Persistent(), {}, self.NOW
+        for _ in range(6):          # a run every 12 hours
+            sources.update_cache(cache, [url], when, self.failing, site_fallbacks=[site], sleep=lambda s: None)
+            when += datetime.timedelta(hours=12)
+        self.assertEqual(len(site.asked), 3)
+        self.assertEqual(cache[url]["apify_fails"], 3)
+        # Not again within the delay.
+        site2, cache2 = Persistent(), {}
+        sources.update_cache(cache2, [url], self.NOW, self.failing, site_fallbacks=[site2], sleep=lambda s: None)
+        sources.update_cache(cache2, [url], self.NOW + datetime.timedelta(hours=5), self.failing, site_fallbacks=[site2], sleep=lambda s: None)
+        self.assertEqual(len(site2.asked), 1)
 
     def test_a_skipped_batch_leaves_no_trace_and_a_broken_service_does_not_break_the_run(self):
         class Skipping(self.Stub):
