@@ -116,8 +116,9 @@ class RunTest(unittest.TestCase):
         self.assertEqual(results[AP1][0]["title"], "Serbia election: students protest")
         self.assertEqual(results[AP2][0]["title"], "Bangkok")
         post = [c for c in api.calls if c["method"] == "POST"][0]
-        self.assertEqual(post["body"], {"startUrls": [{"url": AP1}, {"url": AP2}], "maxArticlesPerCrawl": 2,
-                                        "onlyNewArticlesPerDomain": False})
+        self.assertEqual(post["body"]["articleUrls"], [{"url": AP1}, {"url": AP2}])
+        self.assertEqual(post["body"]["startUrls"], [{"url": AP1}])
+        self.assertEqual(post["body"]["maxArticlesPerCrawl"], 3)
         self.assertEqual(post["query"]["maxTotalChargeUsd"], ["0.50"])
         self.assertEqual(post["query"]["timeout"], ["420"])
         self.assertEqual(sum(c["method"] == "POST" for c in api.calls), 1)

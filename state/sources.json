@@ -181,9 +181,6 @@
    }
   },
   "https://apnews.com/article/afghanistan-school-explosion-843fe51fe82d739eab076b2fbd4d8eb0": {
-   "apify_checked": "2026-12-12T14:06:19Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-02T02:55:17Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -192,9 +189,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/africa-cup-final-afcon-senegal-morocco-cas-d3804e3923ec1b7e5ca846806e8d6040": {
-   "apify_checked": "2026-12-12T14:14:37Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-27T01:47:24Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -203,9 +197,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/albania-antigovernment-protest-rama-6f9308aae6e5919cdd8b921c1e1287e3": {
-   "apify_checked": "2026-12-12T14:06:19Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-02T02:55:17Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -270,9 +261,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/britain-israel-sanctions-west-bank-construction-8e4de81ef0b6fdbf0fd5f687e95de163": {
-   "apify_checked": "2026-12-12T14:14:37Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -281,9 +269,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/britain-train-stabbings-williams-guilty-attempted-murder-4d8ae19ba73ed8b556417abd910812cf": {
-   "apify_checked": "2026-12-12T14:06:19Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-29T15:40:17Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -300,9 +285,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/cairo-highway-fire-ring-road-89e4cd3d3d53016c9c35440b57c5ea1e": {
-   "apify_checked": "2026-12-12T14:06:19Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-29T15:40:17Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -319,9 +301,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/cape-verde-presidential-election-rosa-neves-b066358194132f21ea91bcbd6699d5e0": {
-   "apify_checked": "2026-12-12T14:14:37Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -418,9 +397,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/drug-traffickers-trump-military-strikes-boat-smuggling-171e6c11ec4aa4860a022bc265879d5f": {
-   "apify_checked": "2026-12-12T13:59:34Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-12T13:13:11Z",
    "error": "HTTP 403",
    "fails": 1,
@@ -437,9 +413,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/ecuador-weather-rain-killed-landslide-floods-9a8270468783af0cc55ecb676e629dd6": {
-   "apify_checked": "2026-12-12T13:59:34Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-09T21:16:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -464,9 +437,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/el-salvador-haiti-troops-killed-injured-bukele-c3192c1276fd235b727666a05062db00": {
-   "apify_checked": "2026-12-12T14:14:37Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -475,9 +445,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/el-salvador-president-nayib-bukele-reelection-gangs-fbbf0ec3bba7966fa1a5d71d04e04e29": {
-   "apify_checked": "2026-12-12T14:14:37Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -486,9 +453,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/estonia-russia-border-close-sabotage-arson-intelligence-0430199bc31cda1476285ac0622d419b": {
-   "apify_checked": "2026-12-12T14:06:19Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-04T09:44:16Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -505,9 +469,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/ford-recall-bronco-carbon-monoxide-nhtsa-b7e699e04c274f19ba66128dc5473bd1": {
-   "apify_checked": "2026-12-12T13:59:34Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-06T15:46:45Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -524,9 +485,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/french-runners-chile-tarapaca-atacama-desert-geoglyph-shinzo-paris-15b5b2e3d115ef50d48cfe65ac2fd4f4": {
-   "apify_checked": "2026-12-12T14:06:19Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-05T15:44:43Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -535,9 +493,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f": {
-   "apify_checked": "2026-12-12T13:59:34Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-09T21:16:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -546,9 +501,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/gambia-president-election-marbles-83fafad617e61a00124e8229472a4306": {
-   "apify_checked": "2026-12-12T13:59:34Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-07T19:51:42Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -597,9 +549,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/haiti-bukele-jeff-canaan-gangs-attack-home-4397ab6847be1d1dcc9c5bc600a4953f": {
-   "apify_checked": "2026-12-12T14:14:37Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -616,9 +565,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/human-zoo-france-french-guiana-amerindians-buried-ba673d96190188f6fbc9d45da8132a14": {
-   "apify_checked": "2026-12-12T13:59:34Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-08T19:56:14Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -627,9 +573,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/india-parliament-delimitation-modi-boundaries-election-gerrymandering-8cc0a99f68b8a9b778668dc35bf1d019": {
-   "apify_checked": "2026-12-12T13:59:34Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-06T15:46:45Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -638,9 +581,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/indonesia-malang-market-collapse-dfdc4c4d8009dd37ae5d5cd070f2fe23": {
-   "apify_checked": "2026-12-12T13:59:34Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-09T21:16:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -649,9 +589,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/indonesia-papua-military-separatist-insurgent-clashes-8db42b956da9c91183cb512b4b4fabbe": {
-   "apify_checked": "2026-12-12T13:59:34Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-05T15:44:43Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -660,9 +597,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/indonesia-prabowo-widodo-parliament-raka-943d5190d8b067e78798542813d91e45": {
-   "apify_checked": "2026-12-12T13:59:34Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-11T19:42:43Z",
    "error": "HTTP 403",
    "fails": 1,
@@ -671,9 +605,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/iran-protests-workers-death-war-7c35c26b338bcae409e5c5c5200b88e5": {
-   "apify_checked": "2026-12-12T14:14:37Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -698,9 +629,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/kashmir-india-pakistan-fighting-militant-4c8bb73e494d85b769d85a8c98ea1baf": {
-   "apify_checked": "2026-12-12T14:14:37Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -725,9 +653,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/kenya-cult-leader-paul-mackenzie-conviction-e4024cd1ff2e2ddce24b89ee0756b2c4": {
-   "apify_checked": "2026-12-12T14:06:19Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-29T15:40:17Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -736,9 +661,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/marc-marquez-motogp-99638bd5dcc6a86106edba209851ad8f": {
-   "apify_checked": "2026-12-12T14:14:37Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-25T18:12:36Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -747,9 +669,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/mercury-bepicolombo-space-planet-esa-0c80bbf2039ed4f6ee4a34426b3594a0": {
-   "apify_checked": "2026-12-12T14:14:37Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-25T02:34:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -766,9 +685,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/mongolia-president-corruption-allegations-9542b2bf7536db6ae65b371aac07bbf4": {
-   "apify_checked": "2026-12-12T14:14:37Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -777,9 +693,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/mongolia-president-resignation-corruption-accusation-226d15f2b1421c00b37266f49cef46f7": {
-   "apify_checked": "2026-12-12T14:14:37Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -788,9 +701,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/myanmar-bus-crash-0d2dd80892b9ab7737399fc9092134e4": {
-   "apify_checked": "2026-12-12T14:06:19Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-04T09:44:16Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -855,9 +765,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/nigeria-violence-armed-groups-attacks-plateau-a27bd454afce7a198d914b284e4707c0": {
-   "apify_checked": "2026-12-12T13:59:34Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-09T21:16:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -866,9 +773,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95": {
-   "apify_checked": "2026-12-12T14:06:19Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-04T09:44:16Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -877,9 +781,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/north-macedonia-iran-greece-arrests-449228844460fe264a7a0da5f50b3fd1": {
-   "apify_checked": "2026-12-12T14:14:37Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -888,9 +789,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/pakistan-building-collapse-karachi-933e70b96f643eff9964b1001d6643e4": {
-   "apify_checked": "2026-12-12T14:06:19Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-02T02:55:17Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -899,9 +797,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/pakistan-construction-building-collapse-karachi-3b1555a055cfee2e3299edde37c821b9": {
-   "apify_checked": "2026-12-12T14:06:19Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-29T15:40:17Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -910,9 +805,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/pakistan-karachi-building-collapse-death-toll-rises-0b6870d2da0b352655c3703afee02aab": {
-   "apify_checked": "2026-12-12T14:06:19Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-03T07:43:13Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -953,9 +845,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/paraguay-asuncion-storms-el-nino-extreme-weather-power-outage-alliana-a8c49ac0373811f0172a8c92c8662159": {
-   "apify_checked": "2026-12-12T13:59:34Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-11T23:41:54Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -972,9 +861,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/plane-drops-leaflets-havana-cuba-8991c5f12875641005808e54c48c29de": {
-   "apify_checked": "2026-12-12T13:59:34Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-07T19:51:42Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1023,9 +909,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/russia-military-air-crash-siberia-an12-bb68e35e985a5e72786d813cf0ce598d": {
-   "apify_checked": "2026-12-12T14:14:37Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1034,9 +917,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/russia-ukraine-libya-sea-drone-attacks-bfff959fb4c7415f9473b34e78a4f750": {
-   "apify_checked": "2026-12-12T14:06:19Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-27T01:47:24Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1045,9 +925,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/russia-ukraine-war-bridge-crimea-drones-missiles-df4b867cf8f70e88843d8fefea5d643c": {
-   "apify_checked": "2026-12-12T14:14:37Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1056,9 +933,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/russia-ukraine-war-daylight-attacks-c46876006df0b3579938a48d934652c6": {
-   "apify_checked": "2026-12-12T13:59:34Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-06T15:46:45Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1067,9 +941,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/russia-ukraine-war-libya-drone-attack-warship-officers-5719d6750c0619695c7f23a373cecd7b": {
-   "apify_checked": "2026-12-12T14:14:37Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-28T16:37:09Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1086,9 +957,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/russia-ukraine-war-us-sanctions-oil-lukoil-8d5df1befb2ebb2a0ce4f6b259fcdf14": {
-   "apify_checked": "2026-12-12T14:06:19Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-29T15:40:17Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1097,9 +965,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/russia-ukraine-zelenskyy-kyiv-missile-drones-moscow-d5fbe5175ca3b5deb4baa7a6e61319d5": {
-   "apify_checked": "2026-12-12T14:06:19Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-04T09:44:16Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1116,9 +981,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937": {
-   "apify_checked": "2026-12-12T13:59:34Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-06T15:46:45Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1127,9 +989,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/saudi-yemen-war-iran-iraq-november-20-2026-16c39c487a23b53b73c5eabb7f0fd57a": {
-   "apify_checked": "2026-12-12T14:14:37Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1138,9 +997,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/serbia-arrests-russian-citizens-crypto-money-laundering-d46eab91055b200d093f4ba2eb31372c": {
-   "apify_checked": "2026-12-12T13:59:34Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-06T15:46:45Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1165,9 +1021,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d": {
-   "apify_checked": "2026-12-12T13:59:34Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-12T13:13:11Z",
    "error": "HTTP 403",
    "fails": 1,
@@ -1176,9 +1029,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/serbia-presidential-election-students-vucic-b069d30d098006f9d4ed21e6b82731c4": {
-   "apify_checked": "2026-12-12T14:06:19Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-29T15:40:17Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1187,9 +1037,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/somalia-baidoa-clashes-south-west-state-3f9ac1de3b8a7dc8ef6d35a648807776": {
-   "apify_checked": "2026-12-12T13:59:34Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-09T21:16:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1198,9 +1045,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/somalia-clashes-baidoa-shabab-19ad64e111f10a0b29a2f5e74007099e": {
-   "apify_checked": "2026-12-12T13:59:34Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-10T23:00:08Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1209,9 +1053,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/somalia-uae-ambassador-expulsion-sovereignty-somaliland-mohamud-3cdeb27a0a08d365d6a04de46500d842": {
-   "apify_checked": "2026-12-12T14:14:37Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1220,9 +1061,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/south-africa-shootings-pretoria-1d8c73c660ebe7feda8d4c3848f6ac4f": {
-   "apify_checked": "2026-12-12T14:14:37Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-22T10:14:34Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1231,9 +1069,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/south-korea-kim-keon-hee-prison-gifts-874fa43cb39ad60ebffcd7fc0a6b8951": {
-   "apify_checked": "2026-12-12T13:59:34Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-06T15:46:45Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1250,9 +1085,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c": {
-   "apify_checked": "2026-12-12T14:06:19Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-03T07:43:13Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1277,9 +1109,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/sweden-government-4f34d81527cdd5419b84eca32bc09f17": {
-   "apify_checked": "2026-12-12T14:06:19Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-03T07:43:13Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1296,9 +1125,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/thailand-bangkok-explosion-oil-facility-e8098146bfb994dffc14448b1027c5d1": {
-   "apify_checked": "2026-12-12T14:06:19Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-29T15:40:17Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1323,9 +1149,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/trump-cartels-boat-strikes-caribbean-5cf921063b8ed2273810e115c97bbae1": {
-   "apify_checked": "2026-12-12T14:06:19Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-12-04T09:44:16Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1366,9 +1189,6 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/turkey-military-helicopter-crash-eskisehir-d807011ff565dcfbce78fcf44d338994": {
-   "apify_checked": "2026-12-12T14:14:37Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
    "checked": "2026-11-28T01:29:16Z",
    "error": "HTTP 403",
    "fails": 3,

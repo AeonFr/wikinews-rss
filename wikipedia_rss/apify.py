@@ -227,8 +227,7 @@ class ApifyArticles:
             return skipped
         cap = self.run_budget if self.remaining is None else min(self.run_budget, self.remaining)
         status, data = self._request("POST", "/actors/%s/runs" % APIFY_ACTOR, {
-            "timeout": self.run_timeout, "maxTotalChargeUsd": "%.2f" % cap}, {
-            "startUrls": [{"url": u} for u in urls], "maxArticlesPerCrawl": len(urls), "onlyNewArticlesPerDomain": False})
+            "timeout": self.run_timeout, "maxTotalChargeUsd": "%.2f" % cap}, self._input(urls))
         if status != 201 and status != 200:
             return self._start_failed(status, data, skipped)
         run = (data or {}).get("data") or {}
@@ -271,6 +270,15 @@ class ApifyArticles:
         if status == 200 and text:
             tail = "\n".join(text.strip().splitlines()[-lines:])[-chars:]
             log.warning("apify: end of the Actor's log:\n%s", tail)
+
+    @staticmethod
+    def _input(urls):
+        """The Actor's input. It is a crawler: `startUrls` are pages to crawl for articles, so the articles themselves go
+        in `articleUrls` (of the Smart Article Extractor it hands over to: "direct URLs of the articles, no extra pages are
+        crawled"). The wrapper's own schema asks for `startUrls`, so one is given, with at most one article taken from it.
+        """
+        return {"startUrls": [{"url": urls[0]}], "articleUrls": [{"url": u} for u in urls],
+                "maxArticlesPerStartUrl": 1, "maxArticlesPerCrawl": len(urls) + 1, "onlyNewArticlesPerDomain": False}
 
     def _start_failed(self, status, data, skipped):
         error = (data or {}).get("error") if isinstance(data, dict) else None
