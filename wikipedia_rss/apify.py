@@ -34,9 +34,9 @@ MAX_BYTES = 5_000_000
 MAX_BATCH = 20              # URLs per Actor run
 MIN_REMAINING_USD = 0.50    # under this, the month is considered over
 RUN_BUDGET_USD = 0.50       # cap of what a run may cost
-# The Actor is published with full permissions (a token for the whole account, to be approved in the Console);
-# running it with limited ones gives it only its own storages, which is all it needs and safer.
-RUN_PERMISSIONS = "LIMITED_PERMISSIONS"
+# The Actor is published with full permissions: the account owner has to approve it once in the Apify Console
+# (until then, starting a run is refused with a 403 and costs nothing). Running it with limited permissions
+# (forcePermissionLevel) doesn't work: it metamorphs into another Actor, which a restricted token can't do.
 RUN_TIMEOUT = 420           # seconds the Actor may run (Apify stops it)
 RUN_DEADLINE = 480          # seconds we wait for it (then we abort it)
 TERMINAL = ("SUCCEEDED", "FAILED", "TIMED-OUT", "ABORTED")
@@ -227,7 +227,7 @@ class ApifyArticles:
             return skipped
         cap = self.run_budget if self.remaining is None else min(self.run_budget, self.remaining)
         status, data = self._request("POST", "/actors/%s/runs" % APIFY_ACTOR, {
-            "timeout": self.run_timeout, "maxTotalChargeUsd": "%.2f" % cap, "forcePermissionLevel": RUN_PERMISSIONS}, {
+            "timeout": self.run_timeout, "maxTotalChargeUsd": "%.2f" % cap}, {
             "startUrls": [{"url": u} for u in urls], "maxArticlesPerCrawl": len(urls), "onlyNewArticlesPerDomain": False})
         if status != 201 and status != 200:
             return self._start_failed(status, data, skipped)
@@ -270,7 +270,8 @@ class ApifyArticles:
         error = (data or {}).get("error") if isinstance(data, dict) else None
         kind = str((error or {}).get("type") or "")
         if status == 403 and kind == "full-permission-actor-not-approved":
-            self._disable("the Actor needs full permissions that the account owner hasn't approved in the Apify Console")
+            self._disable("the Actor needs full permissions that haven't been approved: open theo/ap-news-scraper in the "
+                          "Apify Console, start it once and approve its permissions")
         elif status in (401, 403):
             self._disable("the token is refused (HTTP %d %s)" % (status, kind))
         elif status == 402 and not re.search(r"memory|concurren|too-many", kind):

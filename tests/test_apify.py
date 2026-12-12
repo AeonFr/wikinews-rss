@@ -120,7 +120,6 @@ class RunTest(unittest.TestCase):
                                         "onlyNewArticlesPerDomain": False})
         self.assertEqual(post["query"]["maxTotalChargeUsd"], ["0.50"])
         self.assertEqual(post["query"]["timeout"], ["420"])
-        self.assertEqual(post["query"]["forcePermissionLevel"], ["LIMITED_PERMISSIONS"])
         self.assertEqual(sum(c["method"] == "POST" for c in api.calls), 1)
 
     def test_the_token_goes_in_a_header_never_in_the_url_or_repr(self):
