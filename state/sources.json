@@ -215,27 +215,42 @@
   "https://apnews.com/article/athens-greece-protest-student-education-cost-living-55e0df1ba0be02ae573bd0a55a520b3a": {
    "checked": "2026-11-25T02:34:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/belarus-catholic-priest-crackdown-lukashenko-ukraine-war-0cbca46fc4d8125dfa53ec626232b11e": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/boat-strikes-alleged-drug-boat-latin-america-cartels-trump-ef5e229630e00f370e0d1772edc34dd9": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/bosnia-eufor-crash-helicopter-2eb085d8dcc0347ecd4f287d396091c4": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/brazil-election-lula-bolsonaro-runoff-vote-president-e2c9fe8fc4aa3e3675b9a8ec15405d93": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/britain-iran-spying-tehran-sepahvand-manesh-journalists-273c38362d3c0a0e8ece8a2075442dd0": {
    "checked": "2026-11-22T10:14:34Z",
@@ -264,7 +279,10 @@
   "https://apnews.com/article/bulgaria-president-runoff-yotova-gyrov-radev-russia-cc540e5540a7a268da15aa72c5ec033e": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/cairo-highway-fire-ring-road-89e4cd3d3d53016c9c35440b57c5ea1e": {
    "checked": "2026-11-29T15:40:17Z",
@@ -293,7 +311,10 @@
   "https://apnews.com/article/colombia-bomb-police-injured-cucuta-a2c539f7b5be172f0c6c211cc776405e": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/colombia-bus-crash-caqueta-driver-sleep-083df4d921603bc7566ce9299174b20d": {
    "checked": "2026-11-22T10:14:34Z",
@@ -314,7 +335,10 @@
   "https://apnews.com/article/colombia-eln-army-guerrilla-killed-leaders-marcos-7ad9b570a1b6a12ddfd3d50dbcd1cbc4": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/colombia-mine-explosion-chita-bodies-77de9fe1831a8c03696e617149bb92d9": {
    "checked": "2026-11-22T10:14:34Z",
@@ -327,7 +351,10 @@
   "https://apnews.com/article/congo-ebola-b739277681b530aef772cf66be7e41f0": {
    "checked": "2026-11-24T17:54:20Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/congo-islamic-state-group-mambasa-attack-kidnapping-c1c568db3a670679818aa426cf28fc80": {
    "checked": "2026-11-22T10:14:34Z",
@@ -364,7 +391,10 @@
   "https://apnews.com/article/doordash-instacart-delivery-d6f30f5d18c288eeba6babcb49260e06": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/drug-traffickers-trump-military-strikes-boat-smuggling-171e6c11ec4aa4860a022bc265879d5f": {
    "checked": "2026-12-12T13:13:11Z",
@@ -401,7 +431,10 @@
   "https://apnews.com/article/el-salvador-haiti-special-forces-gangs-03ec2bf89616d8b313c54da34c24eab1": {
    "checked": "2026-11-24T17:54:20Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/el-salvador-haiti-troops-killed-injured-bukele-c3192c1276fd235b727666a05062db00": {
    "checked": "2026-11-23T18:24:10Z",
@@ -478,12 +511,18 @@
   "https://apnews.com/article/georgia-governor-lance-bottom-jackson-midterm-election-67c22a38b9a6e4cad5584aa44acf106f": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/germany-hitler-eagles-nest-berchtesgaden-alps-fire-338ec9bbec52ecf52d1c127546d01eed": {
    "checked": "2026-11-24T17:54:20Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/germany-military-chinese-drones-replaced-01cc05bde8132f468da742193fcbc489": {
    "checked": "2026-11-22T10:14:34Z",
@@ -496,7 +535,10 @@
   "https://apnews.com/article/grenada-election-mitchell-david-slavery-e1b1b344507f5c6180983e0271c463ad": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/guinea-illegal-mining-clashes-3bf55251d4da7159b04e031c8783d7a4": {
    "checked": "2026-11-22T10:14:34Z",
@@ -573,12 +615,18 @@
   "https://apnews.com/article/iran-us-trump-netanyahu-israel-war-b4519ef86bafe2672e0855d7a48ce309": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/jordan-gunmen-greek-orthodox-church-deaths-karak-19599ce75b9ab6749a1e1bf2ff66f2ab": {
    "checked": "2026-11-24T17:54:20Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/kashmir-india-pakistan-fighting-militant-4c8bb73e494d85b769d85a8c98ea1baf": {
    "checked": "2026-11-22T10:14:34Z",
@@ -599,7 +647,10 @@
   "https://apnews.com/article/kenya-bus-crash-mombasa-road-879107e49e932de208f47caeb04904cb": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/kenya-cult-leader-paul-mackenzie-conviction-e4024cd1ff2e2ddce24b89ee0756b2c4": {
    "checked": "2026-11-29T15:40:17Z",
@@ -628,7 +679,10 @@
   "https://apnews.com/article/mideast-iran-saudi-yemen-israel-palestinians-october-282026-c032db4b09725fea0f6320eec49de5d4": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/mongolia-president-corruption-allegations-9542b2bf7536db6ae65b371aac07bbf4": {
    "checked": "2026-11-22T10:14:34Z",
@@ -681,12 +735,18 @@
   "https://apnews.com/article/netherlands-boat-rescue-migration-f9541a0b4a67d8bcc26034f7a4302183": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/netherlands-eurovision-song-festival-dutch-27ee0f300f9cd0ca4a4844b51865bd95": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/new-zealand-election-results-luxon-hipkins-voting-8c1728ae2533201f68d5a5e75fc9e907": {
    "checked": "2026-11-22T10:14:34Z",
@@ -699,7 +759,10 @@
   "https://apnews.com/article/nigeria-gunmen-attack-ecc5e9432b73275371b8490c775320dc": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/nigeria-violence-armed-groups-attacks-plateau-a27bd454afce7a198d914b284e4707c0": {
    "checked": "2026-12-09T21:16:34Z",
@@ -760,7 +823,10 @@
   "https://apnews.com/article/pakistan-oxygen-cylinder-explosion-ambulance-sindh-f8e4e6dae32b237f1ea45e4e66f56fa5": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/pakistan-passenger-bus-river-gilgit-baltistan-1f7616e4b3ed9420cbf0bd4d5b4fde9f": {
    "checked": "2026-11-22T10:14:34Z",
@@ -789,7 +855,10 @@
   "https://apnews.com/article/philippine-air-force-sf260-planes-collision-crash-9df3ee550257e4702f2f8e5e14313811": {
    "checked": "2026-11-24T17:54:20Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/plane-drops-leaflets-havana-cuba-8991c5f12875641005808e54c48c29de": {
    "checked": "2026-12-07T19:51:42Z",
@@ -802,7 +871,10 @@
   "https://apnews.com/article/poland-european-union-justice-protests-police-tribunal-67eda2e3a151e00038d85a5e894a2a72": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/portugal-storm-charles-wind-rain-schools-462f7dfd9a5abb0ea0a21d5163d49f37": {
    "checked": "2026-11-22T10:14:34Z",
@@ -815,17 +887,26 @@
   "https://apnews.com/article/protests-europe-youth-france-germany-spain-362a7cb69871ab21bd894290dad639f5": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/rains-flooding-haiti-dominican-republic-weather-killed-012fa128cea57defc8d2ce7735ec1e9c": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/russia-american-released-stephen-hubbard-ukraine-witkoff-2c7e34d6606be242ed4a7473e57110c7": {
    "checked": "2026-11-25T02:34:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/russia-military-air-crash-siberia-an12-bb68e35e985a5e72786d813cf0ce598d": {
    "checked": "2026-11-22T10:14:34Z",
@@ -926,12 +1007,18 @@
   "https://apnews.com/article/serbia-election-students-vucic-fdf5def8a20aebc8ae139fd719478775": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/serbia-election-vucic-protests-students-list-feb0e1f19d86c9d0a705f043dc136ca2": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d": {
    "checked": "2026-12-12T13:13:11Z",
@@ -992,7 +1079,10 @@
   "https://apnews.com/article/spain-bus-crash-injured-barcelona-catalonia-c731feec49bd7feb77ab44c57ba2e57b": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c": {
    "checked": "2026-12-03T07:43:13Z",
@@ -1013,7 +1103,10 @@
   "https://apnews.com/article/sudan-power-outage-capital-drone-0798818d82bc79ed10300687a514c693": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/sweden-government-4f34d81527cdd5419b84eca32bc09f17": {
    "checked": "2026-12-03T07:43:13Z",
@@ -1026,7 +1119,10 @@
   "https://apnews.com/article/taiwan-china-xi-jinping-comedian-huang-attacked-5de1ede690a3881d79f74624e81acf0c": {
    "checked": "2026-11-25T02:34:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/thailand-bangkok-explosion-oil-facility-e8098146bfb994dffc14448b1027c5d1": {
    "checked": "2026-11-29T15:40:17Z",
@@ -1063,7 +1159,10 @@
   "https://apnews.com/article/turkey-antalya-tornado-workers-killed-65ab84be64dc686752d231fb0b778dac": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/turkey-attacker-shooting-spree-8-dead-17a03eb1f79183017eb35016f60c8a98": {
    "checked": "2026-11-22T23:39:34Z",
@@ -1076,7 +1175,10 @@
   "https://apnews.com/article/turkey-cappadocia-rock-formation-collapse-climbers-tourism-701991bfabd99898df47e8eba0fbd9fd": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/turkey-ex-minister-arrested-fund-scandal-f8e9cbd71d20cce682ac2e3461b9e13a": {
    "checked": "2026-11-22T23:39:34Z",
@@ -1097,17 +1199,26 @@
   "https://apnews.com/article/ueno-bank-collapse-paraguay-banking-crisis-santiago-pena-impeachment-eccea1c9a64808b5cd7e6e1d5542084f": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/uk-palestine-action-us-embassy-protest-arrests-181ab108a671bcabf5433863608949bc": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/wnba-finals-game-7-valkyries-dream-189aa4b8ecb1d1fd8ddfacde3a9d6ac4": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
-   "fails": 3
+   "fails": 3,
+   "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/yemen-airstrikes-market-houthis-bcc2409ada0398125173d84261bd1fff": {
    "checked": "2026-11-22T23:39:34Z",
