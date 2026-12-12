@@ -5,7 +5,7 @@ from email.utils import format_datetime
 
 from .config import LICENSE_NAME, LICENSE_URL
 from .site import story_url
-from .sources import featured_image
+from .sources import story_image
 from .state import parse_iso
 
 ATOM = "http://www.w3.org/2005/Atom"
@@ -94,8 +94,8 @@ def build_rss(cfg, items, last_build, site_url=None, previews=None):
 
     With site_url (the website's root URL) each item links to its story page there, which
     lists every headline of the item in full; without it, to the Wikipedia article.
-    previews (the source cache, see sources.load_cache) adds the image of the first source that
-    has one to the grouped items and to those straight from the portal (not to the others).
+    previews (the source cache, see sources.load_cache) adds to every item the image of the first source
+    (of its headlines, in order) that has one.
     """
     portal_url = site_url or cfg.url(cfg.portal)
     rss = ET.Element("rss", {"version": "2.0"})
@@ -126,7 +126,7 @@ def build_rss(cfg, items, last_build, site_url=None, previews=None):
         el = sub(ch, "item")
         sub(el, "title", it["title"])
         sub(el, "link", story_url(site_url, it["guid"]) if site_url else it["link"])
-        image = featured_image(it.get("members") or [it], previews)
+        image = story_image(it.get("members") or [it], previews)
         sub(el, "description", item_description(it, cfg, image))
         sub(el, "guid", it["guid"], isPermaLink="false")
         sub(el, "pubDate", format_datetime(parse_iso(it["pub_date"]), usegmt=True))

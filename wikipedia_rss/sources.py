@@ -240,16 +240,6 @@ def story_image(members, cache):
     return None
 
 
-def featured_image(members, cache):
-    """story_image, but only for the stories that are featured: those with several headlines
-    (grouped) and those straight from the portal (no Wikipedia article). A story with a
-    single headline and an article gets none.
-    """
-    if len(members) == 1 and any(m.get("pageid") for m in members):
-        return None
-    return story_image(members, cache)
-
-
 def _iso(now):
     return now.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 

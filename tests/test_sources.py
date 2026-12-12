@@ -176,15 +176,15 @@ class ImageTest(unittest.TestCase):
         self.assertIsNone(sources.story_image(self.MEMBERS, {}))
         self.assertIsNone(sources.story_image(self.MEMBERS, None))
 
-    def test_only_featured_stories_get_an_image(self):
+    def test_every_story_with_an_image_available_gets_it(self):
         cache = {"https://a.org/1": {"preview": {"title": "T", "image": "https://a.org/i.jpg"}, "checked": "x"}}
         src = [{"name": "A", "url": "https://a.org/1"}]
         single = [{"pageid": 1, "sources": src}]              # one headline, with an article
         grouped = [{"pageid": 1, "sources": src}, {"pageid": 1, "sources": []}]
         portal = [{"sources": src}]                           # straight from the portal: no article
-        self.assertIsNone(sources.featured_image(single, cache))
-        self.assertEqual(sources.featured_image(grouped, cache)["url"], "https://a.org/i.jpg")
-        self.assertEqual(sources.featured_image(portal, cache)["url"], "https://a.org/i.jpg")
+        for members in (single, grouped, portal):
+            self.assertEqual(sources.story_image(members, cache)["url"], "https://a.org/i.jpg")
+        self.assertIsNone(sources.story_image([{"pageid": 1, "sources": []}], cache))
 
     def test_image_reaches_the_feed_and_the_website_data_in_the_same_run(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -198,11 +198,12 @@ class ImageTest(unittest.TestCase):
             for s in stories:
                 self.assertEqual(s["image"]["url"], "https://img.example/a.jpg?x=1&y=2", s["title"])
             self.assertTrue(any(s["article"] and len(s["headlines"]) == 1 for s in stories))
-            # In the feed an item has an image when it groups headlines or has no article.
+            # In the feed every item has it too, an entry with one article included.
             root = ET.parse(tmp + "/f/en.xml").getroot()
             by_guid = {i.findtext("guid"): i for i in root.findall("channel/item")}
-            expected = {it["guid"] for it in res["items"] if len(it.get("members") or [it]) > 1 or not it.get("pageid")}
+            expected = {it["guid"] for it in res["items"]}
             self.assertTrue(expected)
+            self.assertTrue(any(len(it.get("members") or [it]) == 1 and it.get("pageid") for it in res["items"]))
             for guid, item in by_guid.items():
                 media = item.find("{http://search.yahoo.com/mrss/}content")
                 self.assertEqual(media is not None, guid in expected, item.findtext("title"))
