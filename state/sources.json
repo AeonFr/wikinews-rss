@@ -242,12 +242,12 @@
    "via": "apify"
   },
   "https://apnews.com/article/belgium-prime-minister-resigns-budget-economy-7387c2c0395712eb8b83150719cc2684": {
-   "apify_checked": "2026-12-13T21:52:22Z",
-   "apify_error": "apify no item (ABORTED)",
-   "apify_fails": 2,
-   "checked": "2026-12-13T21:52:22Z",
+   "apify_checked": "2026-12-15T02:02:31Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 3,
+   "checked": "2026-12-15T02:02:31Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://apnews.com/article/boat-strikes-alleged-drug-boat-latin-america-cartels-trump-ef5e229630e00f370e0d1772edc34dd9": {
    "checked": "2026-11-23T18:24:10Z",
@@ -450,15 +450,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/drug-traffickers-trump-military-strikes-boat-smuggling-171e6c11ec4aa4860a022bc265879d5f": {
-   "apify_checked": "2026-12-13T21:52:22Z",
-   "apify_error": "apify no item (ABORTED)",
-   "apify_fails": 2,
-   "checked": "2026-12-13T21:52:22Z",
-   "error": "HTTP 403",
-   "fails": 2,
-   "fallback_checked": "2026-12-12T13:13:11Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-15T02:02:31Z",
+   "preview": {
+    "description": "The U.S. military says it's killed two people in the eastern Pacific Ocean in a strike against an alleged drug-smuggling vessel.",
+    "image": "https://dims.apnews.com/dims4/default/545b6dc/2147483647/strip/true/crop/2635x1756+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fed%2F47%2F26ff3c2ed92e85f3260492800c00%2F3e360767eff649fcaf16f15648cf9148",
+    "site": "AP News",
+    "title": "Latest US military strike on a boat accused of smuggling drugs in the eastern Pacific kills 2 people"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/earthquake-japan-170119b720b08d9f40028e5bc40feb17": {
    "checked": "2026-12-12T22:24:52Z",
@@ -471,15 +470,14 @@
    "via": "apify"
   },
   "https://apnews.com/article/ecuador-weather-rain-killed-landslide-floods-9a8270468783af0cc55ecb676e629dd6": {
-   "apify_checked": "2026-12-13T21:52:22Z",
-   "apify_error": "apify no item (ABORTED)",
-   "apify_fails": 2,
-   "checked": "2026-12-09T21:16:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T19:48:16Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-15T02:02:31Z",
+   "preview": {
+    "description": "Authorities say a landslide in northwest Ecuador has killed at least five children from the same family as heavy rains pelt the area.",
+    "image": "https://dims.apnews.com/dims4/default/5c21510/2147483647/strip/true/crop/4000x2250+0+0/resize/1200x675!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F81%2F8c%2F3c636f172a3e025b41a17c4bc5c7%2Ff80d6d3da76f4818b9e052aaa9642bb0",
+    "site": "AP News",
+    "title": "5 children killed as heavy rains in Ecuador unleash landslide and floods"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/egypt-train-crash-giza-collision-cairo-injuries-4ad591268ce015d85ae302e22185b235": {
    "checked": "2026-12-12T22:24:52Z",
@@ -531,6 +529,14 @@
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
+  "https://apnews.com/article/euro-banknotes-redesign-ecb-lagarde-4239e5fa686910e1f6e0313aeb081837": {
+   "apify_checked": "2026-12-15T02:02:31Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
+   "checked": "2026-12-15T02:02:31Z",
+   "error": "HTTP 403",
+   "fails": 1
+  },
   "https://apnews.com/article/fatal-fire-brooklyn-new-york-bb3c0c9753d0e64ec994cc892f32170e": {
    "apify_checked": "2026-12-12T22:24:52Z",
    "apify_error": "apify no item (SUCCEEDED)",
@@ -543,15 +549,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/ford-recall-bronco-carbon-monoxide-nhtsa-b7e699e04c274f19ba66128dc5473bd1": {
-   "apify_checked": "2026-12-12T14:23:48Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
-   "checked": "2026-12-06T15:46:45Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T19:48:16Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-15T02:02:31Z",
+   "preview": {
+    "description": "Ford is recalling more than 704,000 vehicles in the U.S. because of the potential for a carbon monoxide leak inside the cabin, which could result in injury or death.",
+    "image": "https://dims.apnews.com/dims4/default/a6a8059/2147483647/strip/true/crop/4632x3088+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Ffe%2F8b%2Fd87b4fdc467ff05f780aadf82c93%2F4042719bb20e4f8d9e7dd20b45f2d483",
+    "site": "AP News",
+    "title": "Ford recalling more than 704,000 vehicles in US due to potential carbon monoxide leak in the cabin"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/france-bus-crash-e024a5428966dd6c3415c881bc503811": {
    "apify_checked": "2026-12-12T22:24:52Z",
@@ -665,26 +670,24 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/human-zoo-france-french-guiana-amerindians-buried-ba673d96190188f6fbc9d45da8132a14": {
-   "apify_checked": "2026-12-12T14:23:48Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
-   "checked": "2026-12-08T19:56:14Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T19:48:16Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-15T02:02:31Z",
+   "preview": {
+    "description": "French Guiana is honoring the souls of six Amerindians who were exhibited in so-called “human zoos” in Paris and whose remains were laid to rest in their ancestral land 134 years later.",
+    "image": "https://dims.apnews.com/dims4/default/af52510/2147483647/strip/true/crop/4544x3029+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fcf%2F5e%2F87a7f9b914cad86eb835d8b7fbb7%2F661086fa05a2486791e4b9c82ebc9b30",
+    "site": "AP News",
+    "title": "Amerindians who died in Paris' 'human zoo' arrive home in French Guiana 134 years later"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/india-parliament-delimitation-modi-boundaries-election-gerrymandering-8cc0a99f68b8a9b778668dc35bf1d019": {
-   "apify_checked": "2026-12-12T14:23:48Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
-   "checked": "2026-12-06T15:46:45Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T19:48:16Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-15T02:02:31Z",
+   "preview": {
+    "description": "Prime Minister Narendra Modi has initiated a significant electoral overhaul in India, aiming to expand Parliament and redraw voting boundaries before the 2029 general election.",
+    "image": "https://dims.apnews.com/dims4/default/29ee574/2147483647/strip/true/crop/7688x5125+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F00%2F5b%2F2e2c4c44a10b1b2fa98fdd1b9e08%2Fe6f80738650d450187c92793f97aa799",
+    "site": "AP News",
+    "title": "India’s parliamentary expansion draws scrutiny over gerrymandering and gains for Modi"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/indonesia-malang-market-collapse-dfdc4c4d8009dd37ae5d5cd070f2fe23": {
    "checked": "2026-12-12T14:23:48Z",
@@ -915,15 +918,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/nigeria-violence-armed-groups-attacks-plateau-a27bd454afce7a198d914b284e4707c0": {
-   "apify_checked": "2026-12-13T21:52:22Z",
-   "apify_error": "apify no item (ABORTED)",
-   "apify_fails": 2,
-   "checked": "2026-12-09T21:16:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T19:48:16Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-15T02:02:31Z",
+   "preview": {
+    "description": "At least 72 people were killed when gunmen carried out simultaneous attacks on civilians in north-central Nigeria, rights group Amnesty International Nigeria and a local organization said on Saturday evening.",
+    "image": "https://dims.apnews.com/dims4/default/92d74b0/2147483647/strip/true/crop/5616x3744+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fa7%2Fd2%2Fc4d2b08f4bf79111fe38b15295a4%2F20138103909547699a15ea2c51dbd847",
+    "site": "AP News",
+    "title": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/north-korea-china-kim-xi-nuclear-4ec84e064fa0fd7c1f359a50ef844c95": {
    "apify_checked": "2026-12-12T14:29:27Z",
@@ -1122,15 +1124,14 @@
    "via": "apify"
   },
   "https://apnews.com/article/russia-ukraine-war-daylight-attacks-c46876006df0b3579938a48d934652c6": {
-   "apify_checked": "2026-12-12T14:23:48Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
-   "checked": "2026-12-06T15:46:45Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T19:48:16Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-15T02:02:31Z",
+   "preview": {
+    "description": "Russian aerial attacks on Ukraine have killed five people in Kyiv. Authorities reported that Moscow's forces have intensified drone and missile strikes that have killed at least 33 civilians over three days.",
+    "image": "https://dims.apnews.com/dims4/default/b84e802/2147483647/strip/true/crop/8640x5760+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fb3%2Fdd%2Fd6d0e4e752556b14a0fcadc0a1e9%2F49edd0c0736c42babbd361efb4e3259c",
+    "site": "AP News",
+    "title": "Russia strikes a mall and other sites across Ukraine, killing 5 civilians, officials say"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/russia-ukraine-war-libya-drone-attack-warship-officers-5719d6750c0619695c7f23a373cecd7b": {
    "checked": "2026-12-12T14:40:00Z",
@@ -1184,15 +1185,14 @@
    "via": "apify"
   },
   "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937": {
-   "apify_checked": "2026-12-12T14:23:48Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
-   "checked": "2026-12-06T15:46:45Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T19:48:16Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-15T02:02:31Z",
+   "preview": {
+    "description": "Four Syrian military officers, including the navy commander, were killed Thursday in a Houthi strike on a Saudi military base.",
+    "image": "https://dims.apnews.com/dims4/default/33cdf7f/2147483647/strip/true/crop/3759x2506+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F3e%2F47%2F45612b422392831578cb9659966f%2F8914e66e0c6c402f96a63ceeb9493f94",
+    "site": "AP News",
+    "title": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/saudi-yemen-war-iran-iraq-november-20-2026-16c39c487a23b53b73c5eabb7f0fd57a": {
    "apify_checked": "2026-12-12T14:40:00Z",
@@ -1253,15 +1253,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/somalia-baidoa-clashes-south-west-state-3f9ac1de3b8a7dc8ef6d35a648807776": {
-   "apify_checked": "2026-12-13T21:52:22Z",
-   "apify_error": "apify no item (ABORTED)",
-   "apify_fails": 2,
-   "checked": "2026-12-09T21:16:34Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T19:48:16Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-15T02:02:31Z",
+   "preview": {
+    "description": "A hospital officials says that a civilian was killed and 28 people were wounded as fighting flared again in Somalia’s Baidoa,.",
+    "image": "https://dims.apnews.com/dims4/default/277ba99/2147483647/strip/true/crop/6175x4117+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F7b%2Ff6%2Fc8f395b93e5368f3308e0e73a8d8%2F64d41fe244b3411e9a29cf69efa88c2b",
+    "site": "AP News",
+    "title": "Hospital hit as fighting in Somalia’s Baidoa kills 1 and wounds 28"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/somalia-clashes-baidoa-shabab-19ad64e111f10a0b29a2f5e74007099e": {
    "checked": "2026-12-12T14:23:48Z",
@@ -1877,6 +1876,15 @@
     "title": "Garment workers stay off work, block Dhaka-Tangail highway over wage demand"
    }
   },
+  "https://en.prothomalo.com/bangladesh/politics/a416ucnb6d": {
+   "checked": "2026-12-15T02:02:31Z",
+   "preview": {
+    "description": "Several local sources said activists and supporters of the Awami League, whose activities are banned in the country, took positions at different locations in Kalkini upazila early this morning as part of the half-day lockdown called by the party. They chanted various slogans and detonated several crude bombs. Many of them were carrying locally made sharp weapons.",
+    "image": "https://media.prothomalo.com/prothomalo-english%2F2026-12-13%2Fs3x1zsme%2Fss.avif?rect=0%2C210%2C554%2C291&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=&overlay_position=bottom&overlay_width_pct=1",
+    "site": "Prothomalo",
+    "title": "Over 200 crude bombs explode in Madaripur and Shariatpur; at least 12 injured"
+   }
+  },
   "https://en.prothomalo.com/bangladesh/politics/ym7bq4u26w": {
    "checked": "2026-11-29T15:40:17Z",
    "preview": {
@@ -2133,6 +2141,13 @@
     "title": "12 killed in highway crash in Kenya's Makueni"
    }
   },
+  "https://english.news.cn/20261214/afcb2c4020cb4db9b3998cdb9ea9c917/c.html": {
+   "checked": "2026-12-15T02:02:31Z",
+   "preview": {
+    "description": "At least 19 killed in building collapse in eastern DR Congo-",
+    "title": "At least 19 killed in building collapse in eastern DR Congo"
+   }
+  },
   "https://english.news.cn/africa/20261113/75a689cf03b845409fd909fec59f84ba/c.html": {
    "checked": "2026-11-19T19:33:46Z",
    "preview": {
@@ -2227,6 +2242,14 @@
    "fallback_checked": "2026-12-12T13:16:48Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
+  },
+  "https://informat.ro/en/diaspora/romanian-man-wanted-in-norway-suspected-of-killing-local-politician-152308": {
+   "checked": "2026-12-15T02:02:31Z",
+   "preview": {
+    "description": "Norwegian police are searching for a man from Romania suspected of involvement in a killing in Sveio, in western Norway. The victim is believed to be Leif Tore Haukås, a member of the local council and representative of the Progress Party, although his identity has not been officially confirmed by the authorities.The body was discovered on Saturday, at around 12:15 p.m. local time, at an address…",
+    "image": "https://media-storage.informat.ro/6b204f551b52c_thumbnail_large_690b175269e80_thumbnail_large_690a47c9a5bbf_aur.webp",
+    "title": "Norwegian police are searching for a Romanian man suspected of murdering a local politician"
+   }
   },
   "https://inforpress.cv/pt/presidenciais2026-joana-rosa-reconhece-derrota-eleitoral-e-reafirma-compromisso-com-a-democracia-e-politica": {
    "checked": "2026-11-19T19:33:46Z",
@@ -2370,6 +2393,16 @@
     "image": "https://newsinfo.inquirer.net/files/2022/09/Pampanga-map-filephoto-091122.jpg",
     "site": "INQUIRER.net",
     "title": "7 dead, including 4 kids, in Mabalacat City arson | Inquirer News"
+   },
+   "via": "fallback"
+  },
+  "https://newsinfo.inquirer.net/2357632/6-including-7-year-old-boy-dead-in-nueva-ecija-fire/": {
+   "checked": "2026-12-15T02:02:31Z",
+   "preview": {
+    "description": "A predawn fire razed at least 20 houses in Barangay Cojuangco, Santa Rosa town in Nueva Ecija on Monday, killing six people.",
+    "image": "https://newsinfo.inquirer.net/files/2026/12/Regions1350820.jpg",
+    "site": "INQUIRER.net",
+    "title": "6, including 7-year-old boy, dead in Nueva Ecija fire"
    },
    "via": "fallback"
   },
@@ -3552,6 +3585,16 @@
    "fallback_checked": "2026-12-12T13:13:11Z",
    "fallback_error": "iframely origin.http.404",
    "fallback_fails": 2
+  },
+  "https://www.afp.com/en/peru-declares-90-day-health-emergency-over-dengue": {
+   "checked": "2026-12-15T02:02:31Z",
+   "preview": {
+    "description": "Peru declared a health emergency Sunday after a surge in dengue cases, with health officials linking the increase to unusually high temperatures and rains...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/cac0c103ebb0446e3813cc2fff67eef3-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "Peru declares 90-day health emergency over dengue"
+   },
+   "via": "fallback"
   },
   "https://www.afp.com/en/peru-dengue-deaths-surge-amid-el-nino-fueled-heat-and-rain": {
    "checked": "2026-12-12T13:13:11Z",
@@ -6112,6 +6155,15 @@
     "title": "Tens of thousands rally in Georgia to demand return to EU path"
    }
   },
+  "https://www.euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows": {
+   "checked": "2026-12-15T02:02:31Z",
+   "preview": {
+    "description": "The European Central Bank has picked a \"Rivers and birds\" design by Germany-based designers Gisela Goppel and Florian Toperngpong for the next euro banknotes. ECB President Christine Lagarde said it was the clear favourite among nearly 10 million voters. The notes are expected to be in use by 2030.",
+    "image": "https://images.euronews.com/articles/stories/10/03/35/90/1200x675_cmsv2_2e7d5b39-a2e2-5363-85e6-c4f93f786d40-10033590.jpg",
+    "site": "euronews",
+    "title": "Birds and rivers to feature on new euro banknotes"
+   }
+  },
   "https://www.excelsior.com.mx/nacional/abaten-lider-cartel-nuevo-imperio-eu-acuso-proteger-capo-exatleta": {
    "checked": "2026-11-20T15:34:54Z",
    "preview": {
@@ -6773,6 +6825,15 @@
     "image": "https://s.france24.com/media/display/545dd918-f52d-11f1-bfc2-f11af202405b/w:1280/p:16x9/b8f7ec9db78cf728d55d83294de273190e42aacf.jpg",
     "site": "France 24",
     "title": "Indian wrestler who spearheaded protests banned for six months"
+   }
+  },
+  "https://www.france24.com/en/live-news/20261214-dozens-of-sea-turtles-wash-up-dead-on-philippine-shores": {
+   "checked": "2026-12-15T02:02:31Z",
+   "preview": {
+    "description": "Droves of sea turtles, some critically endangered, are washing up dead on the beaches of a central Philippine province, officials said Monday, raising concern about the health of the environmentally…",
+    "image": "https://s.france24.com/media/display/1fdd39da-f795-11f1-bfdd-af8654021c81/w:1280/p:16x9/3839e1326822bc6a5fac4f972b26f90fe23aad40.jpg",
+    "site": "France 24",
+    "title": "Dozens of sea turtles wash up dead on Philippine shores"
    }
   },
   "https://www.france24.com/en/middle-east/20261026-iran-talks-mecca-pact-nations-war": {
@@ -7687,6 +7748,11 @@
    "error": "disallowed by robots.txt",
    "fails": 3
   },
+  "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/": {
+   "checked": "2026-12-15T02:02:31Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
+  },
   "https://www.reuters.com/business/environment/five-children-among-seven-dead-eastern-syria-floods-2026-10-30/": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "disallowed by robots.txt",
@@ -7898,9 +7964,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/africa/thirteen-people-die-somalia-after-helicopter-crash-defence-ministry-says-2026-12-11/": {
-   "checked": "2026-12-12T22:24:52Z",
+   "checked": "2026-12-15T02:02:31Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/africa/us-imposes-sanctions-rwandas-ministry-defense-2026-10-28/": {
    "checked": "2026-11-23T18:24:10Z",
@@ -8333,9 +8399,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/new-giant-reserve-unveiled-protect-jaguar-habitat-brazil-2026-12-10/": {
-   "checked": "2026-12-13T21:52:22Z",
+   "checked": "2026-12-15T02:02:31Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/policeman-kills-knife-attacker-outside-israels-embassy-serbia-2026-10-28/": {
    "checked": "2026-11-23T18:24:10Z",
@@ -8357,10 +8423,15 @@
    "error": "disallowed by robots.txt",
    "fails": 3
   },
-  "https://www.reuters.com/world/separatist-moldovan-region-voting-new-leader-2026-12-13/": {
-   "checked": "2026-12-13T21:52:22Z",
+  "https://www.reuters.com/world/separatist-moldovan-region-elects-deputy-pm-new-leader-2026-12-14/": {
+   "checked": "2026-12-15T02:02:31Z",
    "error": "disallowed by robots.txt",
    "fails": 1
+  },
+  "https://www.reuters.com/world/separatist-moldovan-region-voting-new-leader-2026-12-13/": {
+   "checked": "2026-12-15T02:02:31Z",
+   "error": "disallowed by robots.txt",
+   "fails": 2
   },
   "https://www.reuters.com/world/swedish-parliament-vote-centre-party-leader-prime-minister-despite-gridlock-2026-10-29/": {
    "checked": "2026-11-23T18:24:10Z",
@@ -9733,6 +9804,15 @@
     "title": "Haiti retakes strategic facilities in offensive against gangs - UPI.com"
    },
    "via": "fallback"
+  },
+  "https://www.utenfilter.no/2026/12/14/muslimske-baciu-cosmin-pagrepet-etter-sveio-drapet/": {
+   "checked": "2026-12-15T02:02:31Z",
+   "preview": {
+    "description": "Dagbladet og noen få medier publiserte bildet av Cosmin, men nå er det slutt.",
+    "image": "https://www.utenfilter.no/wp-content/uploads/2026/12/Politiet-har-arrestert-Baciu-Cosmin-som-er-siktet-for-drapet-pa-Leif-Tore-Haukas.-Bilde-fra-politiet-og-Facebook.jpg",
+    "site": "utenfilter.no",
+    "title": "Muslimske Baciu Cosmin pågrepet etter Sveio-drapet"
+   }
   },
   "https://www.vanguardngr.com/2026/11/military-rescues-125-kidnap-victims-neutralises-eight-terrorists/": {
    "checked": "2026-11-19T19:33:46Z",

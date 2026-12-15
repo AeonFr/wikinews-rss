@@ -391,9 +391,15 @@
    "checked": "2026-12-08T18:41:59Z",
    "location": "Flemington Racecourse; Melbourne, Australia"
   },
-  "https://en.wikipedia.org/wiki/2026_Milwaukee_Islamic_Dawa_Center_shooting": {
-   "checked": "2026-12-11T23:41:54Z",
-   "location": "Islamic Dawa Center, Milwaukee, Wisconsin, US"
+  "https://en.wikipedia.org/wiki/2026_Milwaukee_mosque_shooting": {
+   "checked": "2026-12-15T02:02:31Z",
+   "location": "43°06′38″N 87°57′00″W﻿ / ﻿43.11056°N 87.95000°W; Milwaukee Islamic Dawah Center, Milwaukee, Wisconsin, US",
+   "map": {
+    "height": 200,
+    "url": "https://maps.wikimedia.org/img/osm-intl,15,43.110555555556,-87.95,250x200.png?lang=en&domain=en.wikipedia.org&title=2026_Milwaukee_mosque_shooting&groups=_80d52ee747334d042a48817a9536e58e94003422&parser=legacy",
+    "url2x": "https://maps.wikimedia.org/img/osm-intl,15,43.110555555556,-87.95,250x200@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Milwaukee_mosque_shooting&groups=_80d52ee747334d042a48817a9536e58e94003422&parser=legacy",
+    "width": 250
+   }
   },
   "https://en.wikipedia.org/wiki/2026_MotoGP_World_Championship": {
    "checked": "2026-12-07T00:20:45Z"
@@ -405,7 +411,7 @@
    "checked": "2026-12-12T13:13:11Z"
   },
   "https://en.wikipedia.org/wiki/2026_NHK_Trophy": {
-   "checked": "2026-11-27T16:46:58Z"
+   "checked": "2026-12-15T02:02:31Z"
   },
   "https://en.wikipedia.org/wiki/2026_Nepal%E2%80%93Tibet_floods": {
    "checked": "2026-12-04T09:44:16Z",
@@ -610,14 +616,14 @@
    "location": "Cuba"
   },
   "https://en.wikipedia.org/wiki/2026_United_States_naval_blockade_of_Iran": {
-   "checked": "2026-11-28T01:29:16Z",
+   "checked": "2026-12-15T02:02:31Z",
    "location": "Strait of Hormuz and Persian Gulf coast of Iran, Indo-Pacific region"
   },
   "https://en.wikipedia.org/wiki/2026_Uttarakhand_helicopter_crash": {
    "checked": "2026-12-12T13:20:17Z"
   },
   "https://en.wikipedia.org/wiki/2026_Victorian_state_election": {
-   "checked": "2026-11-28T01:29:16Z"
+   "checked": "2026-12-15T02:02:31Z"
   },
   "https://en.wikipedia.org/wiki/2026_WNBA_Finals": {
    "checked": "2026-12-12T13:20:17Z"
@@ -648,6 +654,9 @@
   },
   "https://en.wikipedia.org/wiki/2026_World_Series": {
    "checked": "2026-12-12T13:23:34Z"
+  },
+  "https://en.wikipedia.org/wiki/2026_Xiji_earthquake": {
+   "checked": "2026-12-15T02:02:31Z"
   },
   "https://en.wikipedia.org/wiki/2026_YellaWood_500": {
    "checked": "2026-12-12T13:59:34Z",
@@ -754,7 +763,7 @@
    "checked": "2026-12-12T13:20:17Z"
   },
   "https://en.wikipedia.org/wiki/Artificial_intelligence_industry_in_China": {
-   "checked": "2026-11-28T15:39:14Z"
+   "checked": "2026-12-15T02:02:31Z"
   },
   "https://en.wikipedia.org/wiki/Attacks_in_Russia_during_the_Russo-Ukrainian_war_(2022%E2%80%93present)": {
    "checked": "2026-12-12T14:40:00Z",
@@ -866,6 +875,9 @@
   "https://en.wikipedia.org/wiki/Chittagong_Hill_Tracts_conflict": {
    "checked": "2026-12-05T15:44:43Z",
    "location": "Chittagong Hill Tracts, Bangladesh"
+  },
+  "https://en.wikipedia.org/wiki/Cho_Hee-dae": {
+   "checked": "2026-12-15T02:02:31Z"
   },
   "https://en.wikipedia.org/wiki/Climate_change_in_the_United_Kingdom": {
    "checked": "2026-12-12T14:40:00Z"
@@ -1185,6 +1197,9 @@
   "https://en.wikipedia.org/wiki/Iranian_external_operations": {
    "checked": "2026-12-10T23:00:08Z"
   },
+  "https://en.wikipedia.org/wiki/Islamic_terrorism_in_Europe": {
+   "checked": "2026-12-15T02:02:31Z"
+  },
   "https://en.wikipedia.org/wiki/Islamist_insurgency_in_Niger": {
    "checked": "2026-12-07T00:20:45Z",
    "location": "Niger"
@@ -1299,7 +1314,7 @@
    "location": "Latin America and the Caribbean"
   },
   "https://en.wikipedia.org/wiki/Mexico%E2%80%93United_States_relations": {
-   "checked": "2026-11-28T01:29:16Z"
+   "checked": "2026-12-15T02:02:31Z"
   },
   "https://en.wikipedia.org/wiki/Michael_Caine": {
    "checked": "2026-12-02T02:55:17Z"
@@ -1508,6 +1523,9 @@
   "https://en.wikipedia.org/wiki/Terrorism_in_Kenya": {
    "checked": "2026-12-11T19:48:16Z",
    "location": "Kenya"
+  },
+  "https://en.wikipedia.org/wiki/Terrorism_in_Norway": {
+   "checked": "2026-12-15T02:02:31Z"
   },
   "https://en.wikipedia.org/wiki/The_Game_Awards_2026": {
    "checked": "2026-12-11T19:42:43Z"
