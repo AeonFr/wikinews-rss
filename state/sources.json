@@ -255,6 +255,14 @@
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
+  "https://apnews.com/article/bosnia-elect-prime-minister-dodik-serb-entity-487a6e6e78e87d1f121db618170d1aac": {
+   "apify_checked": "2026-12-16T17:22:32Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
+   "checked": "2026-12-16T17:22:32Z",
+   "error": "HTTP 403",
+   "fails": 1
+  },
   "https://apnews.com/article/bosnia-eufor-crash-helicopter-2eb085d8dcc0347ecd4f287d396091c4": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
@@ -292,15 +300,14 @@
    "via": "apify"
   },
   "https://apnews.com/article/britain-train-stabbings-williams-guilty-attempted-murder-4d8ae19ba73ed8b556417abd910812cf": {
-   "apify_checked": "2026-12-12T14:29:27Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
-   "checked": "2026-11-29T15:40:17Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T19:57:21Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-16T17:22:32Z",
+   "preview": {
+    "description": "A schizophrenic man has been found guilty of the attempted murders of 14 people over three separate incidents over a 24-hour period that culminated with the stabbing of 10 people on a high-speed London-bound train.",
+    "image": "https://dims.apnews.com/dims4/default/d875e4a/2147483647/strip/true/crop/5712x4284+0+0/resize/1200x900!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fb2%2Fcd%2F2a98a35b4c8ada63209e9a113f87%2F62ecff36708505509a91b446e6e1adce",
+    "site": "AP News",
+    "title": "Schizophrenic man found guilty of attempted murders of 14 people, including 10 on London-bound train"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/bulgaria-president-runoff-yotova-gyrov-radev-russia-cc540e5540a7a268da15aa72c5ec033e": {
    "checked": "2026-11-23T18:24:10Z",
@@ -559,15 +566,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/french-runners-chile-tarapaca-atacama-desert-geoglyph-shinzo-paris-15b5b2e3d115ef50d48cfe65ac2fd4f4": {
-   "apify_checked": "2026-12-16T02:27:13Z",
-   "apify_error": "apify no item (ABORTED)",
-   "apify_fails": 2,
-   "checked": "2026-12-05T15:44:43Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T19:48:16Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-16T17:22:32Z",
+   "preview": {
+    "description": "Fourteen French runners who climbed a protected ancient site in Chile to shoot an ad are walking free, but they’re banned from the country and must pay nearly $50,000 in compensation.",
+    "image": "https://dims.apnews.com/dims4/default/1c989e3/2147483647/strip/true/crop/2563x1709+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F1d%2F3b%2F799a6186984392fae489e546e2a8%2F7d5c8df42d5b43ef8201fa12445ac0f4",
+    "site": "AP News",
+    "title": "Chile frees French runners who trespassed at Indigenous monument, fines and bans them"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/gambia-election-bb0f65c7554772af2c37189d6b6f079f": {
    "checked": "2026-12-13T21:52:22Z",
@@ -699,15 +705,14 @@
    "via": "apify"
   },
   "https://apnews.com/article/indonesia-papua-military-separatist-insurgent-clashes-8db42b956da9c91183cb512b4b4fabbe": {
-   "apify_checked": "2026-12-16T02:27:13Z",
-   "apify_error": "apify no item (ABORTED)",
-   "apify_fails": 2,
-   "checked": "2026-12-05T15:44:43Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T19:48:16Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-16T17:22:32Z",
+   "preview": {
+    "description": "Violence across Indonesia’s Papua region has killed at least 17 people as tensions surged around the anniversary of Papua’s 1961 declaration of independence.",
+    "image": "https://dims.apnews.com/dims4/default/9103bda/2147483647/strip/true/crop/1080x720+0+0/resize/1080x720!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F1c%2F57%2Fec3144227a7082860bfb2c8e5b98%2Ffacaf36422eb4fd4858a01eb59d1a249",
+    "site": "AP News",
+    "title": "Violent clashes in Indonesia's Papua region after independence anniversary protests leave 17 dead"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/indonesia-prabowo-widodo-parliament-raka-943d5190d8b067e78798542813d91e45": {
    "checked": "2026-12-13T21:52:22Z",
@@ -737,16 +742,6 @@
    "fallback_checked": "2026-12-12T13:20:17Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
-  },
-  "https://apnews.com/article/jfk-airport-planes-collide-new-york-d8b5a120990f054a3068c2cf3c04264b": {
-   "checked": "2026-12-16T02:27:13Z",
-   "preview": {
-    "description": "Two airplanes made contact with each other on the ground at John F. Kennedy International Airport. Three people suffered non-life-threatening injuries.",
-    "image": "https://dims.apnews.com/dims4/default/0d11840/2147483647/strip/true/crop/3000x2000+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F19%2Fa1%2F4217f9e78a110151547b67c3dd7d%2F46f4cfa00fb8449c8539ce92841d1248",
-    "site": "AP News",
-    "title": "2 planes clip tails on the ground at New York's JFK Airport, injuring 3"
-   },
-   "via": "apify"
   },
   "https://apnews.com/article/jordan-gunmen-greek-orthodox-church-deaths-karak-19599ce75b9ab6749a1e1bf2ff66f2ab": {
    "checked": "2026-11-24T17:54:20Z",
@@ -787,15 +782,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/kenya-cult-leader-paul-mackenzie-conviction-e4024cd1ff2e2ddce24b89ee0756b2c4": {
-   "apify_checked": "2026-12-12T14:29:27Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
-   "checked": "2026-11-29T15:40:17Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T19:57:21Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-16T17:22:32Z",
+   "preview": {
+    "description": "Jailed Kenyan cult leader Paul Mackenzie has been found guilty of assault and cruelty to children in a new case.",
+    "image": "https://dims.apnews.com/dims4/default/f12f88e/2147483647/strip/true/crop/5000x3333+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fc0%2Fee%2F6568ae2f9dc77e7fa0ed3fbec938%2Fa5cbd79df83f469da3c581fc23507ca7",
+    "site": "AP News",
+    "title": "Kenya cult leader found guilty of new assault and cruelty charges"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/marc-marquez-motogp-99638bd5dcc6a86106edba209851ad8f": {
    "apify_checked": "2026-12-12T14:40:00Z",
@@ -966,9 +960,9 @@
    "via": "apify"
   },
   "https://apnews.com/article/pakistan-building-collapse-karachi-933e70b96f643eff9964b1001d6643e4": {
-   "apify_checked": "2026-12-12T14:29:27Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
+   "apify_checked": "2026-12-16T17:22:32Z",
+   "apify_error": "apify no item (ABORTED)",
+   "apify_fails": 2,
    "checked": "2026-12-02T02:55:17Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1119,9 +1113,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142": {
-   "apify_checked": "2026-12-16T02:27:13Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
+   "apify_checked": "2026-12-16T17:22:32Z",
+   "apify_error": "apify no item (ABORTED)",
+   "apify_fails": 2,
    "checked": "2026-12-16T02:27:13Z",
    "error": "HTTP 403",
    "fails": 1
@@ -1178,9 +1172,9 @@
    "via": "apify"
   },
   "https://apnews.com/article/russia-ukraine-war-us-sanctions-oil-lukoil-8d5df1befb2ebb2a0ce4f6b259fcdf14": {
-   "apify_checked": "2026-12-12T14:29:27Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
+   "apify_checked": "2026-12-16T17:22:32Z",
+   "apify_error": "apify no item (ABORTED)",
+   "apify_fails": 2,
    "checked": "2026-11-29T15:40:17Z",
    "error": "HTTP 403",
    "fails": 3,
@@ -1266,15 +1260,14 @@
    "via": "apify"
   },
   "https://apnews.com/article/serbia-presidential-election-students-vucic-b069d30d098006f9d4ed21e6b82731c4": {
-   "apify_checked": "2026-12-12T14:29:27Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
-   "checked": "2026-11-29T15:40:17Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T19:57:21Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-16T17:22:32Z",
+   "preview": {
+    "description": "Serbia's Parliament speaker has set an early presidential election for December 27. It follows former President Aleksandar Vucic's resignation in September after a failed bid to become prime minister.",
+    "image": "https://dims.apnews.com/dims4/default/a7e6a9d/2147483647/strip/true/crop/5055x3370+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F27%2F53%2Fa33decf1fde6a3138c812677c258%2F410ae2709cca40a2b7be92517505994e",
+    "site": "AP News",
+    "title": "Serbia sets presidential election for Dec. 27 after students won parliamentary vote"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/somalia-baidoa-clashes-south-west-state-3f9ac1de3b8a7dc8ef6d35a648807776": {
    "checked": "2026-12-15T02:02:31Z",
@@ -1337,15 +1330,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c": {
-   "apify_checked": "2026-12-16T02:27:13Z",
-   "apify_error": "apify no item (ABORTED)",
-   "apify_fails": 2,
-   "checked": "2026-12-03T07:43:13Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T19:57:21Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-16T17:22:32Z",
+   "preview": {
+    "description": "Conservative and far-right parties are poised to end Pedro Sánchez’s eight-year tenure as Spain’s prime minister after scoring a victory in national elections, joining a wider European trend toward demands for tighter immigration restrictions.",
+    "image": "https://dims.apnews.com/dims4/default/86a8fdf/2147483647/strip/true/crop/6000x4000+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F87%2Fdc%2Feee0c3038f965078ee348c17bfd9%2F22a23304e0584b92b46df84dbc00969d",
+    "site": "AP News",
+    "title": "Conservative and far-right parties win Spain’s national election, defeating Sánchez"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/spain-police-killed-explosive-e16086184fbee0e74f9e4b8e9992e075": {
    "apify_checked": "2026-12-12T22:24:52Z",
@@ -1395,15 +1387,14 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/thailand-bangkok-explosion-oil-facility-e8098146bfb994dffc14448b1027c5d1": {
-   "apify_checked": "2026-12-12T14:29:27Z",
-   "apify_error": "apify no item (SUCCEEDED)",
-   "apify_fails": 1,
-   "checked": "2026-11-29T15:40:17Z",
-   "error": "HTTP 403",
-   "fails": 3,
-   "fallback_checked": "2026-12-11T19:57:21Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
+   "checked": "2026-12-16T17:22:32Z",
+   "preview": {
+    "description": "An explosion and fire at a major oil facility in Bangkok injures at least nine people and forces nearby residents to evacuate briefly.",
+    "image": "https://dims.apnews.com/dims4/default/c3ad7ee/2147483647/strip/true/crop/5000x3334+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fbe%2Fa3%2Ff074413fce90d6079a2d4b696a14%2F69606f2824ba4c5aa2d579368a2b4b3a",
+    "site": "AP News",
+    "title": "At least 9 injured by large explosion and fire at major oil facility in Bangkok"
+   },
+   "via": "apify"
   },
   "https://apnews.com/article/thailand-eurovision-asia-2026-carmelle-winner-099ca558c4638949e637d3a8f8061d6d": {
    "checked": "2026-12-12T17:04:57Z",
@@ -1528,6 +1519,14 @@
     "title": "Airstrikes kill more than 2 dozen people near Yemen's capital, Houthis say"
    },
    "via": "apify"
+  },
+  "https://apnews.com/article/zimbabwe-mine-collapse-death-toll-rises-8d445854dc8bd03bdad37d6d7dcca7f1": {
+   "apify_checked": "2026-12-16T17:22:32Z",
+   "apify_error": "apify no item (SUCCEEDED)",
+   "apify_fails": 1,
+   "checked": "2026-12-16T17:22:32Z",
+   "error": "HTTP 403",
+   "fails": 1
   },
   "https://apnews.com/live/trump-congress-midterm-elections-politics-news-updates-11-11-2026": {
    "checked": "2026-12-12T17:04:57Z",
@@ -2347,6 +2346,15 @@
     "title": "Russian attacks across Ukraine kill 27, injure 127 over past day as 'horrific attack' strikes Dnipro train station"
    }
   },
+  "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/": {
+   "checked": "2026-12-16T17:22:32Z",
+   "preview": {
+    "description": "President Volodymyr Zelensky condemned Russia's attack as U.S. envoys Steve Witkoff and Jared Kushner head to Ukraine's border with Belarus for Kyiv and Moscow's prisoner exchange.",
+    "image": "https://assets.kyivindependent.com/content/images/2026/12/24840_20261216-083838.jpg",
+    "site": "The Kyiv Independent",
+    "title": "Russian ballistic missile attack kills 7, injures another 20, including 4 children in Kyiv as prisoner exchange underway"
+   }
+  },
   "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/": {
    "checked": "2026-12-03T07:43:13Z",
    "preview": {
@@ -3107,6 +3115,16 @@
     "image": "https://od2-image-api.abs-cbn.com/prod/20261130091132/a766bf9649244ad0d88a2e7338a7c8063f9a51c9bfd03767c30f8438aade3f7f.jpg?w=1200&h=800",
     "site": "ABS-CBN",
     "title": "Duterte pleads not guilty at start of ICC trial | ABS-CBN News"
+   },
+   "via": "fallback"
+  },
+  "https://www.abs-cbn.com/news/regions/2026/12/15/sea-turtle-death-toll-in-romblon-rises-to-143-congress-moves-to-probe-mass-mortality-2144": {
+   "checked": "2026-12-16T17:22:32Z",
+   "preview": {
+    "description": "The number of dead sea turtles recovered in Romblon has risen to 143, as marine wildlife conservationists continue investigating the cause of the unusual mass mortality.",
+    "image": "https://od2-image-api.abs-cbn.com/prod/20261215131244/9b493d4358f87443ff53cb7415768891b15de91440106edd110a80ce7494958d.jpg?w=1200&h=800",
+    "site": "ABS-CBN",
+    "title": "Sea turtle death toll in Romblon rises to 143; Congress moves to probe mass mortality | ABS-CBN News"
    },
    "via": "fallback"
   },
@@ -3898,6 +3916,14 @@
    },
    "via": "fallback"
   },
+  "https://www.aftenposten.no/norge/i/QrxxW8/leif-tore-haukaas-62-ble-drept-i-sveio-bekrefter-politiet/": {
+   "checked": "2026-12-16T17:22:32Z",
+   "preview": {
+    "description": "Den drepte satt i kommunestyret i Sveio for Frp.",
+    "image": "https://premium.vgc.no/v2/images/c3102255-abb3-3774-ac1c-a63c8e1cd499?fit=crop&format=auto&h=674&w=1109&s=f14617d13b0e4648df9deb9eb6cd4146d05638ab",
+    "title": "Leif Tore Haukås (62) ble drept i Sveio, bekrefter politiet"
+   }
+  },
   "https://www.al-monitor.com/originals/2026/11/pif-aramco-strikes-hit-heart-saudi-arabias-economic-overhaul": {
    "checked": "2026-11-20T15:34:54Z",
    "preview": {
@@ -4526,6 +4552,24 @@
     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1ced59595d-1797057881.jpg?resize=1920%2C1440",
     "site": "Al Jazeera",
     "title": "Pregnant woman and husband among six killed in Israeli attacks on Gaza"
+   }
+  },
+  "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18": {
+   "checked": "2026-12-16T17:22:32Z",
+   "preview": {
+    "description": "Rescue efforts have been slowed by toxic gases, heat and debris, as hope fades for survivors.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-16T052050Z_752523834_RC2S8PAM6TOH_RTRMADP_3_INDIA-BLAST-MINE-1797401476.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "India coal mine blast death toll rises to 18"
+   }
+  },
+  "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians": {
+   "checked": "2026-12-16T17:22:32Z",
+   "preview": {
+    "description": "The shooting comes less than two weeks after separatists attacked a major mining project in the mineral-rich province.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b21d48c0db0-1797379212.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians"
    }
   },
   "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement": {
@@ -8099,6 +8143,11 @@
    "error": "disallowed by robots.txt",
    "fails": 3
   },
+  "https://www.reuters.com/world/americas/dominica-heads-polls-skerrit-looks-extend-22-year-premiership-2026-12-16/": {
+   "checked": "2026-12-16T17:22:32Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
+  },
   "https://www.reuters.com/world/americas/el-salvador-says-haiti-gangs-holding-4-force-members-hostage-announces-new-2026-10-21/": {
    "checked": "2026-11-25T02:34:34Z",
    "error": "disallowed by robots.txt",
@@ -8193,6 +8242,11 @@
    "checked": "2026-11-22T10:14:34Z",
    "error": "disallowed by robots.txt",
    "fails": 3
+  },
+  "https://www.reuters.com/world/asia-pacific/india-coal-mine-blast-death-toll-rises-8-army-joins-rescue-effort-2026-12-16/": {
+   "checked": "2026-12-16T17:22:32Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
   },
   "https://www.reuters.com/world/asia-pacific/indonesia-says-24-killed-factory-blaze-rescuers-search-dozens-missing-2026-11-23/": {
    "checked": "2026-11-26T17:01:50Z",
@@ -8399,11 +8453,6 @@
    "error": "disallowed by robots.txt",
    "fails": 3
   },
-  "https://www.reuters.com/world/india/least-50-remain-trapped-indian-coal-mine-after-sunday-explosion-2026-12-15/": {
-   "checked": "2026-12-16T02:27:13Z",
-   "error": "disallowed by robots.txt",
-   "fails": 1
-  },
   "https://www.reuters.com/world/india/one-indian-killed-attack-ship-near-oman-indian-foreign-ministry-says-2026-11-03/": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "disallowed by robots.txt",
@@ -8423,6 +8472,11 @@
    "checked": "2026-12-09T21:16:34Z",
    "error": "disallowed by robots.txt",
    "fails": 3
+  },
+  "https://www.reuters.com/world/kyiv-mayor-says-four-killed-three-injured-russian-attack-capital-2026-12-15/": {
+   "checked": "2026-12-16T17:22:32Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
   },
   "https://www.reuters.com/world/least-300-italian-schools-evacuated-after-email-bomb-alerts-2026-11-11/": {
    "checked": "2026-11-22T10:14:34Z",
@@ -9123,6 +9177,15 @@
     "title": "Garment workers stage fresh protest in Gazipur, attempt to block Dhaka-Mymensingh highway"
    }
   },
+  "https://www.tbsnews.net/bangladesh/least-15-workers-injured-armed-attack-bandarbans-lama-1634976": {
+   "checked": "2026-12-16T17:22:32Z",
+   "preview": {
+    "description": "Road construction work has been temporarily suspended following the attack, which triggered panic in the area.",
+    "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/16/bandarban_lama_workers_attack.jpg",
+    "site": "The Business Standard",
+    "title": "At least 15 workers injured in armed attack in Bandarban's Lama"
+   }
+  },
   "https://www.tbsnews.net/bangladesh/least-20-injured-clash-between-two-al-factions-gopalganj-1612076": {
    "checked": "2026-11-24T17:54:20Z",
    "preview": {
@@ -9380,6 +9443,15 @@
     "title": "Gopalganj's Tungipara Police Station set on fire following arrests of Awami League activists"
    }
   },
+  "https://www.thedailystar.net/news/crime-justice/news/man-killed-clash-habiganj-4359136": {
+   "checked": "2026-12-16T17:22:32Z",
+   "preview": {
+    "description": "Two injured; clash erupts over local dominance",
+    "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-06/habiganj_map.jpg",
+    "site": "The Daily Star",
+    "title": "Man killed in clash in Habiganj"
+   }
+  },
   "https://www.thedailystar.net/news/crime-justice/news/muhammad-yunuss-ancestral-home-set-fire-chattogram-4327776": {
    "checked": "2026-11-19T19:33:46Z",
    "preview": {
@@ -9432,6 +9504,15 @@
     "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/factory%20closed%20%281%29_0.jpg",
     "site": "The Daily Star",
     "title": "140 garment factories closed in Gazipur, Savar, Ashulia amid wage protests"
+   }
+  },
+  "https://www.thedailystar.net/news/news/another-man-dies-after-mosque-committee-control-dispute-habiganj-4362371": {
+   "checked": "2026-12-16T17:22:32Z",
+   "preview": {
+    "description": "Death toll rises to two; police deploy additional forces as latest death triggers further attacks, vandalism and arson in the area",
+    "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-06/habiganj_map.jpg",
+    "site": "The Daily Star",
+    "title": "Another man dies after mosque committee control dispute in Habiganj"
    }
   },
   "https://www.thedailystar.net/news/news/bgb-deploys-101-platoons-dhaka-7-districts-4331806": {
@@ -9612,6 +9693,15 @@
     "image": "https://i.guim.co.uk/img/media/5988d7ddcc73c1dddca7f0d330ee2d523648a57a/1183_0_6827_5464/master/6827.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=95042df6a5e99cce15a43e1023e3bd22",
     "site": "the Guardian",
     "title": "‘A new record for entertainment’: Grand Theft Auto VI sales hit $3.8bn on first day of release, developer says"
+   }
+  },
+  "https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham?googsrc=ai-uk": {
+   "checked": "2026-12-16T17:22:32Z",
+   "preview": {
+    "description": "Prime minister says cost of licence fee will be reduced from £180 but will now become universal",
+    "image": "https://i.guim.co.uk/img/media/424a8f8a490c3ee137cb54cc2f77670940e1e2cd/891_674_3074_2459/master/3074.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d364393cfa60b236ec2787842615549f",
+    "site": "the Guardian",
+    "title": "BBC to be funded by £150 fee for all households"
    }
   },
   "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham": {
@@ -10016,6 +10106,15 @@
     "image": "https://s.yimg.com/lo/mysterio/api/ca46a9e0d3ca7be5a896901fb279d1c86f104fca473e3fefaaa96f594d92707e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdpa_international_526%2F4cd446efb3eb510451f6e62270fbd741.jpg",
     "site": "Yahoo News",
     "title": "Brazil votes in tight run-off between Lula and Flávio Bolsonaro"
+   }
+  },
+  "https://www.ynetnews.com/article/hyej11xez7g": {
+   "checked": "2026-12-16T17:22:32Z",
+   "preview": {
+    "description": "A preliminary IDF investigation found that an artillery shell veered off course and struck a UN post near Mount Hermon; Eisenkot ordered a thorough investigation, Lapid conveyed condolences to Nepal and Syria condemned the strike",
+    "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/03/26/H1lVLipMsbe/H1lVLipMsbe_0_313_3000_1688_0_large.jpg",
+    "site": "ynetglobal",
+    "title": "Israeli artillery fire accidentally kills 3 Nepalese UN peacekeepers, wounds 8 in Syria"
    }
   },
   "https://www.ynetnews.com/article/s1l00peuhgl": {
