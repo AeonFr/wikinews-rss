@@ -48,6 +48,24 @@
     "title": "Iran war updates: Another tanker ‘on fire’ after hitting mine in Hormuz"
    }
   },
+  "https://aje.news/5xvref?update=5252207": {
+   "checked": "2026-12-17T00:17:00Z",
+   "preview": {
+    "description": "These were the updates on the US-Israel war on Iran from Wednesday, December 16, 2026.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS-1-1797451987.jpg?resize=1200%2C630",
+    "site": "Al Jazeera",
+    "title": "Iran war updates: Tanker hit, sinks off Djibouti; Saudi power plant struck"
+   }
+  },
+  "https://aje.news/5xvref?update=5252276": {
+   "checked": "2026-12-17T00:17:00Z",
+   "preview": {
+    "description": "These were the updates on the US-Israel war on Iran from Wednesday, December 16, 2026.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS-1-1797451987.jpg?resize=1200%2C630",
+    "site": "Al Jazeera",
+    "title": "Iran war updates: Tanker hit, sinks off Djibouti; Saudi power plant struck"
+   }
+  },
   "https://aje.news/kmds9h?update=5230940": {
    "checked": "2026-12-10T23:00:08Z",
    "preview": {
@@ -2373,6 +2391,15 @@
     "title": "Ukraine war latest: Ukraine, Russia agree to local ceasefire for Russian-occupied Oleshky, mediated by Melania Trump"
    }
   },
+  "https://m-en.yna.co.kr/view/AEN20261216002551320": {
+   "checked": "2026-12-17T00:17:00Z",
+   "preview": {
+    "description": "(ATTN: UPDATES with Hanjin Group chairman's remarks in paras 5-6)By Kim Eun-jung SE...",
+    "image": "https://img9.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121514470001300_P4.jpg",
+    "site": "Yonhap News Agency",
+    "title": "(LEAD) Korean Air launches integrated airline after Asiana merger | Yonhap News Agency"
+   }
+  },
   "https://macaubusiness.com/us-imposes-terrorist-designations-on-three-guatemala-groups/": {
    "checked": "2026-11-19T19:33:46Z",
    "preview": {
@@ -3354,6 +3381,16 @@
    "fallback_error": "iframely origin.http.404",
    "fallback_fails": 2
   },
+  "https://www.afp.com/en/cuba-pardons-over-700-prisoners-including-political-detainees": {
+   "checked": "2026-12-17T00:17:00Z",
+   "preview": {
+    "description": "The Cuban government has announced a presidential pardon for 709 prisoners that included more than a dozen political detainees, a...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/49e7d2cc6d49259819bac5e44569a55b-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "Cuba pardons over 700 prisoners, including political detainees"
+   },
+   "via": "fallback"
+  },
   "https://www.afp.com/en/denmarks-antonsen-chinas-wang-win-season-ending-badminton-titles": {
    "checked": "2026-12-13T21:52:22Z",
    "preview": {
@@ -3391,6 +3428,16 @@
     "image": "https://www.afp.com/sites/default/files/afp-stories/368cbe8dc143ce92d7018a8a456c6a73-0-hi.jpg",
     "site": "AFP.com",
     "title": "Two children among eight killed in New York building collapse"
+   },
+   "via": "fallback"
+  },
+  "https://www.afp.com/en/five-die-kenya-after-eating-anthrax-infected-hippo-meat": {
+   "checked": "2026-12-17T00:17:00Z",
+   "preview": {
+    "description": "At least five people have died after eating hippopotamus meat contaminated with anthrax in Kenya's coastal Kilifi county...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/cf2aeaa2cbe08a9c67db0ba28b02e294-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "Five die in Kenya after eating anthrax-infected hippo meat"
    },
    "via": "fallback"
   },
@@ -5356,6 +5403,16 @@
    },
    "via": "fallback"
   },
+  "https://www.bloomberg.com/news/articles/2026-12-16/fire-erupts-at-lyondellbasell-chemical-plant-in-texas": {
+   "checked": "2026-12-17T00:17:00Z",
+   "preview": {
+    "description": "A fire broke out at LyondellBasell Industries NV’s petrochemical complex in Channelview, Texas, sending a plume of black smoke over the area and prompting a shelter-in-place and school closures.",
+    "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iEk6mr9uj6OE/v1/1200x800.jpg",
+    "site": "Bloomberg",
+    "title": "Houston Fire: Fire Erupts at LyondellBasell Petrochemical Complex in Channelview"
+   },
+   "via": "fallback"
+  },
   "https://www.bssnews.net/district/445828": {
    "checked": "2026-12-11T23:41:54Z",
    "preview": {
@@ -6947,6 +7004,15 @@
     "image": "https://s.france24.com/media/display/61c25150-f880-11f1-ae23-07b856fc7ae5/w:1280/p:16x9/109c2db7be2aa59d09c4a3d1734b6435e08b3b18.jpg",
     "site": "France 24",
     "title": "Malawi's first rare earth mine begins production"
+   }
+  },
+  "https://www.france24.com/en/live-news/20261216-eu-india-formally-sign-mother-of-all-trade-deals": {
+   "checked": "2026-12-17T00:17:00Z",
+   "preview": {
+    "description": "The European Union and India on Wednesday formally signed a huge trade deal to create a market of two billion people, sealed early this year after two decades of negotiations.",
+    "image": "https://s.france24.com/media/display/c99fe9aa-f96a-11f1-b021-216aed18483f/w:1280/p:16x9/19d7ce111a433915c58f08ad3353f729cf790195.jpg",
+    "site": "France 24",
+    "title": "EU, India formally sign 'mother of all' trade deals"
    }
   },
   "https://www.france24.com/en/middle-east/20261026-iran-talks-mecca-pact-nations-war": {
@@ -9720,6 +9786,15 @@
     "image": "https://i.guim.co.uk/img/media/0a9da51e8c0348dd2a50b4ad815e8822e9e88e9e/732_1298_2154_1723/master/2154.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c67ef9cd3614e9bae06bb48434de192d",
     "site": "the Guardian",
     "title": "Two children and a police officer killed in New Jersey shooting spree"
+   }
+  },
+  "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder": {
+   "checked": "2026-12-17T00:17:00Z",
+   "preview": {
+    "description": "Charges against Jesus Ochoa, a Customs and Border Protection agent, come nearly a year after Pretti was killed",
+    "image": "https://i.guim.co.uk/img/media/0ee2ad912ebacdb1a799cbb501be384b7efb3f51/250_0_2500_2000/master/2500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8dfb5040f534de20cfec99462661f4e4",
+    "site": "the Guardian",
+    "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti"
    }
   },
   "https://www.theguardian.com/us-news/2026/nov/02/what-are-midterm-elections": {

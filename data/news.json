@@ -6,6 +6,109 @@
  "retention_days": 183,
  "stories": [
   {
+   "article": null,
+   "categories": [
+    "Business and economy"
+   ],
+   "group": "2026-12-17-354590a16ceb",
+   "headlines": [
+    {
+     "category": "Business and economy",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Asiana_Airlines\">Asiana Airlines</a> merges with <a href=\"https://en.wikipedia.org/wiki/Korean_Air\">Korean Air</a> after taking its final flight.",
+     "id": "2026-12-17-354590a16ceb",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
+      "title": "Portal:Current events/2026 December 17",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     "sources": [
+      {
+       "name": "Yonhap",
+       "url": "https://m-en.yna.co.kr/view/AEN20261216002551320"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-17-354590a16ceb",
+   "image": {
+    "link": "https://m-en.yna.co.kr/view/AEN20261216002551320",
+    "source": "Yonhap",
+    "url": "https://img9.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121514470001300_P4.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-17T00:17:00Z",
+   "title": "Asiana Airlines merges with Korean Air after taking its final flight."
+  },
+  {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-16-fb62a44374f2",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Four <a href=\"https://en.wikipedia.org/wiki/Nepal\">Nepalese</a> <a href=\"https://en.wikipedia.org/wiki/United_Nations\">United Nations</a> (UN) <a href=\"https://en.wikipedia.org/wiki/United_Nations_peacekeeping\">peacekeepers</a> are killed and 15 are wounded after an <a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> <a href=\"https://en.wikipedia.org/wiki/Artillery\">artillery shell</a> strikes a UN post near <a href=\"https://en.wikipedia.org/wiki/Mount_Hermon\">Mount Hermon</a>.",
+     "id": "2026-12-16-fb62a44374f2",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_16&action=history",
+      "title": "Portal:Current events/2026 December 16",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     "sources": [
+      {
+       "name": "Ynet News",
+       "url": "https://www.ynetnews.com/article/hyej11xez7g"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Israeli invasion of Syria",
+       "links": [
+        {
+         "label": "Israeli invasion of Syria",
+         "url": "https://en.wikipedia.org/wiki/Israeli_invasion_of_Syria_(2024%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Israeli_invasion_of_Syria_(2024%E2%80%93present)"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-16-fb62a44374f2",
+   "image": {
+    "link": "https://www.ynetnews.com/article/hyej11xez7g",
+    "source": "Ynet News",
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/03/26/H1lVLipMsbe/H1lVLipMsbe_0_313_3000_1688_0_large.jpg"
+   },
+   "more_articles": [
+    {
+     "extract": "Following the fall of the Assad regime on 8 December 2024, Israel invaded the demilitarized buffer zone in southwestern Syria (adjacent to the Israeli-occupied Golan Heights) and has continued to occupy it. Israel also carried out an airstrike campaign to cripple the Syrian Armed Forces, and demanded that it stay out of southern Syria.",
+     "location": "Quneitra and Daraa governorates, Syria",
+     "title": "Israeli invasion of Syria (2024–present)",
+     "url": "https://en.wikipedia.org/wiki/Israeli_invasion_of_Syria_(2024%E2%80%93present)"
+    }
+   ],
+   "pub_date": "2026-12-16T17:22:32Z",
+   "title": "Israeli invasion of Syria: Four Nepalese United Nations (UN) peacekeepers are killed and 15 are wounded after an Israeli artillery shell strikes a UN post near Mount Hermon."
+  },
+  {
    "article": {
     "extract": "The insurgency in the Chittagong Hill Tracts (Bengali: পার্বত্য চট্টগ্রামে বিদ্রোহ), also known as the Chittagong Hill Tracts conflict (Bengali: পার্বত্য চট্টগ্রাম যুদ্ধ), refers to a political and armed conflict that has occurred in Bangladesh in two phases. The first phase took place from 1977 to 1997 between the government of Bangladesh and the Parbatya Chattagram Jana Samhati Samiti (United People's Party of the Chittagong Hill Tracts) and its armed wing, the Shanti Bahini, over the issue of autonomy and the land rights of Jumma people, mainly for Chakma people and the other ethnic minority of Chittagong Hill Tracts.",
     "location": "Chittagong Hill Tracts, Bangladesh",
@@ -55,57 +158,6 @@
    "more_articles": [],
    "pub_date": "2026-12-16T17:22:32Z",
    "title": "Chittagong Hill Tracts conflict: At least 15 workers are injured after an armed group attacks a road construction site in Lama Upazila, Bandarban District, Bangladesh."
-  },
-  {
-   "article": {
-    "extract": "Following the fall of the Assad regime on 8 December 2024, Israel invaded the demilitarized buffer zone in southwestern Syria (adjacent to the Israeli-occupied Golan Heights) and has continued to occupy it. Israel also carried out an airstrike campaign to cripple the Syrian Armed Forces, and demanded that it stay out of southern Syria.",
-    "location": "Quneitra and Daraa governorates, Syria",
-    "title": "Israeli invasion of Syria (2024–present)",
-    "url": "https://en.wikipedia.org/wiki/Israeli_invasion_of_Syria_(2024%E2%80%93present)"
-   },
-   "categories": [
-    "Armed conflicts and attacks"
-   ],
-   "group": "2026-12-16-fb62a44374f2",
-   "headlines": [
-    {
-     "category": "Armed conflicts and attacks",
-     "html": "Two <a href=\"https://en.wikipedia.org/wiki/Nepal\">Nepalese</a> <a href=\"https://en.wikipedia.org/wiki/United_Nations\">United Nations</a> (UN) <a href=\"https://en.wikipedia.org/wiki/United_Nations_peacekeeping\">peacekeepers</a> are killed and 15 are wounded after <a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> <a href=\"https://en.wikipedia.org/wiki/Artillery\">artillery fire</a> accidentally strikes a UN post near <a href=\"https://en.wikipedia.org/wiki/Mount_Hermon\">Mount Hermon</a>.",
-     "id": "2026-12-16-fb62a44374f2",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_16&action=history",
-      "title": "Portal:Current events/2026 December 16",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
-     },
-     "sources": [
-      {
-       "name": "Ynet News",
-       "url": "https://www.ynetnews.com/article/hyej11xez7g"
-      }
-     ],
-     "topics": [
-      {
-       "label": "Israeli invasion of Syria",
-       "links": [
-        {
-         "label": "Israeli invasion of Syria",
-         "url": "https://en.wikipedia.org/wiki/Israeli_invasion_of_Syria_(2024%E2%80%93present)"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/Israeli_invasion_of_Syria_(2024%E2%80%93present)"
-      }
-     ]
-    }
-   ],
-   "id": "2026-12-16-fb62a44374f2",
-   "image": {
-    "link": "https://www.ynetnews.com/article/hyej11xez7g",
-    "source": "Ynet News",
-    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/03/26/H1lVLipMsbe/H1lVLipMsbe_0_313_3000_1688_0_large.jpg"
-   },
-   "more_articles": [],
-   "pub_date": "2026-12-16T17:22:32Z",
-   "title": "Israeli invasion of Syria: Two Nepalese United Nations (UN) peacekeepers are killed and 15 are wounded after Israeli artillery fire accidentally strikes a UN post near Mount Hermon."
   },
   {
    "article": {
@@ -171,7 +223,7 @@
    "headlines": [
     {
      "category": "Business and economy",
-     "html": "The <a href=\"https://en.wikipedia.org/wiki/Government_of_the_United_Kingdom\">British government</a> annnounces that the <a href=\"https://en.wikipedia.org/wiki/Pound_sterling\">£</a>180 <a href=\"https://en.wikipedia.org/wiki/Television_licence\">television licence</a> fee will be replaced with a universal £150 levy on all households, whether they own a <a href=\"https://en.wikipedia.org/wiki/Television\">television</a> or not. The new fee, to be brought in from <a href=\"https://en.wikipedia.org/wiki/2028\">2028</a>, will be known as the \"National Media Licence\", according to <a href=\"https://en.wikipedia.org/wiki/Secretary_of_State_for_Digital,_Culture,_Media_and_Sport\">culture secretary</a> <a href=\"https://en.wikipedia.org/wiki/Lisa_Nandy\">Lisa Nandy</a>.",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Government_of_the_United_Kingdom\">British government</a> announces that the <a href=\"https://en.wikipedia.org/wiki/Pound_sterling\">£</a>180 <a href=\"https://en.wikipedia.org/wiki/Television_licence\">television licence</a> fee will be replaced with a universal £150 levy on all households, whether they own a <a href=\"https://en.wikipedia.org/wiki/Television\">television</a> or not. The new fee, to be brought in from 2028, will be known as the \"National Media Licence\", according to <a href=\"https://en.wikipedia.org/wiki/Secretary_of_State_for_Digital,_Culture,_Media_and_Sport\">culture secretary</a> <a href=\"https://en.wikipedia.org/wiki/Lisa_Nandy\">Lisa Nandy</a>.",
      "id": "2026-12-16-873ca8a06add",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_16&action=history",
@@ -206,7 +258,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-16T17:22:32Z",
-   "title": "Television licensing in the United Kingdom: The British government annnounces that the £180 television licence fee will be replaced with a universal £150 levy on all households, whether they own a television or not."
+   "title": "Television licensing in the United Kingdom: The British government announces that the £180 television licence fee will be replaced with a universal £150 levy on all households, whether they own a television or not."
   },
   {
    "article": null,
@@ -275,7 +327,7 @@
   },
   {
    "article": {
-    "extract": "General elections are being held in Dominica on 16 December 2026. The election will be contested by Dominica Labour Party (DLP), United Workers' Party (UWP), Team Unity Dominica (TUD), and independent candidates.",
+    "extract": "General elections were held in Dominica on 16 December 2026. The election was contested by Dominica Labour Party (DLP), United Workers' Party (UWP), Team Unity Dominica (TUD), and independent candidates.",
     "title": "2026 Dominican general election",
     "url": "https://en.wikipedia.org/wiki/2026_Dominican_general_election"
    },
@@ -286,7 +338,7 @@
    "headlines": [
     {
      "category": "Politics and elections",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Dominica\">Dominicans</a> vote to elect 21 members of the <a href=\"https://en.wikipedia.org/wiki/House_of_Assembly_of_Dominica\">House of Assembly</a>. Incumbent <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Dominica\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Roosevelt_Skerrit\">Roosevelt Skerrit</a> is running for a sixth consecutive term in office under <a href=\"https://en.wikipedia.org/wiki/Dominica_Labour_Party\">Labour</a>.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Dominica\">Dominicans</a> vote to elect 21 members of the <a href=\"https://en.wikipedia.org/wiki/House_of_Assembly_of_Dominica\">House of Assembly</a>. Incumbent <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Dominica\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Roosevelt_Skerrit\">Roosevelt Skerrit</a> is running for a seventh term in office, while also seeking a sixth consecutive <a href=\"https://en.wikipedia.org/wiki/Dominica_Labour_Party\">Labour</a> election victory.",
      "id": "2026-12-16-892d184286b2",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_16&action=history",
@@ -395,6 +447,290 @@
   },
   {
    "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-16-fb62a44374f2",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Iran\">Iran</a>'s <a href=\"https://en.wikipedia.org/wiki/Islamic_Revolutionary_Guard_Corps_Navy\">Islamic Revolutionary Guard Corps Navy</a> says that four <a href=\"https://en.wikipedia.org/wiki/Tanker_(ship)\">tankers</a> experienced explosions in the <a href=\"https://en.wikipedia.org/wiki/Strait_of_Hormuz\">Strait of Hormuz</a> after hitting <a href=\"https://en.wikipedia.org/wiki/Naval_mine\">naval mines</a>.",
+     "id": "2026-12-16-10f2741bb05a",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_16&action=history",
+      "title": "Portal:Current events/2026 December 16",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://aje.news/5xvref?update=5252207"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "2026 Iran war",
+       "links": [
+        {
+         "label": "2026 Iran war",
+         "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+      },
+      {
+       "label": "2026 Strait of Hormuz crisis",
+       "links": [
+        {
+         "label": "2026 Strait of Hormuz crisis",
+         "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-16-10f2741bb05a",
+   "image": {
+    "link": "https://www.ynetnews.com/article/hyej11xez7g",
+    "source": "Ynet News",
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/03/26/H1lVLipMsbe/H1lVLipMsbe_0_313_3000_1688_0_large.jpg"
+   },
+   "more_articles": [
+    {
+     "extract": "Since 28 February 2026, the United States and Israel have been at war with Iran and its regional allies. The war was preceded by the Twelve-Day War in June 2025 and sporadic fighting during the Middle Eastern crisis sparked by the Gaza war, which began in 2023.",
+     "location": "West Asia",
+     "map": {
+      "height": 295,
+      "url": "https://maps.wikimedia.org/img/osm-intl,3,30,47,295x295.png?lang=en&domain=en.wikipedia.org&title=2026_Iran_war&groups=_44adc35176c326053c7025a4520ec1d824a75f51&parser=legacy",
+      "url2x": "https://maps.wikimedia.org/img/osm-intl,3,30,47,295x295@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Iran_war&groups=_44adc35176c326053c7025a4520ec1d824a75f51&parser=legacy",
+      "width": 295
+     },
+     "title": "2026 Iran war",
+     "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+    },
+    {
+     "extract": "Shipping traffic through the Strait of Hormuz, a major maritime choke point for world energy trade, has been largely blocked by Iran since 28 February 2026, when the United States and Israel launched an air war against Iran. In retaliation, the Iranian Revolutionary Guard Corps (IRGC) issued warnings forbidding passage through the strait, boarded and attacked merchant ships, and laid sea mines in the strait.",
+     "location": "Strait of Hormuz, Persian Gulf, and Gulf of Oman",
+     "map": {
+      "height": 200,
+      "url": "https://maps.wikimedia.org/img/osm-intl,4,a,a,270x200.png?lang=en&domain=en.wikipedia.org&title=2026_Strait_of_Hormuz_crisis&groups=_4b3558fae93e7b8a782016e784d3e4476ba348e3&parser=legacy",
+      "url2x": "https://maps.wikimedia.org/img/osm-intl,4,a,a,270x200@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Strait_of_Hormuz_crisis&groups=_4b3558fae93e7b8a782016e784d3e4476ba348e3&parser=legacy",
+      "width": 270
+     },
+     "title": "2026 Strait of Hormuz crisis",
+     "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+    }
+   ],
+   "pub_date": "2026-12-16T00:00:00Z",
+   "title": "2026 Strait of Hormuz crisis: Iran's Islamic Revolutionary Guard Corps Navy says that four tankers experienced explosions in the Strait of Hormuz after hitting naval mines."
+  },
+  {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-16-fb62a44374f2",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Multiple seafarers are killed during an attack on a tanker off <a href=\"https://en.wikipedia.org/wiki/Djibouti\">Djibouti</a>, near the <a href=\"https://en.wikipedia.org/wiki/Strait_of_Bab_al-Mandab\">Strait of Bab al-Mandab</a>, by unknown projectiles.",
+     "id": "2026-12-16-8d08e9cde7e9",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_16&action=history",
+      "title": "Portal:Current events/2026 December 16",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://aje.news/5xvref?update=5252276"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Red Sea crisis",
+       "links": [
+        {
+         "label": "Red Sea crisis",
+         "url": "https://en.wikipedia.org/wiki/Red_Sea_crisis"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Red_Sea_crisis"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-16-8d08e9cde7e9",
+   "image": {
+    "link": "https://www.ynetnews.com/article/hyej11xez7g",
+    "source": "Ynet News",
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/03/26/H1lVLipMsbe/H1lVLipMsbe_0_313_3000_1688_0_large.jpg"
+   },
+   "more_articles": [
+    {
+     "extract": "The Red Sea crisis is an ongoing armed conflict and maritime crisis instigated by the Houthis, an armed group in Yemen fighting a civil war against the country's internationally recognized government. The Houthis began launching missiles and armed drones at Israel in response to the Gaza war, and have seized or attacked dozens of merchant and naval vessels travelling through the Red Sea which they claimed are linked to Israel.",
+     "location": "Red Sea, Gulf of Aden (esp. Bab-el-Mandeb), Arabian Sea, Mediterranean Sea, Israel, Saudi Arabia, Egypt, and Yemen",
+     "title": "Red Sea crisis",
+     "url": "https://en.wikipedia.org/wiki/Red_Sea_crisis"
+    }
+   ],
+   "pub_date": "2026-12-16T00:00:00Z",
+   "title": "Red Sea crisis: Multiple seafarers are killed during an attack on a tanker off Djibouti, near the Strait of Bab al-Mandab, by unknown projectiles."
+  },
+  {
+   "article": {
+    "extract": "Relations between the European Union and the Republic of India are currently defined by the 1994 EU–India Cooperation Agreement. The EU is a significant trade partner for India and the two sides have been attempting to negotiate a free trade deal since 2007.",
+    "title": "India–European Union relations",
+    "url": "https://en.wikipedia.org/wiki/India%E2%80%93European_Union_relations"
+   },
+   "categories": [
+    "Business and economy"
+   ],
+   "group": "2026-12-16-a39a9a3c5410",
+   "headlines": [
+    {
+     "category": "Business and economy",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/India\">India</a> and the <a href=\"https://en.wikipedia.org/wiki/European_Union\">European Union</a> sign <a href=\"https://en.wikipedia.org/wiki/India%E2%80%93European_Union_Free_Trade_Agreement\">a free trade agreement</a> in <a href=\"https://en.wikipedia.org/wiki/Brussels\">Brussels</a>, <a href=\"https://en.wikipedia.org/wiki/Belgium\">Belgium</a>, following nearly two decades of negotiations.",
+     "id": "2026-12-16-a39a9a3c5410",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_16&action=history",
+      "title": "Portal:Current events/2026 December 16",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     "sources": [
+      {
+       "name": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261216-eu-india-formally-sign-mother-of-all-trade-deals"
+      }
+     ],
+     "topics": [
+      {
+       "label": "India–European Union relations",
+       "links": [
+        {
+         "label": "India–European Union relations",
+         "url": "https://en.wikipedia.org/wiki/India%E2%80%93European_Union_relations"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/India%E2%80%93European_Union_relations"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-16-a39a9a3c5410",
+   "image": {
+    "link": "https://www.france24.com/en/live-news/20261216-eu-india-formally-sign-mother-of-all-trade-deals",
+    "source": "AFP via France 24",
+    "url": "https://s.france24.com/media/display/c99fe9aa-f96a-11f1-b021-216aed18483f/w:1280/p:16x9/19d7ce111a433915c58f08ad3353f729cf790195.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-16T00:00:00Z",
+   "title": "India–European Union relations: India and the European Union sign a free trade agreement in Brussels, Belgium, following nearly two decades of negotiations."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-16-7c3b0d70c946",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "An industrial fire and explosion occurs at the LyondellBasell Channelview Complex near <a href=\"https://en.wikipedia.org/wiki/Houston,_Texas\">Houston, Texas</a>.",
+     "id": "2026-12-16-7c3b0d70c946",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_16&action=history",
+      "title": "Portal:Current events/2026 December 16",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-16/fire-erupts-at-lyondellbasell-chemical-plant-in-texas"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-16-7c3b0d70c946",
+   "image": {
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/fire-erupts-at-lyondellbasell-chemical-plant-in-texas",
+    "source": "Bloomberg",
+    "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iEk6mr9uj6OE/v1/1200x800.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-16T00:00:00Z",
+   "title": "An industrial fire and explosion occurs at the LyondellBasell Channelview Complex near Houston, Texas."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Health and environment"
+   ],
+   "group": "2026-12-16-eec8fd4df289",
+   "headlines": [
+    {
+     "category": "Health and environment",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Kenya\">Kenyan</a> <a href=\"https://en.wikipedia.org/wiki/Ministry_of_Health_(Kenya)\">health officials</a> report that at least five people have died and 23 others have been hospitalized after consuming <a href=\"https://en.wikipedia.org/wiki/Anthrax\">anthrax</a>-contaminated <a href=\"https://en.wikipedia.org/wiki/Hippopotamus_meat\">hippopotamus meat</a>, with approximately 1,456 people exposed to the disease.",
+     "id": "2026-12-16-eec8fd4df289",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_16&action=history",
+      "title": "Portal:Current events/2026 December 16",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     "sources": [
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/five-die-kenya-after-eating-anthrax-infected-hippo-meat"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-16-eec8fd4df289",
+   "image": {
+    "link": "https://www.afp.com/en/five-die-kenya-after-eating-anthrax-infected-hippo-meat",
+    "source": "AFP",
+    "url": "https://www.afp.com/sites/default/files/afp-stories/cf2aeaa2cbe08a9c67db0ba28b02e294-0-hi.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-16T00:00:00Z",
+   "title": "Kenyan health officials report that at least five people have died and 23 others have been hospitalized after consuming anthrax-contaminated hippopotamus meat, with approximately 1,456 people exposed…"
+  },
+  {
+   "article": {
     "extract": "On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, part of suburban Belgrade, Serbia. The plant mainly recycled high explosive material removed from old munitions.",
     "location": "Barič, Belgrade, Serbia; 44°39′25″N 20°15′43″E﻿ / ﻿44.65694°N 20.26194°E",
     "map": {
@@ -459,6 +795,123 @@
    "more_articles": [],
    "pub_date": "2026-12-15T02:02:31Z",
    "title": "The National Assembly of South Korea votes to impeach Chief Justice of the Supreme Court Cho Hee-dae for his conduct during the 2024 South Korean martial law crisis."
+  },
+  {
+   "article": {
+    "extract": "Among the complaints of violations of Human rights in Cuba as of 2026 are repression and punishment of dissent and public criticism, arbitrary detention, harassment, and intimidation of government critics, independent activists, journalists and political opponents by authorities, lack of due process, including the right to fair and public hearings before an impartial and independent judiciary; overcrowding and unsanitary conditions, lack of access to adequate food and water for those imprisoned; economic privation such as prolonged electricity blackouts, acute shortages of essential goods and services -- food, medicine, and others; government control of all media, censorship and restriction of outside information, critics and independent journalists, prohibitively high prices for internet access; restrictions on recognition for transgender people; restrictions on religion such as laws against holding worship services in private homes even in areas without churches. At least some Human Rights groups see Cuba's policies in the context of the long-standing embargo of the country by Cuba's much larger neighbor (the United States).",
+    "title": "Human rights in Cuba",
+    "url": "https://en.wikipedia.org/wiki/Human_rights_in_Cuba"
+   },
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-15-1e844d3cbddc",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Cuba\">Cuban</a> <a href=\"https://en.wikipedia.org/wiki/Politics_of_Cuba\">government</a> announces <a href=\"https://en.wikipedia.org/wiki/President_of_Cuba\">presidential</a> <a href=\"https://en.wikipedia.org/wiki/Pardon\">pardons</a> for 709 prisoners under an agreement with <a href=\"https://en.wikipedia.org/wiki/Vatican_City\">Vatican City</a>. Human rights organization Cubalex confirms the release of 14 people imprisoned for political reasons or participation in <a href=\"https://en.wikipedia.org/wiki/Cuban_dissident_movement\">anti-government</a> <a href=\"https://en.wikipedia.org/wiki/2024%E2%80%932026_Cuban_protests\">demonstrations</a>.",
+     "id": "2026-12-15-1e844d3cbddc",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_15&action=history",
+      "title": "Portal:Current events/2026 December 15",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15"
+     },
+     "sources": [
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/cuba-pardons-over-700-prisoners-including-political-detainees"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Human rights in Cuba, Cuba–Holy See relations",
+       "links": [
+        {
+         "label": "Human rights in Cuba",
+         "url": "https://en.wikipedia.org/wiki/Human_rights_in_Cuba"
+        },
+        {
+         "label": "Cuba–Holy See relations",
+         "url": "https://en.wikipedia.org/wiki/Cuba%E2%80%93Holy_See_relations"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Human_rights_in_Cuba"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-15-1e844d3cbddc",
+   "image": {
+    "link": "https://www.afp.com/en/cuba-pardons-over-700-prisoners-including-political-detainees",
+    "source": "AFP",
+    "url": "https://www.afp.com/sites/default/files/afp-stories/49e7d2cc6d49259819bac5e44569a55b-0-hi.jpg"
+   },
+   "more_articles": [
+    {
+     "extract": "Cuba–Holy See relations are foreign relations between the Holy See and the Republic of Cuba. Three Popes have visited Cuba: John Paul II, Benedict XVI, and Francis.",
+     "title": "Cuba–Holy See relations",
+     "url": "https://en.wikipedia.org/wiki/Cuba%E2%80%93Holy_See_relations"
+    }
+   ],
+   "pub_date": "2026-12-15T00:00:00Z",
+   "title": "Human rights in Cuba, Cuba–Holy See relations: The Cuban government announces presidential pardons for 709 prisoners under an agreement with Vatican City."
+  },
+  {
+   "article": {
+    "extract": "On January 24, 2026, Alex Jeffrey Pretti, a 37-year-old American intensive care nurse for the United States Department of Veterans Affairs, was shot and killed by two United States Customs and Border Protection officers in Minneapolis, Minnesota. The incident occurred amid widespread protests against Operation Metro Surge and against the killing of Renée Good on January 7 by a United States Immigration and Customs Enforcement agent.",
+    "location": "Nicollet Avenue, Minneapolis, Minnesota, US; 44°57′18.0″N 93°16′40.7″W﻿ / ﻿44.955000°N 93.277972°W",
+    "map": {
+     "height": 200,
+     "url": "https://maps.wikimedia.org/img/osm-intl,10,44.955,-93.277972222222,270x200.png?lang=en&domain=en.wikipedia.org&title=Killing_of_Alex_Pretti&groups=_51a934889c437bc6d57e5af04e1473a7069ffc1f&parser=legacy",
+     "url2x": "https://maps.wikimedia.org/img/osm-intl,10,44.955,-93.277972222222,270x200@2x.png?lang=en&domain=en.wikipedia.org&title=Killing_of_Alex_Pretti&groups=_51a934889c437bc6d57e5af04e1473a7069ffc1f&parser=legacy",
+     "width": 270
+    },
+    "title": "Killing of Alex Pretti",
+    "url": "https://en.wikipedia.org/wiki/Killing_of_Alex_Pretti"
+   },
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-15-2c572e23edf7",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "Prosecutors in the <a href=\"https://en.wikipedia.org/wiki/U.S._state\">U.S. state</a> of <a href=\"https://en.wikipedia.org/wiki/Minnesota\">Minnesota</a> charge the <a href=\"https://en.wikipedia.org/wiki/United_States_Customs_and_Border_Protection\">U.S. Customs and Border Protection</a> officer accused of killing Alex Pretti in <a href=\"https://en.wikipedia.org/wiki/Minneapolis\">Minneapolis</a>.",
+     "id": "2026-12-15-2c572e23edf7",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_15&action=history",
+      "title": "Portal:Current events/2026 December 15",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15"
+     },
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Killing of Alex Pretti",
+       "links": [
+        {
+         "label": "Killing of Alex Pretti",
+         "url": "https://en.wikipedia.org/wiki/Killing_of_Alex_Pretti"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Killing_of_Alex_Pretti"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-15-2c572e23edf7",
+   "image": {
+    "link": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+    "source": "The Guardian",
+    "url": "https://i.guim.co.uk/img/media/0ee2ad912ebacdb1a799cbb501be384b7efb3f51/250_0_2500_2000/master/2500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8dfb5040f534de20cfec99462661f4e4"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-15T00:00:00Z",
+   "title": "Killing of Alex Pretti: Prosecutors in the U.S. state of Minnesota charge the U.S. Customs and Border Protection officer accused of killing Alex Pretti in Minneapolis."
   },
   {
    "article": {
@@ -598,7 +1051,7 @@
   },
   {
    "article": {
-    "extract": "The killing of Leif Tore Haukås occurred in December 2026 in Sveio, Vestland, Norway. Haukås, a 62-year-old Norwegian local politician representing the Progress Party (FrP), was found dead on his property on 12 December, two days after being reported missing.",
+    "extract": "The killing of Leif Tore Haukås occurred on 12 December 2026 in Sveio, Vestland, Norway. Haukås, a 62-year-old Norwegian local politician representing the Progress Party (FrP), was found dead on his property on 12 December, two days after being reported missing.",
     "location": "Sveio, Vestland, Norway",
     "title": "Killing of Leif Tore Haukås",
     "url": "https://en.wikipedia.org/wiki/Killing_of_Leif_Tore_Hauk%C3%A5s"
@@ -863,7 +1316,7 @@
   },
   {
    "article": {
-    "extract": "On 14 December 2026 at 05:13 local time, a Mw 5.4 earthquake struck Huining County in Gansu, China. At least 64 people died, 154 were injured, including 12 critically, and 41 were left missing.",
+    "extract": "On 14 December 2026 at 05:13 local time, a Mw 5.4 earthquake struck Huining County in Gansu, China. At least 64 people died and 154 were injured, including 12 critically.",
     "title": "2026 Xiji earthquake",
     "url": "https://en.wikipedia.org/wiki/2026_Xiji_earthquake"
    },
@@ -1253,7 +1706,7 @@
    "headlines": [
     {
      "category": "International relations",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/King_of_Morocco\">King</a> <a href=\"https://en.wikipedia.org/wiki/Mohammed_VI_of_Morocco\">Mohammed VI</a> of <a href=\"https://en.wikipedia.org/wiki/Morocco\">Morocco</a> appoints career diplomat Zineb Bentahila as the country's first ambassador to <a href=\"https://en.wikipedia.org/wiki/Israel\">Israel</a>, six years after bilateral relations <a href=\"https://en.wikipedia.org/wiki/Israel%E2%80%93Morocco_normalization_agreement\">normalized</a>.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/King_of_Morocco\">King</a> <a href=\"https://en.wikipedia.org/wiki/Mohammed_VI_of_Morocco\">Mohammed VI</a> of <a href=\"https://en.wikipedia.org/wiki/Morocco\">Morocco</a> appoints career diplomat <a href=\"https://en.wikipedia.org/wiki/Zineb_Bentahila\">Zineb Bentahila</a> as the country's first ambassador to <a href=\"https://en.wikipedia.org/wiki/Israel\">Israel</a>, six years after bilateral relations <a href=\"https://en.wikipedia.org/wiki/Israel%E2%80%93Morocco_normalization_agreement\">normalized</a>.",
      "id": "2026-12-14-e6ae90c89e16",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_14&action=history",
@@ -2051,7 +2504,7 @@
   },
   {
    "article": {
-    "extract": "On 14 December 2026 at 05:13 local time, a Mw 5.4 earthquake struck Huining County in Gansu, China. At least 64 people died, 154 were injured, including 12 critically, and 41 were left missing.",
+    "extract": "On 14 December 2026 at 05:13 local time, a Mw 5.4 earthquake struck Huining County in Gansu, China. At least 64 people died and 154 were injured, including 12 critically.",
     "title": "2026 Xiji earthquake",
     "url": "https://en.wikipedia.org/wiki/2026_Xiji_earthquake"
    },
@@ -2932,6 +3385,37 @@
   },
   {
    "article": {
+    "extract": "The Game Awards 2026 was an award show honoring the best video games of 2026. It was the thirteenth show hosted by Geoff Keighley, creator and producer of the Game Awards, and held with a live audience at the Peacock Theater in Los Angeles, California, and live streamed across online platforms globally on December 10, 2026.",
+    "title": "The Game Awards 2026",
+    "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-b96058c01808",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "<i><a href=\"https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI\">Grand Theft Auto VI</a></i> wins eight awards, including <a href=\"https://en.wikipedia.org/wiki/The_Game_Award_for_Game_of_the_Year\">Game of the Year</a>, at <b><a href=\"https://en.wikipedia.org/wiki/The_Game_Awards_2026\">the Game Awards</a></b>.",
+     "id": "topic-b96058c01808",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-b96058c01808",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-11T19:42:43Z",
+   "retired": true,
+   "title": "Grand Theft Auto VI wins eight awards, including Game of the Year, at the Game Awards."
+  },
+  {
+   "article": {
     "extract": "The Gaza war is an armed conflict in the Gaza Strip and Israel, fought as part of the unresolved Israeli–Palestinian and Gaza–Israel conflicts. The war began on 7 October 2023, when Palestinian militant group Hamas led an attack on Israel, in which 1,195 Israelis and foreign nationals were killed and 251 were taken hostage.",
     "location": "Gaza Strip and Israel",
     "title": "Gaza war",
@@ -3177,37 +3661,6 @@
    ],
    "pub_date": "2026-12-11T19:42:43Z",
    "title": "2026–27 Grand Prix of Figure Skating Final: In figure skating, American skater Ilia Malinin wins his fourth consecutive ISU Grand Prix Final men's singles title in Chongqing, China, with 298.23 points, equalling compatriot Nathan Chen's record…"
-  },
-  {
-   "article": {
-    "extract": "The Game Awards 2026 was an award show honoring the best video games of 2026. It was the thirteenth show hosted by Geoff Keighley, creator and producer of the Game Awards, and held with a live audience at the Peacock Theater in Los Angeles, California, and live streamed across online platforms globally on December 10, 2026.",
-    "title": "The Game Awards 2026",
-    "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
-   },
-   "categories": [
-    "Topics in the news"
-   ],
-   "group": "topic-b96058c01808",
-   "headlines": [
-    {
-     "category": "Topics in the news",
-     "html": "<i><a href=\"https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI\">Grand Theft Auto VI</a></i> wins eight awards, including <a href=\"https://en.wikipedia.org/wiki/The_Game_Award_for_Game_of_the_Year\">Game of the Year</a>, at <b><a href=\"https://en.wikipedia.org/wiki/The_Game_Awards_2026\">the Game Awards</a></b>.",
-     "id": "topic-b96058c01808",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
-     },
-     "sources": [],
-     "topics": []
-    }
-   ],
-   "id": "topic-b96058c01808",
-   "kind": "topic",
-   "more_articles": [],
-   "pub_date": "2026-12-11T19:42:43Z",
-   "retired": true,
-   "title": "Grand Theft Auto VI wins eight awards, including Game of the Year, at the Game Awards."
   },
   {
    "article": {
@@ -47522,5 +47975,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-16T17:22:32Z"
+ "updated": "2026-12-17T00:17:00Z"
 }
