@@ -1134,9 +1134,9 @@
    "apify_checked": "2026-12-16T17:22:32Z",
    "apify_error": "apify no item (ABORTED)",
    "apify_fails": 2,
-   "checked": "2026-12-16T02:27:13Z",
+   "checked": "2026-12-17T13:22:07Z",
    "error": "HTTP 403",
-   "fails": 1
+   "fails": 2
   },
   "https://apnews.com/article/russia-ukraine-libya-sea-drone-attacks-bfff959fb4c7415f9473b34e78a4f750": {
    "apify_checked": "2026-12-12T14:29:27Z",
@@ -2425,6 +2425,16 @@
     "site": "Meduza",
     "title": "В Камышевахе завершили поиск жертв российского удара по пункту выдачи гуманитарной помощи. Погибли 72 человека — Meduza"
    }
+  },
+  "https://news.koreanair.com/2026년-12월-17일-통합-대한항공-출범-대한민국-항공산업/": {
+   "checked": "2026-12-17T13:22:07Z",
+   "preview": {
+    "description": "대한항공이 아시아나항공과의 통합 절차를 마무리하고 2026년 12월 17일 '통합 대한항공' 이름으로 새롭게 날아오른다. 대한항공은 대한민국 항공산업의 명운을 걸고 시작한 통합 대한항공의 새로운 출발을 17일 대내외에 천명했다. 대한항공은 대한민국 대표 국적 항공사로서 더 큰 책임감을",
+    "image": "https://kr.img.news.koreanair.com/wp-content/uploads/2026/12/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%EB%B3%B4%EC%9E%89-787-9-%ED%95%AD%EA%B3%B5%EA%B8%B0_2-scaled.jpg",
+    "site": "대한항공 뉴스룸",
+    "title": "2026년 12월 17일 ‘통합 대한항공’ 출범.. “대한민국 항공산업 새로운 시대 여는 첫 걸음” – 대한항공 뉴스룸"
+   },
+   "via": "fallback"
   },
   "https://news.sbs.co.kr/english/article.do?news_id=N1008816547": {
    "checked": "2026-11-21T14:45:33Z",
@@ -3801,6 +3811,16 @@
    "fallback_error": "iframely origin.http.404",
    "fallback_fails": 2
   },
+  "https://www.afp.com/en/senate-votes-oust-philippine-vp-duterte-office": {
+   "checked": "2026-12-17T13:22:07Z",
+   "preview": {
+    "description": "The Philippine Senate voted Thursday to oust Vice President Sara Duterte and permanently bar her from public office, dealing a fatal blow...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/c8d59e5b76ce315a7127d5476acc3bc2-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "Senate votes to oust Philippine VP Duterte from office"
+   },
+   "via": "fallback"
+  },
   "https://www.afp.com/en/singapore-toughens-haze-law-arrest-powers-bigger-fines": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
@@ -4619,6 +4639,15 @@
     "title": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians"
    }
   },
+  "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion": {
+   "checked": "2026-12-17T13:22:07Z",
+   "preview": {
+    "description": "Families of trapped miners wait anxiously near the site as rescue efforts face significant challenges.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349361193087-1797489033.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Death toll rises to 33 in India coal mine explosion"
+   }
+  },
   "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement": {
    "checked": "2026-12-03T07:43:13Z",
    "preview": {
@@ -4811,6 +4840,16 @@
     "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796532948304-fa0465ca3c867a6c.jpg",
     "site": "arabnews",
     "title": "Sri Lanka arrests 120 in Chinese-backed scam crackdown"
+   },
+   "via": "fallback"
+  },
+  "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747": {
+   "checked": "2026-12-17T13:22:07Z",
+   "preview": {
+    "description": "UKMTO reported that a tanker sank off Djibouti due to a strike from an unknown projectile, resulting in multiple casualties. The report was confirmed by a verified source, with the incident occurring 33 nautical miles northeast of Djibouti.",
+    "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1793465853550-b55e04cdb8ec2881.png",
+    "site": "arabnews",
+    "title": "Tanker sinks off Djibouti allegedly in Houthi attack"
    },
    "via": "fallback"
   },
@@ -5350,6 +5389,15 @@
     "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs"
    }
   },
+  "https://www.bbc.com/sport/football/live/crz9d77wkvyxt": {
+   "checked": "2026-12-17T13:22:07Z",
+   "preview": {
+    "description": "European champions Paris St-Germain add yet another trophy to their collection by lifting the Fifa Intercontinental Cup as they see off South African side Mamelodi Sundowns.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6c0a/live/2ed412a0-f97b-11f1-be5f-ddde268a644a.jpg",
+    "site": "BBC Sport",
+    "title": "Paris St-Germain 2-0 Mamelodi Sundowns: European champions win Intercontinental Cup"
+   }
+  },
   "https://www.billboard.com/music/awards/2026-mercury-prize-winner-raye-music-may-contain-hope-1236365609/": {
    "checked": "2026-11-21T23:26:18Z",
    "preview": {
@@ -5400,16 +5448,6 @@
     "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iNVCtENHqVec/v0/1200x675.jpg",
     "site": "Bloomberg",
     "title": "Mexico Detains Four Mayors in Sheinbaum’s Anti-Corruption Campaign"
-   },
-   "via": "fallback"
-  },
-  "https://www.bloomberg.com/news/articles/2026-12-16/fire-erupts-at-lyondellbasell-chemical-plant-in-texas": {
-   "checked": "2026-12-17T00:17:00Z",
-   "preview": {
-    "description": "A fire broke out at LyondellBasell Industries NV’s petrochemical complex in Channelview, Texas, sending a plume of black smoke over the area and prompting a shelter-in-place and school closures.",
-    "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iEk6mr9uj6OE/v1/1200x800.jpg",
-    "site": "Bloomberg",
-    "title": "Houston Fire: Fire Erupts at LyondellBasell Petrochemical Complex in Channelview"
    },
    "via": "fallback"
   },
@@ -5470,6 +5508,15 @@
     "image": "https://www.businessdailyafrica.com/resource/image/5667442/landscape_ratio3x2/1200/800/f04308e7c03e5661d1751efbc2e13112/Qa/teadeal.jpg",
     "site": "Business Daily",
     "title": "Sudan lifts 20-month ban on Kenyan tea after Ruto deal"
+   }
+  },
+  "https://www.caribbeannationalweekly.com/posts/roosevelt-skerrits-ruling-party-wins-general-election-in-dominica": {
+   "checked": "2026-12-17T13:22:07Z",
+   "preview": {
+    "description": "Dominica’s ruling Dominica Labour Party (DLP), led by Prime Minister Roosevelt Skerrit, has won Wednesday’s general election.",
+    "image": "https://mspuvrxvxla8izul.public.blob.vercel-storage.com/PM-Skerrit-cropped-12-1200x630.jpg",
+    "site": "Caribbean National Weekly",
+    "title": "Roosevelt Skerrit’s ruling party wins general election in Dominica"
    }
   },
   "https://www.catholicworldreport.com/2026/11/22/at-least-140-christians-killed-in-two-weeks-in-the-democratic-republic-of-congo/": {
@@ -7910,6 +7957,15 @@
     "title": "Nearly 300 protesters arrested in Muntinlupa as ASEAN Summit opens"
    }
   },
+  "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/": {
+   "checked": "2026-12-17T13:22:07Z",
+   "preview": {
+    "description": "(2nd UPDATE) She becomes the first vice president in Philippine history to be removed from office, and the second impeached official to be convicted after former chief justice Renato Corona in 2012",
+    "image": "https://www.rappler.com/tachyon/2026/12/sara-duterte.jpg",
+    "site": "RAPPLER",
+    "title": "Sara Duterte ousted, perpetually barred from public office"
+   }
+  },
   "https://www.razonysaber.com/en/2026/world/spain-election-2026-november-29-results/": {
    "checked": "2026-11-30T19:26:35Z",
    "preview": {
@@ -7955,9 +8011,9 @@
    "fails": 3
   },
   "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/": {
-   "checked": "2026-12-16T02:27:13Z",
+   "checked": "2026-12-17T13:22:07Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/business/environment/five-children-among-seven-dead-eastern-syria-floods-2026-10-30/": {
    "checked": "2026-11-23T18:24:10Z",
@@ -8510,9 +8566,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/india/india-us-likely-sign-trade-deal-monday-afternoon-ani-reports-2026-12-14/": {
-   "checked": "2026-12-16T02:27:13Z",
+   "checked": "2026-12-17T13:22:07Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/india/indias-parliament-approves-landmark-bill-expand-legislatures-2026-12-03/": {
    "checked": "2026-12-06T15:46:45Z",
@@ -8600,9 +8656,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/middle-east/moroccos-king-appoints-envoy-israel-2026-12-14/": {
-   "checked": "2026-12-16T02:27:13Z",
+   "checked": "2026-12-17T13:22:07Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-tower-riyadh-finance-district-targeted-by-terrorist-2026-11-24/": {
    "checked": "2026-11-28T16:37:09Z",
@@ -8655,9 +8711,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/separatist-moldovan-region-elects-deputy-pm-new-leader-2026-12-14/": {
-   "checked": "2026-12-16T02:27:13Z",
+   "checked": "2026-12-17T13:22:07Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/separatist-moldovan-region-voting-new-leader-2026-12-13/": {
    "checked": "2026-12-16T02:27:13Z",
@@ -9079,6 +9135,15 @@
     "image": "https://cassette.sphdigital.com.sg/image/straitstimes/dfba16cc0df72afa47bae8dcaee51a203ae8a1834004059ae92f80801bd9d50e?t=og",
     "site": "The Straits Times",
     "title": "French Senate passes Bill to make protesters pay for unrest damage"
+   }
+  },
+  "https://www.straitstimes.com/world/europe/italy-joins-global-crackdown-on-childrens-social-media-use": {
+   "checked": "2026-12-17T13:22:07Z",
+   "preview": {
+    "description": "Italy bans social media accounts for under-13s in new law aimed at protecting children online. Read more at straitstimes.com.",
+    "image": "https://cassette.sphdigital.com.sg/image/straitstimes/3518cca669fd1569302439ea2daa457895683b2082ee3f48475f22d198f9afc9?t=og",
+    "site": "The Straits Times",
+    "title": "Italy joins global crackdown on children’s social media use"
    }
   },
   "https://www.straitstimes.com/world/europe/venezuelan-opposition-leader-gonzalez-returning-home-from-spain": {
@@ -10216,6 +10281,16 @@
    "fallback_checked": "2026-12-12T13:13:11Z",
    "fallback_error": "iframely origin.http.404",
    "fallback_fails": 2
+  },
+  "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/": {
+   "checked": "2026-12-17T13:22:07Z",
+   "preview": {
+    "description": "South Korea's Asiana Airlines has ceased operations after 38 years following its merger with Korean Air. The combined carrier began operations on Thursday.",
+    "image": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de92778_E0000283944_L.jpg",
+    "site": "NHK WORLD",
+    "title": "Korean Air completes merger with Asiana Airlines | NHK WORLD-JAPAN News"
+   },
+   "via": "fallback"
   },
   "https://zero.pl/news/narodowe-swieto-niepodleglosci-obchody-i-marsz-niepodleglosci": {
    "checked": "2026-11-19T19:44:35Z",

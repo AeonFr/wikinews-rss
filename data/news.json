@@ -8,13 +8,132 @@
   {
    "article": null,
    "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-17-d1377f7bfe7d",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "Rescuers locate fifteen more bodies inside the Chinakuri coal mine in <a href=\"https://en.wikipedia.org/wiki/Asansol\">Asansol</a>, <a href=\"https://en.wikipedia.org/wiki/West_Bengal\">West Bengal</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>, bringing the death toll from the Sunday explosion to 33.",
+     "id": "2026-12-17-d1377f7bfe7d",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
+      "title": "Portal:Current events/2026 December 17",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-17-d1377f7bfe7d",
+   "image": {
+    "link": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349361193087-1797489033.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-17T13:22:07Z",
+   "title": "Rescuers locate fifteen more bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 33."
+  },
+  {
+   "article": {
+    "extract": "The impeachment trial of Sara Duterte, the 15th vice president of the Philippines, began on July 6, 2026. She was the first vice president of the Philippines to be impeached and the first to be impeached twice.",
+    "title": "Impeachment trial of Sara Duterte",
+    "url": "https://en.wikipedia.org/wiki/Impeachment_trial_of_Sara_Duterte"
+   },
+   "categories": [
+    "Politics and elections"
+   ],
+   "group": "2026-12-17-170c05e2156f",
+   "headlines": [
+    {
+     "category": "Politics and elections",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Vice_President_of_the_Philippines\">Vice President of the Philippines</a> <a href=\"https://en.wikipedia.org/wiki/Sara_Duterte\">Sara Duterte</a> is convicted for betrayal of public trust and culpable violation of the <a href=\"https://en.wikipedia.org/wiki/Constitution_of_the_Philippines\">Constitution of the Philippines</a>, removed from her position, and perpetually disqualified from holding public office.",
+     "id": "2026-12-17-170c05e2156f",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
+      "title": "Portal:Current events/2026 December 17",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     "sources": [
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/senate-votes-oust-philippine-vp-duterte-office"
+      },
+      {
+       "name": "Rappler",
+       "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Impeachment trial of Sara Duterte",
+       "links": [
+        {
+         "label": "Impeachment trial of Sara Duterte",
+         "url": "https://en.wikipedia.org/wiki/Impeachment_trial_of_Sara_Duterte"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Impeachment_trial_of_Sara_Duterte"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-17-170c05e2156f",
+   "image": {
+    "link": "https://www.afp.com/en/senate-votes-oust-philippine-vp-duterte-office",
+    "source": "AFP",
+    "url": "https://www.afp.com/sites/default/files/afp-stories/c8d59e5b76ce315a7127d5476acc3bc2-0-hi.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-17T13:22:07Z",
+   "title": "Impeachment trial of Sara Duterte: Vice President of the Philippines Sara Duterte is convicted for betrayal of public trust and culpable violation of the Constitution of the Philippines, removed from her position, and perpetually…"
+  },
+  {
+   "article": {
+    "extract": "On 14 December 2026 at 05:13 local time, a Mw 5.4 earthquake struck Huining County in Gansu, China. At least 64 people died and 154 were injured, including 12 critically.",
+    "title": "2026 Huining earthquake",
+    "url": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-c10cbfad5159",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "At least 64 people are killed in <b><a href=\"https://en.wikipedia.org/wiki/2026_Huining_earthquake\">a 5.4 magnitude earthquake</a></b> in <a href=\"https://en.wikipedia.org/wiki/Gansu\">Gansu province</a>, China.",
+     "id": "topic-c10cbfad5159",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-c10cbfad5159",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-17T13:22:07Z",
+   "title": "At least 64 people are killed in a 5.4 magnitude earthquake in Gansu province, China."
+  },
+  {
+   "article": null,
+   "categories": [
     "Business and economy"
    ],
    "group": "2026-12-17-354590a16ceb",
    "headlines": [
     {
      "category": "Business and economy",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Asiana_Airlines\">Asiana Airlines</a> merges with <a href=\"https://en.wikipedia.org/wiki/Korean_Air\">Korean Air</a> after taking its final flight.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/South_Korea\">South Korean</a> airline <a href=\"https://en.wikipedia.org/wiki/Asiana_Airlines\">Asiana Airlines</a> merges with <a href=\"https://en.wikipedia.org/wiki/Korean_Air\">Korean Air</a> after taking its final flight.",
      "id": "2026-12-17-354590a16ceb",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
@@ -25,6 +144,14 @@
       {
        "name": "Yonhap",
        "url": "https://m-en.yna.co.kr/view/AEN20261216002551320"
+      },
+      {
+       "name": "Korean Air Newsroom",
+       "url": "https://news.koreanair.com/2026년-12월-17일-통합-대한항공-출범-대한민국-항공산업/"
+      },
+      {
+       "name": "NHK",
+       "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/"
       }
      ],
      "topics": []
@@ -38,7 +165,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-17T00:17:00Z",
-   "title": "Asiana Airlines merges with Korean Air after taking its final flight."
+   "title": "South Korean airline Asiana Airlines merges with Korean Air after taking its final flight."
   },
   {
    "article": {
@@ -327,51 +454,6 @@
   },
   {
    "article": {
-    "extract": "General elections were held in Dominica on 16 December 2026. The election was contested by Dominica Labour Party (DLP), United Workers' Party (UWP), Team Unity Dominica (TUD), and independent candidates.",
-    "title": "2026 Dominican general election",
-    "url": "https://en.wikipedia.org/wiki/2026_Dominican_general_election"
-   },
-   "categories": [
-    "Politics and elections"
-   ],
-   "group": "2026-12-16-892d184286b2",
-   "headlines": [
-    {
-     "category": "Politics and elections",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Dominica\">Dominicans</a> vote to elect 21 members of the <a href=\"https://en.wikipedia.org/wiki/House_of_Assembly_of_Dominica\">House of Assembly</a>. Incumbent <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Dominica\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Roosevelt_Skerrit\">Roosevelt Skerrit</a> is running for a seventh term in office, while also seeking a sixth consecutive <a href=\"https://en.wikipedia.org/wiki/Dominica_Labour_Party\">Labour</a> election victory.",
-     "id": "2026-12-16-892d184286b2",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_16&action=history",
-      "title": "Portal:Current events/2026 December 16",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
-     },
-     "sources": [
-      {
-       "name": "Reuters",
-       "url": "https://www.reuters.com/world/americas/dominica-heads-polls-skerrit-looks-extend-22-year-premiership-2026-12-16/"
-      }
-     ],
-     "topics": [
-      {
-       "label": "2026 Dominican general election",
-       "links": [
-        {
-         "label": "2026 Dominican general election",
-         "url": "https://en.wikipedia.org/wiki/2026_Dominican_general_election"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/2026_Dominican_general_election"
-      }
-     ]
-    }
-   ],
-   "id": "2026-12-16-892d184286b2",
-   "more_articles": [],
-   "pub_date": "2026-12-16T17:22:32Z",
-   "title": "2026 Dominican general election: Dominicans vote to elect 21 members of the House of Assembly."
-  },
-  {
-   "article": {
     "extract": "General elections were held in Republika Srpska on 4 October 2026 as part of the Bosnian general elections. Voters decided the President of Republika Srpska, the two Vice-Presidents of Republika Srpska, and the 83 members of the National Assembly of Republika Srpska.",
     "title": "2026 Republika Srpska general election",
     "url": "https://en.wikipedia.org/wiki/2026_Republika_Srpska_general_election"
@@ -417,7 +499,7 @@
   },
   {
    "article": {
-    "extract": "Raoni Metuktire (c. 1932–1937 – 14 December 2026), also known as Chief Ropni, was an Indigenous Brazilian leader and an environmentalist. He was a chief of the Kayapó people, a Brazilian Indigenous group from the plain lands of the states of Mato Grosso and Pará, south of the Amazon River and along the Xingu River and its tributaries.",
+    "extract": "Raoni Metuktire (c. 1932–1937 – 14 December 2026), also known as Chief Ropni, was an indigenous Brazilian leader and an environmentalist. He was a chief of the Kayapó people, a Brazilian indigenous group from the plain lands of the states of Mato Grosso and Pará, south of the Amazon River and along the Xingu River and its tributaries.",
     "title": "Raoni Metuktire",
     "url": "https://en.wikipedia.org/wiki/Raoni_Metuktire"
    },
@@ -444,6 +526,145 @@
    "more_articles": [],
    "pub_date": "2026-12-16T02:27:13Z",
    "title": "Indigenous Brazilian leader and environmentalist Raoni Metuktire dies."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-16-2ceb2b0168b0",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Italy\">Italy</a> bans social media accounts for those younger than 13, and those aged 13 and 14 must use accounts linked to their parents to access social media. Within nine months, social media companies must implement <a href=\"https://en.wikipedia.org/wiki/Age_verification\">age verification</a> to continue operating in Italy.",
+     "id": "2026-12-16-2ceb2b0168b0",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_16&action=history",
+      "title": "Portal:Current events/2026 December 16",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     "sources": [
+      {
+       "name": "Reuters via The Straits Times",
+       "url": "https://www.straitstimes.com/world/europe/italy-joins-global-crackdown-on-childrens-social-media-use"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-16-2ceb2b0168b0",
+   "image": {
+    "link": "https://www.straitstimes.com/world/europe/italy-joins-global-crackdown-on-childrens-social-media-use",
+    "source": "Reuters via The Straits Times",
+    "url": "https://cassette.sphdigital.com.sg/image/straitstimes/3518cca669fd1569302439ea2daa457895683b2082ee3f48475f22d198f9afc9?t=og"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-16T00:00:00Z",
+   "title": "Italy bans social media accounts for those younger than 13, and those aged 13 and 14 must use accounts linked to their parents to access social media."
+  },
+  {
+   "article": {
+    "extract": "General elections were held in Dominica on 16 December 2026. The election was contested by Dominica Labour Party (DLP), United Workers' Party (UWP), Team Unity Dominica (TUD), and independent candidates.",
+    "title": "2026 Dominican general election",
+    "url": "https://en.wikipedia.org/wiki/2026_Dominican_general_election"
+   },
+   "categories": [
+    "Politics and elections"
+   ],
+   "group": "2026-12-16-f62f547fa9b4",
+   "headlines": [
+    {
+     "category": "Politics and elections",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Dominica\">Dominicans</a> vote to elect 21 members of the <a href=\"https://en.wikipedia.org/wiki/House_of_Assembly_of_Dominica\">House of Assembly</a>. Incumbent <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Dominica\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Roosevelt_Skerrit\">Roosevelt Skerrit</a> wins a seventh term in office following a sixth consecutive <a href=\"https://en.wikipedia.org/wiki/Dominica_Labour_Party\">Labour</a> victory.",
+     "id": "2026-12-16-f62f547fa9b4",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_16&action=history",
+      "title": "Portal:Current events/2026 December 16",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     "sources": [
+      {
+       "name": "Caribbean National Weekly",
+       "url": "https://www.caribbeannationalweekly.com/posts/roosevelt-skerrits-ruling-party-wins-general-election-in-dominica"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/americas/dominica-heads-polls-skerrit-looks-extend-22-year-premiership-2026-12-16/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Dominican general election",
+       "links": [
+        {
+         "label": "2026 Dominican general election",
+         "url": "https://en.wikipedia.org/wiki/2026_Dominican_general_election"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Dominican_general_election"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-16-f62f547fa9b4",
+   "image": {
+    "link": "https://www.caribbeannationalweekly.com/posts/roosevelt-skerrits-ruling-party-wins-general-election-in-dominica",
+    "source": "Caribbean National Weekly",
+    "url": "https://mspuvrxvxla8izul.public.blob.vercel-storage.com/PM-Skerrit-cropped-12-1200x630.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-16T00:00:00Z",
+   "title": "2026 Dominican general election: Dominicans vote to elect 21 members of the House of Assembly."
+  },
+  {
+   "article": {
+    "extract": "The 2026 FIFA Intercontinental Cup (officially known as the FIFA Intercontinental Cup Qatar 2026 presented by Aramco for sponsorship reasons) was the third edition of the FIFA Intercontinental Cup, an annual club association football tournament organised by FIFA. The tournament comprised the six teams that won the previous edition of the continental championships in each FIFA confederation, playing each other in a single-elimination bracket. The tournament broadly maintained the format of the previous annual versions of the FIFA Club World Cup, which was expanded and reorganised into a quadrennial tournament with more entrants, with the exception of changes to venues for the initial rounds.",
+    "title": "2026 FIFA Intercontinental Cup",
+    "url": "https://en.wikipedia.org/wiki/2026_FIFA_Intercontinental_Cup"
+   },
+   "categories": [
+    "Sports"
+   ],
+   "group": "2026-12-16-b92ffc6c56e7",
+   "headlines": [
+    {
+     "category": "Sports",
+     "html": "In <a href=\"https://en.wikipedia.org/wiki/Association_football\">association football</a>, French club <a href=\"https://en.wikipedia.org/wiki/Paris_Saint-Germain_FC\">Paris Saint-Germain</a> win their second consecutive <a href=\"https://en.wikipedia.org/wiki/FIFA_Intercontinental_Cup\">FIFA Intercontinental Cup</a> after defeating South African club <a href=\"https://en.wikipedia.org/wiki/Mamelodi_Sundowns_F.C.\">Mamelodi Sundowns</a> 2–0 in the <a href=\"https://en.wikipedia.org/wiki/2026_FIFA_Intercontinental_Cup_final\">final</a> at the <a href=\"https://en.wikipedia.org/wiki/Ahmad_bin_Ali_Stadium\">Ahmad bin Ali Stadium</a> in <a href=\"https://en.wikipedia.org/wiki/Al_Rayyan_(city)\">Al Rayyan</a>, <a href=\"https://en.wikipedia.org/wiki/Qatar\">Qatar</a>.",
+     "id": "2026-12-16-b92ffc6c56e7",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_16&action=history",
+      "title": "Portal:Current events/2026 December 16",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.com/sport/football/live/crz9d77wkvyxt"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 FIFA Intercontinental Cup",
+       "links": [
+        {
+         "label": "2026 FIFA Intercontinental Cup",
+         "url": "https://en.wikipedia.org/wiki/2026_FIFA_Intercontinental_Cup"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_FIFA_Intercontinental_Cup"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-16-b92ffc6c56e7",
+   "image": {
+    "link": "https://www.bbc.com/sport/football/live/crz9d77wkvyxt",
+    "source": "BBC",
+    "url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6c0a/live/2ed412a0-f97b-11f1-be5f-ddde268a644a.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-16T00:00:00Z",
+   "title": "2026 FIFA Intercontinental Cup: In association football, French club Paris Saint-Germain win their second consecutive FIFA Intercontinental Cup after defeating South African club Mamelodi Sundowns 2–0 in the final at the Ahmad bin…"
   },
   {
    "article": {
@@ -555,7 +776,7 @@
    "headlines": [
     {
      "category": "Armed conflicts and attacks",
-     "html": "Multiple seafarers are killed during an attack on a tanker off <a href=\"https://en.wikipedia.org/wiki/Djibouti\">Djibouti</a>, near the <a href=\"https://en.wikipedia.org/wiki/Strait_of_Bab_al-Mandab\">Strait of Bab al-Mandab</a>, by unknown projectiles.",
+     "html": "Four seafarers go missing when a <a href=\"https://en.wikipedia.org/wiki/Dominica\">Dominica</a>-flagged tanker sinks off <a href=\"https://en.wikipedia.org/wiki/Djibouti\">Djibouti</a>, near the <a href=\"https://en.wikipedia.org/wiki/Strait_of_Bab_al-Mandab\">Strait of Bab al-Mandab</a>, due to an attack attributed to the <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthis</a>. A <a href=\"https://en.wikipedia.org/wiki/Search_and_rescue\">search and rescue</a> operation is being coordinated by the <a href=\"https://en.wikipedia.org/wiki/Djiboutian_Coast_Guard\">Djiboutian Coast Guard</a>.",
      "id": "2026-12-16-8d08e9cde7e9",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_16&action=history",
@@ -566,6 +787,10 @@
       {
        "name": "Al Jazeera",
        "url": "https://aje.news/5xvref?update=5252276"
+      },
+      {
+       "name": "Arab News",
+       "url": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747"
       }
      ],
      "topics": [
@@ -607,7 +832,7 @@
     }
    ],
    "pub_date": "2026-12-16T00:00:00Z",
-   "title": "Red Sea crisis: Multiple seafarers are killed during an attack on a tanker off Djibouti, near the Strait of Bab al-Mandab, by unknown projectiles."
+   "title": "Red Sea crisis: Four seafarers go missing when a Dominica-flagged tanker sinks off Djibouti, near the Strait of Bab al-Mandab, due to an attack attributed to the Houthis."
   },
   {
    "article": {
@@ -658,41 +883,6 @@
    "more_articles": [],
    "pub_date": "2026-12-16T00:00:00Z",
    "title": "India–European Union relations: India and the European Union sign a free trade agreement in Brussels, Belgium, following nearly two decades of negotiations."
-  },
-  {
-   "article": null,
-   "categories": [
-    "Disasters and accidents"
-   ],
-   "group": "2026-12-16-7c3b0d70c946",
-   "headlines": [
-    {
-     "category": "Disasters and accidents",
-     "html": "An industrial fire and explosion occurs at the LyondellBasell Channelview Complex near <a href=\"https://en.wikipedia.org/wiki/Houston,_Texas\">Houston, Texas</a>.",
-     "id": "2026-12-16-7c3b0d70c946",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_16&action=history",
-      "title": "Portal:Current events/2026 December 16",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
-     },
-     "sources": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-16/fire-erupts-at-lyondellbasell-chemical-plant-in-texas"
-      }
-     ],
-     "topics": []
-    }
-   ],
-   "id": "2026-12-16-7c3b0d70c946",
-   "image": {
-    "link": "https://www.bloomberg.com/news/articles/2026-12-16/fire-erupts-at-lyondellbasell-chemical-plant-in-texas",
-    "source": "Bloomberg",
-    "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iEk6mr9uj6OE/v1/1200x800.jpg"
-   },
-   "more_articles": [],
-   "pub_date": "2026-12-16T00:00:00Z",
-   "title": "An industrial fire and explosion occurs at the LyondellBasell Channelview Complex near Houston, Texas."
   },
   {
    "article": null,
@@ -1051,7 +1241,7 @@
   },
   {
    "article": {
-    "extract": "The killing of Leif Tore Haukås occurred on 12 December 2026 in Sveio, Vestland, Norway. Haukås, a 62-year-old Norwegian local politician representing the Progress Party (FrP), was found dead on his property on 12 December, two days after being reported missing.",
+    "extract": "The killing of Leif Tore Haukås occurred in December 2026 in Sveio, Vestland, Norway. Haukås, a 62-year-old Norwegian local politician representing the Progress Party (FrP), was found dead on his property on 12 December, two days after being reported missing.",
     "location": "Sveio, Vestland, Norway",
     "title": "Killing of Leif Tore Haukås",
     "url": "https://en.wikipedia.org/wiki/Killing_of_Leif_Tore_Hauk%C3%A5s"
@@ -1317,8 +1507,8 @@
   {
    "article": {
     "extract": "On 14 December 2026 at 05:13 local time, a Mw 5.4 earthquake struck Huining County in Gansu, China. At least 64 people died and 154 were injured, including 12 critically.",
-    "title": "2026 Xiji earthquake",
-    "url": "https://en.wikipedia.org/wiki/2026_Xiji_earthquake"
+    "title": "2026 Huining earthquake",
+    "url": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
    },
    "categories": [
     "Disasters and accidents"
@@ -2505,8 +2695,8 @@
   {
    "article": {
     "extract": "On 14 December 2026 at 05:13 local time, a Mw 5.4 earthquake struck Huining County in Gansu, China. At least 64 people died and 154 were injured, including 12 critically.",
-    "title": "2026 Xiji earthquake",
-    "url": "https://en.wikipedia.org/wiki/2026_Xiji_earthquake"
+    "title": "2026 Huining earthquake",
+    "url": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
    },
    "categories": [
     "Disasters and accidents"
@@ -3350,6 +3540,7 @@
    "kind": "topic",
    "more_articles": [],
    "pub_date": "2026-12-11T23:41:54Z",
+   "retired": true,
    "title": "Gadi Eisenkot becomes the prime minister of Israel following a general election and the formation of a coalition government."
   },
   {
@@ -3741,6 +3932,7 @@
    "kind": "topic",
    "more_articles": [],
    "pub_date": "2026-12-11T19:42:43Z",
+   "retired": true,
    "title": "Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship."
   },
   {
@@ -47975,5 +48167,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-17T00:17:00Z"
+ "updated": "2026-12-17T13:22:07Z"
 }
