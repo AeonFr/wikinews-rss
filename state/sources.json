@@ -1166,9 +1166,9 @@
    "apify_checked": "2026-12-16T17:22:32Z",
    "apify_error": "apify no item (ABORTED)",
    "apify_fails": 2,
-   "checked": "2026-12-17T13:22:07Z",
+   "checked": "2026-12-18T22:08:17Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://apnews.com/article/russia-ukraine-libya-sea-drone-attacks-bfff959fb4c7415f9473b34e78a4f750": {
    "apify_checked": "2026-12-12T14:29:27Z",
@@ -2018,6 +2018,14 @@
     "description": "A landmine explosion killed five children and wounded one other in northwest Syria, state media reported on Sunday. State TV said the blast was caused by a mine \"left behind\" during the rule of toppled president Bashar al-Assad's government and occurred in the village of Um Khuzaym in the countryside of Idlib province. Landmines and unexploded ordnance remain scattered across Syria after more…",
     "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-11/1888709.jpeg.webp?VersionId=MZQ5rbuhtNb6.TkCgXzmg6iQpWMBt5Ky",
     "title": "Landmine Blast Kills 5 Children in Northwest Syria"
+   }
+  },
+  "https://english.aawsat.com/world/5354145-gunman-kills-2-attack-near-mosque-iran": {
+   "checked": "2026-12-18T22:08:17Z",
+   "preview": {
+    "description": "A man opened fire near a mosque after Friday prayers in eastern Iran, killing two people and wounding 10 others, according to the governor of the county, who said the attacker suffered from mental illness. \"The shooting incident, which occurred after Friday prayers in Zirkuh County, resulted in 12 people being injured, two of whom later died,\" Ali Amini said, according to the state broadcaster.…",
+    "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1916915_0.jpeg.webp?VersionId=ddmkETjwtMVh6_eW_BZJx5eZBrvfzTWR",
+    "title": "Gunman Kills 2 in Attack Near Mosque in Iran"
    }
   },
   "https://english.alarabiya.net/News/world/2026/12/12/world-s-oldest-person-ethel-caterham-dies-at-117": {
@@ -8238,6 +8246,16 @@
    "error": "disallowed by robots.txt",
    "fails": 3
   },
+  "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/": {
+   "checked": "2026-12-18T22:08:17Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
+  },
+  "https://www.reuters.com/legal/government/us-designates-maniac-murder-cult-terrorist-organization-2026-12-18/": {
+   "checked": "2026-12-18T22:08:17Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
+  },
   "https://www.reuters.com/legal/litigation/brazil-scientists-map-worlds-largest-tropical-marine-forest-off-its-coast-2026-12-07/": {
    "checked": "2026-12-10T23:00:08Z",
    "error": "disallowed by robots.txt",
@@ -8693,6 +8711,11 @@
    "error": "disallowed by robots.txt",
    "fails": 3
   },
+  "https://www.reuters.com/world/four-dead-32-survivors-migrant-shipwreck-off-italys-lampedusa-ansa-says-2026-12-18/": {
+   "checked": "2026-12-18T22:08:17Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
+  },
   "https://www.reuters.com/world/frances-le-pen-launches-presidential-bid-protests-rattle-nation-2026-10-25/": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "disallowed by robots.txt",
@@ -8724,9 +8747,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/india/india-us-likely-sign-trade-deal-monday-afternoon-ani-reports-2026-12-14/": {
-   "checked": "2026-12-17T13:22:07Z",
+   "checked": "2026-12-18T22:08:17Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/india/indias-parliament-approves-landmark-bill-expand-legislatures-2026-12-03/": {
    "checked": "2026-12-06T15:46:45Z",
@@ -8814,9 +8837,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/middle-east/moroccos-king-appoints-envoy-israel-2026-12-14/": {
-   "checked": "2026-12-17T13:22:07Z",
+   "checked": "2026-12-18T22:08:17Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-tower-riyadh-finance-district-targeted-by-terrorist-2026-11-24/": {
    "checked": "2026-11-28T16:37:09Z",

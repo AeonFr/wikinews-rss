@@ -22,7 +22,7 @@
    "location": "Spain, primarily Catalonia; (some events throughout Europe)"
   },
   "https://en.wikipedia.org/wiki/2019_Bougainvillean_independence_referendum": {
-   "checked": "2026-12-03T07:43:13Z"
+   "checked": "2026-12-18T22:08:17Z"
   },
   "https://en.wikipedia.org/wiki/2023_Indian_wrestlers%27_protest": {
    "checked": "2026-12-11T19:42:43Z",
@@ -136,7 +136,7 @@
    "location": "Bangladesh"
   },
   "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence": {
-   "checked": "2026-12-03T07:43:13Z",
+   "checked": "2026-12-18T22:08:17Z",
    "location": "Bangladesh"
   },
   "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions": {
@@ -743,7 +743,7 @@
    "checked": "2026-12-07T19:51:42Z"
   },
   "https://en.wikipedia.org/wiki/Abortion_in_Poland": {
-   "checked": "2026-12-02T02:55:17Z"
+   "checked": "2026-12-18T22:08:17Z"
   },
   "https://en.wikipedia.org/wiki/Aftermath_of_the_July_Uprising": {
    "checked": "2026-12-07T00:20:45Z",
@@ -905,6 +905,9 @@
   "https://en.wikipedia.org/wiki/Colombia%E2%80%93Cuba_relations": {
    "checked": "2026-12-18T12:57:22Z"
   },
+  "https://en.wikipedia.org/wiki/Colombia%E2%80%93Nicaragua_relations": {
+   "checked": "2026-12-18T22:08:17Z"
+  },
   "https://en.wikipedia.org/wiki/Colombia%E2%80%93United_States_relations": {
    "checked": "2026-12-08T18:41:59Z"
   },
@@ -942,7 +945,7 @@
    "checked": "2026-12-09T21:16:34Z"
   },
   "https://en.wikipedia.org/wiki/Cost-of-living_crisis": {
-   "checked": "2026-12-02T02:55:17Z"
+   "checked": "2026-12-18T22:08:17Z"
   },
   "https://en.wikipedia.org/wiki/Costa_Concordia": {
    "checked": "2026-12-12T14:29:27Z"
@@ -1103,7 +1106,7 @@
    "checked": "2026-12-07T19:51:42Z"
   },
   "https://en.wikipedia.org/wiki/Gaza_peace_plan": {
-   "checked": "2026-12-02T02:55:17Z"
+   "checked": "2026-12-18T22:08:17Z"
   },
   "https://en.wikipedia.org/wiki/Gaza_war": {
    "checked": "2026-12-06T15:46:45Z",
@@ -1308,6 +1311,16 @@
     "width": 270
    }
   },
+  "https://en.wikipedia.org/wiki/Killing_of_Brian_Thompson": {
+   "checked": "2026-12-18T22:08:17Z",
+   "location": "40°45′46.2″N 73°58′47.1″W﻿ / ﻿40.762833°N 73.979750°W; Outside the New York Hilton Midtown in Midtown Manhattan, New York City, U.S.",
+   "map": {
+    "height": 200,
+    "url": "https://maps.wikimedia.org/img/osm-intl,16,40.762833333333,-73.97975,250x200.png?lang=en&domain=en.wikipedia.org&title=Killing_of_Brian_Thompson&groups=_26d8fc9e70e2bfc8a6afd513b3af3f31d7ffcb2a&parser=legacy",
+    "url2x": "https://maps.wikimedia.org/img/osm-intl,16,40.762833333333,-73.97975,250x200@2x.png?lang=en&domain=en.wikipedia.org&title=Killing_of_Brian_Thompson&groups=_26d8fc9e70e2bfc8a6afd513b3af3f31d7ffcb2a&parser=legacy",
+    "width": 250
+   }
+  },
   "https://en.wikipedia.org/wiki/Killing_of_Leif_Tore_Hauk%C3%A5s": {
    "checked": "2026-12-16T17:22:32Z",
    "location": "Sveio, Vestland, Norway"
@@ -1454,7 +1467,7 @@
    "checked": "2026-12-08T18:41:59Z"
   },
   "https://en.wikipedia.org/wiki/Papua_conflict": {
-   "checked": "2026-12-03T07:43:13Z",
+   "checked": "2026-12-18T22:08:17Z",
    "location": "Predominantly in Central Papua and Highland Papua; less prominent in Papua, South Papua, and West Papua, Indonesia; (New Guinea)"
   },
   "https://en.wikipedia.org/wiki/Peace_negotiations_in_the_Russo-Ukrainian_war": {
@@ -1617,7 +1630,7 @@
    "checked": "2026-12-16T17:22:32Z"
   },
   "https://en.wikipedia.org/wiki/Terrorism_in_France": {
-   "checked": "2026-12-02T02:55:17Z",
+   "checked": "2026-12-18T22:08:17Z",
    "location": "France"
   },
   "https://en.wikipedia.org/wiki/Terrorism_in_Kenya": {

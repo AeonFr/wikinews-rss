@@ -6,6 +6,153 @@
  "retention_days": 183,
  "stories": [
   {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-18-3c53114c3411",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "A boat carrying 49 <a href=\"https://en.wikipedia.org/wiki/Emigration_from_Africa\">African migrants</a> from <a href=\"https://en.wikipedia.org/wiki/Libya\">Libya</a> strikes rocks off <a href=\"https://en.wikipedia.org/wiki/Lampedusa\">Lampedusa</a>, <a href=\"https://en.wikipedia.org/wiki/Italy\">Italy</a>, killing 15 people, including seven children. Thirty-two people survive, four of whom require hospitalization, while two remain missing.",
+     "id": "2026-12-18-3c53114c3411",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_18&action=history",
+      "title": "Portal:Current events/2026 December 18",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/four-dead-32-survivors-migrant-shipwreck-off-italys-lampedusa-ansa-says-2026-12-18/"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-18-3c53114c3411",
+   "more_articles": [],
+   "pub_date": "2026-12-18T22:08:17Z",
+   "title": "A boat carrying 49 African migrants from Libya strikes rocks off Lampedusa, Italy, killing 15 people, including seven children."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-18-67b3f0278881",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "Two people are killed and ten more injured in a <a href=\"https://en.wikipedia.org/wiki/Mass_shooting\">mass shooting</a> near a <a href=\"https://en.wikipedia.org/wiki/Mosque\">mosque</a> in <a href=\"https://en.wikipedia.org/wiki/Zirkuh_County\">Zirkuh County</a>, <a href=\"https://en.wikipedia.org/wiki/Iran\">Iran</a>. The perpetrator is arrested.",
+     "id": "2026-12-18-67b3f0278881",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_18&action=history",
+      "title": "Portal:Current events/2026 December 18",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+     },
+     "sources": [
+      {
+       "name": "Asharq Al-Awsat",
+       "url": "https://english.aawsat.com/world/5354145-gunman-kills-2-attack-near-mosque-iran"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-18-67b3f0278881",
+   "image": {
+    "link": "https://english.aawsat.com/world/5354145-gunman-kills-2-attack-near-mosque-iran",
+    "source": "Asharq Al-Awsat",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1916915_0.jpeg.webp?VersionId=ddmkETjwtMVh6_eW_BZJx5eZBrvfzTWR"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-18T22:08:17Z",
+   "title": "Two people are killed and ten more injured in a mass shooting near a mosque in Zirkuh County, Iran."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-18-3ce0b9cfcac9",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "The neo-Nazi <a href=\"https://en.wikipedia.org/wiki/Maniac_Murder_Cult\">Maniac Murder Cult</a> is designated as a foreign terrorist organization by the <a href=\"https://en.wikipedia.org/wiki/United_States_Department_of_State\">United States Department of State</a>.",
+     "id": "2026-12-18-3ce0b9cfcac9",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_18&action=history",
+      "title": "Portal:Current events/2026 December 18",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/legal/government/us-designates-maniac-murder-cult-terrorist-organization-2026-12-18/"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-18-3ce0b9cfcac9",
+   "more_articles": [],
+   "pub_date": "2026-12-18T22:08:17Z",
+   "title": "The neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the United States Department of State."
+  },
+  {
+   "article": {
+    "extract": "On December 4, 2024, Brian Thompson, the CEO of the American health insurance company UnitedHealthcare, was shot and killed by 26-year-old Luigi Mangione outside the New York Hilton Midtown in Manhattan, New York City, where Thompson was heading to attend an investors' meeting. The perpetrator, initially described as a white man wearing a mask, fled the scene.",
+    "location": "40°45′46.2″N 73°58′47.1″W﻿ / ﻿40.762833°N 73.979750°W; Outside the New York Hilton Midtown in Midtown Manhattan, New York City, U.S.",
+    "map": {
+     "height": 200,
+     "url": "https://maps.wikimedia.org/img/osm-intl,16,40.762833333333,-73.97975,250x200.png?lang=en&domain=en.wikipedia.org&title=Killing_of_Brian_Thompson&groups=_26d8fc9e70e2bfc8a6afd513b3af3f31d7ffcb2a&parser=legacy",
+     "url2x": "https://maps.wikimedia.org/img/osm-intl,16,40.762833333333,-73.97975,250x200@2x.png?lang=en&domain=en.wikipedia.org&title=Killing_of_Brian_Thompson&groups=_26d8fc9e70e2bfc8a6afd513b3af3f31d7ffcb2a&parser=legacy",
+     "width": 250
+    },
+    "title": "Killing of Brian Thompson",
+    "url": "https://en.wikipedia.org/wiki/Killing_of_Brian_Thompson"
+   },
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-18-2aa4ac65a330",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Luigi_Mangione\">Luigi Mangione</a> is sentenced to over 35 years in United States federal prison for murder and stalking of <a href=\"https://en.wikipedia.org/wiki/UnitedHealthcare\">UnitedHealthcare</a> CEO Brian Thompson in 2024. Mangione remains subject to additional charges related to the shooting brought by the state of <a href=\"https://en.wikipedia.org/wiki/New_York_(state)\">New York</a>.",
+     "id": "2026-12-18-2aa4ac65a330",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_18&action=history",
+      "title": "Portal:Current events/2026 December 18",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Killing of Brian Thompson",
+       "links": [
+        {
+         "label": "Killing of Brian Thompson",
+         "url": "https://en.wikipedia.org/wiki/Killing_of_Brian_Thompson"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Killing_of_Brian_Thompson"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-18-2aa4ac65a330",
+   "more_articles": [],
+   "pub_date": "2026-12-18T22:08:17Z",
+   "title": "Killing of Brian Thompson: Luigi Mangione is sentenced to over 35 years in United States federal prison for murder and stalking of UnitedHealthcare CEO Brian Thompson in 2024."
+  },
+  {
    "article": {
     "extract": "2026 Kulti coal mine disaster was a fatal underground explosion in Chinakuri mine. On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India.",
     "location": "Kulti, West Bengal, India",
@@ -1099,7 +1246,7 @@
    "headlines": [
     {
      "category": "Politics and elections",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/United_Kingdom\">British</a> <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_the_United_Kingdom\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Andy_Burnham\">Andy Burnham</a> announces his proposal to replace the 700-year old unelected <a href=\"https://en.wikipedia.org/wiki/House_of_Lords\">House of Lords</a> with an elected <a href=\"https://en.wikipedia.org/wiki/Senate\">senate</a>.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/United_Kingdom\">British</a> <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_the_United_Kingdom\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Andy_Burnham\">Andy Burnham</a> announces his proposal to replace the 700-year-old unelected <a href=\"https://en.wikipedia.org/wiki/House_of_Lords\">House of Lords</a> with an elected <a href=\"https://en.wikipedia.org/wiki/Senate\">senate</a>.",
      "id": "2026-12-17-c46a283a6eb4",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
@@ -1154,7 +1301,7 @@
     }
    ],
    "pub_date": "2026-12-17T00:00:00Z",
-   "title": "Proposed replacement of the House of Lords: British prime minister Andy Burnham announces his proposal to replace the 700-year old unelected House of Lords with an elected senate."
+   "title": "Proposed replacement of the House of Lords: British prime minister Andy Burnham announces his proposal to replace the 700-year-old unelected House of Lords with an elected senate."
   },
   {
    "article": {
@@ -1170,7 +1317,7 @@
    "headlines": [
     {
      "category": "Armed conflicts and attacks",
-     "html": "Four <a href=\"https://en.wikipedia.org/wiki/Nepal\">Nepalese</a> <a href=\"https://en.wikipedia.org/wiki/United_Nations\">United Nations</a> (UN) <a href=\"https://en.wikipedia.org/wiki/United_Nations_peacekeeping\">peacekeepers</a> are killed and 15 others are wounded after an <a href=\"https://en.wikipedia.org/wiki/Israel_Defense_Forces\">Israeli</a> <a href=\"https://en.wikipedia.org/wiki/Artillery\">artillery shell</a> strikes a UN post near <a href=\"https://en.wikipedia.org/wiki/Mount_Hermon\">Mount Hermon</a>.",
+     "html": "Four <a href=\"https://en.wikipedia.org/wiki/Nepal\">Nepalese</a> <a href=\"https://en.wikipedia.org/wiki/United_Nations\">United Nations</a> (UN) <a href=\"https://en.wikipedia.org/wiki/United_Nations_peacekeeping\">peacekeepers</a> are killed and 15 others are wounded after an <a href=\"https://en.wikipedia.org/wiki/Israel_Defense_Forces\">Israeli</a> <a href=\"https://en.wikipedia.org/wiki/Artillery\">artillery shell</a> strikes a UN post near <a href=\"https://en.wikipedia.org/wiki/Mount_Hermon\">Mount Hermon</a>, with Israel claiming the shell inadvertently veered off course.",
      "id": "2026-12-16-fb62a44374f2",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_16&action=history",
@@ -1222,7 +1369,7 @@
     }
    ],
    "pub_date": "2026-12-16T17:22:32Z",
-   "title": "Israeli invasion of Syria: Four Nepalese United Nations (UN) peacekeepers are killed and 15 others are wounded after an Israeli artillery shell strikes a UN post near Mount Hermon."
+   "title": "Israeli invasion of Syria: Four Nepalese United Nations (UN) peacekeepers are killed and 15 others are wounded after an Israeli artillery shell strikes a UN post near Mount Hermon, with Israel claiming the shell inadvertently…"
   },
   {
    "article": {
@@ -1504,7 +1651,7 @@
   },
   {
    "article": {
-    "extract": "Raoni Metuktire (c. 1932–1937 – 14 December 2026), also known as Chief Ropni, was an indigenous Brazilian leader and an environmentalist. He was a chief of the Kayapó people, a Brazilian indigenous group from the plain lands of the states of Mato Grosso and Pará, south of the Amazon River and along the Xingu River and its tributaries.",
+    "extract": "Raoni Metuktire (c. 1932–1937 – 14 December 2026), also known as Chief Ropni, was a Kayapó leader and an environmentalist. He was a chief of the Kayapó people, a Brazilian indigenous group from the plain lands of the states of Mato Grosso and Pará, south of the Amazon River and along the Xingu River and its tributaries.",
     "title": "Raoni Metuktire",
     "url": "https://en.wikipedia.org/wiki/Raoni_Metuktire"
    },
@@ -49392,5 +49539,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-18T12:57:22Z"
+ "updated": "2026-12-18T22:08:17Z"
 }
