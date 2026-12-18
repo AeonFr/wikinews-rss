@@ -6,6 +6,87 @@
  "retention_days": 183,
  "stories": [
   {
+   "article": {
+    "extract": "2026 Kulti coal mine disaster was a fatal underground explosion in Chinakuri mine. On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India.",
+    "location": "Kulti, West Bengal, India",
+    "title": "2026 Kulti coal mine disaster",
+    "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+   },
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-18-55a60856e2c5",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "Rescuers locate six more bodies inside a <a href=\"https://en.wikipedia.org/wiki/Coal_mining\">coal mine</a> in <a href=\"https://en.wikipedia.org/wiki/Asansol\">Asansol</a>, <a href=\"https://en.wikipedia.org/wiki/West_Bengal\">West Bengal</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>, bringing the death toll from the Sunday explosion to 42.",
+     "id": "2026-12-18-55a60856e2c5",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_18&action=history",
+      "title": "Portal:Current events/2026 December 18",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Kulti coal mine disaster",
+       "links": [
+        {
+         "label": "2026 Kulti coal mine disaster",
+         "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-18-55a60856e2c5",
+   "image": {
+    "link": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349162896730-1797319650.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-18T12:57:22Z",
+   "title": "2026 Kulti coal mine disaster: Rescuers locate six more bodies inside a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 42."
+  },
+  {
+   "article": {
+    "extract": "Cho Hee-dae (Korean: 조희대; also written \"Jo Hee-de\"; born 6 June 1957) is a South Korean judge who has served as the 17th Chief Justice of the Supreme Court of Korea since his appointment by President Yoon Suk Yeol in December 2023. He was responsible for reading the controversial verdict that overturned the acquittal of Lee Jae-myung regarding his violation of the Public Official Election Act on 1 May 2025.",
+    "title": "Cho Hee-dae",
+    "url": "https://en.wikipedia.org/wiki/Cho_Hee-dae"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-74bb328e211a",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/National_Assembly_(South_Korea)\">National Assembly of South Korea</a> votes to <a href=\"https://en.wikipedia.org/wiki/Impeachment_in_South_Korea\">impeach</a> Chief Justice of the Supreme Court <b><a href=\"https://en.wikipedia.org/wiki/Cho_Hee-dae\">Cho Hee-dae</a></b> for his conduct during the <a href=\"https://en.wikipedia.org/wiki/2024_South_Korean_martial_law_crisis\">2024 martial law crisis</a>.",
+     "id": "topic-74bb328e211a",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-74bb328e211a",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-18T12:57:22Z",
+   "title": "The National Assembly of South Korea votes to impeach Chief Justice of the Supreme Court Cho Hee-dae for his conduct during the 2024 martial law crisis."
+  },
+  {
    "article": null,
    "categories": [
     "Business and economy"
@@ -42,56 +123,6 @@
   },
   {
    "article": {
-    "extract": "The 2026–2027 El Niño is an ongoing El Niño event, with its onset declared on 2 June 2026 by the World Meteorological Organization (WMO). It is the strongest El Niño on record, with it being classified as a \"very strong El Niño\", also known as a Super El Niño.",
-    "title": "2026–2027 El Niño event",
-    "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event"
-   },
-   "categories": [
-    "Disasters and accidents"
-   ],
-   "group": "2026-12-17-50b89ee259f9",
-   "headlines": [
-    {
-     "category": "Disasters and accidents",
-     "html": "A <a href=\"https://en.wikipedia.org/wiki/Landslide\">landslide</a> caused by heavy rain kills at least thirteen people and injures twelve others in <a href=\"https://en.wikipedia.org/wiki/Huancavelica_(Department_of_Peru)\">Huancavelica</a>, <a href=\"https://en.wikipedia.org/wiki/Peru\">Peru</a>, according to the <a href=\"https://en.wikipedia.org/wiki/National_Institute_of_Civil_Defence\">National Institute of Civil Defence</a>.",
-     "id": "2026-12-17-50b89ee259f9",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
-      "title": "Portal:Current events/2026 December 17",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
-     },
-     "sources": [
-      {
-       "name": "Internazionale",
-       "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/at-least-13-dead-in-peru-landslide-triggered-by-heavy-rains-in-andean-region"
-      }
-     ],
-     "topics": [
-      {
-       "label": "2026-2027 El Niño event",
-       "links": [
-        {
-         "label": "2026-2027 El Niño event",
-         "url": "https://en.wikipedia.org/wiki/2026-2027_El_Ni%C3%B1o_event"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/2026-2027_El_Ni%C3%B1o_event"
-      }
-     ]
-    }
-   ],
-   "id": "2026-12-17-50b89ee259f9",
-   "image": {
-    "link": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/at-least-13-dead-in-peru-landslide-triggered-by-heavy-rains-in-andean-region",
-    "source": "Internazionale",
-    "url": "https://static.internazionale.it/assets/img/home-summary-img-substitute.png"
-   },
-   "more_articles": [],
-   "pub_date": "2026-12-17T22:12:56Z",
-   "title": "2026-2027 El Niño event: A landslide caused by heavy rain kills at least thirteen people and injures twelve others in Huancavelica, Peru, according to the National Institute of Civil Defence."
-  },
-  {
-   "article": {
     "extract": "The Gaza Strip is experiencing a humanitarian crisis as a result of the Gaza war and genocide. The crisis includes both an ongoing famine and a healthcare collapse.",
     "title": "Gaza humanitarian crisis",
     "url": "https://en.wikipedia.org/wiki/Gaza_humanitarian_crisis"
@@ -103,7 +134,7 @@
    "headlines": [
     {
      "category": "Disasters and accidents",
-     "html": "At least 18 <a href=\"https://en.wikipedia.org/wiki/Palestinians\">Palestinians</a> and over 160,000 <a href=\"https://en.wikipedia.org/wiki/Refugee_camp\">refugee tents</a> are damaged are killed in flooding caused by <a href=\"https://en.wikipedia.org/wiki/Winter_storm\">winter storms</a> in the <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip\">Gaza Strip</a>.",
+     "html": "At least 18 <a href=\"https://en.wikipedia.org/wiki/Palestinians\">Palestinians</a> are killed and over 160,000 <a href=\"https://en.wikipedia.org/wiki/Refugee_camp\">refugee tents</a> are damaged in flooding caused by <a href=\"https://en.wikipedia.org/wiki/Winter_storm\">winter storms</a> in the <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip\">Gaza Strip</a>.",
      "id": "2026-12-17-f9b111a33122",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
@@ -138,101 +169,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-17T22:12:56Z",
-   "title": "Gaza humanitarian crisis: At least 18 Palestinians and over 160,000 refugee tents are damaged are killed in flooding caused by winter storms in the Gaza Strip."
-  },
-  {
-   "article": {
-    "extract": "Donald Trump, the 45th and 47th president of the United States, developed a social and professional relationship with financier and child sex offender Jeffrey Epstein that began in the late 1980s and continued into at least the early 2000s. During Trump's prior careers as a businessman and media personality before entering politics in 2015, he and Epstein visited each other's real estate properties regularly.",
-    "title": "Relationship of Donald Trump and Jeffrey Epstein",
-    "url": "https://en.wikipedia.org/wiki/Relationship_of_Donald_Trump_and_Jeffrey_Epstein"
-   },
-   "categories": [
-    "Law and crime"
-   ],
-   "group": "2026-12-17-4e1d1175077b",
-   "headlines": [
-    {
-     "category": "Law and crime",
-     "html": "The <a href=\"https://en.wikipedia.org/wiki/United_States_House_of_Representatives\">United States House of Representatives</a> and the <a href=\"https://en.wikipedia.org/wiki/United_States_Senate\">United States Senate</a> both vote to override <a href=\"https://en.wikipedia.org/wiki/Donald_Trump\">Donald Trump</a>'s veto of the <a href=\"https://en.wikipedia.org/wiki/Epstein_Files_Transparency_Act_II\">Epstein Files Transparency Act II</a>.",
-     "id": "2026-12-17-4e1d1175077b",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
-      "title": "Portal:Current events/2026 December 17",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
-     },
-     "sources": [
-      {
-       "name": "RTÉ",
-       "url": "https://www.rte.ie/news/us/2026/1217/1603194-trump-epstein/"
-      },
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/live/cmgqx40vkwwjt"
-      }
-     ],
-     "topics": [
-      {
-       "label": "Relationship of Donald Trump and Jeffrey Epstein",
-       "links": [
-        {
-         "label": "Relationship of Donald Trump and Jeffrey Epstein",
-         "url": "https://en.wikipedia.org/wiki/Relationship_of_Donald_Trump_and_Jeffrey_Epstein"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/Relationship_of_Donald_Trump_and_Jeffrey_Epstein"
-      }
-     ]
-    }
-   ],
-   "id": "2026-12-17-4e1d1175077b",
-   "image": {
-    "link": "https://www.rte.ie/news/us/2026/1217/1603194-trump-epstein/",
-    "source": "RTÉ",
-    "url": "https://www.rte.ie/images/002589d0-1600.jpg"
-   },
-   "more_articles": [],
-   "pub_date": "2026-12-17T22:12:56Z",
-   "title": "Relationship of Donald Trump and Jeffrey Epstein: The United States House of Representatives and the United States Senate both vote to override Donald Trump's veto of the Epstein Files Transparency Act II."
-  },
-  {
-   "article": null,
-   "categories": [
-    "Politics and elections"
-   ],
-   "group": "2026-12-17-dadbfabeccbe",
-   "headlines": [
-    {
-     "category": "Politics and elections",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/United_Kingdom\">United Kingdom</a> <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_the_United_Kingdom\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Andy_Burnham\">Andy Burnham</a> announces his proposal to replace the 700-year old unelected <a href=\"https://en.wikipedia.org/wiki/House_of_Lords\">House of Lords</a> with an elected <a href=\"https://en.wikipedia.org/wiki/Senate\">senate</a>.",
-     "id": "2026-12-17-dadbfabeccbe",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
-      "title": "Portal:Current events/2026 December 17",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
-     },
-     "sources": [
-      {
-       "name": "CNN",
-       "url": "https://www.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl"
-      }
-     ],
-     "topics": [
-      {
-       "label": "Electoral Reform in the United Kingdom",
-       "url": null
-      }
-     ]
-    }
-   ],
-   "id": "2026-12-17-dadbfabeccbe",
-   "image": {
-    "link": "https://www.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl",
-    "source": "CNN",
-    "url": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2309622723.jpg?c=16x9&q=w_800,c_fill"
-   },
-   "more_articles": [],
-   "pub_date": "2026-12-17T22:12:56Z",
-   "title": "United Kingdom prime minister Andy Burnham announces his proposal to replace the 700-year old unelected House of Lords with an elected senate."
+   "title": "Gaza humanitarian crisis: At least 18 Palestinians are killed and over 160,000 refugee tents are damaged in flooding caused by winter storms in the Gaza Strip."
   },
   {
    "article": null,
@@ -243,7 +180,7 @@
    "headlines": [
     {
      "category": "Politics and elections",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Gemma_Arias-Vasquez\">Gemma Arias-Vasquez</a> becomes the first woman <a href=\"https://en.wikipedia.org/wiki/Chief_Minister_of_Gibraltar\">Chief Minister of Gibraltar</a> after the resignation of <a href=\"https://en.wikipedia.org/wiki/Fabian_Picardo\">Fabian Picardo</a>.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Gemma_Arias-Vasquez\">Gemma Arias-Vasquez</a> becomes the first woman <a href=\"https://en.wikipedia.org/wiki/Chief_Minister_of_Gibraltar\">chief minister</a> of <a href=\"https://en.wikipedia.org/wiki/Gibraltar\">Gibraltar</a> after the resignation of <a href=\"https://en.wikipedia.org/wiki/Fabian_Picardo\">Fabian Picardo</a>.",
      "id": "2026-12-17-ebc63657f028",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
@@ -267,10 +204,15 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-17T22:12:56Z",
-   "title": "Gemma Arias-Vasquez becomes the first woman Chief Minister of Gibraltar after the resignation of Fabian Picardo."
+   "title": "Gemma Arias-Vasquez becomes the first woman chief minister of Gibraltar after the resignation of Fabian Picardo."
   },
   {
-   "article": null,
+   "article": {
+    "extract": "2026 Kulti coal mine disaster was a fatal underground explosion in Chinakuri mine. On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India.",
+    "location": "Kulti, West Bengal, India",
+    "title": "2026 Kulti coal mine disaster",
+    "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+   },
    "categories": [
     "Disasters and accidents"
    ],
@@ -278,7 +220,7 @@
    "headlines": [
     {
      "category": "Disasters and accidents",
-     "html": "Rescuers locate fifteen more bodies inside a coal mine in <a href=\"https://en.wikipedia.org/wiki/Asansol\">Asansol</a>, <a href=\"https://en.wikipedia.org/wiki/West_Bengal\">West Bengal</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>, bringing the death toll from the Sunday explosion to 33.",
+     "html": "Rescuers locate fifteen more bodies inside a <a href=\"https://en.wikipedia.org/wiki/Coal_mining\">coal mine</a> in <a href=\"https://en.wikipedia.org/wiki/Asansol\">Asansol</a>, <a href=\"https://en.wikipedia.org/wiki/West_Bengal\">West Bengal</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>, bringing the death toll from the Sunday explosion to 33.",
      "id": "2026-12-17-d1377f7bfe7d",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
@@ -291,7 +233,18 @@
        "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion"
       }
      ],
-     "topics": []
+     "topics": [
+      {
+       "label": "2026 Kulti coal mine disaster",
+       "links": [
+        {
+         "label": "2026 Kulti coal mine disaster",
+         "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+      }
+     ]
     }
    ],
    "id": "2026-12-17-d1377f7bfe7d",
@@ -302,11 +255,11 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-17T13:22:07Z",
-   "title": "Rescuers locate fifteen more bodies inside a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 33."
+   "title": "2026 Kulti coal mine disaster: Rescuers locate fifteen more bodies inside a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 33."
   },
   {
    "article": {
-    "extract": "The impeachment trial of Sara Duterte, the 15th vice president of the Philippines, began on July 6, 2026. She was the first vice president of the Philippines to be impeached and the first to be impeached twice.",
+    "extract": "Sara Duterte, the 15th vice president of the Philippines, was convicted via impeachment by the Senate on December 17, 2026. She is the first vice president of the country to be impeached, the first to be impeached twice, and second impeached to be convicted.",
     "title": "Impeachment trial of Sara Duterte",
     "url": "https://en.wikipedia.org/wiki/Impeachment_trial_of_Sara_Duterte"
    },
@@ -317,7 +270,7 @@
    "headlines": [
     {
      "category": "Politics and elections",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Vice_President_of_the_Philippines\">Vice President of the Philippines</a> <a href=\"https://en.wikipedia.org/wiki/Sara_Duterte\">Sara Duterte</a> is convicted for betrayal of public trust and culpable violation of the <a href=\"https://en.wikipedia.org/wiki/Constitution_of_the_Philippines\">Constitution of the Philippines</a>, removed from her position, and perpetually disqualified from holding public office.",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Philippines\">Philippine</a> <a href=\"https://en.wikipedia.org/wiki/Senate_of_the_Philippines\">Senate</a> votes 15–4–1 to convict <a href=\"https://en.wikipedia.org/wiki/Vice_President_of_the_Philippines\">vice president</a> <a href=\"https://en.wikipedia.org/wiki/Sara_Duterte\">Sara Duterte</a> for <a href=\"https://en.wikipedia.org/wiki/Corruption_in_the_Philippines\">betrayal of public trust</a> and culpable violation of the <a href=\"https://en.wikipedia.org/wiki/Constitution_of_the_Philippines\">constitution</a>, removing her from the position, and perpetually disqualifying her from holding public office.",
      "id": "2026-12-17-170c05e2156f",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
@@ -356,7 +309,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-17T13:22:07Z",
-   "title": "Impeachment trial of Sara Duterte: Vice President of the Philippines Sara Duterte is convicted for betrayal of public trust and culpable violation of the Constitution of the Philippines, removed from her position, and perpetually…"
+   "title": "Impeachment trial of Sara Duterte: The Philippine Senate votes 15–4–1 to convict vice president Sara Duterte for betrayal of public trust and culpable violation of the constitution, removing her from the position, and perpetually…"
   },
   {
    "article": {
@@ -389,16 +342,21 @@
    "title": "At least 64 people are killed in a 5.4 magnitude earthquake in Gansu province, China."
   },
   {
-   "article": null,
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
    "categories": [
-    "Business and economy"
+    "Armed conflicts and attacks"
    ],
-   "group": "2026-12-17-354590a16ceb",
+   "group": "2026-12-17-d54d36c0d1e5",
    "headlines": [
     {
-     "category": "Business and economy",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/South_Korea\">South Korean</a> airline <a href=\"https://en.wikipedia.org/wiki/Asiana_Airlines\">Asiana Airlines</a> merges with <a href=\"https://en.wikipedia.org/wiki/Korean_Air\">Korean Air</a> after taking its final flight.",
-     "id": "2026-12-17-354590a16ceb",
+     "category": "Armed conflicts and attacks",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Iran\">Iran</a> attacks at least eight <a href=\"https://en.wikipedia.org/wiki/Tanker_(ship)\">tankers</a> transiting the <a href=\"https://en.wikipedia.org/wiki/Strait_of_Hormuz\">Strait of Hormuz</a> in the past 24 hours, the most in a single day since the start of the war.",
+     "id": "2026-12-17-d54d36c0d1e5",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
       "title": "Portal:Current events/2026 December 17",
@@ -406,30 +364,797 @@
      },
      "sources": [
       {
-       "name": "Yonhap",
-       "url": "https://m-en.yna.co.kr/view/AEN20261216002551320"
+       "name": "Al Jazeera and AFP",
+       "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
       },
       {
-       "name": "Korean Air Newsroom in Korean",
-       "url": "https://news.koreanair.com/2026년-12월-17일-통합-대한항공-출범-대한민국-항공산업/"
+       "label": "2026 Iran war",
+       "links": [
+        {
+         "label": "2026 Iran war",
+         "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
       },
+      {
+       "label": "2026 Strait of Hormuz crisis",
+       "links": [
+        {
+         "label": "2026 Strait of Hormuz crisis",
+         "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-17-d54d36c0d1e5",
+   "image": {
+    "link": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+    "source": "Al Jazeera and AFP",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b24138d-1797526413.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [
+    {
+     "extract": "Since 28 February 2026, the United States and Israel have been at war with Iran and its regional allies. The war was preceded by the Twelve-Day War in June 2025 and sporadic fighting during the Middle Eastern crisis sparked by the Gaza war, which began in 2023.",
+     "location": "West Asia",
+     "map": {
+      "height": 295,
+      "url": "https://maps.wikimedia.org/img/osm-intl,3,30,47,295x295.png?lang=en&domain=en.wikipedia.org&title=2026_Iran_war&groups=_44adc35176c326053c7025a4520ec1d824a75f51&parser=legacy",
+      "url2x": "https://maps.wikimedia.org/img/osm-intl,3,30,47,295x295@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Iran_war&groups=_44adc35176c326053c7025a4520ec1d824a75f51&parser=legacy",
+      "width": 295
+     },
+     "title": "2026 Iran war",
+     "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+    },
+    {
+     "extract": "Shipping traffic through the Strait of Hormuz, a major maritime choke point for world energy trade, has been largely blocked by Iran since 28 February 2026, when the United States and Israel launched an air war against Iran. In retaliation, the Iranian Revolutionary Guard Corps (IRGC) issued warnings forbidding passage through the strait, boarded and attacked merchant ships, and laid sea mines in the strait.",
+     "location": "Strait of Hormuz, Persian Gulf, and Gulf of Oman",
+     "map": {
+      "height": 200,
+      "url": "https://maps.wikimedia.org/img/osm-intl,4,a,a,270x200.png?lang=en&domain=en.wikipedia.org&title=2026_Strait_of_Hormuz_crisis&groups=_4b3558fae93e7b8a782016e784d3e4476ba348e3&parser=legacy",
+      "url2x": "https://maps.wikimedia.org/img/osm-intl,4,a,a,270x200@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Strait_of_Hormuz_crisis&groups=_4b3558fae93e7b8a782016e784d3e4476ba348e3&parser=legacy",
+      "width": 270
+     },
+     "title": "2026 Strait of Hormuz crisis",
+     "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+    }
+   ],
+   "pub_date": "2026-12-17T00:00:00Z",
+   "title": "2026 Strait of Hormuz crisis: Iran attacks at least eight tankers transiting the Strait of Hormuz in the past 24 hours, the most in a single day since the start of the war."
+  },
+  {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-17-d54d36c0d1e5",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Protests are held by residents in <a href=\"https://en.wikipedia.org/wiki/Taiz\">Taiz</a>, <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a>, against the <a href=\"https://en.wikipedia.org/wiki/Presidential_Leadership_Council\">government</a>'s failure to break the <a href=\"https://en.wikipedia.org/wiki/Siege_of_Taiz\">siege of the city</a> by the <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthis</a>.",
+     "id": "2026-12-17-1098f50b7d01",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
+      "title": "Portal:Current events/2026 December 17",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     "sources": [
+      {
+       "name": "The National",
+       "url": "https://www.thenationalnews.com/news/mena/2026/12/17/protests-in-yemens-taiz-as-un-warns-of-humanitarian-catastrophe/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Yemeni civil war",
+       "links": [
+        {
+         "label": "Yemeni civil war",
+         "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+      },
+      {
+       "label": "2026 Yemen offensives",
+       "links": [
+        {
+         "label": "2026 Yemen offensives",
+         "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-17-1098f50b7d01",
+   "image": {
+    "link": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+    "source": "Al Jazeera and AFP",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b24138d-1797526413.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [
+    {
+     "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council and the Mahdi al-Mashat-led Houthi Supreme Political Council, along with their respective supporters and allies. Both sides claim to constitute the official government of Yemen while the Presidential Leadership Council is recognized by the United Nations as the official government.",
+     "location": "Yemen and Saudi Arabia",
+     "title": "Yemeni civil war (2014–present)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+    },
+    {
+     "extract": "On 3 September 2026, the Iran-backed Houthis, officially known as Ansar Allah, launched an offensive against the Saudi-backed Presidential Leadership Council (PLC), the internationally recognized government of Yemen, amid the ongoing Yemeni civil war. Clashes began in Taiz Governorate, prompting a PLC counter-offensive against the Houthis in the Al-Jawf and Al-Bayda governorates.",
+     "location": "Al-Bayda, Al-Hudaydah, Al-Jawf, Dhale, Marib, Taiz, and Lahej Governorates, Yemen",
+     "title": "2026 Yemen offensives",
+     "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+    }
+   ],
+   "pub_date": "2026-12-17T00:00:00Z",
+   "title": "2026 Yemen offensives: Protests are held by residents in Taiz, Yemen, against the government's failure to break the siege of the city by the Houthis."
+  },
+  {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-17-d54d36c0d1e5",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/President_of_Djibouti\">Djiboutian president</a> <a href=\"https://en.wikipedia.org/wiki/Isma%C3%AFl_Omar_Guelleh\">Ismaïl Omar Guelleh</a> announces that seven people are missing after the attack the previous day on the tanker <i>Lilac</i>, and that <a href=\"https://en.wikipedia.org/wiki/Djibouti\">Djibouti</a>'s <a href=\"https://en.wikipedia.org/wiki/Djiboutian_Navy\">navy</a> and <a href=\"https://en.wikipedia.org/wiki/Djiboutian_Coast_Guard\">coast guard</a> are conducting a <a href=\"https://en.wikipedia.org/wiki/Search_and_rescue\">search and rescue</a> operation with the assistance of <a href=\"https://en.wikipedia.org/wiki/French_forces_in_Djibouti\">French forces in the country</a>.",
+     "id": "2026-12-17-944a24d51402",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
+      "title": "Portal:Current events/2026 December 17",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/djibouti-saudi-oil-tanker-lilac-sinking-gulf-of-aden-bab-el-mandeb-red-sea-c2cf5500fe2f465c4c482bcc134e4cfc"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Red Sea crisis, Djibouti–France relations",
+       "links": [
+        {
+         "label": "Red Sea crisis",
+         "url": "https://en.wikipedia.org/wiki/Red_Sea_crisis"
+        },
+        {
+         "label": "Djibouti–France relations",
+         "url": "https://en.wikipedia.org/wiki/Djibouti%E2%80%93France_relations"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Red_Sea_crisis"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-17-944a24d51402",
+   "image": {
+    "link": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+    "source": "Al Jazeera and AFP",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b24138d-1797526413.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [
+    {
+     "extract": "The Red Sea crisis is an ongoing armed conflict and maritime crisis instigated by the Houthis, an armed group in Yemen fighting a civil war against the country's internationally recognized government. The Houthis began launching missiles and armed drones at Israel in response to the Gaza war, and have seized or attacked dozens of merchant and naval vessels travelling through the Red Sea which they claimed are linked to Israel.",
+     "location": "Red Sea, Gulf of Aden (esp. Bab-el-Mandeb), Arabian Sea, Mediterranean Sea, Israel, Saudi Arabia, Egypt, and Yemen",
+     "title": "Red Sea crisis",
+     "url": "https://en.wikipedia.org/wiki/Red_Sea_crisis"
+    },
+    {
+     "extract": "Djibouti–France relations are the current and historical relationship between Djibouti and France. Djibouti was obtained as a colony by France in 1862.",
+     "title": "Djibouti–France relations",
+     "url": "https://en.wikipedia.org/wiki/Djibouti%E2%80%93France_relations"
+    }
+   ],
+   "pub_date": "2026-12-17T00:00:00Z",
+   "title": "Red Sea crisis, Djibouti–France relations: Djiboutian president Ismaïl Omar Guelleh announces that seven people are missing after the attack the previous day on the tanker Lilac, and that Djibouti's navy and coast guard are conducting a…"
+  },
+  {
+   "article": {
+    "extract": "The War in the Sahel, also known as the Sahel War, is a multi-sided armed conflict that has been ongoing since 2012. The conflict mainly takes place in the countries of Mali, Niger and Burkina Faso.",
+    "location": "Sahel (mainly Mali, Burkina Faso and Niger), with spillovers in Benin, Togo, Mauritania, Algeria and Ivory Coast",
+    "title": "War in the Sahel",
+    "url": "https://en.wikipedia.org/wiki/War_in_the_Sahel"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-17-6904e9066af8",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Mali\">Malian</a> <a href=\"https://en.wikipedia.org/wiki/Malian_Armed_Forces\">military</a> announces it rescued 18 <a href=\"https://en.wikipedia.org/wiki/China\">Chinese</a> <a href=\"https://en.wikipedia.org/wiki/Mining_industry_of_China\">mining</a> workers after they were abducted by an unidentified armed group from two Chinese-owned <a href=\"https://en.wikipedia.org/wiki/Mining_industry_of_Mali\">mining sites</a> in the <a href=\"https://en.wikipedia.org/wiki/Bougouni_Region\">Bougouni Region</a>.",
+     "id": "2026-12-17-6904e9066af8",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
+      "title": "Portal:Current events/2026 December 17",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6"
+      }
+     ],
+     "topics": [
+      {
+       "label": "War in the Sahel, China–Mali relations",
+       "links": [
+        {
+         "label": "War in the Sahel",
+         "url": "https://en.wikipedia.org/wiki/War_in_the_Sahel"
+        },
+        {
+         "label": "China–Mali relations",
+         "url": "https://en.wikipedia.org/wiki/China%E2%80%93Mali_relations"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/War_in_the_Sahel"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-17-6904e9066af8",
+   "more_articles": [
+    {
+     "extract": "China–Mali relations refer to the bilateral relations between China and Mali. The People's Republic of China established diplomatic relations with the Republic of Mali on October 25, 1960.",
+     "title": "China–Mali relations",
+     "url": "https://en.wikipedia.org/wiki/China%E2%80%93Mali_relations"
+    }
+   ],
+   "pub_date": "2026-12-17T00:00:00Z",
+   "title": "War in the Sahel, China–Mali relations: The Malian military announces it rescued 18 Chinese mining workers after they were abducted by an unidentified armed group from two Chinese-owned mining sites in the Bougouni Region."
+  },
+  {
+   "article": {
+    "extract": "The Colombian conflict (Spanish: Conflicto armado interno de Colombia, lit. 'Colombian internal armed conflict') began on May 27, 1964, and is a low-intensity asymmetric war between the government of Colombia, paramilitary groups, crime syndicates, and far-left guerrilla groups engaged in armed factional hostilities to increase their influence in Colombian territory. Some of the most important international contributors to the Colombian conflict include multinational corporations, the United States, Cuba, and the drug trafficking industry.",
+    "location": "Colombia and Venezuela with spillovers into Peru, Brazil, Panama, Ecuador and Paraguay",
+    "title": "Colombian conflict",
+    "url": "https://en.wikipedia.org/wiki/Colombian_conflict"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-17-732d377349b2",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "A <a href=\"https://en.wikipedia.org/wiki/Drone_warfare\">drone attack</a> against a <a href=\"https://en.wikipedia.org/wiki/Military_Forces_of_Colombia\">military</a> outpost in <a href=\"https://en.wikipedia.org/wiki/Yumbo\">Yumbo</a>, <a href=\"https://en.wikipedia.org/wiki/Valle_del_Cauca_Department\">Valle del Cauca Department</a>, <a href=\"https://en.wikipedia.org/wiki/Colombia\">Colombia</a>, leaves one soldier dead and three more wounded.",
+     "id": "2026-12-17-732d377349b2",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
+      "title": "Portal:Current events/2026 December 17",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     "sources": [
+      {
+       "name": "Revista Semana",
+       "url": "https://www.semana.com/nacion/cali/articulo/atentado-terrorista-contra-vehiculo-del-ejercito-en-yumbo-valle-del-cauca/202615/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Colombian conflict",
+       "links": [
+        {
+         "label": "Colombian conflict",
+         "url": "https://en.wikipedia.org/wiki/Colombian_conflict"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Colombian_conflict"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-17-732d377349b2",
+   "image": {
+    "link": "https://www.semana.com/nacion/cali/articulo/atentado-terrorista-contra-vehiculo-del-ejercito-en-yumbo-valle-del-cauca/202615/",
+    "source": "Revista Semana",
+    "url": "https://www.semana.com/resizer/v2/RUFPQZCU5BH35ALQT6G2ZQFKJM.png?auth=4b91fbbde579fd7421f6533bba64123aa24aca654af1582e38c8a9f7cd1c7eb0&smart=true&quality=75&width=1280&height=720"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-17T00:00:00Z",
+   "title": "Colombian conflict: A drone attack against a military outpost in Yumbo, Valle del Cauca Department, Colombia, leaves one soldier dead and three more wounded."
+  },
+  {
+   "article": {
+    "extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in early November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
+    "location": "Bangladesh",
+    "title": "2026 Bangladesh political violence",
+    "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-17-74fa4d5bb875",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "At least 30 people, including seven with <a href=\"https://en.wikipedia.org/wiki/Gunshot_wound\">gunshot wounds</a>, are injured when <a href=\"https://en.wikipedia.org/wiki/Awami_League\">Awami League</a> supporters clash with security forces while marching toward a <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Police\">police</a> station in <a href=\"https://en.wikipedia.org/wiki/Zajira_Upazila\">Zajira Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Shariatpur_District\">Shariatpur District</a>, <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a>, amid exchanges of gunfire and more than 100 <a href=\"https://en.wikipedia.org/wiki/Improvised_explosive_device\">crude bomb</a> explosions.",
+     "id": "2026-12-17-74fa4d5bb875",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
+      "title": "Portal:Current events/2026 December 17",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     "sources": [
+      {
+       "name": "National Herald",
+       "url": "https://www.nationalheraldindia.com/international/bangladesh-30-injured-in-clashes-between-awami-league-security-forces"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Bangladesh political violence",
+       "links": [
+        {
+         "label": "2026 Bangladesh political violence",
+         "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-17-74fa4d5bb875",
+   "image": {
+    "link": "https://www.nationalheraldindia.com/international/bangladesh-30-injured-in-clashes-between-awami-league-security-forces",
+    "source": "National Herald",
+    "url": "https://cf-images.assettype.com/nationalherald%2F2026-12-18%2F6ua2k09r%2F202612184051815.jpg?rect=0%2C30%2C800%2C420&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-17T00:00:00Z",
+   "title": "2026 Bangladesh political violence: At least 30 people, including seven with gunshot wounds, are injured when Awami League supporters clash with security forces while marching toward a police station in Zajira Upazila, Shariatpur…"
+  },
+  {
+   "article": {
+    "extract": "The merger of Korean Air and Asiana Airlines was a policy announced by the government of South Korea in November 2020, which resulted in Korean Air absorbing Asiana Airlines creating a dominant carrier in South Korea. The merger was completed on December 12, 2024, following approval from fair-competition authorities globally.",
+    "title": "Merger of Korean Air and Asiana Airlines",
+    "url": "https://en.wikipedia.org/wiki/Merger_of_Korean_Air_and_Asiana_Airlines"
+   },
+   "categories": [
+    "Business and economy"
+   ],
+   "group": "2026-12-17-291f2e5d268a",
+   "headlines": [
+    {
+     "category": "Business and economy",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/South_Korea\">South Korean</a> airline <a href=\"https://en.wikipedia.org/wiki/Asiana_Airlines\">Asiana Airlines</a> merges with <a href=\"https://en.wikipedia.org/wiki/Korean_Air\">Korean Air</a> after taking its final flight.",
+     "id": "2026-12-17-291f2e5d268a",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
+      "title": "Portal:Current events/2026 December 17",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     "sources": [
       {
        "name": "NHK",
        "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/"
+      },
+      {
+       "name": "Yonhap",
+       "url": "https://en.yna.co.kr/view/AEN20261216002551320"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Merger of Korean Air and Asiana Airlines",
+       "links": [
+        {
+         "label": "Merger of Korean Air and Asiana Airlines",
+         "url": "https://en.wikipedia.org/wiki/Merger_of_Korean_Air_and_Asiana_Airlines"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Merger_of_Korean_Air_and_Asiana_Airlines"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-17-291f2e5d268a",
+   "image": {
+    "link": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/",
+    "source": "NHK",
+    "url": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261217de92778_E0000283944_L.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-17T00:00:00Z",
+   "title": "Merger of Korean Air and Asiana Airlines: South Korean airline Asiana Airlines merges with Korean Air after taking its final flight."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Business and economy"
+   ],
+   "group": "2026-12-17-e90f09c363b0",
+   "headlines": [
+    {
+     "category": "Business and economy",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Nigeria\">Nigeria</a> experiences a major widespread <a href=\"https://en.wikipedia.org/wiki/Power_outage\">power outage</a> across the country following the failure of its national <a href=\"https://en.wikipedia.org/wiki/Electricity_sector_in_Nigeria\">power grid</a>.",
+     "id": "2026-12-17-e90f09c363b0",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
+      "title": "Portal:Current events/2026 December 17",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/nigeria-electricity-power-grid-collapse-blackout-622ef37ceca68c456f36c0c2e4c375ec"
       }
      ],
      "topics": []
     }
    ],
-   "id": "2026-12-17-354590a16ceb",
+   "id": "2026-12-17-e90f09c363b0",
+   "more_articles": [],
+   "pub_date": "2026-12-17T00:00:00Z",
+   "title": "Nigeria experiences a major widespread power outage across the country following the failure of its national power grid."
+  },
+  {
+   "article": {
+    "extract": "The 2026–2027 El Niño is an ongoing El Niño event, with its onset declared on 2 June 2026 by the World Meteorological Organization (WMO). It is the strongest El Niño on record, with it being classified as a \"very strong El Niño\", also known as a Super El Niño.",
+    "title": "2026–2027 El Niño event",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event"
+   },
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-17-5f1edbf7bec5",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "Nineteen people are killed, including eight children, and 12 more injured during a <a href=\"https://en.wikipedia.org/wiki/Landslide\">landslide</a> caused by heavy rain in <a href=\"https://en.wikipedia.org/wiki/Huancavelica_(Department_of_Peru)\">Huancavelica</a>, <a href=\"https://en.wikipedia.org/wiki/Peru\">Peru</a>.",
+     "id": "2026-12-17-5f1edbf7bec5",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
+      "title": "Portal:Current events/2026 December 17",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/business/environment/least-13-dead-peru-landslide-triggered-by-heavy-rains-andean-region-2026-12-17/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026–2027 El Niño event",
+       "links": [
+        {
+         "label": "2026–2027 El Niño event",
+         "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-17-5f1edbf7bec5",
+   "more_articles": [],
+   "pub_date": "2026-12-17T00:00:00Z",
+   "title": "2026–2027 El Niño event: Nineteen people are killed, including eight children, and 12 more injured during a landslide caused by heavy rain in Huancavelica, Peru."
+  },
+  {
+   "article": {
+    "extract": "Modern diplomatic relations between Cuba and the United States are cold, stemming from historic conflict and divergent political ideologies. The two nations restored diplomatic relations on July 20, 2015, after relations had been severed in 1961 during the Cold War.",
+    "title": "Cuba–United States relations",
+    "url": "https://en.wikipedia.org/wiki/Cuba%E2%80%93United_States_relations"
+   },
+   "categories": [
+    "International relations"
+   ],
+   "group": "2026-12-17-8358f0ca67f4",
+   "headlines": [
+    {
+     "category": "International relations",
+     "html": "A <a href=\"https://en.wikipedia.org/wiki/Federal_government_of_the_United_States\">U.S. official</a> says some <a href=\"https://en.wikipedia.org/wiki/Cuba\">Cuban</a> leaders have asked the <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a> for help to leave the country amid an ongoing <a href=\"https://en.wikipedia.org/wiki/Blockade\">blockade</a>, deepening <a href=\"https://en.wikipedia.org/wiki/Financial_crisis\">economic crisis</a> in the country, <a href=\"https://en.wikipedia.org/wiki/2024%E2%80%932026_Cuba_blackouts\">nationwide blackouts</a> and the threat by the <a href=\"https://en.wikipedia.org/wiki/Second_presidency_of_Donald_Trump\">U.S. government</a> of a <a href=\"https://en.wikipedia.org/wiki/United_States_Armed_Forces\">military</a> invasion.",
+     "id": "2026-12-17-8358f0ca67f4",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
+      "title": "Portal:Current events/2026 December 17",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     "sources": [
+      {
+       "name": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261217-some-cuba-leaders-have-asked-us-for-help-to-leave-country-us-official"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Cuba–United States relations",
+       "links": [
+        {
+         "label": "Cuba–United States relations",
+         "url": "https://en.wikipedia.org/wiki/Cuba%E2%80%93United_States_relations"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Cuba%E2%80%93United_States_relations"
+      },
+      {
+       "label": "2026 United States fuel blockade on Cuba",
+       "links": [
+        {
+         "label": "2026 United States fuel blockade on Cuba",
+         "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-17-8358f0ca67f4",
    "image": {
-    "link": "https://m-en.yna.co.kr/view/AEN20261216002551320",
-    "source": "Yonhap",
-    "url": "https://img9.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121514470001300_P4.jpg"
+    "link": "https://www.france24.com/en/live-news/20261217-some-cuba-leaders-have-asked-us-for-help-to-leave-country-us-official",
+    "source": "AFP via France 24",
+    "url": "https://s.france24.com/media/display/afe180a2-fa6c-11f1-b455-93f4f5b28d02/w:1280/p:16x9/8bf0f97be502829032b4f47039ee66583fed9887.jpg"
+   },
+   "more_articles": [
+    {
+     "extract": "Since January 2026, the United States has been imposing a fuel blockade on Cuba, causing an ongoing fuel shortage resulting in an economic and humanitarian crisis in the latter. As an island, Cuba heavily depends on importing petroleum to meet its energy needs, particularly from nearby Venezuela and Mexico.",
+     "location": "Cuba",
+     "title": "2026 United States fuel blockade on Cuba",
+     "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"
+    }
+   ],
+   "pub_date": "2026-12-17T00:00:00Z",
+   "title": "2026 United States fuel blockade on Cuba: A U.S. official says some Cuban leaders have asked the United States for help to leave the country amid an ongoing blockade, deepening economic crisis in the country, nationwide blackouts and the…"
+  },
+  {
+   "article": {
+    "extract": "Iran and the United Kingdom maintain diplomatic, economic, and historical interactions. Iran, which was called Persia by the West before 1935, has had political relations with England since the late Ilkhanate period (13th century) when King Edward I of England sent Geoffrey of Langley to the Ilkhanid court to seek an alliance.",
+    "title": "Iran–United Kingdom relations",
+    "url": "https://en.wikipedia.org/wiki/Iran%E2%80%93United_Kingdom_relations"
+   },
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-17-a58c5108cc87",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Woolwich_Crown_Court\">Woolwich Crown Court</a> in the <a href=\"https://en.wikipedia.org/wiki/United_Kingdom\">United Kingdom</a> sentences two <a href=\"https://en.wikipedia.org/wiki/Iran\">Iranian</a> men to four and nine years in prison respectively after convicting them of <a href=\"https://en.wikipedia.org/wiki/Espionage\">spying</a> on <a href=\"https://en.wikipedia.org/wiki/Iran_International\">Iran International</a> journalists in <a href=\"https://en.wikipedia.org/wiki/London\">London</a> to assist the <a href=\"https://en.wikipedia.org/wiki/Islamic_Revolutionary_Guard_Corps\">Islamic Revolutionary Guard Corps</a>.",
+     "id": "2026-12-17-a58c5108cc87",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
+      "title": "Portal:Current events/2026 December 17",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/britain-iran-spying-tehran-sepahvand-manesh-journalists-50ed14bae827a5213a9731840204b694"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Iran–United Kingdom relations",
+       "links": [
+        {
+         "label": "Iran–United Kingdom relations",
+         "url": "https://en.wikipedia.org/wiki/Iran%E2%80%93United_Kingdom_relations"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Iran%E2%80%93United_Kingdom_relations"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-17-a58c5108cc87",
+   "more_articles": [],
+   "pub_date": "2026-12-17T00:00:00Z",
+   "title": "Iran–United Kingdom relations: The Woolwich Crown Court in the United Kingdom sentences two Iranian men to four and nine years in prison respectively after convicting them of spying on Iran International journalists in London to…"
+  },
+  {
+   "article": {
+    "extract": "Donald Trump, the 45th and 47th president of the United States, developed a social and professional relationship with financier and child sex offender Jeffrey Epstein that began in the late 1980s and continued into at least the early 2000s. During Trump's prior careers as a businessman and media personality before entering politics in 2015, he and Epstein visited each other's real estate properties regularly.",
+    "title": "Relationship of Donald Trump and Jeffrey Epstein",
+    "url": "https://en.wikipedia.org/wiki/Relationship_of_Donald_Trump_and_Jeffrey_Epstein"
+   },
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-17-17259f8e7fbe",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a> <a href=\"https://en.wikipedia.org/wiki/United_States_Congress\">Congress</a> votes to override <a href=\"https://en.wikipedia.org/wiki/President_of_the_United_States\">president</a> <a href=\"https://en.wikipedia.org/wiki/Donald_Trump\">Donald Trump</a>'s <a href=\"https://en.wikipedia.org/wiki/Veto_power_in_the_United_States\">veto</a> of the <a href=\"https://en.wikipedia.org/wiki/Epstein_Files_Transparency_Act_II\">Epstein Files Transparency Act II</a>.",
+     "id": "2026-12-17-17259f8e7fbe",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
+      "title": "Portal:Current events/2026 December 17",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Relationship of Donald Trump and Jeffrey Epstein",
+       "links": [
+        {
+         "label": "Relationship of Donald Trump and Jeffrey Epstein",
+         "url": "https://en.wikipedia.org/wiki/Relationship_of_Donald_Trump_and_Jeffrey_Epstein"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Relationship_of_Donald_Trump_and_Jeffrey_Epstein"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-17-17259f8e7fbe",
+   "image": {
+    "link": "https://www.bbc.com/news/articles/cqj9mmre7v1mo",
+    "source": "BBC News",
+    "url": "https://ichef.bbci.co.uk/news/1024/branded_news/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"
    },
    "more_articles": [],
-   "pub_date": "2026-12-17T00:17:00Z",
-   "title": "South Korean airline Asiana Airlines merges with Korean Air after taking its final flight."
+   "pub_date": "2026-12-17T00:00:00Z",
+   "title": "Relationship of Donald Trump and Jeffrey Epstein: The United States Congress votes to override president Donald Trump's veto of the Epstein Files Transparency Act II."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-17-75d1fa2609e9",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Iraqi_Counter_Terrorism_Service\">Iraqi Counter Terrorism Service</a> seizes 181 drones and other military equipment at a warehouse in <a href=\"https://en.wikipedia.org/wiki/Baghdad\">Baghdad</a>, <a href=\"https://en.wikipedia.org/wiki/Iraq\">Iraq</a>, amid a crackdown on <a href=\"https://en.wikipedia.org/wiki/Kata%27ib_Hezbollah\">Kata'ib Hezbollah</a> and other <a href=\"https://en.wikipedia.org/wiki/Iran\">Iran</a>-backed <a href=\"https://en.wikipedia.org/wiki/Iraqi_militias\">Iraqi militias</a>.",
+     "id": "2026-12-17-75d1fa2609e9",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
+      "title": "Portal:Current events/2026 December 17",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     "sources": [
+      {
+       "name": "AFP via Iran International",
+       "url": "https://www.iranintl.com/en/202612178860"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-17-75d1fa2609e9",
+   "image": {
+    "link": "https://www.iranintl.com/en/202612178860",
+    "source": "AFP via Iran International",
+    "url": "https://i.iranintl.com/images/rdk9umy0/production/5b8d8aa10d8ff23379bc0e0cf58f1b0203b19e83-1200x675.jpg?rect=0,23,1200,630&w=1200&h=630&q=66&fit=max&auto=format"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-17T00:00:00Z",
+   "title": "The Iraqi Counter Terrorism Service seizes 181 drones and other military equipment at a warehouse in Baghdad, Iraq, amid a crackdown on Kata'ib Hezbollah and other Iran-backed Iraqi militias."
+  },
+  {
+   "article": {
+    "extract": "Electoral reform is a change in electoral systems that alters how public desires, usually expressed by cast votes, produce election results.",
+    "title": "Electoral reform",
+    "url": "https://en.wikipedia.org/wiki/Electoral_reform"
+   },
+   "categories": [
+    "Politics and elections"
+   ],
+   "group": "2026-12-17-c46a283a6eb4",
+   "headlines": [
+    {
+     "category": "Politics and elections",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/United_Kingdom\">British</a> <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_the_United_Kingdom\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Andy_Burnham\">Andy Burnham</a> announces his proposal to replace the 700-year old unelected <a href=\"https://en.wikipedia.org/wiki/House_of_Lords\">House of Lords</a> with an elected <a href=\"https://en.wikipedia.org/wiki/Senate\">senate</a>.",
+     "id": "2026-12-17-c46a283a6eb4",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_17&action=history",
+      "title": "Portal:Current events/2026 December 17",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.com/news/articles/c50mddrpy3j4o"
+      },
+      {
+       "name": "CNN",
+       "url": "https://www.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Electoral reform in the United Kingdom",
+       "links": [
+        {
+         "label": "Electoral reform in the United Kingdom",
+         "url": "https://en.wikipedia.org/wiki/Electoral_reform_in_the_United_Kingdom"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Electoral_reform_in_the_United_Kingdom"
+      },
+      {
+       "label": "Proposed replacement of the House of Lords",
+       "links": [
+        {
+         "label": "Proposed replacement of the House of Lords",
+         "url": "https://en.wikipedia.org/wiki/Proposed_replacement_of_the_House_of_Lords"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Proposed_replacement_of_the_House_of_Lords"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-17-c46a283a6eb4",
+   "image": {
+    "link": "https://www.bbc.com/news/articles/c50mddrpy3j4o",
+    "source": "BBC News",
+    "url": "https://ichef.bbci.co.uk/news/1024/branded_news/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg"
+   },
+   "more_articles": [
+    {
+     "extract": "On 17 December 2026, Andy Burnham, the Prime Minister of the United Kingdom, proposed replacing the House of Lords of the United Kingdom with a chamber which he said would be more \"representative\" of the nations and regions of the United Kingdom. The proposal has had mixed responses, marked with King Charles III hinting at his disapproval.",
+     "title": "Proposed replacement of the House of Lords",
+     "url": "https://en.wikipedia.org/wiki/Proposed_replacement_of_the_House_of_Lords"
+    }
+   ],
+   "pub_date": "2026-12-17T00:00:00Z",
+   "title": "Proposed replacement of the House of Lords: British prime minister Andy Burnham announces his proposal to replace the 700-year old unelected House of Lords with an elected senate."
   },
   {
    "article": {
@@ -652,7 +1377,12 @@
    "title": "Television licensing in the United Kingdom: The British government announces that the £180 television licence fee will be replaced with a universal £150 levy on all households, whether they own a television or not."
   },
   {
-   "article": null,
+   "article": {
+    "extract": "2026 Kulti coal mine disaster was a fatal underground explosion in Chinakuri mine. On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India.",
+    "location": "Kulti, West Bengal, India",
+    "title": "2026 Kulti coal mine disaster",
+    "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+   },
    "categories": [
     "Disasters and accidents"
    ],
@@ -673,7 +1403,18 @@
        "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
       }
      ],
-     "topics": []
+     "topics": [
+      {
+       "label": "2026 Kulti coal mine disaster",
+       "links": [
+        {
+         "label": "2026 Kulti coal mine disaster",
+         "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+      }
+     ]
     }
    ],
    "id": "2026-12-16-de3b696937d5",
@@ -684,7 +1425,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-16T17:22:32Z",
-   "title": "Rescuers locate ten bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 18."
+   "title": "2026 Kulti coal mine disaster: Rescuers locate ten bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 18."
   },
   {
    "article": null,
@@ -792,6 +1533,113 @@
    "title": "Indigenous Brazilian leader and environmentalist Raoni Metuktire dies."
   },
   {
+   "article": {
+    "extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in early November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
+    "location": "Bangladesh",
+    "title": "2026 Bangladesh political violence",
+    "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-16-910687bcdc00",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "At least three people are injured in clashes between two rival factions of the <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Jatiotabadi_Mohila_Dal\">Bangladesh Jatiotabadi Mohila Dal</a> during <a href=\"https://en.wikipedia.org/wiki/Victory_Day_(Bangladesh)\">Victory Day</a> observances in <a href=\"https://en.wikipedia.org/wiki/Gournadi_Upazila\">Gournadi Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Barishal_District\">Barishal District</a>.",
+     "id": "2026-12-16-ce2eddb4c416",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_16&action=history",
+      "title": "Portal:Current events/2026 December 16",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     "sources": [
+      {
+       "name": "The Business Standard",
+       "url": "https://www.tbsnews.net/bangladesh/three-women-injured-two-mohila-dal-factions-clash-victory-day-event-barishal-1635371"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Bangladesh political violence",
+       "links": [
+        {
+         "label": "2026 Bangladesh political violence",
+         "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+      }
+     ]
+    },
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "At least 10 people are injured in a clash between two rival factions of the <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party\">Bangladesh Nationalist Party</a> in <a href=\"https://en.wikipedia.org/wiki/Feni_Sadar_Upazila\">Feni Sadar Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Feni_District\">Feni District</a>.",
+     "id": "2026-12-16-666de6b35580",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_16&action=history",
+      "title": "Portal:Current events/2026 December 16",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     "sources": [
+      {
+       "name": "Jago News 24",
+       "url": "https://www.jagonews24.com/en/politics/news/99641"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Bangladesh political violence",
+       "links": [
+        {
+         "label": "2026 Bangladesh political violence",
+         "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+      }
+     ]
+    },
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "At least five <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Police\">police</a> personnel are injured and four vehicles are vandalized in clashes between <a href=\"https://en.wikipedia.org/wiki/Awami_League\">Awami League</a> supporters and security forces in <a href=\"https://en.wikipedia.org/wiki/Shibganj_Upazila,_Chapai_Nawabganj\">Shibganj Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Chapainawabganj_District\">Chapainawabganj District</a>, <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a>, with police firing <a href=\"https://en.wikipedia.org/wiki/Tear_gas\">tear gas</a> to disperse them.",
+     "id": "2026-12-16-910687bcdc00",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_16&action=history",
+      "title": "Portal:Current events/2026 December 16",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     "sources": [
+      {
+       "name": "UNB",
+       "url": "https://unb.com.bd/category/Bangladesh/five-joint-force-members-injured-in-attack-by-al-activists-in-chapainawabganj/202967"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Bangladesh political violence",
+       "links": [
+        {
+         "label": "2026 Bangladesh political violence",
+         "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-16-910687bcdc00",
+   "image": {
+    "link": "https://www.tbsnews.net/bangladesh/three-women-injured-two-mohila-dal-factions-clash-victory-day-event-barishal-1635371",
+    "source": "The Business Standard",
+    "url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/16/2028561.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-16T00:00:00Z",
+   "title": "2026 Bangladesh political violence: At least three people are injured in clashes between two rival factions of the Bangladesh Jatiotabadi Mohila Dal during Victory Day observances in Gournadi Upazila, Barishal District. / At least 10 people are injured in a clash between two rival factions of the Bangladesh Nationalist Party in Feni Sadar Upazila, Feni District. / At least five police personnel are injured and four vehicles are vandalized in clashes between Awami League supporters and security forces in Shibganj Upazila, Chapainawabganj District, Bangladesh…"
+  },
+  {
    "article": null,
    "categories": [
     "Arts and culture"
@@ -863,7 +1711,7 @@
   },
   {
    "article": {
-    "extract": "General elections were held in Dominica on 16 December 2026. The election was contested by Dominica Labour Party (DLP), United Workers' Party (UWP), United Progressive Party, Team Unity Dominica (TUD), and independent candidates.",
+    "extract": "General elections were held in Dominica on 16 December 2026. The election was contested by the Dominica Labour Party (DLP), the United Workers' Party (UWP), the United Progressive Party, the Team Unity Dominica (TUD), and independent candidates.",
     "title": "2026 Dominican general election",
     "url": "https://en.wikipedia.org/wiki/2026_Dominican_general_election"
    },
@@ -1075,7 +1923,7 @@
    "headlines": [
     {
      "category": "Armed conflicts and attacks",
-     "html": "Four seafarers go missing when a <a href=\"https://en.wikipedia.org/wiki/Dominica\">Dominica</a>-flagged tanker sinks off <a href=\"https://en.wikipedia.org/wiki/Djibouti\">Djibouti</a>, near the <a href=\"https://en.wikipedia.org/wiki/Strait_of_Bab_al-Mandab\">Strait of Bab al-Mandab</a>, due to an attack attributed to the <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthis</a>. A <a href=\"https://en.wikipedia.org/wiki/Search_and_rescue\">search and rescue</a> operation is being coordinated by the <a href=\"https://en.wikipedia.org/wiki/Djiboutian_Coast_Guard\">Djiboutian Coast Guard</a>.",
+     "html": "Seven seafarers go missing when a <a href=\"https://en.wikipedia.org/wiki/Dominica\">Dominica</a>-flagged tanker sinks off <a href=\"https://en.wikipedia.org/wiki/Djibouti\">Djibouti</a>, near the <a href=\"https://en.wikipedia.org/wiki/Strait_of_Bab_al-Mandab\">Strait of Bab al-Mandab</a>, due to an attack attributed to the <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthis</a>. A <a href=\"https://en.wikipedia.org/wiki/Search_and_rescue\">search and rescue</a> operation is being coordinated by the <a href=\"https://en.wikipedia.org/wiki/Djiboutian_Coast_Guard\">Djiboutian Coast Guard</a>.",
      "id": "2026-12-16-8d08e9cde7e9",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_16&action=history",
@@ -1090,6 +1938,10 @@
       {
        "name": "Arab News",
        "url": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747"
+      },
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/djibouti-saudi-oil-tanker-lilac-sinking-gulf-of-aden-bab-el-mandeb-red-sea-c2cf5500fe2f465c4c482bcc134e4cfc"
       }
      ],
      "topics": [
@@ -1131,7 +1983,7 @@
     }
    ],
    "pub_date": "2026-12-16T00:00:00Z",
-   "title": "Red Sea crisis: Four seafarers go missing when a Dominica-flagged tanker sinks off Djibouti, near the Strait of Bab al-Mandab, due to an attack attributed to the Houthis."
+   "title": "Red Sea crisis: Seven seafarers go missing when a Dominica-flagged tanker sinks off Djibouti, near the Strait of Bab al-Mandab, due to an attack attributed to the Houthis."
   },
   {
    "article": {
@@ -1220,6 +2072,37 @@
   },
   {
    "article": {
+    "extract": "Cho Hee-dae (Korean: 조희대; also written \"Jo Hee-de\"; born 6 June 1957) is a South Korean judge who has served as the 17th Chief Justice of the Supreme Court of Korea since his appointment by President Yoon Suk Yeol in December 2023. He was responsible for reading the controversial verdict that overturned the acquittal of Lee Jae-myung regarding his violation of the Public Official Election Act on 1 May 2025.",
+    "title": "Cho Hee-dae",
+    "url": "https://en.wikipedia.org/wiki/Cho_Hee-dae"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-d2a7fe49132d",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/National_Assembly_(South_Korea)\">National Assembly of South Korea</a> votes to <a href=\"https://en.wikipedia.org/wiki/Impeachment_in_South_Korea\">impeach</a> Chief Justice of the Supreme Court <b><a href=\"https://en.wikipedia.org/wiki/Cho_Hee-dae\">Cho Hee-dae</a></b> for his conduct during the <a href=\"https://en.wikipedia.org/wiki/2024_South_Korean_martial_law_crisis\">2024 South Korean martial law crisis</a>.",
+     "id": "topic-d2a7fe49132d",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-d2a7fe49132d",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-15T02:02:31Z",
+   "retired": true,
+   "title": "The National Assembly of South Korea votes to impeach Chief Justice of the Supreme Court Cho Hee-dae for his conduct during the 2024 South Korean martial law crisis."
+  },
+  {
+   "article": {
     "extract": "On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, part of suburban Belgrade, Serbia. The plant mainly recycled high explosive material removed from old munitions.",
     "location": "Barič, Belgrade, Serbia; 44°39′25″N 20°15′43″E﻿ / ﻿44.65694°N 20.26194°E",
     "map": {
@@ -1257,33 +2140,98 @@
   },
   {
    "article": {
-    "extract": "Cho Hee-dae (Korean: 조희대; also written \"Jo Hee-de\"; born 6 June 1957) is a South Korean judge who has served as the 17th Chief Justice of the Supreme Court of Korea since his appointment by President Yoon Suk Yeol in December 2023. He was responsible for reading the controversial verdict that overturned the acquittal of Lee Jae-myung regarding his violation of the Public Official Election Act on 1 May 2025.",
-    "title": "Cho Hee-dae",
-    "url": "https://en.wikipedia.org/wiki/Cho_Hee-dae"
+    "extract": "Colombia–Cuba relations have a long history, as the two countries have shared political, economic, social and cultural relations since the time of colonialism in Latin America. Having a great exchange of knowledge and people in these territories, for this reason, the two countries and others joined in the fight for independence against the Spanish.",
+    "title": "Colombia–Cuba relations",
+    "url": "https://en.wikipedia.org/wiki/Colombia%E2%80%93Cuba_relations"
    },
    "categories": [
-    "Topics in the news"
+    "International relations"
    ],
-   "group": "topic-d2a7fe49132d",
+   "group": "2026-12-15-dfc60a1ee000",
    "headlines": [
     {
-     "category": "Topics in the news",
-     "html": "The <a href=\"https://en.wikipedia.org/wiki/National_Assembly_(South_Korea)\">National Assembly of South Korea</a> votes to <a href=\"https://en.wikipedia.org/wiki/Impeachment_in_South_Korea\">impeach</a> Chief Justice of the Supreme Court <b><a href=\"https://en.wikipedia.org/wiki/Cho_Hee-dae\">Cho Hee-dae</a></b> for his conduct during the <a href=\"https://en.wikipedia.org/wiki/2024_South_Korean_martial_law_crisis\">2024 South Korean martial law crisis</a>.",
-     "id": "topic-d2a7fe49132d",
+     "category": "International relations",
+     "html": "President <a href=\"https://en.wikipedia.org/wiki/Abelardo_de_la_Espriella\">Abelardo de la Espriella</a> formally severs diplomatic relations with Cuba and Nicaragua, ordering both countries' diplomatic personnel to leave within 24 hours.",
+     "id": "2026-12-15-dfc60a1ee000",
      "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_15&action=history",
+      "title": "Portal:Current events/2026 December 15",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15"
      },
-     "sources": [],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Colombia–Cuba relations, Colombia–Nicaragua relations",
+       "links": [
+        {
+         "label": "Colombia–Cuba relations",
+         "url": "https://en.wikipedia.org/wiki/Colombia%E2%80%93Cuba_relations"
+        },
+        {
+         "label": "Colombia–Nicaragua relations",
+         "url": "https://en.wikipedia.org/wiki/Colombia%E2%80%93Nicaragua_relations"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Colombia%E2%80%93Cuba_relations"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-15-dfc60a1ee000",
+   "image": {
+    "link": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26338711310301-1797305682.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [
+    {
+     "extract": "The relationship between the Colombia and Nicaragua has evolved amid conflicts over the San Andrés y Providencia Islands located in the Caribbean Sea close to the Nicaraguan shoreline and the maritime boundaries covering 150,000 km2 that included the islands of San Andrés, Providencia and Santa Catalina and the banks of Roncador, Serrana, Serranilla and Quitasueño as well as the 82nd meridian west which Colombia claims as a border but which the International Court has sided with Nicaragua in disavowing. The sea around the archipelago has been under Colombian control since 1931 when a treaty was signed during US occupation of Nicaragua, giving Colombia control over the area.",
+     "title": "Colombia–Nicaragua relations",
+     "url": "https://en.wikipedia.org/wiki/Colombia%E2%80%93Nicaragua_relations"
+    }
+   ],
+   "pub_date": "2026-12-15T00:00:00Z",
+   "title": "Colombia–Cuba relations, Colombia–Nicaragua relations: President Abelardo de la Espriella formally severs diplomatic relations with Cuba and Nicaragua, ordering both countries' diplomatic personnel to leave within 24 hours."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-15-d71b9912aacd",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Baltasar_Ebang_Engonga\">Baltasar Ebang Engonga</a>, former director of <a href=\"https://en.wikipedia.org/wiki/Equatorial_Guinea\">Equatorial Guinea</a>'s National Financial Investigation Agency, leaves a prison in <a href=\"https://en.wikipedia.org/wiki/Malabo\">Malabo</a> after serving approximately 16 months of an eight-year sentence for <a href=\"https://en.wikipedia.org/wiki/Embezzlement\">embezzlement</a>. His lawyer does not disclose the circumstances of his release.",
+     "id": "2026-12-15-d71b9912aacd",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_15&action=history",
+      "title": "Portal:Current events/2026 December 15",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15"
+     },
+     "sources": [
+      {
+       "name": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261217-corruption-convicted-eq-guinea-official-in-cheating-sex-tapes-scandal-freed"
+      }
+     ],
      "topics": []
     }
    ],
-   "id": "topic-d2a7fe49132d",
-   "kind": "topic",
+   "id": "2026-12-15-d71b9912aacd",
+   "image": {
+    "link": "https://www.france24.com/en/live-news/20261217-corruption-convicted-eq-guinea-official-in-cheating-sex-tapes-scandal-freed",
+    "source": "AFP via France 24",
+    "url": "https://s.france24.com/media/display/0222a148-fa45-11f1-902e-93f4f5b28d02/w:1280/p:16x9/3227f9f8f5db58fbba78c5b1f53c4c09eae998b8.jpg"
+   },
    "more_articles": [],
-   "pub_date": "2026-12-15T02:02:31Z",
-   "title": "The National Assembly of South Korea votes to impeach Chief Justice of the Supreme Court Cho Hee-dae for his conduct during the 2024 South Korean martial law crisis."
+   "pub_date": "2026-12-15T00:00:00Z",
+   "title": "Baltasar Ebang Engonga, former director of Equatorial Guinea's National Financial Investigation Agency, leaves a prison in Malabo after serving approximately 16 months of an eight-year sentence for…"
   },
   {
    "article": {
@@ -1474,7 +2422,12 @@
    "title": "Kyiv strikes: A Russian ballistic missile strikes Kyiv, Ukraine, killing seven people and wounding 20 others."
   },
   {
-   "article": null,
+   "article": {
+    "extract": "2026 Kulti coal mine disaster was a fatal underground explosion in Chinakuri mine. On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India.",
+    "location": "Kulti, West Bengal, India",
+    "title": "2026 Kulti coal mine disaster",
+    "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+   },
    "categories": [
     "Disasters and accidents"
    ],
@@ -1495,13 +2448,24 @@
        "url": "https://www.reuters.com/world/asia-pacific/india-coal-mine-blast-death-toll-rises-8-army-joins-rescue-effort-2026-12-16/"
       }
      ],
-     "topics": []
+     "topics": [
+      {
+       "label": "2026 Kulti coal mine disaster",
+       "links": [
+        {
+         "label": "2026 Kulti coal mine disaster",
+         "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+      }
+     ]
     }
    ],
    "id": "2026-12-15-48bdc2a1b542",
    "more_articles": [],
    "pub_date": "2026-12-15T00:00:00Z",
-   "title": "Seven bodies are recovered from a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to eight."
+   "title": "2026 Kulti coal mine disaster: Seven bodies are recovered from a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to eight."
   },
   {
    "article": null,
@@ -1802,60 +2766,6 @@
    "more_articles": [],
    "pub_date": "2026-12-15T00:00:00Z",
    "title": "2026 Bangladesh political violence: The ancestral home of National Citizen Party leader Sarjis Alam is set on fire using petrol and gunpowder in Atwari Upazila, Panchagarh District. / Three petrol bombs are hurled at the ancestral home of Bangladesh Nationalist Party MP S. M. Rafiqul Islam in Sreepur Upazila, Gazipur District, Bangladesh."
-  },
-  {
-   "article": {
-    "extract": "On 14 December 2026 at 05:13 local time, a Mw 5.4 earthquake struck Huining County in Gansu, China. At least 64 people died and 154 were injured, including 12 critically.",
-    "title": "2026 Huining earthquake",
-    "url": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
-   },
-   "categories": [
-    "Disasters and accidents"
-   ],
-   "group": "2026-12-15-c7b8e95116b9",
-   "headlines": [
-    {
-     "category": "Disasters and accidents",
-     "html": "The casualty toll for the Mw 5.4 earthquake in <a href=\"https://en.wikipedia.org/wiki/Ningxia\">Ningxia</a> and <a href=\"https://en.wikipedia.org/wiki/Gansu\">Gansu</a>, <a href=\"https://en.wikipedia.org/wiki/China\">China</a>, increases to 62 people killed and over 150 others injured.",
-     "id": "2026-12-15-c7b8e95116b9",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_15&action=history",
-      "title": "Portal:Current events/2026 December 15",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15"
-     },
-     "sources": [
-      {
-       "name": "AFP via Hong Kong Free Press",
-       "url": "https://hongkongfp.com/2026/12/15/earthquake-kills-62-injures-almost-150-in-chinas-freezing-northwest/"
-      },
-      {
-       "name": "Reuters",
-       "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/"
-      }
-     ],
-     "topics": [
-      {
-       "label": "2026 Huining earthquake",
-       "links": [
-        {
-         "label": "2026 Huining earthquake",
-         "url": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
-      }
-     ]
-    }
-   ],
-   "id": "2026-12-15-c7b8e95116b9",
-   "image": {
-    "link": "https://hongkongfp.com/2026/12/15/earthquake-kills-62-injures-almost-150-in-chinas-freezing-northwest/",
-    "source": "AFP via Hong Kong Free Press",
-    "url": "https://hongkongfp.com/wp-content/uploads/2026/12/china-earthquake-northeast.jpg"
-   },
-   "more_articles": [],
-   "pub_date": "2026-12-15T00:00:00Z",
-   "title": "2026 Huining earthquake: The casualty toll for the Mw 5.4 earthquake in Ningxia and Gansu, China, increases to 62 people killed and over 150 others injured."
   },
   {
    "article": {
@@ -2817,7 +3727,12 @@
    "title": "Marco Chiesa is elected to the Swiss Federal Council, succeeding the retiring president Guy Parmelin in his seat as federal councillor."
   },
   {
-   "article": null,
+   "article": {
+    "extract": "2026 Kulti coal mine disaster was a fatal underground explosion in Chinakuri mine. On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India.",
+    "location": "Kulti, West Bengal, India",
+    "title": "2026 Kulti coal mine disaster",
+    "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+   },
    "categories": [
     "Disasters and accidents"
    ],
@@ -2842,7 +3757,18 @@
        "url": "https://www.bbc.com/news/articles/cm2klej1zw49o"
       }
      ],
-     "topics": []
+     "topics": [
+      {
+       "label": "2026 Kulti coal mine disaster",
+       "links": [
+        {
+         "label": "2026 Kulti coal mine disaster",
+         "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+      }
+     ]
     }
    ],
    "id": "2026-12-13-3e602040a678",
@@ -2853,7 +3779,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-13T00:00:00Z",
-   "title": "An explosion at an underground coal mine in Kulti in West Bengal, India, leaves either one or two workers dead."
+   "title": "2026 Kulti coal mine disaster: An explosion at an underground coal mine in Kulti in West Bengal, India, leaves either one or two workers dead."
   },
   {
    "article": {
@@ -48466,5 +49392,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-17T22:12:56Z"
+ "updated": "2026-12-18T12:57:22Z"
 }

@@ -307,6 +307,14 @@
    },
    "via": "apify"
   },
+  "https://apnews.com/article/britain-iran-spying-tehran-sepahvand-manesh-journalists-50ed14bae827a5213a9731840204b694": {
+   "checked": "2026-12-18T12:57:22Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-18T12:57:22Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
   "https://apnews.com/article/britain-israel-sanctions-west-bank-construction-8e4de81ef0b6fdbf0fd5f687e95de163": {
    "checked": "2026-12-12T14:40:00Z",
    "preview": {
@@ -463,6 +471,14 @@
     "title": "5 people are shot in DC, including 1 killed at a gym, and then suspect kills himself"
    },
    "via": "apify"
+  },
+  "https://apnews.com/article/djibouti-saudi-oil-tanker-lilac-sinking-gulf-of-aden-bab-el-mandeb-red-sea-c2cf5500fe2f465c4c482bcc134e4cfc": {
+   "checked": "2026-12-18T12:57:22Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-18T12:57:22Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/doordash-instacart-delivery-d6f30f5d18c288eeba6babcb49260e06": {
    "checked": "2026-11-23T18:24:10Z",
@@ -809,6 +825,14 @@
    },
    "via": "apify"
   },
+  "https://apnews.com/article/mali-chinese-hostages-armed-group-violence-0f057efa1ad9cc556b13ec84d82989c6": {
+   "checked": "2026-12-18T12:57:22Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-18T12:57:22Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
   "https://apnews.com/article/marc-marquez-motogp-99638bd5dcc6a86106edba209851ad8f": {
    "apify_checked": "2026-12-12T14:40:00Z",
    "apify_error": "apify no item (SUCCEEDED)",
@@ -936,6 +960,14 @@
    "error": "HTTP 403",
    "fails": 3,
    "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
+  "https://apnews.com/article/nigeria-electricity-power-grid-collapse-blackout-622ef37ceca68c456f36c0c2e4c375ec": {
+   "checked": "2026-12-18T12:57:22Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-18T12:57:22Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
@@ -1963,6 +1995,15 @@
    },
    "via": "fallback"
   },
+  "https://en.yna.co.kr/view/AEN20261216002551320": {
+   "checked": "2026-12-18T12:57:22Z",
+   "preview": {
+    "description": "(ATTN: UPDATES with Hanjin Group chairman's remarks in paras 5-6)By Kim Eun-jung SE...",
+    "image": "https://img9.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121514470001300_P4.jpg",
+    "site": "Yonhap News Agency",
+    "title": "(LEAD) Korean Air launches integrated airline after Asiana merger | Yonhap News Agency"
+   }
+  },
   "https://english.aawsat.com/arab-world/5333747-israeli-strike-gaza-kills-three-including-child": {
    "checked": "2026-11-21T14:45:33Z",
    "preview": {
@@ -2267,15 +2308,6 @@
     "title": "France's National Assembly approves bill to restitute 1825 indemnity imposed on Haiti"
    }
   },
-  "https://hongkongfp.com/2026/12/15/earthquake-kills-62-injures-almost-150-in-chinas-freezing-northwest/": {
-   "checked": "2026-12-16T02:27:13Z",
-   "preview": {
-    "description": "Rescuers scoured collapsed buildings in freezing conditions in northwestern China after an earthquake struck a rugged area on Monday, killing at least 62 people and injuring almost 150.",
-    "image": "https://hongkongfp.com/wp-content/uploads/2026/12/china-earthquake-northeast.jpg",
-    "site": "Hong Kong Free Press HKFP",
-    "title": "Earthquake kills 62, injures almost 150 in China's freezing northwest"
-   }
-  },
   "https://ilkha.com/english/world/trnc-voters-to-head-to-polls-for-parliamentary-and-local-elections-580337": {
    "checked": "2026-12-11T19:48:16Z",
    "preview": {
@@ -2391,15 +2423,6 @@
     "title": "Ukraine war latest: Ukraine, Russia agree to local ceasefire for Russian-occupied Oleshky, mediated by Melania Trump"
    }
   },
-  "https://m-en.yna.co.kr/view/AEN20261216002551320": {
-   "checked": "2026-12-17T00:17:00Z",
-   "preview": {
-    "description": "(ATTN: UPDATES with Hanjin Group chairman's remarks in paras 5-6)By Kim Eun-jung SE...",
-    "image": "https://img9.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121514470001300_P4.jpg",
-    "site": "Yonhap News Agency",
-    "title": "(LEAD) Korean Air launches integrated airline after Asiana merger | Yonhap News Agency"
-   }
-  },
   "https://macaubusiness.com/us-imposes-terrorist-designations-on-three-guatemala-groups/": {
    "checked": "2026-11-19T19:33:46Z",
    "preview": {
@@ -2425,16 +2448,6 @@
     "site": "Meduza",
     "title": "В Камышевахе завершили поиск жертв российского удара по пункту выдачи гуманитарной помощи. Погибли 72 человека — Meduza"
    }
-  },
-  "https://news.koreanair.com/2026년-12월-17일-통합-대한항공-출범-대한민국-항공산업/": {
-   "checked": "2026-12-17T13:22:07Z",
-   "preview": {
-    "description": "대한항공이 아시아나항공과의 통합 절차를 마무리하고 2026년 12월 17일 '통합 대한항공' 이름으로 새롭게 날아오른다. 대한항공은 대한민국 항공산업의 명운을 걸고 시작한 통합 대한항공의 새로운 출발을 17일 대내외에 천명했다. 대한항공은 대한민국 대표 국적 항공사로서 더 큰 책임감을",
-    "image": "https://kr.img.news.koreanair.com/wp-content/uploads/2026/12/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%EB%B3%B4%EC%9E%89-787-9-%ED%95%AD%EA%B3%B5%EA%B8%B0_2-scaled.jpg",
-    "site": "대한항공 뉴스룸",
-    "title": "2026년 12월 17일 ‘통합 대한항공’ 출범.. “대한민국 항공산업 새로운 시대 여는 첫 걸음” – 대한항공 뉴스룸"
-   },
-   "via": "fallback"
   },
   "https://news.sbs.co.kr/english/article.do?news_id=N1008816547": {
    "checked": "2026-11-21T14:45:33Z",
@@ -2932,6 +2945,15 @@
     "image": "https://unb.com.bd/watermark/category/Bangladesh/english/200931/bnp-al-activists-clash-repeatedly-in-pabnas-bera-several-injured",
     "site": "unb.com.bd",
     "title": "BNP, AL activists clash repeatedly in Pabna's Bera; several injured"
+   }
+  },
+  "https://unb.com.bd/category/Bangladesh/five-joint-force-members-injured-in-attack-by-al-activists-in-chapainawabganj/202967": {
+   "checked": "2026-12-18T12:57:22Z",
+   "preview": {
+    "description": "At least five members of a joint force were injured when activists and supporters of the activities banned Awami League attacked them during a patrol in Binodpur Bazar area of Shibganj upazila in Chapainawabganj on Wednesday afternoon. The attackers also vandalised f",
+    "image": "https://unb.com.bd/watermark/category/Bangladesh/english/202967/five-joint-force-members-injured-in-attack-by-al-activists-in-chapainawabganj",
+    "site": "unb.com.bd",
+    "title": "Five joint force members injured in attack by AL activists in Chapainawabganj"
    }
   },
   "https://unn.ua/en/news/a-series-of-shootings-in-new-jersey-claimed-the-lives-of-a-police-officer-and-two-children": {
@@ -4639,6 +4661,15 @@
     "title": "Pregnant woman and husband among six killed in Israeli attacks on Gaza"
    }
   },
+  "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave": {
+   "checked": "2026-12-18T12:57:22Z",
+   "preview": {
+    "description": "De la Espriella fulfils a campaign promise to cut ties with Cuba and Nicaragua as he expels their diplomats.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26338711310301-1797305682.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave"
+   }
+  },
   "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18": {
    "checked": "2026-12-16T17:22:32Z",
    "preview": {
@@ -4664,6 +4695,24 @@
     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349361193087-1797489033.jpg?resize=1920%2C1440",
     "site": "Al Jazeera",
     "title": "Death toll rises to 33 in India coal mine explosion"
+   }
+  },
+  "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war": {
+   "checked": "2026-12-18T12:57:22Z",
+   "preview": {
+    "description": "Six ​of the eight tankers struck across the Gulf were carrying crude oil.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b24138d-1797526413.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Iran attacks most tankers in single day since start of war"
+   }
+  },
+  "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42": {
+   "checked": "2026-12-18T12:57:22Z",
+   "preview": {
+    "description": "Carbon monoxide levels in parts of the mine have exceeded 40 times the permissible limit.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26349162896730-1797319650.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Death toll from India coal mine explosion rises to 42"
    }
   },
   "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement": {
@@ -4965,15 +5014,6 @@
     "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say"
    }
   },
-  "https://www.bbc.co.uk/news/live/cmgqx40vkwwjt": {
-   "checked": "2026-12-17T22:12:56Z",
-   "preview": {
-    "description": "There was bipartisan anger as Republicans defied Trump and issued a rebuke of the president in the House and the Senate.",
-    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6b6f/live/5e149390-fa3a-11f1-83aa-1be806eb3ef7.jpg",
-    "site": "BBC News",
-    "title": "New Epstein files bill becomes law after US Congress overrides Trump's veto"
-   }
-  },
   "https://www.bbc.co.uk/news/live/cwnv03203yvmt": {
    "checked": "2026-11-20T15:34:54Z",
    "preview": {
@@ -4989,6 +5029,14 @@
     "description": "The pair were technicians for German company Rheinmetall, according to Italy's foreign ministry.",
     "image": "https://ichef.bbci.co.uk/news/1024/branded_news/1ece/live/c83dee70-e9f4-11f1-9c56-b1b6306ef9e3.png",
     "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility"
+   }
+  },
+  "https://www.bbc.com/news/articles/c50mddrpy3j4o": {
+   "checked": "2026-12-18T12:57:22Z",
+   "preview": {
+    "description": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
+    "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details"
    }
   },
   "https://www.bbc.com/news/articles/c58j484089ewo": {
@@ -5261,6 +5309,14 @@
     "description": "The protests in cities across Germany - including Berlin, Hamburg and Frankfurt - came on the same day hundreds of thousands also protested in France.",
     "image": "https://ichef.bbci.co.uk/news/1024/branded_news/0ace/live/3e4ef120-d5d4-11f1-8629-7b9503d639be.jpg",
     "title": "Shops looted as German cost-of-living protests turn violent"
+   }
+  },
+  "https://www.bbc.com/news/articles/cqj9mmre7v1mo": {
+   "checked": "2026-12-18T12:57:22Z",
+   "preview": {
+    "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+    "title": "Epstein files bill becomes law after Congress overrides Trump veto"
    }
   },
   "https://www.bbc.com/news/articles/cqn06n30l406o": {
@@ -7115,6 +7171,24 @@
     "title": "EU, India formally sign 'mother of all' trade deals"
    }
   },
+  "https://www.france24.com/en/live-news/20261217-corruption-convicted-eq-guinea-official-in-cheating-sex-tapes-scandal-freed": {
+   "checked": "2026-12-18T12:57:22Z",
+   "preview": {
+    "description": "A former top Equatorial Guinean civil servant whose sex tapes with other officials' wives earned him worldwide notoriety has been freed after having been jailed for corruption, his lawyer told AFP Wednesday.",
+    "image": "https://s.france24.com/media/display/0222a148-fa45-11f1-902e-93f4f5b28d02/w:1280/p:16x9/3227f9f8f5db58fbba78c5b1f53c4c09eae998b8.jpg",
+    "site": "France 24",
+    "title": "Corruption-convicted Eq. Guinea official in cheating sex tapes scandal freed"
+   }
+  },
+  "https://www.france24.com/en/live-news/20261217-some-cuba-leaders-have-asked-us-for-help-to-leave-country-us-official": {
+   "checked": "2026-12-18T12:57:22Z",
+   "preview": {
+    "description": "Members of Cuba's communist government have asked Washington for help to go into exile, a US official told AFP on Thursday, following reports the Trump administration pressured them to leave or risk…",
+    "image": "https://s.france24.com/media/display/afe180a2-fa6c-11f1-b455-93f4f5b28d02/w:1280/p:16x9/8bf0f97be502829032b4f47039ee66583fed9887.jpg",
+    "site": "France 24",
+    "title": "Some Cuba leaders have asked US for help to leave country: US official"
+   }
+  },
   "https://www.france24.com/en/middle-east/20261026-iran-talks-mecca-pact-nations-war": {
    "checked": "2026-11-21T14:45:33Z",
    "preview": {
@@ -7279,13 +7353,12 @@
     "title": "Jordan says it killed more than 20 Islamic State militants in airstrikes on Syria"
    }
   },
-  "https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/at-least-13-dead-in-peru-landslide-triggered-by-heavy-rains-in-andean-region": {
-   "checked": "2026-12-17T22:12:56Z",
+  "https://www.iranintl.com/en/202612178860": {
+   "checked": "2026-12-18T12:57:22Z",
    "preview": {
-    "description": "By Marco AquinoLIMA, Dec 17 (Reuters) - At least 13 people were killed and 12 injured, including 7 seriously, in a landslide in Peru, the state-run National Institute of … Leggi",
-    "image": "https://static.internazionale.it/assets/img/home-summary-img-substitute.png",
-    "site": "Internazionale",
-    "title": "Heavy rains trigger landslide in Peru’s Andes, killing at least 13"
+    "description": "Iraq’s Counter-Terrorism Service (CTS) seized 181 drones and other military equipment from three warehouses on the outskirts of Baghdad on Thursday amid a crackdown on Iran-backed militias.",
+    "image": "https://i.iranintl.com/images/rdk9umy0/production/5b8d8aa10d8ff23379bc0e0cf58f1b0203b19e83-1200x675.jpg?rect=0,23,1200,630&w=1200&h=630&q=66&fit=max&auto=format",
+    "title": "Iraq seizes 181 drones near Baghdad amid crackdown on Iran-backed militias"
    }
   },
   "https://www.itv.com/news/2026-11-28/dwp-confirms-it-was-targeted-by-cyber-attack": {
@@ -7305,6 +7378,15 @@
     "image": "https://images.ctfassets.net/pjshm78m9jt4/e954df87d7d744ffb08743e5a28d68cf/e08be644026e60c76e8138fa4e1ccd06/e954df87d7d744ffb08743e5a28d68cf?fm=jpg&fit=fill&f=faces&w=1600&h=1067&q=80",
     "site": "ITV News",
     "title": "Thousands missing in Nepal's August inundation declared dead by authorities | ITV News"
+   },
+   "via": "fallback"
+  },
+  "https://www.jagonews24.com/en/politics/news/99641": {
+   "checked": "2026-12-18T12:57:22Z",
+   "preview": {
+    "description": "At least 10 people were injured in a clash between two factions of the Bangladesh Nationalist Party (BNP) at Khaiara Bazar in Farhadnagar union of Feni Sadar upazila on Wednesday, following",
+    "image": "https://cdn.jagonews24.com/media/imgAllNew/BG/2023March/feni-20261216182651.jpg?w=1200&q=75",
+    "title": "10 injured as two BNP factions clash in Feni"
    },
    "via": "fallback"
   },
@@ -7586,6 +7668,15 @@
    "checked": "2026-11-29T15:40:17Z",
    "preview": {
     "title": "MSN"
+   }
+  },
+  "https://www.nationalheraldindia.com/international/bangladesh-30-injured-in-clashes-between-awami-league-security-forces": {
+   "checked": "2026-12-18T12:57:22Z",
+   "preview": {
+    "description": "Violence erupts after the arrest of Swechchhasebak League activist Bitu Khan, with thousands marching towards a police station",
+    "image": "https://cf-images.assettype.com/nationalherald%2F2026-12-18%2F6ua2k09r%2F202612184051815.jpg?rect=0%2C30%2C800%2C420&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+    "site": "National Herald",
+    "title": "Bangladesh: 30 injured in clashes between Awami League, security forces"
    }
   },
   "https://www.nbcnews.com/news/us-news/billboards-urge-boycott-boycott-jewish-owned-businesses-rcna608119": {
@@ -8081,6 +8172,11 @@
    "checked": "2026-11-23T18:24:10Z",
    "error": "disallowed by robots.txt",
    "fails": 3
+  },
+  "https://www.reuters.com/business/environment/least-13-dead-peru-landslide-triggered-by-heavy-rains-andean-region-2026-12-17/": {
+   "checked": "2026-12-18T12:57:22Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
   },
   "https://www.reuters.com/business/environment/typhoon-champi-sweeps-past-taiwan-one-dead-500-injured-2026-10-24/": {
    "checked": "2026-11-24T17:54:20Z",
@@ -9034,15 +9130,6 @@
     "title": "Russell Brand jailed for 10 years and 6 months"
    }
   },
-  "https://www.rte.ie/news/us/2026/1217/1603194-trump-epstein/": {
-   "checked": "2026-12-17T22:12:56Z",
-   "preview": {
-    "description": "A bill designed to force the release of more Jeffrey Epstein records became law after the US Senate swiftly followed House action to override President Donald Trump's last-minute veto.",
-    "image": "https://www.rte.ie/images/002589d0-1600.jpg",
-    "site": "RTE.ie",
-    "title": "Trump veto overridden as Epstein files bill becomes law"
-   }
-  },
   "https://www.rte.ie/news/world/2026/1028/1597108-tommy-robinson-court/": {
    "checked": "2026-11-21T14:45:33Z",
    "preview": {
@@ -9109,6 +9196,15 @@
     "title": "Drone attack on Iraq gas complex causes power outages"
    },
    "via": "fallback"
+  },
+  "https://www.semana.com/nacion/cali/articulo/atentado-terrorista-contra-vehiculo-del-ejercito-en-yumbo-valle-del-cauca/202615/": {
+   "checked": "2026-12-18T12:57:22Z",
+   "preview": {
+    "description": "SEMANA conoció que hubo varias detonaciones en distintos puntos del municipio.",
+    "image": "https://www.semana.com/resizer/v2/RUFPQZCU5BH35ALQT6G2ZQFKJM.png?auth=4b91fbbde579fd7421f6533bba64123aa24aca654af1582e38c8a9f7cd1c7eb0&smart=true&quality=75&width=1280&height=720",
+    "site": "Semana - Últimas Noticias de Colombia y el Mundo",
+    "title": "Un muerto y tres heridos tras atentado terrorista contra vehículo del Ejército en Yumbo, Valle del Cauca"
+   }
   },
   "https://www.skysports.com/f1/news/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty": {
    "checked": "2026-12-07T00:20:45Z",
@@ -9440,6 +9536,15 @@
     "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/18/screenshot_2026-11-18_105553_0.png",
     "site": "The Business Standard",
     "title": "Police, garment workers clash in Kafrul over alleged harassment of female workers"
+   }
+  },
+  "https://www.tbsnews.net/bangladesh/three-women-injured-two-mohila-dal-factions-clash-victory-day-event-barishal-1635371": {
+   "checked": "2026-12-18T12:57:22Z",
+   "preview": {
+    "description": "supporters of the two leaders got involved in a clash at the parade venue, leaving three women leaders injured.",
+    "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/16/2028561.jpg",
+    "site": "The Business Standard",
+    "title": "Three women injured as two Mohila Dal factions clash at Victory Day event in Barishal"
    }
   },
   "https://www.tbsnews.net/bangladesh/workers-continue-work-stoppage-savar-ashulia-50-gazipur-factories-shut-1607406": {
@@ -9933,6 +10038,15 @@
     "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti"
    }
   },
+  "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills": {
+   "checked": "2026-12-18T12:57:22Z",
+   "preview": {
+    "description": "Trump had vowed to try to repeatedly block Epstein Files Transparency Act II, but there’s no mechanism by which he can do this",
+    "image": "https://i.guim.co.uk/img/media/d34949610bc7f87adbc31beabebce97e29ff33fb/0_0_4165_3333/master/4165.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a9e533704bbc7b7d302d898ef30b1a6a",
+    "site": "the Guardian",
+    "title": "US House and Senate override Trump’s veto of Epstein bill to make it law without his approval"
+   }
+  },
   "https://www.theguardian.com/us-news/2026/nov/02/what-are-midterm-elections": {
    "checked": "2026-11-20T15:34:54Z",
    "preview": {
@@ -10102,6 +10216,15 @@
     "image": "https://www.thenationalnews.com/resizer/v2/5IS3HYLXF5AWRAIY7T35R4BQVM.JPG?auth=1942d2bfcde7cc63279149ff2cd2d36befa120cc7b34b3555dbef6dd1483e0f4&smart=true&width=1200&height=630",
     "site": "The National",
     "title": "Bahrain intercepts Iranian attacks after first nationwide alert in months | The National"
+   }
+  },
+  "https://www.thenationalnews.com/news/mena/2026/12/17/protests-in-yemens-taiz-as-un-warns-of-humanitarian-catastrophe/": {
+   "checked": "2026-12-18T12:57:22Z",
+   "preview": {
+    "description": "Demonstrators have criticised Yemeni government's failure to end Houthi blockade of city",
+    "image": "https://www.thenationalnews.com/resizer/v2/IRGBWKZLZOWY5XAB4FKFH7U5FA.jpg?auth=05e8666dd7aa8bf3b1bac260f1b5f294770ddf76f692e649edd7eb04c8a8ddbb&smart=true&width=1200&height=630",
+    "site": "The National",
+    "title": "Protests in Yemen's Taiz as UN warns of humanitarian catastrophe | The National"
    }
   },
   "https://www.thenews.com.pk/latest/1426099-germany-finalises-fuel-price-cap-taking-effect-in-january-2027": {
