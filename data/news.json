@@ -7,6 +7,74 @@
  "stories": [
   {
    "article": {
+    "extract": "On 24 February 2022, Russia invaded Ukraine, starting the largest and deadliest war in Europe since World War II, in a major escalation of the existing war between the two countries that began when Russia attacked Ukraine in 2014. The fighting has caused hundreds of thousands of military casualties and tens of thousands of Ukrainian civilian casualties.",
+    "location": "Ukraine, Russia, Black Sea",
+    "title": "Russo-Ukrainian war (2022–present)",
+    "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-19-9292e390382d",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Armed_Forces_of_Ukraine\">Ukrainian</a> <a href=\"https://en.wikipedia.org/wiki/Drone_warfare\">drones</a> attack the <a href=\"https://en.wikipedia.org/wiki/Rostvertol\">Rostvertol</a> <a href=\"https://en.wikipedia.org/wiki/Military_helicopter\">military helicopter</a> manufacturing plant in <a href=\"https://en.wikipedia.org/wiki/Rostov-on-Don\">Rostov-on-Don</a>, <a href=\"https://en.wikipedia.org/wiki/Russia\">Russia</a>.",
+     "id": "2026-12-19-9292e390382d",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_19&action=history",
+      "title": "Portal:Current events/2026 December 19",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
+     },
+     "sources": [
+      {
+       "name": "Kyiv Post",
+       "url": "https://www.kyivpost.com/post/93429"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Russo-Ukrainian war",
+       "links": [
+        {
+         "label": "Russo-Ukrainian war",
+         "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
+      },
+      {
+       "label": "Ukrainian drone strikes against Russia during the Russian invasion of Ukraine",
+       "links": [
+        {
+         "label": "Ukrainian drone strikes against Russia during the Russian invasion of Ukraine",
+         "url": "https://en.wikipedia.org/wiki/Ukrainian_drone_strikes_against_Russia_during_the_Russian_invasion_of_Ukraine"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Ukrainian_drone_strikes_against_Russia_during_the_Russian_invasion_of_Ukraine"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-19-9292e390382d",
+   "image": {
+    "link": "https://www.kyivpost.com/post/93429",
+    "source": "Kyiv Post",
+    "url": "https://static.kyivpost.com/storage/2026/12/19/d62f7b19522cddf813fb63dab2411bd9.png?w=1200&q=90&f=jpg"
+   },
+   "more_articles": [
+    {
+     "extract": "There have been attacks in mainland Russia as a result of the Russo-Ukrainian war since its invasion of Ukraine on 24 February 2022. The main targets have been the military, the arms industry and the oil industry.",
+     "location": "Russia",
+     "title": "Attacks in Russia during the Russo-Ukrainian war (2022–present)",
+     "url": "https://en.wikipedia.org/wiki/Attacks_in_Russia_during_the_Russo-Ukrainian_war_(2022%E2%80%93present)"
+    }
+   ],
+   "pub_date": "2026-12-19T21:27:10Z",
+   "title": "Ukrainian drone strikes against Russia during the Russian invasion of Ukraine: Ukrainian drones attack the Rostvertol military helicopter manufacturing plant in Rostov-on-Don, Russia."
+  },
+  {
+   "article": {
     "extract": "According to the United Nations, human smuggling is defined as \"the procurement, in order to obtain, directly or indirectly, a financial or other material benefit, of the illegal entry of a person into a State Party of which the person is not a national or a permanent resident.\" The terms \"people smuggling\" and \"migrant smuggling\" are often used interchangeably with \"human smuggling\", and follow the same definition provided by the United Nations. Migrant smuggling and human trafficking are distinct offences.",
     "title": "Mediterranean Sea migrant smuggling",
     "url": "https://en.wikipedia.org/wiki/Mediterranean_Sea_migrant_smuggling"
@@ -52,7 +120,7 @@
   },
   {
    "article": {
-    "extract": "On December 4, 2024, Brian Thompson, the CEO of the American health insurance company UnitedHealthcare, was shot and killed by 26-year-old Luigi Mangione outside the New York Hilton Midtown in Manhattan, New York City, where Thompson was heading to attend an investors' meeting. The perpetrator, initially described as a white man wearing a mask, fled the scene.",
+    "extract": "== == On December 4, 2024, Brian Thompson, the CEO of the American health insurance company UnitedHealthcare, was murdered by 26-year-old Luigi Mangione outside the New York Hilton Midtown in Manhattan, New York City, where Thompson was heading to attend an investors' meeting. The perpetrator, initially described as a white man wearing a mask, fled the scene.",
     "location": "40°45′46.2″N 73°58′47.1″W﻿ / ﻿40.762833°N 73.979750°W; Outside the New York Hilton Midtown in Midtown Manhattan, New York City, U.S.",
     "map": {
      "height": 200,
@@ -149,7 +217,7 @@
   },
   {
    "article": {
-    "extract": "The 2026 Kulti coal mine disaster was a fatal underground explosion in Chinakuri mine. On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India.",
+    "extract": "On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India. At least 42 workers were killed.",
     "location": "Kulti, West Bengal, India",
     "title": "2026 Kulti coal mine disaster",
     "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
@@ -227,6 +295,173 @@
    "more_articles": [],
    "pub_date": "2026-12-18T12:57:22Z",
    "title": "The National Assembly of South Korea votes to impeach Chief Justice of the Supreme Court Cho Hee-dae for his conduct during the 2024 martial law crisis."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-18-bb75ae840e89",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Unidentified <a href=\"https://en.wikipedia.org/wiki/Drone_warfare\">drones attack</a> three merchant ships in the <a href=\"https://en.wikipedia.org/wiki/Black_Sea\">Black Sea</a> off the coast of <a href=\"https://en.wikipedia.org/wiki/Sulina\">Sulina</a>, <a href=\"https://en.wikipedia.org/wiki/Romania\">Romania</a>, leaving one ship on fire and its captain still missing. The ships departed from <a href=\"https://en.wikipedia.org/wiki/Turkey\">Turkey</a> and were headed to ports on the <a href=\"https://en.wikipedia.org/wiki/Danube_river\">Danube river</a>.",
+     "id": "2026-12-18-bb75ae840e89",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_18&action=history",
+      "title": "Portal:Current events/2026 December 18",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-18-bb75ae840e89",
+   "image": {
+    "link": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b25c177-1797636471.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-18T00:00:00Z",
+   "title": "Unidentified drones attack three merchant ships in the Black Sea off the coast of Sulina, Romania, leaving one ship on fire and its captain still missing."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-18-841190b21f18",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "The death toll from a mudslide in <a href=\"https://en.wikipedia.org/wiki/Huancavelica_(Department_of_Peru)\">Huancavelica</a>, <a href=\"https://en.wikipedia.org/wiki/Peru\">Peru</a>, two days ago increases to 21, with eleven people still missing.",
+     "id": "2026-12-18-841190b21f18",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_18&action=history",
+      "title": "Portal:Current events/2026 December 18",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-18-841190b21f18",
+   "image": {
+    "link": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261218__E2YQ4HW__v1__HighRes__PeruMudslideAftermath-1797638614.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-18T00:00:00Z",
+   "title": "The death toll from a mudslide in Huancavelica, Peru, two days ago increases to 21, with eleven people still missing."
+  },
+  {
+   "article": {
+    "extract": "In February 2024, a series of wildfires broke out in Chile, affecting multiple regions including Valparaíso, O'Higgins, Maule, Biobío, and Los Lagos. The most severe incidents occurred in the Valparaíso Region as of 5 February 2024.",
+    "location": "Chile; In the regions of:; Valparaíso; O'Higgins; Maule",
+    "title": "2024 Chilean wildfires",
+    "url": "https://en.wikipedia.org/wiki/2024_Chilean_wildfires"
+   },
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-18-39b00847ad37",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "A <a href=\"https://en.wikipedia.org/wiki/Chile\">Chilean</a> <a href=\"https://en.wikipedia.org/wiki/Judiciary_of_Chile\">court</a> sentences seven firefighters and forestry workers to between 21 to 38 years in prison for deadly <a href=\"https://en.wikipedia.org/wiki/Arson\">arson</a> and <a href=\"https://en.wikipedia.org/wiki/Criminal_conspiracy\">criminal conspiracy</a> after they started wildfires that killed 138 people near <a href=\"https://en.wikipedia.org/wiki/Vi%C3%B1a_del_Mar\">Viña del Mar</a> in 2024.",
+     "id": "2026-12-18-39b00847ad37",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_18&action=history",
+      "title": "Portal:Current events/2026 December 18",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2024 Chilean wildfires",
+       "links": [
+        {
+         "label": "2024 Chilean wildfires",
+         "url": "https://en.wikipedia.org/wiki/2024_Chilean_wildfires"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2024_Chilean_wildfires"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-18-39b00847ad37",
+   "image": {
+    "link": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b25bec5f1e9-1797635782.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-18T00:00:00Z",
+   "title": "2024 Chilean wildfires: A Chilean court sentences seven firefighters and forestry workers to between 21 to 38 years in prison for deadly arson and criminal conspiracy after they started wildfires that killed 138 people near…"
+  },
+  {
+   "article": {
+    "extract": "On 3 January 2026, the United States launched a military strike in Venezuela and captured incumbent Venezuelan president Nicolás Maduro and his wife, Cilia Flores. The US operation, codenamed Operation Absolute Resolve, began around 2 a.m.",
+    "location": "Northern Venezuela, including Greater Caracas",
+    "title": "2026 United States intervention in Venezuela",
+    "url": "https://en.wikipedia.org/wiki/2026_United_States_intervention_in_Venezuela"
+   },
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-18-02e8d64d0272",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "A jury in the <a href=\"https://en.wikipedia.org/wiki/United_States_District_Court_for_the_Southern_District_of_New_York\">Manhattan federal court</a> convicts <a href=\"https://en.wikipedia.org/wiki/United_States_Armed_Forces\">U.S. soldier</a> Gannon Ken Van Dyke of <a href=\"https://en.wikipedia.org/wiki/Wire_fraud\">wire fraud</a> for using <a href=\"https://en.wikipedia.org/wiki/Operational_security\">insider knowledge</a> to bet on the ousting of former <a href=\"https://en.wikipedia.org/wiki/Venezuela\">Venezuelan</a> <a href=\"https://en.wikipedia.org/wiki/President_of_Venezuela\">president</a> <a href=\"https://en.wikipedia.org/wiki/Nicol%C3%A1s_Maduro\">Nicolás Maduro</a> and win over $400,000 on <a href=\"https://en.wikipedia.org/wiki/Polymarket\">Polymarket</a>. Van Dyke was <a href=\"https://en.wikipedia.org/wiki/Acquittal\">acquitted</a> of charges of four other charges related to <a href=\"https://en.wikipedia.org/wiki/Fraud\">fraud</a>.",
+     "id": "2026-12-18-02e8d64d0272",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_18&action=history",
+      "title": "Portal:Current events/2026 December 18",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/legal/government/us-soldier-convicted-trial-over-polymarket-bets-maduros-ouster-2026-12-18/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 United States intervention in Venezuela",
+       "links": [
+        {
+         "label": "2026 United States intervention in Venezuela",
+         "url": "https://en.wikipedia.org/wiki/2026_United_States_intervention_in_Venezuela"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_United_States_intervention_in_Venezuela"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-18-02e8d64d0272",
+   "more_articles": [],
+   "pub_date": "2026-12-18T00:00:00Z",
+   "title": "2026 United States intervention in Venezuela: A jury in the Manhattan federal court convicts U.S. soldier Gannon Ken Van Dyke of wire fraud for using insider knowledge to bet on the ousting of former Venezuelan president Nicolás Maduro and win…"
   },
   {
    "article": {
@@ -389,7 +624,7 @@
    "headlines": [
     {
      "category": "Health and environment",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/China\">China</a> reports its first cases of <a href=\"https://en.wikipedia.org/wiki/MERS\">MERS</a> in 11 years including one death.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/China\">China</a> reports its first cases of <a href=\"https://en.wikipedia.org/wiki/MERS\">MERS</a> in 11 years, including one death.",
      "id": "2026-12-18-d95c9dbe77b4",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_18&action=history",
@@ -413,7 +648,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-18T00:00:00Z",
-   "title": "China reports its first cases of MERS in 11 years including one death."
+   "title": "China reports its first cases of MERS in 11 years, including one death."
   },
   {
    "article": null,
@@ -458,7 +693,7 @@
    "headlines": [
     {
      "category": "Sports",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Vancouver_Whitecaps_FC\">Vancouver Whitecaps FC</a> win their first <a href=\"https://en.wikipedia.org/wiki/Major_League_Soccer\">Major League Soccer</a> championship by defeating the <a href=\"https://en.wikipedia.org/wiki/New_England_Revolution\">New England Revolution</a> 1–0 at <a href=\"https://en.wikipedia.org/wiki/BC_Place\">BC Place</a> in <a href=\"https://en.wikipedia.org/wiki/Vancouver\">Vancouver</a>, Canada.",
+     "html": "In <a href=\"https://en.wikipedia.org/wiki/Association_football\">association football</a>, <a href=\"https://en.wikipedia.org/wiki/Vancouver_Whitecaps_FC\">Vancouver Whitecaps FC</a> wins their first <a href=\"https://en.wikipedia.org/wiki/Major_League_Soccer\">Major League Soccer</a> championship after defeating the <a href=\"https://en.wikipedia.org/wiki/New_England_Revolution\">New England Revolution</a> 1–0 at <a href=\"https://en.wikipedia.org/wiki/BC_Place\">BC Place</a> in <a href=\"https://en.wikipedia.org/wiki/Vancouver\">Vancouver</a>, <a href=\"https://en.wikipedia.org/wiki/Canada\">Canada</a>.",
      "id": "2026-12-18-a612c3204c81",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_18&action=history",
@@ -493,7 +728,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-18T00:00:00Z",
-   "title": "MLS Cup 2026: Vancouver Whitecaps FC win their first Major League Soccer championship by defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada."
+   "title": "MLS Cup 2026: In association football, Vancouver Whitecaps FC wins their first Major League Soccer championship after defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada."
   },
   {
    "article": null,
@@ -617,7 +852,7 @@
   },
   {
    "article": {
-    "extract": "The 2026 Kulti coal mine disaster was a fatal underground explosion in Chinakuri mine. On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India.",
+    "extract": "On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India. At least 42 workers were killed.",
     "location": "Kulti, West Bengal, India",
     "title": "2026 Kulti coal mine disaster",
     "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
@@ -1382,7 +1617,7 @@
    },
    "more_articles": [
     {
-     "extract": "Since January 2026, the United States has been imposing a fuel blockade on Cuba, causing an ongoing fuel shortage resulting in an economic and humanitarian crisis in the latter. As an island, Cuba heavily depends on importing petroleum to meet its energy needs, particularly from nearby Venezuela and Mexico.",
+     "extract": "Since January 2026, the United States has been imposing a fuel blockade on Cuba, causing an ongoing fuel shortage resulting in an economic and humanitarian crisis in the latter. As an island, Cuba heavily depends on importing petroleum to meet its energy needs, particularly from Venezuela and Mexico.",
      "location": "Cuba",
      "title": "2026 United States fuel blockade on Cuba",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"
@@ -1817,7 +2052,7 @@
   },
   {
    "article": {
-    "extract": "The 2026 Kulti coal mine disaster was a fatal underground explosion in Chinakuri mine. On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India.",
+    "extract": "On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India. At least 42 workers were killed.",
     "location": "Kulti, West Bengal, India",
     "title": "2026 Kulti coal mine disaster",
     "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
@@ -1970,6 +2205,45 @@
    "more_articles": [],
    "pub_date": "2026-12-16T02:27:13Z",
    "title": "Indigenous Brazilian leader and environmentalist Raoni Metuktire dies."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-16-62fb99b1874f",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Uganda\">Ugandan</a> <a href=\"https://en.wikipedia.org/wiki/Uganda_People%27s_Defence_Force\">military</a> arrests former commander and <a href=\"https://en.wikipedia.org/wiki/Alliance_for_National_Transformation\">Alliance for National Transformation</a> leader <a href=\"https://en.wikipedia.org/wiki/Mugisha_Muntu\">Mugisha Muntu</a> over alleged activities threatening national security. He is expected to face trial before a <a href=\"https://en.wikipedia.org/wiki/Military_court\">military court</a>.",
+     "id": "2026-12-16-62fb99b1874f",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_16&action=history",
+      "title": "Portal:Current events/2026 December 16",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     "sources": [
+      {
+       "name": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261219-uganda-ex-army-chief-s-arrest-exposes-succession-tensions"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.com/news/articles/c6zxvj0npl0go"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-16-62fb99b1874f",
+   "image": {
+    "link": "https://www.france24.com/en/live-news/20261219-uganda-ex-army-chief-s-arrest-exposes-succession-tensions",
+    "source": "AFP via France 24",
+    "url": "https://s.france24.com/media/display/fe0b1474-fb74-11f1-9bb4-93f4f5b28d02/w:1280/p:16x9/17eecf206c670912b76eb3c7db50976c884ad9b8.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-16T00:00:00Z",
+   "title": "The Ugandan military arrests former commander and Alliance for National Transformation leader Mugisha Muntu over alleged activities threatening national security."
   },
   {
    "article": {
@@ -2752,7 +3026,7 @@
    "headlines": [
     {
      "category": "Law and crime",
-     "html": "Prosecutors in the <a href=\"https://en.wikipedia.org/wiki/U.S._state\">U.S. state</a> of <a href=\"https://en.wikipedia.org/wiki/Minnesota\">Minnesota</a> charge the <a href=\"https://en.wikipedia.org/wiki/United_States_Customs_and_Border_Protection\">U.S. Customs and Border Protection</a> officer accused of killing Alex Pretti in <a href=\"https://en.wikipedia.org/wiki/Minneapolis\">Minneapolis</a>.",
+     "html": "Prosecutors in the <a href=\"https://en.wikipedia.org/wiki/U.S._state\">U.S. state</a> of <a href=\"https://en.wikipedia.org/wiki/Minnesota\">Minnesota</a> charge <a href=\"https://en.wikipedia.org/wiki/United_States_Customs_and_Border_Protection\">U.S. Customs and Border Protection</a> officer Jesus Ochoa with 2nd degree murder for the killing Alex Pretti in <a href=\"https://en.wikipedia.org/wiki/Minneapolis\">Minneapolis</a>.",
      "id": "2026-12-15-2c572e23edf7",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_15&action=history",
@@ -2787,7 +3061,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-15T00:00:00Z",
-   "title": "Killing of Alex Pretti: Prosecutors in the U.S. state of Minnesota charge the U.S. Customs and Border Protection officer accused of killing Alex Pretti in Minneapolis."
+   "title": "Killing of Alex Pretti: Prosecutors in the U.S. state of Minnesota charge U.S. Customs and Border Protection officer Jesus Ochoa with 2nd degree murder for the killing Alex Pretti in Minneapolis."
   },
   {
    "article": {
@@ -2862,7 +3136,7 @@
   },
   {
    "article": {
-    "extract": "The 2026 Kulti coal mine disaster was a fatal underground explosion in Chinakuri mine. On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India.",
+    "extract": "On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India. At least 42 workers were killed.",
     "location": "Kulti, West Bengal, India",
     "title": "2026 Kulti coal mine disaster",
     "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
@@ -3423,7 +3697,7 @@
    "id": "2026-12-14-87a9cf52ce89",
    "more_articles": [
     {
-     "extract": "The Republic of India and the United States established diplomatic relations in 1947 following Indian independence. Relations between the two countries have developed in areas including defense, trade, technology, education and energy.",
+     "extract": "The Republic of India and the United States established diplomatic relations in 1947 following Indian independence. Relations between the two countries have developed in areas including defense, trade, technology, education, and energy.",
      "title": "India–United States relations",
      "url": "https://en.wikipedia.org/wiki/India%E2%80%93United_States_relations"
     }
@@ -3936,6 +4210,44 @@
    "title": "2026 Barič explosions: Serbia begins three days of national mourning for the victims of the explosions at the Prva Iskra munitions factory in Barič, Belgrade."
   },
   {
+   "article": {
+    "extract": "On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, a suburb of Belgrade, Serbia. The plant mainly recycled high explosives material removed from old munitions.",
+    "location": "Barič, Belgrade, Serbia; 44°39′25″N 20°15′43″E﻿ / ﻿44.65694°N 20.26194°E",
+    "map": {
+     "height": 200,
+     "url": "https://maps.wikimedia.org/img/osm-intl,10,44.656944444444,20.261944444444,270x200.png?lang=en&domain=en.wikipedia.org&title=2026_Bari%C4%8D_explosions&groups=_347cc463ff3f685ea32359e11d19bf4ccf5c92be&parser=legacy",
+     "url2x": "https://maps.wikimedia.org/img/osm-intl,10,44.656944444444,20.261944444444,270x200@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Bari%C4%8D_explosions&groups=_347cc463ff3f685ea32359e11d19bf4ccf5c92be&parser=legacy",
+     "width": 270
+    },
+    "title": "2026 Barič explosions",
+    "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-98e618d98908",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "<b><a href=\"https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions\">Explosions at an explosives manufacturing plant</a></b> in <a href=\"https://en.wikipedia.org/wiki/Bari%C4%8D\">Barič</a>, Serbia, kill at least 13 people and injure more than 1,700 others.",
+     "id": "topic-98e618d98908",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-98e618d98908",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-13T21:52:22Z",
+   "retired": true,
+   "title": "Explosions at an explosives manufacturing plant in Barič, Serbia, kill at least 13 people and injure more than 1,700 others."
+  },
+  {
    "article": null,
    "categories": [
     "Disasters and accidents"
@@ -4002,26 +4314,19 @@
   },
   {
    "article": {
-    "extract": "On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, a suburb of Belgrade, Serbia. The plant mainly recycled high explosives material removed from old munitions.",
-    "location": "Barič, Belgrade, Serbia; 44°39′25″N 20°15′43″E﻿ / ﻿44.65694°N 20.26194°E",
-    "map": {
-     "height": 200,
-     "url": "https://maps.wikimedia.org/img/osm-intl,10,44.656944444444,20.261944444444,270x200.png?lang=en&domain=en.wikipedia.org&title=2026_Bari%C4%8D_explosions&groups=_347cc463ff3f685ea32359e11d19bf4ccf5c92be&parser=legacy",
-     "url2x": "https://maps.wikimedia.org/img/osm-intl,10,44.656944444444,20.261944444444,270x200@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Bari%C4%8D_explosions&groups=_347cc463ff3f685ea32359e11d19bf4ccf5c92be&parser=legacy",
-     "width": 270
-    },
-    "title": "2026 Barič explosions",
-    "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"
+    "extract": "The announcement of President Guy Parmelin's resignation from the Federal Council of Switzerland on 2 October, effective on 31 December, triggered a by-election that took place on 9 December 2026. According to the informal agreement known as the magic formula, which keeps the Federal Council as a permanent coalition of the four largest parties, the seat was to be filled by another Swiss People's Party (SVP/UDC) member.",
+    "title": "2026 Swiss Federal Council election",
+    "url": "https://en.wikipedia.org/wiki/2026_Swiss_Federal_Council_election"
    },
    "categories": [
     "Topics in the news"
    ],
-   "group": "topic-98e618d98908",
+   "group": "topic-e9c8abaffa5b",
    "headlines": [
     {
      "category": "Topics in the news",
-     "html": "<b><a href=\"https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions\">Explosions at an explosives manufacturing plant</a></b> in <a href=\"https://en.wikipedia.org/wiki/Bari%C4%8D\">Barič</a>, Serbia, kill at least 13 people and injure more than 1,700 others.",
-     "id": "topic-98e618d98908",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Marco_Chiesa\">Marco Chiesa</a> <b><a href=\"https://en.wikipedia.org/wiki/2026_Swiss_Federal_Council_election\">is elected</a></b> to the <a href=\"https://en.wikipedia.org/wiki/Federal_Council_(Switzerland)\">Swiss Federal Council</a>, succeeding the retiring president <a href=\"https://en.wikipedia.org/wiki/Guy_Parmelin\">Guy Parmelin</a> in his seat as federal councillor.",
+     "id": "topic-e9c8abaffa5b",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
       "title": "Portal:Current events",
@@ -4031,12 +4336,12 @@
      "topics": []
     }
    ],
-   "id": "topic-98e618d98908",
+   "id": "topic-e9c8abaffa5b",
    "kind": "topic",
    "more_articles": [],
    "pub_date": "2026-12-13T21:52:22Z",
    "retired": true,
-   "title": "Explosions at an explosives manufacturing plant in Barič, Serbia, kill at least 13 people and injure more than 1,700 others."
+   "title": "Marco Chiesa is elected to the Swiss Federal Council, succeeding the retiring president Guy Parmelin in his seat as federal councillor."
   },
   {
    "article": {
@@ -4136,38 +4441,7 @@
   },
   {
    "article": {
-    "extract": "The announcement of President Guy Parmelin's resignation from the Federal Council of Switzerland on 2 October, effective on 31 December, triggered a by-election that took place on 9 December 2026. According to the informal agreement known as the magic formula, which keeps the Federal Council as a permanent coalition of the four largest parties, the seat was to be filled by another Swiss People's Party (SVP/UDC) member.",
-    "title": "2026 Swiss Federal Council election",
-    "url": "https://en.wikipedia.org/wiki/2026_Swiss_Federal_Council_election"
-   },
-   "categories": [
-    "Topics in the news"
-   ],
-   "group": "topic-e9c8abaffa5b",
-   "headlines": [
-    {
-     "category": "Topics in the news",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Marco_Chiesa\">Marco Chiesa</a> <b><a href=\"https://en.wikipedia.org/wiki/2026_Swiss_Federal_Council_election\">is elected</a></b> to the <a href=\"https://en.wikipedia.org/wiki/Federal_Council_(Switzerland)\">Swiss Federal Council</a>, succeeding the retiring president <a href=\"https://en.wikipedia.org/wiki/Guy_Parmelin\">Guy Parmelin</a> in his seat as federal councillor.",
-     "id": "topic-e9c8abaffa5b",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
-     },
-     "sources": [],
-     "topics": []
-    }
-   ],
-   "id": "topic-e9c8abaffa5b",
-   "kind": "topic",
-   "more_articles": [],
-   "pub_date": "2026-12-13T21:52:22Z",
-   "retired": true,
-   "title": "Marco Chiesa is elected to the Swiss Federal Council, succeeding the retiring president Guy Parmelin in his seat as federal councillor."
-  },
-  {
-   "article": {
-    "extract": "The 2026 Kulti coal mine disaster was a fatal underground explosion in Chinakuri mine. On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India.",
+    "extract": "On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India. At least 42 workers were killed.",
     "location": "Kulti, West Bengal, India",
     "title": "2026 Kulti coal mine disaster",
     "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
@@ -49837,5 +50111,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-19T12:26:53Z"
+ "updated": "2026-12-19T21:27:10Z"
 }

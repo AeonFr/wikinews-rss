@@ -2386,6 +2386,24 @@
    "site": "Al Jazeera",
    "title": "Death toll from India coal mine explosion rises to 42"
   },
+  "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing": {
+   "description": "Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b25c177-1797636471.jpg?resize=1920%2C1440",
+   "site": "Al Jazeera",
+   "title": "Romania accuses Russia over Black Sea drone attacks on three merchant ships"
+  },
+  "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson": {
+   "description": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b25bec5f1e9-1797635782.jpg?resize=1920%2C1440",
+   "site": "Al Jazeera",
+   "title": "Chile firefighters, forestry workers get long jail terms for fatal arson"
+  },
+  "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21": {
+   "description": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261218__E2YQ4HW__v1__HighRes__PeruMudslideAftermath-1797638614.jpg?resize=1920%2C1440",
+   "site": "Al Jazeera",
+   "title": "Death toll from mudslide in Peruvian Andes rises to 21"
+  },
   "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement": {
    "description": "Pact will contribute to the Qatari-Saudi 'defence partnership and enhanced joint coordination', minister says.",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T040222Z_756917507_RC29ZOAP1W1H_RTRMADP_3_IRAN-CRISIS-SAUDI-QATAR-1796188207_7cfd82-1796191855.jpg?resize=1200%2C630&quality=80",
@@ -2656,6 +2674,11 @@
    "description": "Planes in Poland, Spain, Bulgaria and Italy have been checked for explosives following separate threats.",
    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/db91/live/79069d70-d79d-11f1-84dd-e55f4bec0ecd.png",
    "title": "Flights from UK airports among seven across Europe targeted by suspected bomb threats"
+  },
+  "https://www.bbc.com/news/articles/c6zxvj0npl0go": {
+   "description": "Gregory Mugisha Muntu came fourth in this year's presidential election with 0.5% of the vote.",
+   "image": "https://ichef.bbci.co.uk/news/1024/branded_news/4e19/live/b82738b0-f8a0-11f1-bf9a-b5a2f62eb40e.jpg",
+   "title": "Gregory Mugisha Muntu: Uganda announces arrest of former army commander"
   },
   "https://www.bbc.com/news/articles/c9e851dn8516o": {
    "description": "People describe a \"horrible smell\" and hearing screaming as they were evacuated from the Don Toliver gig.",
@@ -3978,6 +4001,12 @@
    "site": "France 24",
    "title": "Some Cuba leaders have asked US for help to leave country: US official"
   },
+  "https://www.france24.com/en/live-news/20261219-uganda-ex-army-chief-s-arrest-exposes-succession-tensions": {
+   "description": "The arrest of Uganda's former army chief has exposed growing tensions between President Yoweri Museveni's son, who is positioning himself as his father's successor, and veterans of the country's liberation…",
+   "image": "https://s.france24.com/media/display/fe0b1474-fb74-11f1-9bb4-93f4f5b28d02/w:1280/p:16x9/17eecf206c670912b76eb3c7db50976c884ad9b8.jpg",
+   "site": "France 24",
+   "title": "Uganda ex-army chief's arrest exposes succession tensions"
+  },
   "https://www.france24.com/en/middle-east/20261026-iran-talks-mecca-pact-nations-war": {
    "description": "Senior officials from Saudi Arabia, Turkey and Pakistan held talks in Iran on Monday aimed at preventing renewed fighting in the Middle East, with Tehran describing discussions as “very good”. The diplomatic…",
    "image": "https://s.france24.com/media/display/484996fa-cd8f-11f1-8da3-4da0d2c6855d/w:1280/p:16x9/2f310afab0f2ee355e67e96c836f9f342820c590.jpg",
@@ -4149,6 +4178,12 @@
    "image": "https://www.ktsm.com/wp-content/uploads/sites/38/2026/11/Screenshot-2026-11-23-211239.png?strip=1",
    "site": "KTSM 9 News",
    "title": "5 people dead after bus crash outside of Juarez, driver arrested"
+  },
+  "https://www.kyivpost.com/post/93429": {
+   "description": "Drones have struck Russia’s Rostvertol military helicopter plant in Rostov-on-Don, hours after a reported strike ignited a fire at Ilsky oil refinery.",
+   "image": "https://static.kyivpost.com/storage/2026/12/19/d62f7b19522cddf813fb63dab2411bd9.png?w=1200&q=90&f=jpg",
+   "site": "Kyiv Post",
+   "title": "Drones Hit Russia’s Rostvertol Helicopter Plant After Strike on Ilsky Oil Refinery"
   },
   "https://www.latercera.com/mundo/noticia/bolivia-el-presidente-del-tribunal-supremo-de-justicia-huye-tras-orden-de-captura-por-narcotrafico/": {
    "description": "El presidente del máximo tribunal de justicia de Bolivia, Romer Saucedo, informó el miércoles que abandonó el país por una supuesta \"persecución\" del gobierno de Rodrigo Paz, luego de que la fiscalía ordenara su captura en una investigación por narcotráfico.",
