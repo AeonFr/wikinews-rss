@@ -804,10 +804,11 @@
    "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-11/1888709.jpeg.webp?VersionId=MZQ5rbuhtNb6.TkCgXzmg6iQpWMBt5Ky",
    "title": "Landmine Blast Kills 5 Children in Northwest Syria"
   },
-  "https://english.aawsat.com/world/5354145-gunman-kills-2-attack-near-mosque-iran": {
-   "description": "A man opened fire near a mosque after Friday prayers in eastern Iran, killing two people and wounding 10 others, according to the governor of the county, who said the attacker suffered from mental illness. \"The shooting incident, which occurred after Friday prayers in Zirkuh County, resulted in 12 people being injured, two of whom later died,\" Ali Amini said, according to the state broadcaster.…",
-   "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1916915_0.jpeg.webp?VersionId=ddmkETjwtMVh6_eW_BZJx5eZBrvfzTWR",
-   "title": "Gunman Kills 2 in Attack Near Mosque in Iran"
+  "https://english.alarabiya.net/News/middle-east/2026/12/18/houthis-attacked-power-distribution-station-in-jazan-saudiled-coalition-says": {
+   "description": "Yemen’s Houthi militia attacked a power distribution station in Saudi Arabia’s southern Jazan region",
+   "image": "https://vid.alarabiya.net/images/2026/12/05/1670a2e7-c0a4-4ce1-b82f-76ef9cdb10bb/1670a2e7-c0a4-4ce1-b82f-76ef9cdb10bb_16x9_600x338.jpeg",
+   "site": "Al Arabiya English",
+   "title": "Houthis attacked power distribution station in Jazan, Saudi-led coalition says"
   },
   "https://english.alarabiya.net/News/world/2026/12/12/world-s-oldest-person-ethel-caterham-dies-at-117": {
    "description": "The world’s oldest person has died at the age of 117, researchers said on Friday, having lived",
@@ -3019,6 +3020,12 @@
    "image": "https://dam.mediacorp.sg/image/upload/s--ugXBPwGs--/c_crop,h_468,w_832,x_0,y_214/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/13/6123165377777833897.jpg?itok=MxK_m0vZ",
    "site": "CNA",
    "title": "Indonesia military helicopter crash kills six"
+  },
+  "https://www.channelnewsasia.com/east-asia/china-mers-cases-fatality-xinjiang-6725646": {
+   "description": "“To date, there have been no additional cases, and no abnormalities have been found during health monitoring of any close contacts,” read a statement issued by Urumqi’s disease prevention centre on Friday (Dec 18).",
+   "image": "https://dam.mediacorp.sg/image/upload/s--O4OeshUp--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-17T083827Z_2_LYNXNPEMBG0Q1_RTROPTP_3_CHINA-REGULATION-OFFSHORE-LISTINGS.JPG?itok=0dwtEBPe",
+   "site": "CNA",
+   "title": "China reports first Mers cases since 2015, with one death"
   },
   "https://www.channelnewsasia.com/world/man-threatens-blow-up-car-in-front-brazils-foreign-ministry-police-6641531": {
    "description": "Military police Major Talita Soares said negotiators were on-site to engage with the man who locked himself inside the car and appears to be \"a person in crisis.\"",
@@ -5236,6 +5243,12 @@
    "image": "https://i.guim.co.uk/img/media/96713ba432c220a7add22c0ec6f7620f34b4f20a/0_0_5871_4699/master/5871.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6ba69f7d60b177b47f10c6353d16c055",
    "site": "the Guardian",
    "title": "Storks and kingfishers to feature on redesigned euro banknotes"
+  },
+  "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution": {
+   "description": "Mathías Laborda scored the winner for the Whitecaps, giving fans a ray of light amid relocation threats",
+   "image": "https://i.guim.co.uk/img/media/87a7022d4736d7c9b93dcd04812fcad923497bae/216_0_2272_1817/master/2272.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=371fab03b4afb9c11ed571dd32ebc9a1",
+   "site": "the Guardian",
+   "title": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup"
   },
   "https://www.theguardian.com/football/2026/nov/24/afcon-verdict-senegal-morocco-africa-cup-of-nations-champions-court-ruling-cas": {
    "description": "The court of arbitration for sport has ruled Senegal won the African Cup of Nations title that had been awarded to Morocco because of a Senegal walk-off",

@@ -398,7 +398,7 @@
    }
   },
   "https://en.wikipedia.org/wiki/2026_Major_League_Baseball_lockout": {
-   "checked": "2026-12-03T07:43:13Z",
+   "checked": "2026-12-19T12:26:53Z",
    "location": "United States; Canada"
   },
   "https://en.wikipedia.org/wiki/2026_Major_League_Soccer_season": {
@@ -468,8 +468,14 @@
    "checked": "2026-12-06T15:46:45Z"
   },
   "https://en.wikipedia.org/wiki/2026_Ocean_County_shootings": {
-   "checked": "2026-12-03T07:43:13Z",
-   "location": "Stafford, Lacey, and Barnegat Townships, Ocean County, New Jersey"
+   "checked": "2026-12-19T12:26:53Z",
+   "location": "Stafford, Lacey, and Barnegat Townships, Ocean County, New Jersey, US",
+   "map": {
+    "height": 220,
+    "url": "https://maps.wikimedia.org/img/osm-intl,11,39.79,-74.208,250x220.png?lang=en",
+    "url2x": "https://maps.wikimedia.org/img/osm-intl,11,39.79,-74.208,250x220@2x.png?lang=en",
+    "width": 250
+   }
   },
   "https://en.wikipedia.org/wiki/2026_PGA_Tour": {
    "checked": "2026-12-11T19:57:21Z"
@@ -1124,7 +1130,7 @@
    "location": "United Kingdom"
   },
   "https://en.wikipedia.org/wiki/German_economic_crisis_(2022%E2%80%93present)": {
-   "checked": "2026-12-03T07:43:13Z"
+   "checked": "2026-12-19T12:26:53Z"
   },
   "https://en.wikipedia.org/wiki/Germany%E2%80%93Russia_relations": {
    "checked": "2026-12-05T01:03:21Z"
@@ -1298,7 +1304,7 @@
    "checked": "2026-12-10T23:00:08Z"
   },
   "https://en.wikipedia.org/wiki/Kharkiv_strikes_(2022%E2%80%93present)": {
-   "checked": "2026-12-03T07:43:13Z",
+   "checked": "2026-12-19T12:26:53Z",
    "location": "Kharkiv Oblast, Ukraine"
   },
   "https://en.wikipedia.org/wiki/Killing_of_Alex_Pretti": {
@@ -1385,6 +1391,9 @@
    "checked": "2026-12-16T02:27:13Z",
    "location": "Japan and the Philippines"
   },
+  "https://en.wikipedia.org/wiki/MLS_Cup_2026": {
+   "checked": "2026-12-19T12:26:53Z"
+  },
   "https://en.wikipedia.org/wiki/Mada_Masr": {
    "checked": "2026-12-12T14:23:48Z"
   },
@@ -1396,6 +1405,9 @@
   },
   "https://en.wikipedia.org/wiki/Measles_resurgence_in_the_United_States": {
    "checked": "2026-12-11T19:57:21Z"
+  },
+  "https://en.wikipedia.org/wiki/Mediterranean_Sea_migrant_smuggling": {
+   "checked": "2026-12-19T12:26:53Z"
   },
   "https://en.wikipedia.org/wiki/Merger_of_Korean_Air_and_Asiana_Airlines": {
    "checked": "2026-12-18T12:57:22Z"
@@ -1435,6 +1447,9 @@
   },
   "https://en.wikipedia.org/wiki/Naval_warfare_in_the_Russo-Ukrainian_war_(2022%E2%80%93present)": {
    "checked": "2026-12-12T14:29:27Z"
+  },
+  "https://en.wikipedia.org/wiki/Neo-Nazism": {
+   "checked": "2026-12-19T12:26:53Z"
   },
   "https://en.wikipedia.org/wiki/Netherlands_in_the_Eurovision_Song_Contest": {
    "checked": "2026-12-12T13:23:34Z"
@@ -1481,7 +1496,7 @@
    "location": "Peru"
   },
   "https://en.wikipedia.org/wiki/Petroleum_industry_in_Kenya": {
-   "checked": "2026-12-03T07:43:13Z"
+   "checked": "2026-12-19T12:26:53Z"
   },
   "https://en.wikipedia.org/wiki/Piracy_off_the_coast_of_Somalia": {
    "checked": "2026-12-17T00:17:00Z",

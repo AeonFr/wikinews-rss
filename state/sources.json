@@ -277,9 +277,9 @@
    "apify_checked": "2026-12-16T17:22:32Z",
    "apify_error": "apify no item (SUCCEEDED)",
    "apify_fails": 1,
-   "checked": "2026-12-17T22:12:56Z",
+   "checked": "2026-12-19T12:26:53Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://apnews.com/article/bosnia-eufor-crash-helicopter-2eb085d8dcc0347ecd4f287d396091c4": {
    "checked": "2026-11-23T18:24:10Z",
@@ -891,6 +891,14 @@
    "error": "HTTP 403",
    "fails": 3,
    "fallback_checked": "2026-12-11T23:41:54Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
+  "https://apnews.com/article/mozambique-cholera-outbreak-water-food-2ae0262826374c7fb162fb4352fda1e0": {
+   "checked": "2026-12-19T12:26:53Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-19T12:26:53Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
@@ -1542,6 +1550,14 @@
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
+  "https://apnews.com/article/unifil-peacekeeping-force-lebanon-humanitarian-israel-border-762e1fe6b3b99f9b93eb2a7f7686ba4a": {
+   "checked": "2026-12-19T12:26:53Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-19T12:26:53Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
   "https://apnews.com/article/wnba-finals-game-7-valkyries-dream-189aa4b8ecb1d1fd8ddfacde3a9d6ac4": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
@@ -1574,9 +1590,9 @@
    "apify_checked": "2026-12-16T17:22:32Z",
    "apify_error": "apify no item (SUCCEEDED)",
    "apify_fails": 1,
-   "checked": "2026-12-17T22:12:56Z",
+   "checked": "2026-12-19T12:26:53Z",
    "error": "HTTP 403",
-   "fails": 2
+   "fails": 3
   },
   "https://apnews.com/live/trump-congress-midterm-elections-politics-news-updates-11-11-2026": {
    "checked": "2026-12-12T17:04:57Z",
@@ -2020,13 +2036,15 @@
     "title": "Landmine Blast Kills 5 Children in Northwest Syria"
    }
   },
-  "https://english.aawsat.com/world/5354145-gunman-kills-2-attack-near-mosque-iran": {
-   "checked": "2026-12-18T22:08:17Z",
+  "https://english.alarabiya.net/News/middle-east/2026/12/18/houthis-attacked-power-distribution-station-in-jazan-saudiled-coalition-says": {
+   "checked": "2026-12-19T12:26:53Z",
    "preview": {
-    "description": "A man opened fire near a mosque after Friday prayers in eastern Iran, killing two people and wounding 10 others, according to the governor of the county, who said the attacker suffered from mental illness. \"The shooting incident, which occurred after Friday prayers in Zirkuh County, resulted in 12 people being injured, two of whom later died,\" Ali Amini said, according to the state broadcaster.…",
-    "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1916915_0.jpeg.webp?VersionId=ddmkETjwtMVh6_eW_BZJx5eZBrvfzTWR",
-    "title": "Gunman Kills 2 in Attack Near Mosque in Iran"
-   }
+    "description": "Yemen’s Houthi militia attacked a power distribution station in Saudi Arabia’s southern Jazan region",
+    "image": "https://vid.alarabiya.net/images/2026/12/05/1670a2e7-c0a4-4ce1-b82f-76ef9cdb10bb/1670a2e7-c0a4-4ce1-b82f-76ef9cdb10bb_16x9_600x338.jpeg",
+    "site": "Al Arabiya English",
+    "title": "Houthis attacked power distribution station in Jazan, Saudi-led coalition says"
+   },
+   "via": "fallback"
   },
   "https://english.alarabiya.net/News/world/2026/12/12/world-s-oldest-person-ethel-caterham-dies-at-117": {
    "checked": "2026-12-12T13:13:11Z",
@@ -5727,6 +5745,15 @@
     "title": "Indonesia military helicopter crash kills six"
    }
   },
+  "https://www.channelnewsasia.com/east-asia/china-mers-cases-fatality-xinjiang-6725646": {
+   "checked": "2026-12-19T12:26:53Z",
+   "preview": {
+    "description": "“To date, there have been no additional cases, and no abnormalities have been found during health monitoring of any close contacts,” read a statement issued by Urumqi’s disease prevention centre on Friday (Dec 18).",
+    "image": "https://dam.mediacorp.sg/image/upload/s--O4OeshUp--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-17T083827Z_2_LYNXNPEMBG0Q1_RTROPTP_3_CHINA-REGULATION-OFFSHORE-LISTINGS.JPG?itok=0dwtEBPe",
+    "site": "CNA",
+    "title": "China reports first Mers cases since 2015, with one death"
+   }
+  },
   "https://www.channelnewsasia.com/world/man-threatens-blow-up-car-in-front-brazils-foreign-ministry-police-6641531": {
    "checked": "2026-12-09T21:16:34Z",
    "preview": {
@@ -8442,9 +8469,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/americas/dominica-heads-polls-skerrit-looks-extend-22-year-premiership-2026-12-16/": {
-   "checked": "2026-12-17T22:12:56Z",
+   "checked": "2026-12-19T12:26:53Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/americas/el-salvador-says-haiti-gangs-holding-4-force-members-hostage-announces-new-2026-10-21/": {
    "checked": "2026-11-25T02:34:34Z",
@@ -8542,9 +8569,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/asia-pacific/india-coal-mine-blast-death-toll-rises-8-army-joins-rescue-effort-2026-12-16/": {
-   "checked": "2026-12-17T22:12:56Z",
+   "checked": "2026-12-19T12:26:53Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/asia-pacific/indonesia-says-24-killed-factory-blaze-rescuers-search-dozens-missing-2026-11-23/": {
    "checked": "2026-11-26T17:01:50Z",
@@ -8565,6 +8592,11 @@
    "checked": "2026-11-22T10:14:34Z",
    "error": "disallowed by robots.txt",
    "fails": 3
+  },
+  "https://www.reuters.com/world/asia-pacific/iran-investigates-shooting-that-killed-four-friday-prayers-2026-12-18/": {
+   "checked": "2026-12-19T12:26:53Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
   },
   "https://www.reuters.com/world/asia-pacific/iranian-strait-authority-says-sinokor-vessels-will-face-legal-action-2026-10-27/": {
    "checked": "2026-11-23T18:24:10Z",
@@ -8777,9 +8809,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/kyiv-mayor-says-four-killed-three-injured-russian-attack-capital-2026-12-15/": {
-   "checked": "2026-12-17T22:12:56Z",
+   "checked": "2026-12-19T12:26:53Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/least-300-italian-schools-evacuated-after-email-bomb-alerts-2026-11-11/": {
    "checked": "2026-11-22T10:14:34Z",
@@ -10005,6 +10037,15 @@
     "image": "https://i.guim.co.uk/img/media/96713ba432c220a7add22c0ec6f7620f34b4f20a/0_0_5871_4699/master/5871.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6ba69f7d60b177b47f10c6353d16c055",
     "site": "the Guardian",
     "title": "Storks and kingfishers to feature on redesigned euro banknotes"
+   }
+  },
+  "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution": {
+   "checked": "2026-12-19T12:26:53Z",
+   "preview": {
+    "description": "Mathías Laborda scored the winner for the Whitecaps, giving fans a ray of light amid relocation threats",
+    "image": "https://i.guim.co.uk/img/media/87a7022d4736d7c9b93dcd04812fcad923497bae/216_0_2272_1817/master/2272.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=371fab03b4afb9c11ed571dd32ebc9a1",
+    "site": "the Guardian",
+    "title": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup"
    }
   },
   "https://www.theguardian.com/football/2026/nov/24/afcon-verdict-senegal-morocco-africa-cup-of-nations-champions-court-ruling-cas": {

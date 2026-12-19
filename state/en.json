@@ -610,6 +610,14 @@
     "wikipedia:en:2026-12-17:944a24d51402"
    ],
    "pub_date": "2026-12-17T00:00:00Z"
+  },
+  "wikipedia:en:2026-12-18:c6bf232c187a": {
+   "first_seen": "2026-12-19T12:26:53Z",
+   "members": [
+    "wikipedia:en:2026-12-18:c6bf232c187a",
+    "wikipedia:en:2026-12-18:f25e6b26d533"
+   ],
+   "pub_date": "2026-12-18T00:00:00Z"
   }
  },
  "highlight_version": 2,
@@ -45022,7 +45030,7 @@
    "html": "Fourteen people are killed and eleven others are injured in an attack by gunmen at a residence in <a href=\"https://en.wikipedia.org/wiki/Padilla,_Cauca\">Padilla</a>, <a href=\"https://en.wikipedia.org/wiki/Cauca_Department\">Cauca Department</a>, Colombia. No group has claimed responsibility for the massacre.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_13",
    "main_title": null,
-   "order": 77,
+   "order": 82,
    "page": "Portal:Current events/2026 December 13",
    "page_date": "2026-12-13",
    "pos": 9,
@@ -45038,7 +45046,7 @@
    "topics": []
   },
   "wikipedia:en:2026-12-13:15e3f35d11aa": {
-   "article_extract": "On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, part of suburban Belgrade, Serbia. The plant mainly recycled high explosive material removed from old munitions.",
+   "article_extract": "On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, part of suburban Belgrade, Serbia. The plant mainly recycled high explosives material removed from old munitions.",
    "article_title": "2026 Barič explosions",
    "articles": [
     "2026 Barič explosions",
@@ -45057,7 +45065,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Serbia\">Serbia</a> begins three days of <a href=\"https://en.wikipedia.org/wiki/National_mourning\">national mourning</a> for the victims of the explosions at the Prva Iskra <a href=\"https://en.wikipedia.org/wiki/Munitions_factory\">munitions factory</a> in <a href=\"https://en.wikipedia.org/wiki/Bari%C4%8D\">Barič</a>, <a href=\"https://en.wikipedia.org/wiki/Belgrade\">Belgrade</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions",
    "main_title": "2026 Barič explosions",
-   "order": 70,
+   "order": 75,
    "page": "Portal:Current events/2026 December 13",
    "page_date": "2026-12-13",
    "pageid": 85036618,
@@ -45086,7 +45094,7 @@
    ]
   },
   "wikipedia:en:2026-12-13:3e602040a678": {
-   "article_extract": "2026 Kulti coal mine disaster was a fatal underground explosion in Chinakuri mine. On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India.",
+   "article_extract": "The 2026 Kulti coal mine disaster was a fatal underground explosion in Chinakuri mine. On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India.",
    "article_title": "2026 Kulti coal mine disaster",
    "articles": [
     "2026 Kulti coal mine disaster",
@@ -45103,7 +45111,7 @@
    "html": "An explosion at an underground coal mine in <a href=\"https://en.wikipedia.org/wiki/Kulti\">Kulti</a> in <a href=\"https://en.wikipedia.org/wiki/West_Bengal\">West Bengal</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>, leaves either one or two workers dead. More than 50 others are believed trapped.",
    "link": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster",
    "main_title": "2026 Kulti coal mine disaster",
-   "order": 75,
+   "order": 80,
    "page": "Portal:Current events/2026 December 13",
    "page_date": "2026-12-13",
    "pageid": 85047101,
@@ -45148,7 +45156,7 @@
    "html": "An <a href=\"https://en.wikipedia.org/wiki/Indonesian_National_Armed_Forces\">Indonesian</a> <a href=\"https://en.wikipedia.org/wiki/Bell-412\">Bell-412EP</a> military helicopter crashes during a training exercise, killing six soldiers and injuring one other.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_13",
    "main_title": null,
-   "order": 74,
+   "order": 79,
    "page": "Portal:Current events/2026 December 13",
    "page_date": "2026-12-13",
    "pos": 6,
@@ -45182,7 +45190,7 @@
    "html": "At least 61 people are killed, 121 others are injured, and 44 are reportedly trapped after a Mw 5.4 <a href=\"https://en.wikipedia.org/wiki/Earthquake\">earthquake</a> strikes <a href=\"https://en.wikipedia.org/wiki/Xiji_County\">Xiji County</a>, <a href=\"https://en.wikipedia.org/wiki/Ningxia\">Ningxia</a>, <a href=\"https://en.wikipedia.org/wiki/China\">China</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_Huining_earthquake",
    "main_title": "2026 Huining earthquake",
-   "order": 71,
+   "order": 76,
    "page": "Portal:Current events/2026 December 13",
    "page_date": "2026-12-13",
    "pageid": 85051084,
@@ -45229,7 +45237,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Government_of_Ecuador\">government</a> of <a href=\"https://en.wikipedia.org/wiki/Ecuador\">Ecuador</a> declares a 90-day nationwide <a href=\"https://en.wikipedia.org/wiki/State_of_emergency\">state of emergency</a> in relation to widespread flooding associated with <a href=\"https://en.wikipedia.org/wiki/El_Ni%C3%B1o\">El Niño</a>. Meanwhile, education officials announce the moving of the 2027 end of the school year from February to January 8.",
    "link": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event",
    "main_title": "2026–2027 El Niño event",
-   "order": 76,
+   "order": 81,
    "page": "Portal:Current events/2026 December 13",
    "page_date": "2026-12-13",
    "pageid": 83914690,
@@ -45270,7 +45278,7 @@
    "html": "At least nineteen people are killed after an under construction building collapsed in <a href=\"https://en.wikipedia.org/wiki/Bukavu\">Bukavu</a>, <a href=\"https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo\">Democratic Republic of the Congo</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_13",
    "main_title": null,
-   "order": 72,
+   "order": 77,
    "page": "Portal:Current events/2026 December 13",
    "page_date": "2026-12-13",
    "pos": 4,
@@ -45308,7 +45316,7 @@
    "html": "A <a href=\"https://en.wikipedia.org/wiki/Drone_warfare\">drone attack</a> kills six <a href=\"https://en.wikipedia.org/wiki/National_Army_of_Colombia\">soldiers</a> and injures four others in <a href=\"https://en.wikipedia.org/wiki/%C3%81brego\">Ábrego</a>, <a href=\"https://en.wikipedia.org/wiki/Norte_de_Santander_Department\">Norte de Santander Department</a>, <a href=\"https://en.wikipedia.org/wiki/Colombia\">Colombia</a>. Separate attacks in <a href=\"https://en.wikipedia.org/wiki/Bol%C3%ADvar_Department\">Bolívar</a> and <a href=\"https://en.wikipedia.org/wiki/Nari%C3%B1o_Department\">Nariño</a> <a href=\"https://en.wikipedia.org/wiki/Departments_of_Colombia\">departments</a> injure eleven additional people, including five civilians.",
    "link": "https://en.wikipedia.org/wiki/Colombian_conflict",
    "main_title": "Colombian conflict",
-   "order": 69,
+   "order": 74,
    "page": "Portal:Current events/2026 December 13",
    "page_date": "2026-12-13",
    "pageid": 1857628,
@@ -45361,7 +45369,7 @@
    "html": "In <a href=\"https://en.wikipedia.org/wiki/Badminton\">badminton</a>, <a href=\"https://en.wikipedia.org/wiki/Denmark\">Danish</a> player <a href=\"https://en.wikipedia.org/wiki/Anders_Antonsen\">Anders Antonsen</a> and <a href=\"https://en.wikipedia.org/wiki/China\">Chinese</a> player <a href=\"https://en.wikipedia.org/wiki/Wang_Zhiyi\">Wang Zhiyi</a> win their second <a href=\"https://en.wikipedia.org/wiki/BWF_World_Tour_Finals\">BWF World Tour Finals</a> men's and women's singles titles, respectively, in <a href=\"https://en.wikipedia.org/wiki/Hangzhou\">Hangzhou</a>, China, defeating <a href=\"https://en.wikipedia.org/wiki/Indonesia\">Indonesian</a> player <a href=\"https://en.wikipedia.org/wiki/Alwi_Farhan\">Alwi Farhan</a> and Chinese player <a href=\"https://en.wikipedia.org/wiki/Chen_Yufei\">Chen Yufei</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_BWF_World_Tour_Finals",
    "main_title": "2026 BWF World Tour Finals",
-   "order": 79,
+   "order": 84,
    "page": "Portal:Current events/2026 December 13",
    "page_date": "2026-12-13",
    "pageid": 84855878,
@@ -45402,7 +45410,7 @@
    "html": "Twelve people are killed and two others are seriously injured after a minibus collides head-on with a bus on the <a href=\"https://en.wikipedia.org/wiki/Mombasa%E2%80%93Nairobi_Expressway\">Mombasa–Nairobi Expressway</a>, <a href=\"https://en.wikipedia.org/wiki/Kenya\">Kenya</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_13",
    "main_title": null,
-   "order": 73,
+   "order": 78,
    "page": "Portal:Current events/2026 December 13",
    "page_date": "2026-12-13",
    "pos": 5,
@@ -45439,7 +45447,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Moldova\">Moldova</a>'s <a href=\"https://en.wikipedia.org/wiki/List_of_states_with_limited_recognition\">unrecognized separatist region</a> of <a href=\"https://en.wikipedia.org/wiki/Transnistria\">Transnistria</a> holds <a href=\"https://en.wikipedia.org/wiki/President_of_Transnistria\">presidential</a> elections. The only two approved candidates are deputy <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Transnistria\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Vitali_Neagu\">Vitali Neagu</a> and <a href=\"https://en.wikipedia.org/wiki/Supreme_Council_(Transnistria)\">parliament</a> member Vadim Kravchuk.",
    "link": "https://en.wikipedia.org/wiki/2026_Transnistrian_presidential_election",
    "main_title": "2026 Transnistrian presidential election",
-   "order": 78,
+   "order": 83,
    "page": "Portal:Current events/2026 December 13",
    "page_date": "2026-12-13",
    "pageid": 84236294,
@@ -45468,7 +45476,7 @@
    ]
   },
   "wikipedia:en:2026-12-13:c8a79097dc44": {
-   "article_extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in early November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
+   "article_extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
    "article_title": "2026 Bangladesh political violence",
    "articles": [
     "2026 Bangladesh political violence",
@@ -45489,7 +45497,7 @@
    "html": "At least 12 people, including an <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Ansar\">Ansar</a> member, are injured after over 200 <a href=\"https://en.wikipedia.org/wiki/Improvised_explosive_device\">crude bombs</a> explode during clashes between <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party\">Bangladesh Nationalist Party</a> and <a href=\"https://en.wikipedia.org/wiki/Awami_League\">Awami League</a> supporters in <a href=\"https://en.wikipedia.org/wiki/Madaripur_District\">Madaripur</a> and <a href=\"https://en.wikipedia.org/wiki/Shariatpur_District\">Shariatpur District</a>, <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence",
    "main_title": "2026 Bangladesh political violence",
-   "order": 68,
+   "order": 73,
    "page": "Portal:Current events/2026 December 13",
    "page_date": "2026-12-13",
    "pageid": 84882645,
@@ -45532,7 +45540,7 @@
    "html": "Six people are killed and two others are injured after a <a href=\"https://en.wikipedia.org/wiki/Structure_fire\">fire</a> razes a <a href=\"https://en.wikipedia.org/wiki/Residential_area\">residential area</a> in <a href=\"https://en.wikipedia.org/wiki/Santa_Rosa,_Nueva_Ecija\">Santa Rosa, Nueva Ecija</a>, <a href=\"https://en.wikipedia.org/wiki/Philippines\">Philippines</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
    "main_title": null,
-   "order": 61,
+   "order": 66,
    "page": "Portal:Current events/2026 December 14",
    "page_date": "2026-12-14",
    "pos": 4,
@@ -45561,7 +45569,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Merriam-Webster\">Merriam-Webster</a> declares the word \"<a href=\"https://en.wikipedia.org/wiki/Agency_(philosophy)\">agency</a>\" their <a href=\"https://en.wikipedia.org/wiki/Lists_of_Merriam-Webster%27s_Words_of_the_Year\">word of the year</a> for 2026.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
    "main_title": null,
-   "order": 57,
+   "order": 62,
    "page": "Portal:Current events/2026 December 14",
    "page_date": "2026-12-14",
    "pos": 0,
@@ -45597,7 +45605,7 @@
    "html": "In preliminary results from yesterday's election in <a href=\"https://en.wikipedia.org/wiki/Moldova\">Moldova</a>'s <a href=\"https://en.wikipedia.org/wiki/List_of_states_with_limited_recognition\">unrecognized separatist region</a> of <a href=\"https://en.wikipedia.org/wiki/Transnistria\">Transnistria</a>, deputy <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Transnistria\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Vitali_Neagu\">Vitali Neagu</a> is elected as <a href=\"https://en.wikipedia.org/wiki/President_of_Transnistria\">president</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_Transnistrian_presidential_election",
    "main_title": "2026 Transnistrian presidential election",
-   "order": 66,
+   "order": 71,
    "page": "Portal:Current events/2026 December 14",
    "page_date": "2026-12-14",
    "pageid": 84236294,
@@ -45643,7 +45651,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Crown_Prince_of_Dubai\">Dubai crown prince</a> <a href=\"https://en.wikipedia.org/wiki/Hamdan_bin_Mohammed_Al_Maktoum\">Hamdan bin Mohammed Al Maktoum</a> announces that <a href=\"https://en.wikipedia.org/wiki/Dubai\">Dubai</a>, <a href=\"https://en.wikipedia.org/wiki/United_Arab_Emirates\">United Arab Emirates</a>, has completed its first test flight of its electric <a href=\"https://en.wikipedia.org/wiki/Flying_taxi\">flying taxi</a> from <a href=\"https://en.wikipedia.org/wiki/Dubai_International_Airport\">Dubai International Airport</a> to <a href=\"https://en.wikipedia.org/wiki/Dubai_Marina\">Dubai Marina</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
    "main_title": null,
-   "order": 67,
+   "order": 72,
    "page": "Portal:Current events/2026 December 14",
    "page_date": "2026-12-14",
    "pos": 10,
@@ -45685,7 +45693,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/India\">Indian</a> <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_India\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Narendra_Modi\">Narendra Modi</a> and <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a> <a href=\"https://en.wikipedia.org/wiki/United_States_president\">president</a> <a href=\"https://en.wikipedia.org/wiki/Donald_Trump\">Donald Trump</a> announce the signing of a <a href=\"https://en.wikipedia.org/wiki/US$\">US$</a>500 billion <a href=\"https://en.wikipedia.org/wiki/Trade_deal\">trade deal</a> between India and the U.S. during the <a href=\"https://en.wikipedia.org/wiki/G20\">G20</a> summit in <a href=\"https://en.wikipedia.org/wiki/Doral,_Florida\">Doral</a>, <a href=\"https://en.wikipedia.org/wiki/Florida\">Florida</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit",
    "main_title": "2026 G20 Miami summit",
-   "order": 58,
+   "order": 63,
    "page": "Portal:Current events/2026 December 14",
    "page_date": "2026-12-14",
    "pageid": 81302119,
@@ -45743,7 +45751,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Peru\">Peruvian</a> <a href=\"https://en.wikipedia.org/wiki/Ministry_of_Health_(Peru)\">health ministry</a> declares a 90-day nationwide public health emergency following an increase in <a href=\"https://en.wikipedia.org/wiki/Dengue\">dengue</a> infections associated with <a href=\"https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation\">El Niño</a>, having recorded 154,415 cases and 193 deaths in 2026 as of December 10.",
    "link": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event",
    "main_title": "2026–2027 El Niño event",
-   "order": 62,
+   "order": 67,
    "page": "Portal:Current events/2026 December 14",
    "page_date": "2026-12-14",
    "pageid": 83914690,
@@ -45787,7 +45795,7 @@
    "html": "A survey selects a new design for the <a href=\"https://en.wikipedia.org/wiki/Euro_banknote\">Euro banknote</a> that features birds and rivers. It is expected to enter circulation by 2030–2031.",
    "link": "https://en.wikipedia.org/wiki/Third_series_euro_redesign",
    "main_title": "Third series euro redesign",
-   "order": 60,
+   "order": 65,
    "page": "Portal:Current events/2026 December 14",
    "page_date": "2026-12-14",
    "pageid": 83785228,
@@ -45836,7 +45844,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Tokyo_District_Court\">Tokyo District Court</a> in <a href=\"https://en.wikipedia.org/wiki/Japan\">Japan</a> convicts and <a href=\"https://en.wikipedia.org/wiki/Capital_punishment_in_Japan\">sentences to death</a> the ringleader of a syndicate who remotely orchestrated a series of robberies, one of which resulted in the death of a victim, while detained at an <a href=\"https://en.wikipedia.org/wiki/Bureau_of_Immigration_(Philippines)\">immigration facility</a> in the Philippines. The ruling is reportedly the first time the <a href=\"https://en.wikipedia.org/wiki/Death_penalty\">death penalty</a> has been given for a <a href=\"https://en.wikipedia.org/wiki/Robbery\">robbery</a> with a single fatality.",
    "link": "https://en.wikipedia.org/wiki/Luffy_robberies",
    "main_title": "Luffy robberies",
-   "order": 65,
+   "order": 70,
    "page": "Portal:Current events/2026 December 14",
    "page_date": "2026-12-14",
    "pageid": 72995143,
@@ -45885,7 +45893,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Australia\">Australian</a> company Lindian Resources opens the first <a href=\"https://en.wikipedia.org/wiki/Rare-earth_mineral\">rare earth</a> mine in <a href=\"https://en.wikipedia.org/wiki/Malawi\">Malawi</a>, the Kangankunde mine in <a href=\"https://en.wikipedia.org/wiki/Balaka_District\">Balaka District</a>, with initial exports of <a href=\"https://en.wikipedia.org/wiki/Monazite\">monazite</a> concentrate to <a href=\"https://en.wikipedia.org/wiki/Kazakhstan\">Kazakhstan</a> scheduled for January 2027.",
    "link": "https://en.wikipedia.org/wiki/Mining_industry_of_Malawi",
    "main_title": "Mining industry of Malawi",
-   "order": 59,
+   "order": 64,
    "page": "Portal:Current events/2026 December 14",
    "page_date": "2026-12-14",
    "pageid": 46873872,
@@ -45930,7 +45938,7 @@
    "html": "In the Philippines, <a href=\"https://en.wikipedia.org/wiki/Romblon\">Romblon</a> <a href=\"https://en.wikipedia.org/wiki/Governor_of_Romblon\">governor</a> <a href=\"https://en.wikipedia.org/wiki/Trina_Firmalo-Fabic\">Trina Firmalo-Fabic</a> reports that at least 85 <a href=\"https://en.wikipedia.org/wiki/Sea_turtle\">sea turtles</a> were found dead along the <a href=\"https://en.wikipedia.org/wiki/Provinces_of_the_Philippines\">province</a>'s coastline between November 27 and December 13, marking the country's largest recorded <a href=\"https://en.wikipedia.org/wiki/Mass_mortality_event\">mass mortality</a> of sea turtles.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
    "main_title": null,
-   "order": 63,
+   "order": 68,
    "page": "Portal:Current events/2026 December 14",
    "page_date": "2026-12-14",
    "pos": 6,
@@ -45966,7 +45974,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/King_of_Morocco\">King</a> <a href=\"https://en.wikipedia.org/wiki/Mohammed_VI_of_Morocco\">Mohammed VI</a> of <a href=\"https://en.wikipedia.org/wiki/Morocco\">Morocco</a> appoints career diplomat <a href=\"https://en.wikipedia.org/wiki/Zineb_Bentahila\">Zineb Bentahila</a> as the country's first ambassador to <a href=\"https://en.wikipedia.org/wiki/Israel\">Israel</a>, six years after bilateral relations <a href=\"https://en.wikipedia.org/wiki/Israel%E2%80%93Morocco_normalization_agreement\">normalized</a>.",
    "link": "https://en.wikipedia.org/wiki/Israel%E2%80%93Morocco_relations",
    "main_title": "Israel–Morocco relations",
-   "order": 64,
+   "order": 69,
    "page": "Portal:Current events/2026 December 14",
    "page_date": "2026-12-14",
    "pageid": 40977120,
@@ -46017,7 +46025,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Cuba\">Cuban</a> <a href=\"https://en.wikipedia.org/wiki/Politics_of_Cuba\">government</a> announces <a href=\"https://en.wikipedia.org/wiki/President_of_Cuba\">presidential</a> <a href=\"https://en.wikipedia.org/wiki/Pardon\">pardons</a> for 709 prisoners under an agreement with <a href=\"https://en.wikipedia.org/wiki/Vatican_City\">Vatican City</a>. Human rights organization Cubalex confirms the release of 14 people imprisoned for political reasons or participation in <a href=\"https://en.wikipedia.org/wiki/Cuban_dissident_movement\">anti-government</a> <a href=\"https://en.wikipedia.org/wiki/2024%E2%80%932026_Cuban_protests\">demonstrations</a>.",
    "link": "https://en.wikipedia.org/wiki/Human_rights_in_Cuba",
    "main_title": "Human rights in Cuba",
-   "order": 53,
+   "order": 58,
    "page": "Portal:Current events/2026 December 15",
    "page_date": "2026-12-15",
    "pageid": 596938,
@@ -46075,7 +46083,7 @@
    "html": "Prosecutors in the <a href=\"https://en.wikipedia.org/wiki/U.S._state\">U.S. state</a> of <a href=\"https://en.wikipedia.org/wiki/Minnesota\">Minnesota</a> charge the <a href=\"https://en.wikipedia.org/wiki/United_States_Customs_and_Border_Protection\">U.S. Customs and Border Protection</a> officer accused of killing Alex Pretti in <a href=\"https://en.wikipedia.org/wiki/Minneapolis\">Minneapolis</a>.",
    "link": "https://en.wikipedia.org/wiki/Killing_of_Alex_Pretti",
    "main_title": "Killing of Alex Pretti",
-   "order": 54,
+   "order": 59,
    "page": "Portal:Current events/2026 December 15",
    "page_date": "2026-12-15",
    "pageid": 82203651,
@@ -46104,7 +46112,7 @@
    ]
   },
   "wikipedia:en:2026-12-15:48bdc2a1b542": {
-   "article_extract": "2026 Kulti coal mine disaster was a fatal underground explosion in Chinakuri mine. On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India.",
+   "article_extract": "The 2026 Kulti coal mine disaster was a fatal underground explosion in Chinakuri mine. On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India.",
    "article_title": "2026 Kulti coal mine disaster",
    "articles": [
     "2026 Kulti coal mine disaster",
@@ -46122,7 +46130,7 @@
    "html": "Seven bodies are recovered from a coal mine in <a href=\"https://en.wikipedia.org/wiki/Asansol\">Asansol</a>, <a href=\"https://en.wikipedia.org/wiki/West_Bengal\">West Bengal</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>, bringing the death toll from the Sunday explosion to eight. <a href=\"https://en.wikipedia.org/wiki/Search_and_rescue\">Rescue operation</a> is ongoing for more than 50 miners remained trapped.",
    "link": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster",
    "main_title": "2026 Kulti coal mine disaster",
-   "order": 48,
+   "order": 53,
    "page": "Portal:Current events/2026 December 15",
    "page_date": "2026-12-15",
    "pageid": 85047101,
@@ -46170,7 +46178,7 @@
    "html": "A <a href=\"https://en.wikipedia.org/wiki/Russian_Armed_Forces\">Russian</a> <a href=\"https://en.wikipedia.org/wiki/Ballistic_missile\">ballistic missile</a> strikes <a href=\"https://en.wikipedia.org/wiki/Kyiv\">Kyiv</a>, <a href=\"https://en.wikipedia.org/wiki/Ukraine\">Ukraine</a>, killing seven people and wounding 20 others.",
    "link": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)",
    "main_title": "Russo-Ukrainian war (2022–present)",
-   "order": 42,
+   "order": 47,
    "page": "Portal:Current events/2026 December 15",
    "page_date": "2026-12-15",
    "pageid": 70149799,
@@ -46241,7 +46249,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Sandiganbayan\">Philippine anti-graft court</a> convicts detained businesswoman <a href=\"https://en.wikipedia.org/wiki/Janet_Lim-Napoles\">Janet Lim-Napoles</a>, four of her employees, and four former officials of the <a href=\"https://en.wikipedia.org/wiki/Department_of_Agrarian_Reform\">Department of Agrarian Reform</a> of 97 counts of <a href=\"https://en.wikipedia.org/wiki/Malversation\">malversation</a> and 97 counts of <a href=\"https://en.wikipedia.org/wiki/Graft_(politics)\">graft</a>, and sentences them to prison terms of <a href=\"https://en.wikipedia.org/wiki/Reclusi%C3%B3n_perpetua\">up to 40 years</a> in relation to the illegal disbursement of <a href=\"https://en.wikipedia.org/wiki/Malampaya_gas_field#Malampaya_gas_fund\">Malampaya funds</a> in 2009.",
    "link": "https://en.wikipedia.org/wiki/Corruption_in_the_Philippines",
    "main_title": "Corruption in the Philippines",
-   "order": 52,
+   "order": 57,
    "page": "Portal:Current events/2026 December 15",
    "page_date": "2026-12-15",
    "pageid": 28460051,
@@ -46270,7 +46278,7 @@
    ]
   },
   "wikipedia:en:2026-12-15:8267c5417cd2": {
-   "article_extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in early November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
+   "article_extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
    "article_title": "2026 Bangladesh political violence",
    "articles": [
     "2026 Bangladesh political violence",
@@ -46291,7 +46299,7 @@
    "html": "The ancestral home of <a href=\"https://en.wikipedia.org/wiki/National_Citizen_Party\">National Citizen Party</a> leader <a href=\"https://en.wikipedia.org/wiki/Sarjis_Alam\">Sarjis Alam</a> is <a href=\"https://en.wikipedia.org/wiki/Arson\">set on fire</a> using <a href=\"https://en.wikipedia.org/wiki/Gasoline\">petrol</a> and <a href=\"https://en.wikipedia.org/wiki/Gunpowder\">gunpowder</a> in <a href=\"https://en.wikipedia.org/wiki/Atwari_Upazila\">Atwari Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Panchagarh_District\">Panchagarh District</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence",
    "main_title": "2026 Bangladesh political violence",
-   "order": 46,
+   "order": 51,
    "page": "Portal:Current events/2026 December 15",
    "page_date": "2026-12-15",
    "pageid": 84882645,
@@ -46341,7 +46349,7 @@
    "html": "Seven suspected migrants, including six <a href=\"https://en.wikipedia.org/wiki/Ethiopians\">Ethiopians</a> and a <a href=\"https://en.wikipedia.org/wiki/Zambians\">Zambian</a>, are found drowned in the <a href=\"https://en.wikipedia.org/wiki/Zambezi_River\">Zambezi River</a> in <a href=\"https://en.wikipedia.org/wiki/Kazungula,_Zambia\">Kazungula</a>, <a href=\"https://en.wikipedia.org/wiki/Zambia\">Zambia</a>, near the <a href=\"https://en.wikipedia.org/wiki/Botswana-Zambia_border\">border</a> with <a href=\"https://en.wikipedia.org/wiki/Botswana\">Botswana</a>.",
    "link": "https://en.wikipedia.org/wiki/Intra-African_migration",
    "main_title": "Intra-African migration",
-   "order": 47,
+   "order": 52,
    "page": "Portal:Current events/2026 December 15",
    "page_date": "2026-12-15",
    "pageid": 60417035,
@@ -46383,7 +46391,7 @@
    "html": "Twenty-eight people are injured, including two critically, in a fire at a <a href=\"https://en.wikipedia.org/wiki/High-rise\">high-rise</a> apartment building in <a href=\"https://en.wikipedia.org/wiki/Jerusalem\">Jerusalem</a>, <a href=\"https://en.wikipedia.org/wiki/Israel\">Israel</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15",
    "main_title": null,
-   "order": 49,
+   "order": 54,
    "page": "Portal:Current events/2026 December 15",
    "page_date": "2026-12-15",
    "pos": 7,
@@ -46416,7 +46424,7 @@
    "html": "A <a href=\"https://en.wikipedia.org/wiki/Romanian_diaspora\">Romanian immigrant</a> residing in <a href=\"https://en.wikipedia.org/wiki/Norway\">Norway</a> is arrested in connection to the killing of 62-year-old Norwegian politician and local councillor Leif Tore Haukås, who was a member of the anti-immigration <a href=\"https://en.wikipedia.org/wiki/Progress_Party_(Norway)\">Progress Party</a>.",
    "link": "https://en.wikipedia.org/wiki/Killing_of_Leif_Tore_Hauk%C3%A5s",
    "main_title": "Killing of Leif Tore Haukås",
-   "order": 55,
+   "order": 60,
    "page": "Portal:Current events/2026 December 15",
    "page_date": "2026-12-15",
    "pageid": 85067882,
@@ -46445,7 +46453,7 @@
    ]
   },
   "wikipedia:en:2026-12-15:ceb7c4f06184": {
-   "article_extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in early November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
+   "article_extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
    "article_title": "2026 Bangladesh political violence",
    "articles": [
     "2026 Bangladesh political violence",
@@ -46466,7 +46474,7 @@
    "html": "Three <a href=\"https://en.wikipedia.org/wiki/Molotov_cocktail\">petrol bombs</a> are hurled at the ancestral home of <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party\">Bangladesh Nationalist Party</a> <a href=\"https://en.wikipedia.org/wiki/Member_of_Parliament_(Bangladesh)\">MP</a> <a href=\"https://en.wikipedia.org/wiki/S._M._Rafiqul_Islam\">S. M. Rafiqul Islam</a> in <a href=\"https://en.wikipedia.org/wiki/Sreepur_Upazila,_Gazipur\">Sreepur Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Gazipur_District\">Gazipur District</a>, <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence",
    "main_title": "2026 Bangladesh political violence",
-   "order": 45,
+   "order": 50,
    "page": "Portal:Current events/2026 December 15",
    "page_date": "2026-12-15",
    "pageid": 84882645,
@@ -46515,7 +46523,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Russia\">Russia</a> and Ukraine conduct a <a href=\"https://en.wikipedia.org/wiki/Prisoner_exchange\">prisoner exchange</a> of 500 <a href=\"https://en.wikipedia.org/wiki/Prisoners_of_war\">prisoners of war</a> in <a href=\"https://en.wikipedia.org/wiki/Gomel\">Gomel</a>, <a href=\"https://en.wikipedia.org/wiki/Belarus\">Belarus</a>, as part of the first stage of the largest prisoner exchange in the war's history, involving 3,404 prisoners in total.",
    "link": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)",
    "main_title": "Russo-Ukrainian war (2022–present)",
-   "order": 43,
+   "order": 48,
    "page": "Portal:Current events/2026 December 15",
    "page_date": "2026-12-15",
    "pageid": 70149799,
@@ -46575,7 +46583,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Baltasar_Ebang_Engonga\">Baltasar Ebang Engonga</a>, former director of <a href=\"https://en.wikipedia.org/wiki/Equatorial_Guinea\">Equatorial Guinea</a>'s National Financial Investigation Agency, leaves a prison in <a href=\"https://en.wikipedia.org/wiki/Malabo\">Malabo</a> after serving approximately 16 months of an eight-year sentence for <a href=\"https://en.wikipedia.org/wiki/Embezzlement\">embezzlement</a>. His lawyer does not disclose the circumstances of his release.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15",
    "main_title": null,
-   "order": 56,
+   "order": 61,
    "page": "Portal:Current events/2026 December 15",
    "page_date": "2026-12-15",
    "pos": 14,
@@ -46606,7 +46614,7 @@
    "html": "The number of dead <a href=\"https://en.wikipedia.org/wiki/Sea_turtle\">sea turtles</a> recovered across <a href=\"https://en.wikipedia.org/wiki/Romblon\">Romblon</a>, <a href=\"https://en.wikipedia.org/wiki/Philippines\">Philippines</a>, rises to 143. Moreover, six others are reported found in <a href=\"https://en.wikipedia.org/wiki/Oriental_Mindoro\">Oriental Mindoro</a> and three in <a href=\"https://en.wikipedia.org/wiki/Masbate\">Masbate</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15",
    "main_title": null,
-   "order": 50,
+   "order": 55,
    "page": "Portal:Current events/2026 December 15",
    "page_date": "2026-12-15",
    "pos": 8,
@@ -46638,7 +46646,7 @@
    "html": "President <a href=\"https://en.wikipedia.org/wiki/Abelardo_de_la_Espriella\">Abelardo de la Espriella</a> formally severs diplomatic relations with Cuba and Nicaragua, ordering both countries' diplomatic personnel to leave within 24 hours.",
    "link": "https://en.wikipedia.org/wiki/Colombia%E2%80%93Cuba_relations",
    "main_title": "Colombia–Cuba relations",
-   "order": 51,
+   "order": 56,
    "page": "Portal:Current events/2026 December 15",
    "page_date": "2026-12-15",
    "pageid": 78289011,
@@ -46698,7 +46706,7 @@
    "html": "Officials in <a href=\"https://en.wikipedia.org/wiki/Sudan\">Sudan</a> report that military <a href=\"https://en.wikipedia.org/wiki/Drone_strike\">drone strikes</a> hit a training camp of the <a href=\"https://en.wikipedia.org/wiki/Rapid_Support_Forces\">Rapid Support Forces</a> outside <a href=\"https://en.wikipedia.org/wiki/Nyala,_Sudan\">Nyala</a>, <a href=\"https://en.wikipedia.org/wiki/South_Darfur\">South Darfur</a>, on weekend, killing at least 160 people and injuring about 200 others.",
    "link": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)",
    "main_title": "Sudanese civil war (2023–present)",
-   "order": 44,
+   "order": 49,
    "page": "Portal:Current events/2026 December 15",
    "page_date": "2026-12-15",
    "pageid": 73556699,
@@ -46765,7 +46773,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Iran\">Iran</a>'s <a href=\"https://en.wikipedia.org/wiki/Islamic_Revolutionary_Guard_Corps_Navy\">Islamic Revolutionary Guard Corps Navy</a> says that four <a href=\"https://en.wikipedia.org/wiki/Tanker_(ship)\">tankers</a> experienced explosions in the <a href=\"https://en.wikipedia.org/wiki/Strait_of_Hormuz\">Strait of Hormuz</a> after hitting <a href=\"https://en.wikipedia.org/wiki/Naval_mine\">naval mines</a>.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 24,
+   "order": 29,
    "page": "Portal:Current events/2026 December 16",
    "page_date": "2026-12-16",
    "pageid": 75895273,
@@ -46838,7 +46846,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Shadow_library\">Shadow library</a> <a href=\"https://en.wikipedia.org/wiki/Anna%27s_Archive\">Anna's Archive</a> announces the end of its operations following an enforcement action.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
    "main_title": null,
-   "order": 32,
+   "order": 37,
    "page": "Portal:Current events/2026 December 16",
    "page_date": "2026-12-16",
    "pos": 8,
@@ -46872,7 +46880,7 @@
    "html": "At least 15 workers are injured after an armed group attacks a road <a href=\"https://en.wikipedia.org/wiki/Construction\">construction</a> site in <a href=\"https://en.wikipedia.org/wiki/Lama_Upazila\">Lama Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Bandarban_District\">Bandarban District</a>, <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a>.",
    "link": "https://en.wikipedia.org/wiki/Chittagong_Hill_Tracts_conflict",
    "main_title": "Chittagong Hill Tracts conflict",
-   "order": 27,
+   "order": 32,
    "page": "Portal:Current events/2026 December 16",
    "page_date": "2026-12-16",
    "pageid": 18049021,
@@ -46914,7 +46922,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Italy\">Italy</a> bans <a href=\"https://en.wikipedia.org/wiki/Social_media\">social media</a> accounts for those younger than 13, and those aged 13 and 14 must use accounts linked to their parents to access social media. Within nine months, social media companies must implement <a href=\"https://en.wikipedia.org/wiki/Age_verification\">age verification</a> to continue operating in Italy.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
    "main_title": null,
-   "order": 38,
+   "order": 43,
    "page": "Portal:Current events/2026 December 16",
    "page_date": "2026-12-16",
    "pos": 14,
@@ -46930,7 +46938,7 @@
    "topics": []
   },
   "wikipedia:en:2026-12-16:666de6b35580": {
-   "article_extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in early November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
+   "article_extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
    "article_title": "2026 Bangladesh political violence",
    "articles": [
     "2026 Bangladesh political violence",
@@ -46947,7 +46955,7 @@
    "html": "At least 10 people are injured in a clash between two rival factions of the <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party\">Bangladesh Nationalist Party</a> in <a href=\"https://en.wikipedia.org/wiki/Feni_Sadar_Upazila\">Feni Sadar Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Feni_District\">Feni District</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence",
    "main_title": "2026 Bangladesh political violence",
-   "order": 29,
+   "order": 34,
    "page": "Portal:Current events/2026 December 16",
    "page_date": "2026-12-16",
    "pageid": 84882645,
@@ -46996,7 +47004,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Government_of_the_United_Kingdom\">British government</a> announces that the <a href=\"https://en.wikipedia.org/wiki/Pound_sterling\">£</a>180 <a href=\"https://en.wikipedia.org/wiki/Television_licence\">television licence</a> fee will be replaced with a universal £150 levy on all households, whether they own a <a href=\"https://en.wikipedia.org/wiki/Television\">television</a> or not. The new fee, to be brought in from 2028, will be known as the \"National Media Licence\", according to <a href=\"https://en.wikipedia.org/wiki/Secretary_of_State_for_Digital,_Culture,_Media_and_Sport\">culture secretary</a> <a href=\"https://en.wikipedia.org/wiki/Lisa_Nandy\">Lisa Nandy</a>.",
    "link": "https://en.wikipedia.org/wiki/Television_licensing_in_the_United_Kingdom",
    "main_title": "Television licensing in the United Kingdom",
-   "order": 34,
+   "order": 39,
    "page": "Portal:Current events/2026 December 16",
    "page_date": "2026-12-16",
    "pageid": 4642635,
@@ -47046,7 +47054,7 @@
    "html": "Seven seafarers go missing when a <a href=\"https://en.wikipedia.org/wiki/Dominica\">Dominica</a>-flagged tanker sinks off <a href=\"https://en.wikipedia.org/wiki/Djibouti\">Djibouti</a>, near the <a href=\"https://en.wikipedia.org/wiki/Strait_of_Bab_al-Mandab\">Strait of Bab al-Mandab</a>, due to an attack attributed to the <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthis</a>. A <a href=\"https://en.wikipedia.org/wiki/Search_and_rescue\">search and rescue</a> operation is being coordinated by the <a href=\"https://en.wikipedia.org/wiki/Djiboutian_Coast_Guard\">Djiboutian Coast Guard</a>.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 25,
+   "order": 30,
    "page": "Portal:Current events/2026 December 16",
    "page_date": "2026-12-16",
    "pageid": 75895273,
@@ -47100,7 +47108,7 @@
    ]
   },
   "wikipedia:en:2026-12-16:910687bcdc00": {
-   "article_extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in early November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
+   "article_extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
    "article_title": "2026 Bangladesh political violence",
    "articles": [
     "2026 Bangladesh political violence",
@@ -47120,7 +47128,7 @@
    "html": "At least five <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Police\">police</a> personnel are injured and four vehicles are vandalized in clashes between <a href=\"https://en.wikipedia.org/wiki/Awami_League\">Awami League</a> supporters and security forces in <a href=\"https://en.wikipedia.org/wiki/Shibganj_Upazila,_Chapai_Nawabganj\">Shibganj Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Chapainawabganj_District\">Chapainawabganj District</a>, <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a>, with police firing <a href=\"https://en.wikipedia.org/wiki/Tear_gas\">tear gas</a> to disperse them.",
    "link": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence",
    "main_title": "2026 Bangladesh political violence",
-   "order": 28,
+   "order": 33,
    "page": "Portal:Current events/2026 December 16",
    "page_date": "2026-12-16",
    "pageid": 84882645,
@@ -47168,7 +47176,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/India\">India</a> and the <a href=\"https://en.wikipedia.org/wiki/European_Union\">European Union</a> sign <a href=\"https://en.wikipedia.org/wiki/India%E2%80%93European_Union_Free_Trade_Agreement\">a free trade agreement</a> in <a href=\"https://en.wikipedia.org/wiki/Brussels\">Brussels</a>, <a href=\"https://en.wikipedia.org/wiki/Belgium\">Belgium</a>, following nearly two decades of negotiations.",
    "link": "https://en.wikipedia.org/wiki/India%E2%80%93European_Union_relations",
    "main_title": "India–European Union relations",
-   "order": 33,
+   "order": 38,
    "page": "Portal:Current events/2026 December 16",
    "page_date": "2026-12-16",
    "pageid": 26411571,
@@ -47221,7 +47229,7 @@
    "html": "In <a href=\"https://en.wikipedia.org/wiki/Association_football\">association football</a>, <a href=\"https://en.wikipedia.org/wiki/Football_in_France\">French</a> club <a href=\"https://en.wikipedia.org/wiki/Paris_Saint-Germain_FC\">Paris Saint-Germain</a> win their second consecutive <a href=\"https://en.wikipedia.org/wiki/FIFA_Intercontinental_Cup\">FIFA Intercontinental Cup</a> after defeating <a href=\"https://en.wikipedia.org/wiki/Soccer_in_South_Africa\">South African</a> club <a href=\"https://en.wikipedia.org/wiki/Mamelodi_Sundowns_F.C.\">Mamelodi Sundowns</a> 2–0 in the <a href=\"https://en.wikipedia.org/wiki/2026_FIFA_Intercontinental_Cup_final\">final</a> at the <a href=\"https://en.wikipedia.org/wiki/Ahmad_bin_Ali_Stadium\">Ahmad bin Ali Stadium</a> in <a href=\"https://en.wikipedia.org/wiki/Al_Rayyan_(city)\">Al Rayyan</a>, <a href=\"https://en.wikipedia.org/wiki/Qatar\">Qatar</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_FIFA_Intercontinental_Cup",
    "main_title": "2026 FIFA Intercontinental Cup",
-   "order": 41,
+   "order": 46,
    "page": "Portal:Current events/2026 December 16",
    "page_date": "2026-12-16",
    "pageid": 80024723,
@@ -47271,7 +47279,7 @@
    "html": "At least ten civilians and a <a href=\"https://en.wikipedia.org/wiki/Pakistan_Armed_Forces\">soldier</a> are killed, and three others are injured, when <a href=\"https://en.wikipedia.org/wiki/Balochistan_Liberation_Front\">Balochistan Liberation Front</a> militants attack security forces and open fire on vehicles along the <a href=\"https://en.wikipedia.org/wiki/Makran_Coastal_Highway\">Makran Coastal Highway</a> near <a href=\"https://en.wikipedia.org/wiki/Pasni_(city)\">Pasni</a>, <a href=\"https://en.wikipedia.org/wiki/Gwadar_District\">Gwadar District</a>, <a href=\"https://en.wikipedia.org/wiki/Balochistan,_Pakistan\">Balochistan</a>, <a href=\"https://en.wikipedia.org/wiki/Pakistan\">Pakistan</a>, with six militants killed in subsequent clashes.",
    "link": "https://en.wikipedia.org/wiki/Insurgency_in_Balochistan",
    "main_title": "Insurgency in Balochistan",
-   "order": 31,
+   "order": 36,
    "page": "Portal:Current events/2026 December 16",
    "page_date": "2026-12-16",
    "pageid": 4591548,
@@ -47300,7 +47308,7 @@
    ]
   },
   "wikipedia:en:2026-12-16:ce2eddb4c416": {
-   "article_extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in early November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
+   "article_extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
    "article_title": "2026 Bangladesh political violence",
    "articles": [
     "2026 Bangladesh political violence",
@@ -47318,7 +47326,7 @@
    "html": "At least three people are injured in clashes between two rival factions of the <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Jatiotabadi_Mohila_Dal\">Bangladesh Jatiotabadi Mohila Dal</a> during <a href=\"https://en.wikipedia.org/wiki/Victory_Day_(Bangladesh)\">Victory Day</a> observances in <a href=\"https://en.wikipedia.org/wiki/Gournadi_Upazila\">Gournadi Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Barishal_District\">Barishal District</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence",
    "main_title": "2026 Bangladesh political violence",
-   "order": 30,
+   "order": 35,
    "page": "Portal:Current events/2026 December 16",
    "page_date": "2026-12-16",
    "pageid": 84882645,
@@ -47369,7 +47377,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/National_Assembly_(Republika_Srpska)\">National Assembly</a> of <a href=\"https://en.wikipedia.org/wiki/Republika_Srpska\">Republika Srpska</a>, the <a href=\"https://en.wikipedia.org/wiki/Serbs_of_Bosnia_and_Herzegovina\">Serb</a>-majority region in <a href=\"https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina\">Bosnia and Herzegovina</a>, votes 56–13 with three abstensions to elect <a href=\"https://en.wikipedia.org/wiki/Igor_Dodik\">Igor Dodik</a> as the new <a href=\"https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Republika_Srpska\">prime minister</a> to succeed <a href=\"https://en.wikipedia.org/wiki/Savo_Mini%C4%87\">Savo Minić</a>, who became <a href=\"https://en.wikipedia.org/wiki/President_of_Republika_Srpska\">President</a> following the general election.",
    "link": "https://en.wikipedia.org/wiki/2026_Republika_Srpska_general_election",
    "main_title": "2026 Republika Srpska general election",
-   "order": 40,
+   "order": 45,
    "page": "Portal:Current events/2026 December 16",
    "page_date": "2026-12-16",
    "pageid": 83399618,
@@ -47398,7 +47406,7 @@
    ]
   },
   "wikipedia:en:2026-12-16:de3b696937d5": {
-   "article_extract": "2026 Kulti coal mine disaster was a fatal underground explosion in Chinakuri mine. On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India.",
+   "article_extract": "The 2026 Kulti coal mine disaster was a fatal underground explosion in Chinakuri mine. On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India.",
    "article_title": "2026 Kulti coal mine disaster",
    "articles": [
     "2026 Kulti coal mine disaster",
@@ -47415,7 +47423,7 @@
    "html": "Rescuers locate ten bodies inside the Chinakuri coal mine in <a href=\"https://en.wikipedia.org/wiki/Asansol\">Asansol</a>, <a href=\"https://en.wikipedia.org/wiki/West_Bengal\">West Bengal</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>, bringing the death toll from the Sunday explosion to 18.",
    "link": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster",
    "main_title": "2026 Kulti coal mine disaster",
-   "order": 35,
+   "order": 40,
    "page": "Portal:Current events/2026 December 16",
    "page_date": "2026-12-16",
    "pageid": 85047101,
@@ -47458,7 +47466,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Kenya\">Kenyan</a> <a href=\"https://en.wikipedia.org/wiki/Ministry_of_Health_(Kenya)\">health officials</a> report that at least five people have died and 23 others have been hospitalized after consuming <a href=\"https://en.wikipedia.org/wiki/Anthrax\">anthrax</a>-contaminated <a href=\"https://en.wikipedia.org/wiki/Hippopotamus_meat\">hippopotamus meat</a>, with approximately 1,456 people exposed to the disease.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
    "main_title": null,
-   "order": 37,
+   "order": 42,
    "page": "Portal:Current events/2026 December 16",
    "page_date": "2026-12-16",
    "pos": 13,
@@ -47488,7 +47496,7 @@
    "html": "The death toll from a <a href=\"https://en.wikipedia.org/wiki/Mining_accident\">mine collapse</a> in <a href=\"https://en.wikipedia.org/wiki/Penhalonga\">Penhalonga</a>, <a href=\"https://en.wikipedia.org/wiki/Manicaland_Province\">Manicaland Province</a>, <a href=\"https://en.wikipedia.org/wiki/Zimbabwe\">Zimbabwe</a>, last week increases to nine following a weeklong search.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16",
    "main_title": null,
-   "order": 36,
+   "order": 41,
    "page": "Portal:Current events/2026 December 16",
    "page_date": "2026-12-16",
    "pos": 12,
@@ -47523,7 +47531,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Dominica\">Dominicans</a> vote to elect 21 members of the <a href=\"https://en.wikipedia.org/wiki/House_of_Assembly_of_Dominica\">House of Assembly</a>. Incumbent <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Dominica\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Roosevelt_Skerrit\">Roosevelt Skerrit</a> wins a seventh term in office following a sixth consecutive <a href=\"https://en.wikipedia.org/wiki/Dominica_Labour_Party\">Labour</a> victory.",
    "link": "https://en.wikipedia.org/wiki/2026_Dominican_general_election",
    "main_title": "2026 Dominican general election",
-   "order": 39,
+   "order": 44,
    "page": "Portal:Current events/2026 December 16",
    "page_date": "2026-12-16",
    "pageid": 81154102,
@@ -47577,7 +47585,7 @@
    "html": "Four <a href=\"https://en.wikipedia.org/wiki/Nepal\">Nepalese</a> <a href=\"https://en.wikipedia.org/wiki/United_Nations\">United Nations</a> (UN) <a href=\"https://en.wikipedia.org/wiki/United_Nations_peacekeeping\">peacekeepers</a> are killed and 15 others are wounded after an <a href=\"https://en.wikipedia.org/wiki/Israel_Defense_Forces\">Israeli</a> <a href=\"https://en.wikipedia.org/wiki/Artillery\">artillery shell</a> strikes a UN post near <a href=\"https://en.wikipedia.org/wiki/Mount_Hermon\">Mount Hermon</a>, with Israel claiming the shell inadvertently veered off course.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 26,
+   "order": 31,
    "page": "Portal:Current events/2026 December 16",
    "page_date": "2026-12-16",
    "pageid": 75895273,
@@ -47644,7 +47652,7 @@
    "html": "Protests are held by residents in <a href=\"https://en.wikipedia.org/wiki/Taiz\">Taiz</a>, <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a>, against the <a href=\"https://en.wikipedia.org/wiki/Presidential_Leadership_Council\">government</a>'s failure to break the <a href=\"https://en.wikipedia.org/wiki/Siege_of_Taiz\">siege of the city</a> by the <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthis</a>.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 6,
+   "order": 10,
    "page": "Portal:Current events/2026 December 17",
    "page_date": "2026-12-17",
    "pageid": 75895273,
@@ -47722,14 +47730,14 @@
    "first_seen": "2026-12-17T13:22:07Z",
    "group_key": "pageid:83633016",
    "guid": "wikipedia:en:2026-12-17:170c05e2156f",
-   "html": "The <a href=\"https://en.wikipedia.org/wiki/Philippines\">Philippine</a> <a href=\"https://en.wikipedia.org/wiki/Senate_of_the_Philippines\">Senate</a> votes 15–4–1 to convict <a href=\"https://en.wikipedia.org/wiki/Vice_President_of_the_Philippines\">vice president</a> <a href=\"https://en.wikipedia.org/wiki/Sara_Duterte\">Sara Duterte</a> for <a href=\"https://en.wikipedia.org/wiki/Corruption_in_the_Philippines\">betrayal of public trust</a> and culpable violation of the <a href=\"https://en.wikipedia.org/wiki/Constitution_of_the_Philippines\">constitution</a>, removing her from the position, and perpetually disqualifying her from holding public office.",
+   "html": "The <a href=\"https://en.wikipedia.org/wiki/Philippines\">Philippine</a> <a href=\"https://en.wikipedia.org/wiki/Senate_of_the_Philippines\">Senate</a> votes 15–4 with one abstention to convict <a href=\"https://en.wikipedia.org/wiki/Vice_President_of_the_Philippines\">vice president</a> <a href=\"https://en.wikipedia.org/wiki/Sara_Duterte\">Sara Duterte</a> for <a href=\"https://en.wikipedia.org/wiki/Corruption_in_the_Philippines\">betrayal of public trust</a> and culpable violation of the <a href=\"https://en.wikipedia.org/wiki/Constitution_of_the_Philippines\">constitution</a>, removing her from the position, and perpetually disqualifying her from holding public office.",
    "link": "https://en.wikipedia.org/wiki/Impeachment_trial_of_Sara_Duterte",
    "main_title": "Impeachment trial of Sara Duterte",
-   "order": 22,
+   "order": 27,
    "page": "Portal:Current events/2026 December 17",
    "page_date": "2026-12-17",
    "pageid": 83633016,
-   "pos": 17,
+   "pos": 18,
    "pub_date": "2026-12-17T13:22:07Z",
    "qid": "Q140562115",
    "sources": [
@@ -47742,8 +47750,8 @@
      "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
     }
    ],
-   "text": "The Philippine Senate votes 15–4–1 to convict vice president Sara Duterte for betrayal of public trust and culpable violation of the constitution, removing her from the position, and perpetually disqualifying her from holding public office.",
-   "title": "The Philippine Senate votes 15–4–1 to convict vice president Sara Duterte for betrayal of public trust and culpable violation of the constitution, removing her from the position, and perpetually…",
+   "text": "The Philippine Senate votes 15–4 with one abstention to convict vice president Sara Duterte for betrayal of public trust and culpable violation of the constitution, removing her from the position, and perpetually disqualifying her from holding public office.",
+   "title": "The Philippine Senate votes 15–4 with one abstention to convict vice president Sara Duterte for betrayal of public trust and culpable violation of the constitution, removing her from the position…",
    "topics": [
     {
      "label": "Impeachment trial of Sara Duterte",
@@ -47778,11 +47786,11 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a> <a href=\"https://en.wikipedia.org/wiki/United_States_Congress\">Congress</a> votes to override <a href=\"https://en.wikipedia.org/wiki/President_of_the_United_States\">president</a> <a href=\"https://en.wikipedia.org/wiki/Donald_Trump\">Donald Trump</a>'s <a href=\"https://en.wikipedia.org/wiki/Veto_power_in_the_United_States\">veto</a> of the <a href=\"https://en.wikipedia.org/wiki/Epstein_Files_Transparency_Act_II\">Epstein Files Transparency Act II</a>.",
    "link": "https://en.wikipedia.org/wiki/Relationship_of_Donald_Trump_and_Jeffrey_Epstein",
    "main_title": "Relationship of Donald Trump and Jeffrey Epstein",
-   "order": 19,
+   "order": 24,
    "page": "Portal:Current events/2026 December 17",
    "page_date": "2026-12-17",
    "pageid": 80511968,
-   "pos": 14,
+   "pos": 15,
    "pub_date": "2026-12-17T00:00:00Z",
    "qid": "Q135665087",
    "sources": [
@@ -47828,7 +47836,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/South_Korea\">South Korean</a> airline <a href=\"https://en.wikipedia.org/wiki/Asiana_Airlines\">Asiana Airlines</a> merges with <a href=\"https://en.wikipedia.org/wiki/Korean_Air\">Korean Air</a> after taking its final flight.",
    "link": "https://en.wikipedia.org/wiki/Merger_of_Korean_Air_and_Asiana_Airlines",
    "main_title": "Merger of Korean Air and Asiana Airlines",
-   "order": 11,
+   "order": 15,
    "page": "Portal:Current events/2026 December 17",
    "page_date": "2026-12-17",
    "pageid": 72100742,
@@ -47878,7 +47886,7 @@
    "html": "Nineteen people are killed, including eight children, and 12 more injured during a <a href=\"https://en.wikipedia.org/wiki/Landslide\">landslide</a> caused by heavy rain in <a href=\"https://en.wikipedia.org/wiki/Huancavelica_(Department_of_Peru)\">Huancavelica</a>, <a href=\"https://en.wikipedia.org/wiki/Peru\">Peru</a>.",
    "link": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event",
    "main_title": "2026–2027 El Niño event",
-   "order": 14,
+   "order": 18,
    "page": "Portal:Current events/2026 December 17",
    "page_date": "2026-12-17",
    "pageid": 83914690,
@@ -47928,11 +47936,11 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Mali\">Malian</a> <a href=\"https://en.wikipedia.org/wiki/Malian_Armed_Forces\">military</a> announces it rescued 18 <a href=\"https://en.wikipedia.org/wiki/China\">Chinese</a> <a href=\"https://en.wikipedia.org/wiki/Mining_industry_of_China\">mining</a> workers after they were abducted by an unidentified armed group from two Chinese-owned <a href=\"https://en.wikipedia.org/wiki/Mining_industry_of_Mali\">mining sites</a> in the <a href=\"https://en.wikipedia.org/wiki/Bougouni_Region\">Bougouni Region</a>.",
    "link": "https://en.wikipedia.org/wiki/War_in_the_Sahel",
    "main_title": "War in the Sahel",
-   "order": 8,
+   "order": 14,
    "page": "Portal:Current events/2026 December 17",
    "page_date": "2026-12-17",
    "pageid": 70938169,
-   "pos": 3,
+   "pos": 5,
    "pub_date": "2026-12-17T00:00:00Z",
    "qid": "Q86831539",
    "sources": [
@@ -47984,10 +47992,10 @@
    "first_seen": "2026-12-18T12:57:22Z",
    "group_key": "pageid:1857628",
    "guid": "wikipedia:en:2026-12-17:732d377349b2",
-   "html": "A <a href=\"https://en.wikipedia.org/wiki/Drone_warfare\">drone attack</a> against a <a href=\"https://en.wikipedia.org/wiki/Military_Forces_of_Colombia\">military</a> outpost in <a href=\"https://en.wikipedia.org/wiki/Yumbo\">Yumbo</a>, <a href=\"https://en.wikipedia.org/wiki/Valle_del_Cauca_Department\">Valle del Cauca Department</a>, <a href=\"https://en.wikipedia.org/wiki/Colombia\">Colombia</a>, leaves one soldier dead and three more wounded.",
+   "html": "A <a href=\"https://en.wikipedia.org/wiki/Drone_warfare\">drone attack</a> against a <a href=\"https://en.wikipedia.org/wiki/Military_Forces_of_Colombia\">military</a> outpost in <a href=\"https://en.wikipedia.org/wiki/Yumbo\">Yumbo</a>, <a href=\"https://en.wikipedia.org/wiki/Valle_del_Cauca_Department\">Valle del Cauca Department</a>, <a href=\"https://en.wikipedia.org/wiki/Colombia\">Colombia</a>, kills one soldier and wounds three.",
    "link": "https://en.wikipedia.org/wiki/Colombian_conflict",
    "main_title": "Colombian conflict",
-   "order": 9,
+   "order": 13,
    "page": "Portal:Current events/2026 December 17",
    "page_date": "2026-12-17",
    "pageid": 1857628,
@@ -47996,12 +48004,12 @@
    "qid": "Q169072",
    "sources": [
     {
-     "name": "Revista Semana",
+     "name": "Semana in Spanish",
      "url": "https://www.semana.com/nacion/cali/articulo/atentado-terrorista-contra-vehiculo-del-ejercito-en-yumbo-valle-del-cauca/202615/"
     }
    ],
-   "text": "A drone attack against a military outpost in Yumbo, Valle del Cauca Department, Colombia, leaves one soldier dead and three more wounded.",
-   "title": "A drone attack against a military outpost in Yumbo, Valle del Cauca Department, Colombia, leaves one soldier dead and three more wounded.",
+   "text": "A drone attack against a military outpost in Yumbo, Valle del Cauca Department, Colombia, kills one soldier and wounds three.",
+   "title": "A drone attack against a military outpost in Yumbo, Valle del Cauca Department, Colombia, kills one soldier and wounds three.",
    "topics": [
     {
      "label": "Colombian conflict",
@@ -48016,7 +48024,7 @@
    ]
   },
   "wikipedia:en:2026-12-17:74fa4d5bb875": {
-   "article_extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in early November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
+   "article_extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
    "article_title": "2026 Bangladesh political violence",
    "articles": [
     "2026 Bangladesh political violence",
@@ -48037,11 +48045,11 @@
    "html": "At least 30 people, including seven with <a href=\"https://en.wikipedia.org/wiki/Gunshot_wound\">gunshot wounds</a>, are injured when <a href=\"https://en.wikipedia.org/wiki/Awami_League\">Awami League</a> supporters clash with security forces while marching toward a <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Police\">police</a> station in <a href=\"https://en.wikipedia.org/wiki/Zajira_Upazila\">Zajira Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Shariatpur_District\">Shariatpur District</a>, <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a>, amid exchanges of gunfire and more than 100 <a href=\"https://en.wikipedia.org/wiki/Improvised_explosive_device\">crude bomb</a> explosions.",
    "link": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence",
    "main_title": "2026 Bangladesh political violence",
-   "order": 10,
+   "order": 12,
    "page": "Portal:Current events/2026 December 17",
    "page_date": "2026-12-17",
    "pageid": 84882645,
-   "pos": 5,
+   "pos": 3,
    "pub_date": "2026-12-17T00:00:00Z",
    "qid": "Q142449512",
    "sources": [
@@ -48082,10 +48090,10 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Iraqi_Counter_Terrorism_Service\">Iraqi Counter Terrorism Service</a> seizes 181 drones and other military equipment at a warehouse in <a href=\"https://en.wikipedia.org/wiki/Baghdad\">Baghdad</a>, <a href=\"https://en.wikipedia.org/wiki/Iraq\">Iraq</a>, amid a crackdown on <a href=\"https://en.wikipedia.org/wiki/Kata%27ib_Hezbollah\">Kata'ib Hezbollah</a> and other <a href=\"https://en.wikipedia.org/wiki/Iran\">Iran</a>-backed <a href=\"https://en.wikipedia.org/wiki/Iraqi_militias\">Iraqi militias</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
    "main_title": null,
-   "order": 20,
+   "order": 25,
    "page": "Portal:Current events/2026 December 17",
    "page_date": "2026-12-17",
-   "pos": 15,
+   "pos": 16,
    "pub_date": "2026-12-17T00:00:00Z",
    "sources": [
     {
@@ -48121,11 +48129,11 @@
    "html": "A <a href=\"https://en.wikipedia.org/wiki/Federal_government_of_the_United_States\">U.S. official</a> says some <a href=\"https://en.wikipedia.org/wiki/Cuba\">Cuban</a> leaders have asked the <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a> for help to leave the country amid an ongoing <a href=\"https://en.wikipedia.org/wiki/Blockade\">blockade</a>, deepening <a href=\"https://en.wikipedia.org/wiki/Financial_crisis\">economic crisis</a> in the country, <a href=\"https://en.wikipedia.org/wiki/2024%E2%80%932026_Cuba_blackouts\">nationwide blackouts</a> and the threat by the <a href=\"https://en.wikipedia.org/wiki/Second_presidency_of_Donald_Trump\">U.S. government</a> of a <a href=\"https://en.wikipedia.org/wiki/United_States_Armed_Forces\">military</a> invasion.",
    "link": "https://en.wikipedia.org/wiki/Cuba%E2%80%93United_States_relations",
    "main_title": "Cuba–United States relations",
-   "order": 17,
+   "order": 22,
    "page": "Portal:Current events/2026 December 17",
    "page_date": "2026-12-17",
    "pageid": 5231073,
-   "pos": 12,
+   "pos": 13,
    "pub_date": "2026-12-17T00:00:00Z",
    "qid": "Q2032314",
    "sources": [
@@ -48173,9 +48181,9 @@
     "Middle Eastern crisis (2023–present)",
     "Red Sea crisis",
     "Djibouti–France relations",
+    "Djibouti",
     "President of Djibouti",
     "Ismaïl Omar Guelleh",
-    "Djibouti",
     "Djiboutian Navy",
     "Djiboutian Coast Guard",
     "Search and rescue",
@@ -48187,10 +48195,10 @@
    "first_seen": "2026-12-18T12:57:22Z",
    "group_key": "pageid:75895273",
    "guid": "wikipedia:en:2026-12-17:944a24d51402",
-   "html": "<a href=\"https://en.wikipedia.org/wiki/President_of_Djibouti\">Djiboutian president</a> <a href=\"https://en.wikipedia.org/wiki/Isma%C3%AFl_Omar_Guelleh\">Ismaïl Omar Guelleh</a> announces that seven people are missing after the attack the previous day on the tanker <i>Lilac</i>, and that <a href=\"https://en.wikipedia.org/wiki/Djibouti\">Djibouti</a>'s <a href=\"https://en.wikipedia.org/wiki/Djiboutian_Navy\">navy</a> and <a href=\"https://en.wikipedia.org/wiki/Djiboutian_Coast_Guard\">coast guard</a> are conducting a <a href=\"https://en.wikipedia.org/wiki/Search_and_rescue\">search and rescue</a> operation with the assistance of <a href=\"https://en.wikipedia.org/wiki/French_forces_in_Djibouti\">French forces in the country</a>.",
+   "html": "<a href=\"https://en.wikipedia.org/wiki/Djibouti\">Djiboutian</a> <a href=\"https://en.wikipedia.org/wiki/President_of_Djibouti\">president</a> <a href=\"https://en.wikipedia.org/wiki/Isma%C3%AFl_Omar_Guelleh\">Ismaïl Omar Guelleh</a> announces that seven people are missing after the attack the previous day on the tanker <i>Lilac</i>, and that the <a href=\"https://en.wikipedia.org/wiki/Djiboutian_Navy\">navy</a> and <a href=\"https://en.wikipedia.org/wiki/Djiboutian_Coast_Guard\">coast guard</a> are conducting a <a href=\"https://en.wikipedia.org/wiki/Search_and_rescue\">search and rescue</a> operation with the assistance of <a href=\"https://en.wikipedia.org/wiki/French_forces_in_Djibouti\">French forces in the country</a>.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 7,
+   "order": 11,
    "page": "Portal:Current events/2026 December 17",
    "page_date": "2026-12-17",
    "pageid": 75895273,
@@ -48203,8 +48211,8 @@
      "url": "https://apnews.com/article/djibouti-saudi-oil-tanker-lilac-sinking-gulf-of-aden-bab-el-mandeb-red-sea-c2cf5500fe2f465c4c482bcc134e4cfc"
     }
    ],
-   "text": "Djiboutian president Ismaïl Omar Guelleh announces that seven people are missing after the attack the previous day on the tanker Lilac, and that Djibouti's navy and coast guard are conducting a search and rescue operation with the assistance of French forces in the country.",
-   "title": "Djiboutian president Ismaïl Omar Guelleh announces that seven people are missing after the attack the previous day on the tanker Lilac, and that Djibouti's navy and coast guard are conducting a…",
+   "text": "Djiboutian president Ismaïl Omar Guelleh announces that seven people are missing after the attack the previous day on the tanker Lilac, and that the navy and coast guard are conducting a search and rescue operation with the assistance of French forces in the country.",
+   "title": "Djiboutian president Ismaïl Omar Guelleh announces that seven people are missing after the attack the previous day on the tanker Lilac, and that the navy and coast guard are conducting a search and…",
    "topic_articles": [
     {
      "extract": "The Red Sea crisis is an ongoing armed conflict and maritime crisis instigated by the Houthis, an armed group in Yemen fighting a civil war against the country's internationally recognized government. The Houthis began launching missiles and armed drones at Israel in response to the Gaza war, and have seized or attacked dozens of merchant and naval vessels travelling through the Red Sea which they claimed are linked to Israel.",
@@ -48266,11 +48274,11 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Woolwich_Crown_Court\">Woolwich Crown Court</a> in the <a href=\"https://en.wikipedia.org/wiki/United_Kingdom\">United Kingdom</a> sentences two <a href=\"https://en.wikipedia.org/wiki/Iran\">Iranian</a> men to four and nine years in prison respectively after convicting them of <a href=\"https://en.wikipedia.org/wiki/Espionage\">spying</a> on <a href=\"https://en.wikipedia.org/wiki/Iran_International\">Iran International</a> journalists in <a href=\"https://en.wikipedia.org/wiki/London\">London</a> to assist the <a href=\"https://en.wikipedia.org/wiki/Islamic_Revolutionary_Guard_Corps\">Islamic Revolutionary Guard Corps</a>.",
    "link": "https://en.wikipedia.org/wiki/Iran%E2%80%93United_Kingdom_relations",
    "main_title": "Iran–United Kingdom relations",
-   "order": 18,
+   "order": 23,
    "page": "Portal:Current events/2026 December 17",
    "page_date": "2026-12-17",
    "pageid": 4294366,
-   "pos": 13,
+   "pos": 14,
    "pub_date": "2026-12-17T00:00:00Z",
    "qid": "Q2044179",
    "sources": [
@@ -48315,11 +48323,11 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/United_Kingdom\">British</a> <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_the_United_Kingdom\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Andy_Burnham\">Andy Burnham</a> announces his proposal to replace the 700-year-old unelected <a href=\"https://en.wikipedia.org/wiki/House_of_Lords\">House of Lords</a> with an elected <a href=\"https://en.wikipedia.org/wiki/Senate\">senate</a>.",
    "link": "https://en.wikipedia.org/wiki/Electoral_reform",
    "main_title": "Electoral reform in the United Kingdom",
-   "order": 21,
+   "order": 26,
    "page": "Portal:Current events/2026 December 17",
    "page_date": "2026-12-17",
    "pageid": 23475293,
-   "pos": 16,
+   "pos": 17,
    "pub_date": "2026-12-17T00:00:00Z",
    "qid": "Q5356385",
    "sources": [
@@ -48336,7 +48344,7 @@
    "title": "British prime minister Andy Burnham announces his proposal to replace the 700-year-old unelected House of Lords with an elected senate.",
    "topic_articles": [
     {
-     "extract": "On 17 December 2026, Andy Burnham, the Prime Minister of the United Kingdom, proposed replacing the House of Lords of the United Kingdom with a chamber which he said would be more \"representative\" of the nations and regions of the United Kingdom. The proposal has had mixed responses, marked with King Charles III hinting at his disapproval.",
+     "extract": "On 17 December 2026, Andy Burnham, the Prime Minister of the United Kingdom, proposed replacing the House of Lords of the United Kingdom with a chamber which he said would be more \"representative\" of the nations and regions of the United Kingdom.",
      "title": "Proposed replacement of the House of Lords",
      "url": "https://en.wikipedia.org/wiki/Proposed_replacement_of_the_House_of_Lords"
     }
@@ -48382,7 +48390,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/United_Kingdom\">British</a> <a href=\"https://en.wikipedia.org/wiki/Variety_store\">variety store</a> <a href=\"https://en.wikipedia.org/wiki/Poundland\">Poundland</a> is rescued from closure in a last-minute deal preventing the closure of all its stores in the <a href=\"https://en.wikipedia.org/wiki/United_Kingdom\">United Kingdom</a> and <a href=\"https://en.wikipedia.org/wiki/Republic_of_Ireland\">Ireland</a> and the loss of around 10,500 jobs. The <a href=\"https://en.wikipedia.org/wiki/Gordon_Brothers\">Gordon Brothers</a> confirm that Poundland was bought from them by <a href=\"https://en.wikipedia.org/wiki/Blackburn\">Blackburn</a>-based businessman Mohmed Salim Ismail Patel, co-founder of the Adhan property group.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
    "main_title": null,
-   "order": 12,
+   "order": 16,
    "page": "Portal:Current events/2026 December 17",
    "page_date": "2026-12-17",
    "pos": 7,
@@ -48398,7 +48406,7 @@
    "topics": []
   },
   "wikipedia:en:2026-12-17:d1377f7bfe7d": {
-   "article_extract": "2026 Kulti coal mine disaster was a fatal underground explosion in Chinakuri mine. On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India.",
+   "article_extract": "The 2026 Kulti coal mine disaster was a fatal underground explosion in Chinakuri mine. On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India.",
    "article_title": "2026 Kulti coal mine disaster",
    "articles": [
     "2026 Kulti coal mine disaster",
@@ -48416,11 +48424,11 @@
    "html": "Rescuers locate fifteen more bodies inside a <a href=\"https://en.wikipedia.org/wiki/Coal_mining\">coal mine</a> in <a href=\"https://en.wikipedia.org/wiki/Asansol\">Asansol</a>, <a href=\"https://en.wikipedia.org/wiki/West_Bengal\">West Bengal</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>, bringing the death toll from the Sunday explosion to 33.",
    "link": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster",
    "main_title": "2026 Kulti coal mine disaster",
-   "order": 16,
+   "order": 19,
    "page": "Portal:Current events/2026 December 17",
    "page_date": "2026-12-17",
    "pageid": 85047101,
-   "pos": 11,
+   "pos": 10,
    "pub_date": "2026-12-17T13:22:07Z",
    "qid": "Q142645458",
    "sources": [
@@ -48464,7 +48472,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Iran\">Iran</a> attacks at least eight <a href=\"https://en.wikipedia.org/wiki/Tanker_(ship)\">tankers</a> transiting the <a href=\"https://en.wikipedia.org/wiki/Strait_of_Hormuz\">Strait of Hormuz</a> in the past 24 hours, the most in a single day since the start of the war.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 5,
+   "order": 9,
    "page": "Portal:Current events/2026 December 17",
    "page_date": "2026-12-17",
    "pageid": 75895273,
@@ -48538,7 +48546,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Nigeria\">Nigeria</a> experiences a major widespread <a href=\"https://en.wikipedia.org/wiki/Power_outage\">power outage</a> across the country following the failure of its national <a href=\"https://en.wikipedia.org/wiki/Electricity_sector_in_Nigeria\">power grid</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
    "main_title": null,
-   "order": 13,
+   "order": 17,
    "page": "Portal:Current events/2026 December 17",
    "page_date": "2026-12-17",
    "pos": 8,
@@ -48568,10 +48576,10 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Gemma_Arias-Vasquez\">Gemma Arias-Vasquez</a> becomes the first woman <a href=\"https://en.wikipedia.org/wiki/Chief_Minister_of_Gibraltar\">chief minister</a> of <a href=\"https://en.wikipedia.org/wiki/Gibraltar\">Gibraltar</a> after the resignation of <a href=\"https://en.wikipedia.org/wiki/Fabian_Picardo\">Fabian Picardo</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
    "main_title": null,
-   "order": 23,
+   "order": 28,
    "page": "Portal:Current events/2026 December 17",
    "page_date": "2026-12-17",
-   "pos": 18,
+   "pos": 19,
    "pub_date": "2026-12-17T22:12:56Z",
    "sources": [
     {
@@ -48581,6 +48589,34 @@
    ],
    "text": "Gemma Arias-Vasquez becomes the first woman chief minister of Gibraltar after the resignation of Fabian Picardo.",
    "title": "Gemma Arias-Vasquez becomes the first woman chief minister of Gibraltar after the resignation of Fabian Picardo.",
+   "topics": []
+  },
+  "wikipedia:en:2026-12-17:f05be9391ce8": {
+   "articles": [
+    "Cholera",
+    "Mozambique"
+   ],
+   "category": "Health and environment",
+   "date": "2026-12-17",
+   "date_source": "page_date",
+   "first_seen": "2026-12-19T12:26:53Z",
+   "guid": "wikipedia:en:2026-12-17:f05be9391ce8",
+   "html": "Around 150 people are hospitalized after a <a href=\"https://en.wikipedia.org/wiki/Cholera\">cholera</a> outbreak is reported in <a href=\"https://en.wikipedia.org/wiki/Mozambique\">Mozambique</a>.",
+   "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17",
+   "main_title": null,
+   "order": 21,
+   "page": "Portal:Current events/2026 December 17",
+   "page_date": "2026-12-17",
+   "pos": 12,
+   "pub_date": "2026-12-17T00:00:00Z",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/mozambique-cholera-outbreak-water-food-2ae0262826374c7fb162fb4352fda1e0"
+    }
+   ],
+   "text": "Around 150 people are hospitalized after a cholera outbreak is reported in Mozambique.",
+   "title": "Around 150 people are hospitalized after a cholera outbreak is reported in Mozambique.",
    "topics": []
   },
   "wikipedia:en:2026-12-17:f9b111a33122": {
@@ -48602,11 +48638,11 @@
    "html": "At least 18 <a href=\"https://en.wikipedia.org/wiki/Palestinians\">Palestinians</a> are killed and over 160,000 <a href=\"https://en.wikipedia.org/wiki/Refugee_camp\">refugee tents</a> are damaged in flooding caused by <a href=\"https://en.wikipedia.org/wiki/Winter_storm\">winter storms</a> in the <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip\">Gaza Strip</a>.",
    "link": "https://en.wikipedia.org/wiki/Gaza_humanitarian_crisis",
    "main_title": "Gaza humanitarian crisis",
-   "order": 15,
+   "order": 20,
    "page": "Portal:Current events/2026 December 17",
    "page_date": "2026-12-17",
    "pageid": 75277791,
-   "pos": 10,
+   "pos": 11,
    "pub_date": "2026-12-17T22:12:56Z",
    "qid": "Q123392381",
    "sources": [
@@ -48636,7 +48672,12 @@
    "articles": [
     "Killing of Brian Thompson",
     "Luigi Mangione",
+    "United States",
+    "List of United States federal prisons",
+    "Stalking",
+    "Murder in United States law",
     "UnitedHealthcare",
+    "U.S. state",
     "New York (state)"
    ],
    "category": "Law and crime",
@@ -48645,14 +48686,14 @@
    "first_seen": "2026-12-18T22:08:17Z",
    "group_key": "pageid:78525568",
    "guid": "wikipedia:en:2026-12-18:2aa4ac65a330",
-   "html": "<a href=\"https://en.wikipedia.org/wiki/Luigi_Mangione\">Luigi Mangione</a> is sentenced to over 35 years in United States federal prison for murder and stalking of <a href=\"https://en.wikipedia.org/wiki/UnitedHealthcare\">UnitedHealthcare</a> CEO Brian Thompson in 2024. Mangione remains subject to additional charges related to the shooting brought by the state of <a href=\"https://en.wikipedia.org/wiki/New_York_(state)\">New York</a>.",
+   "html": "<a href=\"https://en.wikipedia.org/wiki/Luigi_Mangione\">Luigi Mangione</a> is sentenced to over 35 years in <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a> <a href=\"https://en.wikipedia.org/wiki/List_of_United_States_federal_prisons\">federal prison</a> for the <a href=\"https://en.wikipedia.org/wiki/Stalking\">stalking</a> and <a href=\"https://en.wikipedia.org/wiki/Murder_in_United_States_law\">murder</a> of <a href=\"https://en.wikipedia.org/wiki/UnitedHealthcare\">UnitedHealthcare</a> CEO Brian Thompson in 2024. Mangione remains subject to additional charges related to the shooting brought by the <a href=\"https://en.wikipedia.org/wiki/U.S._state\">state</a> of <a href=\"https://en.wikipedia.org/wiki/New_York_(state)\">New York</a>.",
    "link": "https://en.wikipedia.org/wiki/Killing_of_Brian_Thompson",
    "main_title": "Killing of Brian Thompson",
-   "order": 4,
+   "order": 5,
    "page": "Portal:Current events/2026 December 18",
    "page_date": "2026-12-18",
    "pageid": 78525568,
-   "pos": 4,
+   "pos": 5,
    "pub_date": "2026-12-18T22:08:17Z",
    "qid": "Q131389544",
    "sources": [
@@ -48661,8 +48702,8 @@
      "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"
     }
    ],
-   "text": "Luigi Mangione is sentenced to over 35 years in United States federal prison for murder and stalking of UnitedHealthcare CEO Brian Thompson in 2024. Mangione remains subject to additional charges related to the shooting brought by the state of New York.",
-   "title": "Luigi Mangione is sentenced to over 35 years in United States federal prison for murder and stalking of UnitedHealthcare CEO Brian Thompson in 2024.",
+   "text": "Luigi Mangione is sentenced to over 35 years in United States federal prison for the stalking and murder of UnitedHealthcare CEO Brian Thompson in 2024. Mangione remains subject to additional charges related to the shooting brought by the state of New York.",
+   "title": "Luigi Mangione is sentenced to over 35 years in United States federal prison for the stalking and murder of UnitedHealthcare CEO Brian Thompson in 2024.",
    "topics": [
     {
      "label": "Killing of Brian Thompson",
@@ -48677,7 +48718,10 @@
    ]
   },
   "wikipedia:en:2026-12-18:3c53114c3411": {
+   "article_extract": "According to the United Nations, human smuggling is defined as \"the procurement, in order to obtain, directly or indirectly, a financial or other material benefit, of the illegal entry of a person into a State Party of which the person is not a national or a permanent resident.\" The terms \"people smuggling\" and \"migrant smuggling\" are often used interchangeably with \"human smuggling\", and follow the same definition provided by the United Nations. Migrant smuggling and human trafficking are distinct offences.",
+   "article_title": "Mediterranean Sea migrant smuggling",
    "articles": [
+    "Mediterranean Sea migrant smuggling",
     "Emigration from Africa",
     "Libya",
     "Lampedusa",
@@ -48687,15 +48731,18 @@
    "date": "2026-12-18",
    "date_source": "page_date",
    "first_seen": "2026-12-18T22:08:17Z",
+   "group_key": "pageid:63864017",
    "guid": "wikipedia:en:2026-12-18:3c53114c3411",
    "html": "A boat carrying 49 <a href=\"https://en.wikipedia.org/wiki/Emigration_from_Africa\">African migrants</a> from <a href=\"https://en.wikipedia.org/wiki/Libya\">Libya</a> strikes rocks off <a href=\"https://en.wikipedia.org/wiki/Lampedusa\">Lampedusa</a>, <a href=\"https://en.wikipedia.org/wiki/Italy\">Italy</a>, killing 15 people, including seven children. Thirty-two people survive, four of whom require hospitalization, while two remain missing.",
-   "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
-   "main_title": null,
-   "order": 1,
+   "link": "https://en.wikipedia.org/wiki/Mediterranean_Sea_migrant_smuggling",
+   "main_title": "Mediterranean Sea migrant smuggling",
+   "order": 3,
    "page": "Portal:Current events/2026 December 18",
    "page_date": "2026-12-18",
-   "pos": 1,
+   "pageid": 63864017,
+   "pos": 3,
    "pub_date": "2026-12-18T22:08:17Z",
+   "qid": "Q96392500",
    "sources": [
     {
      "name": "Reuters",
@@ -48704,38 +48751,68 @@
    ],
    "text": "A boat carrying 49 African migrants from Libya strikes rocks off Lampedusa, Italy, killing 15 people, including seven children. Thirty-two people survive, four of whom require hospitalization, while two remain missing.",
    "title": "A boat carrying 49 African migrants from Libya strikes rocks off Lampedusa, Italy, killing 15 people, including seven children.",
-   "topics": []
+   "topics": [
+    {
+     "label": "Mediterranean Sea migrant smuggling",
+     "links": [
+      {
+       "text": "Mediterranean Sea migrant smuggling",
+       "title": "Mediterranean Sea migrant smuggling"
+      }
+     ],
+     "title": "Mediterranean Sea migrant smuggling"
+    }
+   ]
   },
   "wikipedia:en:2026-12-18:3ce0b9cfcac9": {
+   "article_extract": "Neo-Nazism comprises all social, political, and militant ideologies and movements that have professed or idealized Nazism, whether in whole or in part, since the end of World War II in 1945. Neo-Nazi individuals and organizations employ their ideology to promote what they perceive as the racial or ethnic supremacy (often White supremacy) of their own group; to incite or engage in hatred or discrimination against demographic minorities (often antisemitism and Islamophobia); and, in some cases, to establish a fascist state (e.g., \"Fourth Reich\").",
+   "article_title": "Neo-Nazism",
    "articles": [
+    "Neo-Nazism in Ukraine",
+    "Neo-Nazism",
     "Maniac Murder Cult",
-    "United States Department of State"
+    "United States Department of State list of Foreign Terrorist Organizations",
+    "Department of State"
    ],
    "category": "Law and crime",
    "date": "2026-12-18",
    "date_source": "page_date",
    "first_seen": "2026-12-18T22:08:17Z",
+   "group_key": "pageid:54361",
    "guid": "wikipedia:en:2026-12-18:3ce0b9cfcac9",
-   "html": "The neo-Nazi <a href=\"https://en.wikipedia.org/wiki/Maniac_Murder_Cult\">Maniac Murder Cult</a> is designated as a foreign terrorist organization by the <a href=\"https://en.wikipedia.org/wiki/United_States_Department_of_State\">United States Department of State</a>.",
-   "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
-   "main_title": null,
-   "order": 3,
+   "html": "The <a href=\"https://en.wikipedia.org/wiki/Neo-Nazism\">neo-Nazi</a> <a href=\"https://en.wikipedia.org/wiki/Maniac_Murder_Cult\">Maniac Murder Cult</a> is designated as a <a href=\"https://en.wikipedia.org/wiki/United_States_Department_of_State_list_of_Foreign_Terrorist_Organizations\">foreign terrorist organization</a> by the U.S. <a href=\"https://en.wikipedia.org/wiki/Department_of_State\">Department of State</a>.",
+   "link": "https://en.wikipedia.org/wiki/Neo-Nazism",
+   "main_title": "Neo-Nazism in Ukraine",
+   "order": 6,
    "page": "Portal:Current events/2026 December 18",
    "page_date": "2026-12-18",
-   "pos": 3,
+   "pageid": 54361,
+   "pos": 6,
    "pub_date": "2026-12-18T22:08:17Z",
+   "qid": "Q151250",
    "sources": [
     {
      "name": "Reuters",
      "url": "https://www.reuters.com/legal/government/us-designates-maniac-murder-cult-terrorist-organization-2026-12-18/"
     }
    ],
-   "text": "The neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the United States Department of State.",
-   "title": "The neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the United States Department of State.",
-   "topics": []
+   "text": "The neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the U.S. Department of State.",
+   "title": "The neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the U.S. Department of State.",
+   "topics": [
+    {
+     "label": "Neo-Nazism in Ukraine",
+     "links": [
+      {
+       "text": "Neo-Nazism in Ukraine",
+       "title": "Neo-Nazism in Ukraine"
+      }
+     ],
+     "title": "Neo-Nazism in Ukraine"
+    }
+   ]
   },
   "wikipedia:en:2026-12-18:55a60856e2c5": {
-   "article_extract": "2026 Kulti coal mine disaster was a fatal underground explosion in Chinakuri mine. On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India.",
+   "article_extract": "The 2026 Kulti coal mine disaster was a fatal underground explosion in Chinakuri mine. On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India.",
    "article_title": "2026 Kulti coal mine disaster",
    "articles": [
     "2026 Kulti coal mine disaster",
@@ -48753,11 +48830,11 @@
    "html": "Rescuers locate six more bodies inside a <a href=\"https://en.wikipedia.org/wiki/Coal_mining\">coal mine</a> in <a href=\"https://en.wikipedia.org/wiki/Asansol\">Asansol</a>, <a href=\"https://en.wikipedia.org/wiki/West_Bengal\">West Bengal</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>, bringing the death toll from the Sunday explosion to 42.",
    "link": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster",
    "main_title": "2026 Kulti coal mine disaster",
-   "order": 0,
+   "order": 2,
    "page": "Portal:Current events/2026 December 18",
    "page_date": "2026-12-18",
    "pageid": 85047101,
-   "pos": 0,
+   "pos": 2,
    "pub_date": "2026-12-18T12:57:22Z",
    "qid": "Q142645458",
    "sources": [
@@ -48781,7 +48858,135 @@
     }
    ]
   },
-  "wikipedia:en:2026-12-18:67b3f0278881": {
+  "wikipedia:en:2026-12-18:a612c3204c81": {
+   "article_extract": "MLS Cup 2026 was the 31st edition of the MLS Cup, the championship match of Major League Soccer (MLS), the top-flight soccer league in the United States and Canada. The match was played on December 18, 2026, at BC Place in Vancouver, British Columbia, and determined the champions of the 2026 season.",
+   "article_title": "MLS Cup 2026",
+   "articles": [
+    "MLS Cup 2026",
+    "Vancouver Whitecaps FC",
+    "Major League Soccer",
+    "New England Revolution",
+    "BC Place",
+    "Vancouver"
+   ],
+   "category": "Sports",
+   "date": "2026-12-18",
+   "date_source": "page_date",
+   "first_seen": "2026-12-19T12:26:53Z",
+   "group_key": "pageid:81676534",
+   "guid": "wikipedia:en:2026-12-18:a612c3204c81",
+   "html": "<a href=\"https://en.wikipedia.org/wiki/Vancouver_Whitecaps_FC\">Vancouver Whitecaps FC</a> win their first <a href=\"https://en.wikipedia.org/wiki/Major_League_Soccer\">Major League Soccer</a> championship by defeating the <a href=\"https://en.wikipedia.org/wiki/New_England_Revolution\">New England Revolution</a> 1–0 at <a href=\"https://en.wikipedia.org/wiki/BC_Place\">BC Place</a> in <a href=\"https://en.wikipedia.org/wiki/Vancouver\">Vancouver</a>, Canada.",
+   "link": "https://en.wikipedia.org/wiki/MLS_Cup_2026",
+   "main_title": "MLS Cup 2026",
+   "order": 8,
+   "page": "Portal:Current events/2026 December 18",
+   "page_date": "2026-12-18",
+   "pageid": 81676534,
+   "pos": 8,
+   "pub_date": "2026-12-18T00:00:00Z",
+   "qid": "Q135036344",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution"
+    }
+   ],
+   "text": "Vancouver Whitecaps FC win their first Major League Soccer championship by defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada.",
+   "title": "Vancouver Whitecaps FC win their first Major League Soccer championship by defeating the New England Revolution 1–0 at BC Place in Vancouver, Canada.",
+   "topics": [
+    {
+     "label": "MLS Cup 2026",
+     "links": [
+      {
+       "text": "MLS Cup 2026",
+       "title": "MLS Cup 2026"
+      }
+     ],
+     "title": "MLS Cup 2026"
+    }
+   ]
+  },
+  "wikipedia:en:2026-12-18:c6bf232c187a": {
+   "article_extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+   "article_title": "Middle Eastern crisis (2023–present)",
+   "articles": [
+    "Middle Eastern crisis (2023–present)",
+    "Yemeni civil war (2014–present)",
+    "Houthi–Saudi conflict",
+    "Houthis",
+    "Jazan Province",
+    "Saudi Arabia"
+   ],
+   "category": "Armed conflicts and attacks",
+   "date": "2026-12-18",
+   "date_source": "page_date",
+   "first_seen": "2026-12-19T12:26:53Z",
+   "group_key": "pageid:75895273",
+   "guid": "wikipedia:en:2026-12-18:c6bf232c187a",
+   "html": "The <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthis</a> attack a power station in <a href=\"https://en.wikipedia.org/wiki/Jazan_Province\">Jazan Province</a>, <a href=\"https://en.wikipedia.org/wiki/Saudi_Arabia\">Saudi Arabia</a>.",
+   "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
+   "main_title": "Middle Eastern crisis (2023–present)",
+   "order": 0,
+   "page": "Portal:Current events/2026 December 18",
+   "page_date": "2026-12-18",
+   "pageid": 75895273,
+   "pos": 0,
+   "pub_date": "2026-12-18T00:00:00Z",
+   "qid": "Q124373310",
+   "sources": [
+    {
+     "name": "Al Arabiya",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/18/houthis-attacked-power-distribution-station-in-jazan-saudiled-coalition-says"
+    }
+   ],
+   "text": "The Houthis attack a power station in Jazan Province, Saudi Arabia.",
+   "title": "The Houthis attack a power station in Jazan Province, Saudi Arabia.",
+   "topic_articles": [
+    {
+     "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council and the Mahdi al-Mashat-led Houthi Supreme Political Council, along with their respective supporters and allies. Both sides claim to constitute the official government of Yemen while the Presidential Leadership Council is recognized by the United Nations as the official government.",
+     "title": "Yemeni civil war (2014–present)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+    },
+    {
+     "extract": "The Houthi–Saudi conflict is an ongoing armed conflict involving the Armed Forces of Saudi Arabia and Houthi forces in Yemen and along the Saudi–Yemeni border, including parts of Asir, Jazan, and Najran in Saudi Arabia and Saada, Al-Jawf, and Hajjah in Yemen. The conflict began following the Saudi-led intervention in Yemen in 2015.",
+     "title": "Houthi–Saudi conflict",
+     "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+    }
+   ],
+   "topics": [
+    {
+     "label": "Middle Eastern crisis",
+     "links": [
+      {
+       "text": "Middle Eastern crisis",
+       "title": "Middle Eastern crisis (2023–present)"
+      }
+     ],
+     "title": "Middle Eastern crisis (2023–present)"
+    },
+    {
+     "label": "Yemeni civil war",
+     "links": [
+      {
+       "text": "Yemeni civil war",
+       "title": "Yemeni civil war (2014–present)"
+      }
+     ],
+     "title": "Yemeni civil war (2014–present)"
+    },
+    {
+     "label": "Houthi–Saudi conflict",
+     "links": [
+      {
+       "text": "Houthi–Saudi conflict",
+       "title": "Houthi–Saudi conflict"
+      }
+     ],
+     "title": "Houthi–Saudi conflict"
+    }
+   ]
+  },
+  "wikipedia:en:2026-12-18:d8c888a6253c": {
    "articles": [
     "Mass shooting",
     "Mosque",
@@ -48791,25 +48996,118 @@
    "category": "Law and crime",
    "date": "2026-12-18",
    "date_source": "page_date",
-   "first_seen": "2026-12-18T22:08:17Z",
-   "guid": "wikipedia:en:2026-12-18:67b3f0278881",
-   "html": "Two people are killed and ten more injured in a <a href=\"https://en.wikipedia.org/wiki/Mass_shooting\">mass shooting</a> near a <a href=\"https://en.wikipedia.org/wiki/Mosque\">mosque</a> in <a href=\"https://en.wikipedia.org/wiki/Zirkuh_County\">Zirkuh County</a>, <a href=\"https://en.wikipedia.org/wiki/Iran\">Iran</a>. The perpetrator is arrested.",
+   "first_seen": "2026-12-19T12:26:53Z",
+   "guid": "wikipedia:en:2026-12-18:d8c888a6253c",
+   "html": "Four people are killed and nine more injured in a <a href=\"https://en.wikipedia.org/wiki/Mass_shooting\">mass shooting</a> near a <a href=\"https://en.wikipedia.org/wiki/Mosque\">mosque</a> in <a href=\"https://en.wikipedia.org/wiki/Zirkuh_County\">Zirkuh County</a>, <a href=\"https://en.wikipedia.org/wiki/Iran\">Iran</a>. The perpetrator is arrested.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
    "main_title": null,
-   "order": 2,
+   "order": 7,
    "page": "Portal:Current events/2026 December 18",
    "page_date": "2026-12-18",
-   "pos": 2,
-   "pub_date": "2026-12-18T22:08:17Z",
+   "pos": 7,
+   "pub_date": "2026-12-18T00:00:00Z",
    "sources": [
     {
-     "name": "Asharq Al-Awsat",
-     "url": "https://english.aawsat.com/world/5354145-gunman-kills-2-attack-near-mosque-iran"
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/asia-pacific/iran-investigates-shooting-that-killed-four-friday-prayers-2026-12-18/"
     }
    ],
-   "text": "Two people are killed and ten more injured in a mass shooting near a mosque in Zirkuh County, Iran. The perpetrator is arrested.",
-   "title": "Two people are killed and ten more injured in a mass shooting near a mosque in Zirkuh County, Iran.",
+   "text": "Four people are killed and nine more injured in a mass shooting near a mosque in Zirkuh County, Iran. The perpetrator is arrested.",
+   "title": "Four people are killed and nine more injured in a mass shooting near a mosque in Zirkuh County, Iran.",
    "topics": []
+  },
+  "wikipedia:en:2026-12-18:d95c9dbe77b4": {
+   "articles": [
+    "China",
+    "MERS"
+   ],
+   "category": "Health and environment",
+   "date": "2026-12-18",
+   "date_source": "page_date",
+   "first_seen": "2026-12-19T12:26:53Z",
+   "guid": "wikipedia:en:2026-12-18:d95c9dbe77b4",
+   "html": "<a href=\"https://en.wikipedia.org/wiki/China\">China</a> reports its first cases of <a href=\"https://en.wikipedia.org/wiki/MERS\">MERS</a> in 11 years including one death.",
+   "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18",
+   "main_title": null,
+   "order": 4,
+   "page": "Portal:Current events/2026 December 18",
+   "page_date": "2026-12-18",
+   "pos": 4,
+   "pub_date": "2026-12-18T00:00:00Z",
+   "sources": [
+    {
+     "name": "CNA",
+     "url": "https://www.channelnewsasia.com/east-asia/china-mers-cases-fatality-xinjiang-6725646"
+    }
+   ],
+   "text": "China reports its first cases of MERS in 11 years including one death.",
+   "title": "China reports its first cases of MERS in 11 years including one death.",
+   "topics": []
+  },
+  "wikipedia:en:2026-12-18:f25e6b26d533": {
+   "article_extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+   "article_title": "Middle Eastern crisis (2023–present)",
+   "articles": [
+    "Middle Eastern crisis (2023–present)",
+    "2026 Lebanon war",
+    "United Nations Security Council",
+    "United Nations Interim Force in Lebanon",
+    "Lebanon",
+    "Lebanese Armed Forces"
+   ],
+   "category": "Armed conflicts and attacks",
+   "date": "2026-12-18",
+   "date_source": "page_date",
+   "first_seen": "2026-12-19T12:26:53Z",
+   "group_key": "pageid:75895273",
+   "guid": "wikipedia:en:2026-12-18:f25e6b26d533",
+   "html": "The <a href=\"https://en.wikipedia.org/wiki/United_Nations_Security_Council\">United Nations Security Council</a> approves a plan for the gradual withdrawal of the <a href=\"https://en.wikipedia.org/wiki/United_Nations_Interim_Force_in_Lebanon\">United Nations Interim Force in Lebanon</a> during 2027, which allows the peacekeepers to continue to assist <a href=\"https://en.wikipedia.org/wiki/Lebanon\">Lebanon</a>'s <a href=\"https://en.wikipedia.org/wiki/Lebanese_Armed_Forces\">military</a> in the meantime.",
+   "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
+   "main_title": "Middle Eastern crisis (2023–present)",
+   "order": 1,
+   "page": "Portal:Current events/2026 December 18",
+   "page_date": "2026-12-18",
+   "pageid": 75895273,
+   "pos": 1,
+   "pub_date": "2026-12-18T00:00:00Z",
+   "qid": "Q124373310",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/unifil-peacekeeping-force-lebanon-humanitarian-israel-border-762e1fe6b3b99f9b93eb2a7f7686ba4a"
+    }
+   ],
+   "text": "The United Nations Security Council approves a plan for the gradual withdrawal of the United Nations Interim Force in Lebanon during 2027, which allows the peacekeepers to continue to assist Lebanon's military in the meantime.",
+   "title": "The United Nations Security Council approves a plan for the gradual withdrawal of the United Nations Interim Force in Lebanon during 2027, which allows the peacekeepers to continue to assist…",
+   "topic_articles": [
+    {
+     "extract": "Since 2 March 2026, there has been an ongoing war in Lebanon between Israel and the militant group Hezbollah, with Israel invading parts of Lebanon. It is a resumption of major fighting in the Hezbollah–Israel conflict, and part of the wider conflict in the Middle East.",
+     "title": "2026 Lebanon war",
+     "url": "https://en.wikipedia.org/wiki/2026_Lebanon_war"
+    }
+   ],
+   "topics": [
+    {
+     "label": "Middle Eastern crisis",
+     "links": [
+      {
+       "text": "Middle Eastern crisis",
+       "title": "Middle Eastern crisis (2023–present)"
+      }
+     ],
+     "title": "Middle Eastern crisis (2023–present)"
+    },
+    {
+     "label": "2026 Lebanon war",
+     "links": [
+      {
+       "text": "2026 Lebanon war",
+       "title": "2026 Lebanon war"
+      }
+     ],
+     "title": "2026 Lebanon war"
+    }
+   ]
   },
   "wikipedia:en:topic:0158d0a788c2": {
    "article_extract": "Sandagiin Byambatsogt (Mongolian: Сандагийн Бямбацогт; born 14 September 1974) is a Mongolian politician and public administration manager who has been the Chairman of the State Great Khural since 2026. He has served as a member of the State Great Khural since 2008, having been elected five times to the parliament.",
@@ -48908,7 +49206,7 @@
    "topics": []
   },
   "wikipedia:en:topic:2b8f20a951da": {
-   "article_extract": "On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, part of suburban Belgrade, Serbia. The plant mainly recycled high explosive material removed from old munitions.",
+   "article_extract": "On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, part of suburban Belgrade, Serbia. The plant mainly recycled high explosives material removed from old munitions.",
    "article_title": "2026 Barič explosions",
    "articles": [
     "2026 Barič explosions",
@@ -48923,7 +49221,7 @@
    "kind": "topic",
    "link": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions",
    "main_title": "2026 Barič explosions",
-   "order": 93,
+   "order": 87,
    "page": "Portal:Current events",
    "page_date": null,
    "pageid": 85036618,
@@ -49340,7 +49638,7 @@
    "kind": "topic",
    "link": "https://en.wikipedia.org/wiki/Cho_Hee-dae",
    "main_title": "Cho Hee-dae",
-   "order": 94,
+   "order": 88,
    "page": "Portal:Current events",
    "page_date": null,
    "pageid": 75529972,
@@ -49701,7 +49999,7 @@
    "kind": "topic",
    "link": "https://en.wikipedia.org/wiki/2026_Huining_earthquake",
    "main_title": "2026 Huining earthquake",
-   "order": 92,
+   "order": 86,
    "page": "Portal:Current events",
    "page_date": null,
    "pageid": 85051084,
@@ -49926,7 +50224,7 @@
    "topics": []
   },
   "wikipedia:en:topic:ec42b6f5eef7": {
-   "article_extract": "Raoni Metuktire (c. 1932–1937 – 14 December 2026), also known as Chief Ropni, was a Kayapó leader and an environmentalist. He was a chief of the Kayapó people, a Brazilian indigenous group from the plain lands of the states of Mato Grosso and Pará, south of the Amazon River and along the Xingu River and its tributaries.",
+   "article_extract": "Raoni Metuktire (c. 1932–1937 – 14 December 2026), also known as Chief Ropni, was a Brazilian Kayapó leader and environmentalist. He was a chief of the Kayapó people, a Brazilian indigenous group from the plain lands of the states of Mato Grosso and Pará, south of the Amazon River and along the Xingu River and its tributaries.",
    "article_title": "Raoni Metuktire",
    "articles": [
     "Indigenous peoples in Brazil",
@@ -49941,7 +50239,7 @@
    "kind": "topic",
    "link": "https://en.wikipedia.org/wiki/Raoni_Metuktire",
    "main_title": "Raoni Metuktire",
-   "order": 91,
+   "order": 85,
    "page": "Portal:Current events",
    "page_date": null,
    "pageid": 32050951,
@@ -50107,5 +50405,5 @@
    "topics": []
   }
  },
- "updated": "2026-12-18T22:08:17Z"
+ "updated": "2026-12-19T12:26:53Z"
 }
