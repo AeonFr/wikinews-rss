@@ -7,66 +7,337 @@
  "stories": [
   {
    "article": {
-    "extract": "This article includes information on actions described as terrorist acts in the Federal Republic of Yugoslavia (FRY, 1992–2003), Serbia and Montenegro (2003–2006) and Serbia (2006-).",
-    "title": "Terrorism in Serbia",
-    "url": "https://en.wikipedia.org/wiki/Terrorism_in_Serbia"
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
    },
    "categories": [
     "Armed conflicts and attacks"
    ],
-   "group": "2026-12-20-7d6e0aa90bd8",
+   "group": "2026-12-20-efffd0866ff6",
    "headlines": [
     {
      "category": "Armed conflicts and attacks",
-     "html": "US intelligence believes Russia's military intelligence service, the [[GRU] was behind the deadly explosions the Serbian explosives factory, according to a New York Times report.",
-     "id": "2026-12-20-7d6e0aa90bd8",
+     "html": "One person is killed and 23 others are injured in a shooting shortly after an <a href=\"https://en.wikipedia.org/wiki/Hezbollah\">Hezbollah</a>-organized anti-government protest against plans for the <a href=\"https://en.wikipedia.org/wiki/Disarmament_of_Hezbollah\">disarmament of Hezbollah</a> in <a href=\"https://en.wikipedia.org/wiki/Beirut\">Beirut</a>, <a href=\"https://en.wikipedia.org/wiki/Lebanon\">Lebanon</a>. A suspect is arrested by the <a href=\"https://en.wikipedia.org/wiki/Lebanese_Armed_Forces\">Lebanese Armed Forces</a>.",
+     "id": "2026-12-20-efffd0866ff6",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_20&action=history",
       "title": "Portal:Current events/2026 December 20",
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
      },
-     "sources": [],
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+      }
+     ],
      "topics": [
       {
-       "label": "Terrorism in Serbia",
+       "label": "Middle Eastern crisis",
        "links": [
         {
-         "label": "Terrorism in Serbia",
-         "url": "https://en.wikipedia.org/wiki/Terrorism_in_Serbia"
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
         }
        ],
-       "url": "https://en.wikipedia.org/wiki/Terrorism_in_Serbia"
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
       },
       {
-       "label": "2026 Barič explosions",
+       "label": "2026 Lebanon war",
        "links": [
         {
-         "label": "2026 Barič explosions",
-         "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"
+         "label": "2026 Lebanon war",
+         "url": "https://en.wikipedia.org/wiki/2026_Lebanon_war"
         }
        ],
-       "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"
+       "url": "https://en.wikipedia.org/wiki/2026_Lebanon_war"
       }
      ]
     }
    ],
-   "id": "2026-12-20-7d6e0aa90bd8",
+   "id": "2026-12-20-efffd0866ff6",
+   "image": {
+    "link": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T130326Z_1549350119_RC2OBPAZ1V2U_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1797772048.jpg?resize=1920%2C1440"
+   },
    "more_articles": [
     {
-     "extract": "On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, part of suburban Belgrade, Serbia. The plant mainly recycled high explosive material removed from old munitions.",
-     "location": "Barič, Belgrade, Serbia; 44°39′25″N 20°15′43″E﻿ / ﻿44.65694°N 20.26194°E",
-     "map": {
-      "height": 200,
-      "url": "https://maps.wikimedia.org/img/osm-intl,10,44.656944444444,20.261944444444,270x200.png?lang=en&domain=en.wikipedia.org&title=2026_Bari%C4%8D_explosions&groups=_347cc463ff3f685ea32359e11d19bf4ccf5c92be&parser=legacy",
-      "url2x": "https://maps.wikimedia.org/img/osm-intl,10,44.656944444444,20.261944444444,270x200@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Bari%C4%8D_explosions&groups=_347cc463ff3f685ea32359e11d19bf4ccf5c92be&parser=legacy",
-      "width": 270
-     },
-     "title": "2026 Barič explosions",
-     "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"
+     "extract": "Since 2 March 2026, there has been an ongoing war in Lebanon between Israel and the militant group Hezbollah, with Israel invading parts of Lebanon. It is a resumption of major fighting in the Hezbollah–Israel conflict, and part of the wider conflict in the Middle East.",
+     "location": "Lebanon and Israel",
+     "title": "2026 Lebanon war",
+     "url": "https://en.wikipedia.org/wiki/2026_Lebanon_war"
     }
    ],
-   "pub_date": "2026-12-20T12:32:39Z",
-   "title": "2026 Barič explosions: US intelligence believes Russia's military intelligence service, the [[GRU] was behind the deadly explosions the Serbian explosives factory, according to a New York Times report."
+   "pub_date": "2026-12-20T21:44:14Z",
+   "title": "2026 Lebanon war: One person is killed and 23 others are injured in a shooting shortly after an Hezbollah-organized anti-government protest against plans for the disarmament of Hezbollah in Beirut, Lebanon."
+  },
+  {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-20-efffd0866ff6",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Two people are killed in a <a href=\"https://en.wikipedia.org/wiki/Car_bombing\">car bombing</a> in <a href=\"https://en.wikipedia.org/wiki/Safadasht\">Safadasht</a>, <a href=\"https://en.wikipedia.org/wiki/Tehran_province\">Tehran province</a>, <a href=\"https://en.wikipedia.org/wiki/Iran\">Iran</a>. Iranian and Israeli media have described the bombing as a targeted assassination of researchers related to the <a href=\"https://en.wikipedia.org/wiki/Nuclear_program_of_Iran\">nuclear program of Iran</a>.",
+     "id": "2026-12-20-d7ca75e8d6e8",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_20&action=history",
+      "title": "Portal:Current events/2026 December 20",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+     },
+     "sources": [
+      {
+       "name": "AFP via L'Orient Today",
+       "url": "https://today.lorientlejour.com/article/1558351/2-killed-in-vehicle-explosion-near-irans-capital.html"
+      },
+      {
+       "name": "The Jerusalem Post",
+       "url": "https://www.jpost.com/middle-east/iran-news/article-918762"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "2026 Iran war",
+       "links": [
+        {
+         "label": "2026 Iran war",
+         "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-20-d7ca75e8d6e8",
+   "image": {
+    "link": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T130326Z_1549350119_RC2OBPAZ1V2U_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1797772048.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [
+    {
+     "extract": "Since 28 February 2026, the United States and Israel have been at war with Iran and its regional allies. The war was preceded by the Twelve-Day War in June 2025 and sporadic fighting during the Middle Eastern crisis sparked by the Gaza war, which began in 2023.",
+     "location": "West Asia",
+     "map": {
+      "height": 295,
+      "url": "https://maps.wikimedia.org/img/osm-intl,3,30,47,295x295.png?lang=en&domain=en.wikipedia.org&title=2026_Iran_war&groups=_44adc35176c326053c7025a4520ec1d824a75f51&parser=legacy",
+      "url2x": "https://maps.wikimedia.org/img/osm-intl,3,30,47,295x295@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Iran_war&groups=_44adc35176c326053c7025a4520ec1d824a75f51&parser=legacy",
+      "width": 295
+     },
+     "title": "2026 Iran war",
+     "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+    }
+   ],
+   "pub_date": "2026-12-20T21:44:14Z",
+   "title": "2026 Iran war: Two people are killed in a car bombing in Safadasht, Tehran province, Iran."
+  },
+  {
+   "article": {
+    "extract": "On 24 February 2022, Russia invaded Ukraine, starting the largest and deadliest war in Europe since World War II, in a major escalation of the existing war between the two countries that began when Russia attacked Ukraine in 2014. The fighting has caused hundreds of thousands of military casualties and tens of thousands of Ukrainian civilian casualties.",
+    "location": "Ukraine, Russia, Black Sea",
+    "title": "Russo-Ukrainian war (2022–present)",
+    "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-20-b58153f2d549",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Five people are killed and twelve others are injured in several <a href=\"https://en.wikipedia.org/wiki/Unmanned_Systems_Forces_of_Russia\">Russian</a> <a href=\"https://en.wikipedia.org/wiki/Drone_attacks\">drone attacks</a> in <a href=\"https://en.wikipedia.org/wiki/Zaporizhzhia\">Zaporizhzhia</a>, <a href=\"https://en.wikipedia.org/wiki/Ukraine\">Ukraine</a>.",
+     "id": "2026-12-20-b58153f2d549",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_20&action=history",
+      "title": "Portal:Current events/2026 December 20",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+     },
+     "sources": [
+      {
+       "name": "Ukrainska Pravda",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068637/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Russo-Ukrainian war",
+       "links": [
+        {
+         "label": "Russo-Ukrainian war",
+         "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
+      },
+      {
+       "label": "Zaporizhzhia strikes",
+       "links": [
+        {
+         "label": "Zaporizhzhia strikes",
+         "url": "https://en.wikipedia.org/wiki/Zaporizhzhia_strikes_(2022%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Zaporizhzhia_strikes_(2022%E2%80%93present)"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-20-b58153f2d549",
+   "image": {
+    "link": "https://www.pravda.com.ua/eng/news/2026/12/20/8068637/",
+    "source": "Ukrainska Pravda",
+    "url": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/d/e/981096/def0b74b75eb431c7d88e99a08ddbe07.jpeg?w=1200&q=85&stamp=1797788871"
+   },
+   "more_articles": [
+    {
+     "extract": "From 27 February 2022, as part of the Russo-Ukrainian war (2022–present), the Zaporizhzhia Oblast has been repeatedly hit by Russian munitions as part of the Southern Ukraine campaign. In the administrative centre of Zaporizhzhia, significant proportions of civilian infrastructure and housing have been damaged or destroyed.",
+     "location": "Zaporizhzhia, Zaporizhzhia Oblast, Ukraine",
+     "title": "Zaporizhzhia strikes (2022–present)",
+     "url": "https://en.wikipedia.org/wiki/Zaporizhzhia_strikes_(2022%E2%80%93present)"
+    }
+   ],
+   "pub_date": "2026-12-20T21:44:14Z",
+   "title": "Zaporizhzhia strikes: Five people are killed and twelve others are injured in several Russian drone attacks in Zaporizhzhia, Ukraine."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-20-986ade74e49a",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "Nine people are killed and a firefighter is injured in a fire at a warehouse in <a href=\"https://en.wikipedia.org/wiki/Surat\">Surat</a>, <a href=\"https://en.wikipedia.org/wiki/Gujarat\">Gujarat</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>.",
+     "id": "2026-12-20-986ade74e49a",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_20&action=history",
+      "title": "Portal:Current events/2026 December 20",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+     },
+     "sources": [
+      {
+       "name": "The Tribune",
+       "url": "https://www.tribuneindia.com/news/india/9-dead-after-fire-breaks-out-at-furniture-warehouse-in-gujarats-surat/"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-20-986ade74e49a",
+   "image": {
+    "link": "https://www.tribuneindia.com/news/india/9-dead-after-fire-breaks-out-at-furniture-warehouse-in-gujarats-surat/",
+    "source": "The Tribune",
+    "url": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTczYTUxZjUwLWZjNWYtMTFmMS04MjUyLTExN2QzZTZmNDUwOC5qcGc="
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-20T21:44:14Z",
+   "title": "Nine people are killed and a firefighter is injured in a fire at a warehouse in Surat, Gujarat, India."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-20-1031edbf5f6c",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "Three people are killed and nine others are injured in a three car collision on <a href=\"https://en.wikipedia.org/wiki/Autostrada_A4_(Italy)\">Autostrada A4</a> near <a href=\"https://en.wikipedia.org/wiki/Brescia\">Brescia</a>, <a href=\"https://en.wikipedia.org/wiki/Lombardy\">Lombardy</a>, <a href=\"https://en.wikipedia.org/wiki/Italy\">Italy</a>.",
+     "id": "2026-12-20-1031edbf5f6c",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_20&action=history",
+      "title": "Portal:Current events/2026 December 20",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+     },
+     "sources": [
+      {
+       "name": "La Repubblica",
+       "url": "https://milano.repubblica.it/en/news/2026/12/20/news/brescia_van_crashes_into_stationary_lorry_on_the_a4_three_dead_and_nine_injured-425812360/"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-20-1031edbf5f6c",
+   "image": {
+    "link": "https://milano.repubblica.it/en/news/2026/12/20/news/brescia_van_crashes_into_stationary_lorry_on_the_a4_three_dead_and_nine_injured-425812360/",
+    "source": "La Repubblica",
+    "url": "https://www.repstatic.it/content/localirep/img/rep-milano/2026/12/20/122616598-ae56b8f6-f56e-4998-99e8-86ac95848611.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-20T21:44:14Z",
+   "title": "Three people are killed and nine others are injured in a three car collision on Autostrada A4 near Brescia, Lombardy, Italy."
+  },
+  {
+   "article": {
+    "extract": "Capital punishment is a legal penalty in Jordan. The country had a moratorium on capital punishment between 2006 and 2014.",
+    "title": "Capital punishment in Jordan",
+    "url": "https://en.wikipedia.org/wiki/Capital_punishment_in_Jordan"
+   },
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-20-230a374d839c",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Jordan\">Jordan</a> executes nine prisoners convicted of terrorism offenses. They include the perpetrator of <a href=\"https://en.wikipedia.org/wiki/2026_Amman_stabbing\">a stabbing</a> at the <a href=\"https://en.wikipedia.org/wiki/Sri_Lankan_embassy\">Sri Lankan embassy</a> in <a href=\"https://en.wikipedia.org/wiki/Amman\">Amman</a> that killed one security officer in November, the three perpetrators of <a href=\"https://en.wikipedia.org/wiki/2026_Karak_church_shooting\">a church shooting</a> in <a href=\"https://en.wikipedia.org/wiki/Hamoud,_Karak\">Hamoud</a> that killed ten people in October, and two perpetrators in <a href=\"https://en.wikipedia.org/wiki/2016_Karak_attack\">a 2016 attack</a> in <a href=\"https://en.wikipedia.org/wiki/Al-Karak\">Al-Karak</a> that killed ten.",
+     "id": "2026-12-20-230a374d839c",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_20&action=history",
+      "title": "Portal:Current events/2026 December 20",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+     },
+     "sources": [
+      {
+       "name": "Asharq Al-Awsat",
+       "url": "https://english.aawsat.com/arab-world/5354754-jordan-hangs-nine-convicted-terrorism-offenses"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Capital punishment in Jordan",
+       "links": [
+        {
+         "label": "Capital punishment in Jordan",
+         "url": "https://en.wikipedia.org/wiki/Capital_punishment_in_Jordan"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Capital_punishment_in_Jordan"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-20-230a374d839c",
+   "image": {
+    "link": "https://english.aawsat.com/arab-world/5354754-jordan-hangs-nine-convicted-terrorism-offenses",
+    "source": "Asharq Al-Awsat",
+    "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918726.jpeg.webp?VersionId=3xDIcd2iCpfCsp1X6NbgR4nLyAHxGiHS"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-20T21:44:14Z",
+   "title": "Capital punishment in Jordan: Jordan executes nine prisoners convicted of terrorism offenses."
   },
   {
    "article": {
@@ -201,6 +472,202 @@
    "headlines": [
     {
      "category": "Armed conflicts and attacks",
+     "html": "Four <a href=\"https://en.wikipedia.org/wiki/Pakistanis_in_Iran\">Pakistani</a> nationals are killed and two others are injured in an attack in <a href=\"https://en.wikipedia.org/wiki/Darkas\">Darkas</a>, <a href=\"https://en.wikipedia.org/wiki/Sistan_and_Baluchestan_province\">Sistan and Baluchestan province</a>, Iran.",
+     "id": "2026-12-19-b5f87465a63e",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_19&action=history",
+      "title": "Portal:Current events/2026 December 19",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
+     },
+     "sources": [
+      {
+       "name": "Dawn",
+       "url": "https://www.dawn.com/news/2052591"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Insurgency in Sistan and Balochistan",
+       "links": [
+        {
+         "label": "Insurgency in Sistan and Balochistan",
+         "url": "https://en.wikipedia.org/wiki/Insurgency_in_Sistan_and_Balochistan"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Insurgency_in_Sistan_and_Balochistan"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-19-b5f87465a63e",
+   "image": {
+    "link": "https://www.dawn.com/news/2052591",
+    "source": "Dawn",
+    "url": "https://i.dawn.com/large/2026/05/03193302cf54476.webp"
+   },
+   "more_articles": [
+    {
+     "extract": "The insurgency in Sistan and Balochistan is an ongoing conflict in the Sistan and Balochistan province of Iran, undertaken by several Baloch nationalist and Sunni jihadist militant organizations. These groups have been designated as terrorist organizations by the Iranian government.",
+     "location": "Sistan and Balochistan province, Iran",
+     "title": "Insurgency in Sistan and Balochistan",
+     "url": "https://en.wikipedia.org/wiki/Insurgency_in_Sistan_and_Balochistan"
+    }
+   ],
+   "pub_date": "2026-12-19T00:00:00Z",
+   "title": "Insurgency in Sistan and Balochistan: Four Pakistani nationals are killed and two others are injured in an attack in Darkas, Sistan and Baluchestan province, Iran."
+  },
+  {
+   "article": {
+    "extract": "This article includes information on actions described as terrorist acts in the Federal Republic of Yugoslavia (FRY, 1992–2003), Serbia and Montenegro (2003–2006) and Serbia (2006-).",
+    "title": "Terrorism in Serbia",
+    "url": "https://en.wikipedia.org/wiki/Terrorism_in_Serbia"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-19-6c3ecba6b63e",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "US intelligence believes Russia's military intelligence service, the <a href=\"https://en.wikipedia.org/wiki/GRU_(Russian_Federation)\">GRU</a>, was behind the deadly explosions at the <a href=\"https://en.wikipedia.org/wiki/Serbia\">Serbian</a> explosives factory in <a href=\"https://en.wikipedia.org/wiki/Bari%C4%8D\">Barič</a> according to a <a href=\"https://en.wikipedia.org/wiki/New_York_Times\">New York Times</a> report.",
+     "id": "2026-12-19-6c3ecba6b63e",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_19&action=history",
+      "title": "Portal:Current events/2026 December 19",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
+     },
+     "sources": [
+      {
+       "name": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html?eafs_enabled=false"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Terrorism in Serbia",
+       "links": [
+        {
+         "label": "Terrorism in Serbia",
+         "url": "https://en.wikipedia.org/wiki/Terrorism_in_Serbia"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Terrorism_in_Serbia"
+      },
+      {
+       "label": "2026 Barič explosions",
+       "links": [
+        {
+         "label": "2026 Barič explosions",
+         "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-19-6c3ecba6b63e",
+   "image": {
+    "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html?eafs_enabled=false",
+    "source": "The New York Times",
+    "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg"
+   },
+   "more_articles": [
+    {
+     "extract": "On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, part of suburban Belgrade, Serbia. The plant mainly recycled high explosive material removed from old munitions.",
+     "location": "Barič, Belgrade, Serbia; 44°39′25″N 20°15′43″E﻿ / ﻿44.65694°N 20.26194°E",
+     "map": {
+      "height": 200,
+      "url": "https://maps.wikimedia.org/img/osm-intl,10,44.656944444444,20.261944444444,270x200.png?lang=en&domain=en.wikipedia.org&title=2026_Bari%C4%8D_explosions&groups=_347cc463ff3f685ea32359e11d19bf4ccf5c92be&parser=legacy",
+      "url2x": "https://maps.wikimedia.org/img/osm-intl,10,44.656944444444,20.261944444444,270x200@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Bari%C4%8D_explosions&groups=_347cc463ff3f685ea32359e11d19bf4ccf5c92be&parser=legacy",
+      "width": 270
+     },
+     "title": "2026 Barič explosions",
+     "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"
+    }
+   ],
+   "pub_date": "2026-12-19T00:00:00Z",
+   "title": "2026 Barič explosions: US intelligence believes Russia's military intelligence service, the GRU, was behind the deadly explosions at the Serbian explosives factory in Barič according to a New York Times report."
+  },
+  {
+   "article": {
+    "extract": "On 13 December 2026, around 19:30 IST, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India, owned by Eastern Coalfields Limited, though run by Innovative Mining Project Pvt Ltd under a licencing deal with ECL over the past two years. An estimated 250 workers were present at the site during the blast.",
+    "location": "Kulti, West Bengal, India",
+    "title": "2026 Kulti coal mine disaster",
+    "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+   },
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-19-3a10d8264cce",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "The death toll from the explosion in a coal mine in <a href=\"https://en.wikipedia.org/wiki/Asansol\">Asansol</a>, <a href=\"https://en.wikipedia.org/wiki/West_Bengal\">West Bengal</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>, rises to 50, while around eight others are ‌missing. <a href=\"https://en.wikipedia.org/wiki/Chief_Minister_of_West_Bengal\">State chief minister</a> <a href=\"https://en.wikipedia.org/wiki/Suvendu_Adhikari\">Suvendu Adhikari</a> announces that six of ten individuals accused, including the managing director of the private company operating the mine, have been arrested.",
+     "id": "2026-12-19-3a10d8264cce",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_19&action=history",
+      "title": "Portal:Current events/2026 December 19",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/india/hopes-fade-survivors-india-coal-mine-blast-with-42-dead-2026-12-19/"
+      },
+      {
+       "name": "The Times of India",
+       "url": "https://timesofindia.indiatimes.com/india/missing-cctv-registers-found-cm-suvendu-adhikari-gives-update-as-6-held-in-chinakuri-blast-34-of-42-bodies-out/amp_articleshow/136879282.cms"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Kulti coal mine disaster",
+       "links": [
+        {
+         "label": "2026 Kulti coal mine disaster",
+         "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-19-3a10d8264cce",
+   "image": {
+    "link": "https://timesofindia.indiatimes.com/india/missing-cctv-registers-found-cm-suvendu-adhikari-gives-update-as-6-held-in-chinakuri-blast-34-of-42-bodies-out/amp_articleshow/136879282.cms",
+    "source": "The Times of India",
+    "url": "https://static.toiimg.com/thumb/msid-136879358,width-1280,height-720,imgsize-53328,resizemode-4,overlay-toi_sw,pt-32,y_pad-600/photo.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-19T00:00:00Z",
+   "title": "2026 Kulti coal mine disaster: The death toll from the explosion in a coal mine in Asansol, West Bengal, India, rises to 50, while around eight others are ‌missing."
+  },
+  {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-19-c7db64a1bb93",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
      "html": "<a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> attacks result in the deaths of eight <a href=\"https://en.wikipedia.org/wiki/Palestinians\">Palestinians</a>, including a girl and a man who died from wounds sustained the previous night, and three killed in an Israeli strike on a police station in <a href=\"https://en.wikipedia.org/wiki/Khan_Younis\">Khan Younis</a>.",
      "id": "2026-12-19-c7db64a1bb93",
      "page": {
@@ -244,9 +711,9 @@
    ],
    "id": "2026-12-19-c7db64a1bb93",
    "image": {
-    "link": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386",
-    "source": "AFP via Anadolu Agency",
-    "url": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_98a4ab972146aebfa9fa79bd7d439146.jpg"
+    "link": "https://www.dawn.com/news/2052591",
+    "source": "Dawn",
+    "url": "https://i.dawn.com/large/2026/05/03193302cf54476.webp"
    },
    "more_articles": [
     {
@@ -418,9 +885,9 @@
    ],
    "id": "2026-12-19-bcf5de04e091",
    "image": {
-    "link": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386",
-    "source": "AFP via Anadolu Agency",
-    "url": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_98a4ab972146aebfa9fa79bd7d439146.jpg"
+    "link": "https://www.dawn.com/news/2052591",
+    "source": "Dawn",
+    "url": "https://i.dawn.com/large/2026/05/03193302cf54476.webp"
    },
    "more_articles": [
     {
@@ -496,7 +963,7 @@
   },
   {
    "article": {
-    "extract": "Since December 2026, there are a series of ongoing right-wing demonstrations against the thirty-eighth government of Israel led by Gadi Eisenkot.",
+    "extract": "Since December 2026, there have been a series of ongoing right-wing demonstrations against the thirty-eighth government of Israel, whose prime minister is Gadi Eisenkot.",
     "title": "Protests against Gadi Eisenkot",
     "url": "https://en.wikipedia.org/wiki/Protests_against_Gadi_Eisenkot"
    },
@@ -650,7 +1117,7 @@
   },
   {
    "article": {
-    "extract": "On December 4, 2024, Brian Thompson, the CEO of the American health insurance company UnitedHealthcare, was shot and killed by 26-year-old Luigi Mangione outside the New York Hilton Midtown in Manhattan, New York City, where Thompson was heading to attend an investors' meeting. The perpetrator, initially described as a white man wearing a mask, fled the scene.",
+    "extract": "On December 4, 2024, Brian Thompson, the CEO of the American health insurance company UnitedHealthcare, was shot and killed by 26-year-old Luigi Mangione outside the New York Hilton Midtown in Manhattan, New York City, where Thompson was heading to attend an investors' meeting. Mangione, initially described as a white man wearing a mask, fled the scene.",
     "location": "40°45′46.2″N 73°58′47.1″W﻿ / ﻿40.762833°N 73.979750°W; Outside the New York Hilton Midtown in Midtown Manhattan, New York City, U.S.",
     "map": {
      "height": 200,
@@ -1498,7 +1965,7 @@
   },
   {
    "article": {
-    "extract": "Sara Duterte, the 15th vice president of the Philippines, was convicted via impeachment by the Senate on December 17, 2026. She is the first vice president of the country to be impeached, the first to be impeached twice, and second impeached to be convicted.",
+    "extract": "Sara Duterte, the 15th vice president of the Philippines, was convicted via impeachment by the Senate on December 17, 2026. She is the first vice president of the country to be impeached, the first Philippine public official to be impeached twice, and second impeached to be convicted.",
     "title": "Impeachment trial of Sara Duterte",
     "url": "https://en.wikipedia.org/wiki/Impeachment_trial_of_Sara_Duterte"
    },
@@ -2417,7 +2884,7 @@
    },
    "more_articles": [
     {
-     "extract": "On 17 December 2026, Andy Burnham, the Prime Minister of the United Kingdom, proposed replacing the House of Lords of the United Kingdom with a chamber which he said would be more \"representative\" of the nations and regions of the United Kingdom.",
+     "extract": "On 17 December 2026, Andy Burnham, the prime minister of the United Kingdom from the Labour Party, proposed replacing the House of Lords of the United Kingdom with a chamber which he said would be more \"representative\" of the nations and regions of the United Kingdom. The House of Lords is the upper house of the Parliament of the United Kingdom.",
      "title": "Proposed replacement of the House of Lords",
      "url": "https://en.wikipedia.org/wiki/Proposed_replacement_of_the_House_of_Lords"
     }
@@ -50736,5 +51203,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-20T12:32:39Z"
+ "updated": "2026-12-20T21:44:14Z"
 }
