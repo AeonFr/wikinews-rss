@@ -29,6 +29,16 @@
    },
    "via": "fallback"
   },
+  "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386": {
+   "checked": "2026-12-20T12:32:39Z",
+   "preview": {
+    "description": "Israeli violations have killed nearly 1,800 Palestinians, injured 6,490 others since ceasefire took effect in October 2025 | Anadolu",
+    "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_98a4ab972146aebfa9fa79bd7d439146.jpg",
+    "site": "Anadolu Ajansı",
+    "title": "Israeli attacks kill 9 Palestinians, including girl, injure several others in Gaza"
+   },
+   "via": "fallback"
+  },
   "https://aa.com.tr/en/world/floods-in-argentina-kill-2-displace-over-2-000-amid-el-nino/4099759": {
    "checked": "2026-12-12T13:16:48Z",
    "preview": {
@@ -777,6 +787,14 @@
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
+  "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9": {
+   "checked": "2026-12-20T12:32:39Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-20T12:32:39Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
   "https://apnews.com/article/jordan-gunmen-greek-orthodox-church-deaths-karak-19599ce75b9ab6749a1e1bf2ff66f2ab": {
    "checked": "2026-11-24T17:54:20Z",
    "error": "HTTP 403",
@@ -895,9 +913,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/mozambique-cholera-outbreak-water-food-2ae0262826374c7fb162fb4352fda1e0": {
-   "checked": "2026-12-19T12:26:53Z",
+   "checked": "2026-12-20T12:32:39Z",
    "error": "HTTP 403",
-   "fails": 1,
+   "fails": 2,
    "fallback_checked": "2026-12-19T12:26:53Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -1550,10 +1568,18 @@
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
-  "https://apnews.com/article/unifil-peacekeeping-force-lebanon-humanitarian-israel-border-762e1fe6b3b99f9b93eb2a7f7686ba4a": {
-   "checked": "2026-12-19T12:26:53Z",
+  "https://apnews.com/article/un-secretary-general-caretaker-guterres-cb05abe0f85a96b4f96c03bd8e9c9361": {
+   "checked": "2026-12-20T12:32:39Z",
    "error": "HTTP 403",
    "fails": 1,
+   "fallback_checked": "2026-12-20T12:32:39Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
+  "https://apnews.com/article/unifil-peacekeeping-force-lebanon-humanitarian-israel-border-762e1fe6b3b99f9b93eb2a7f7686ba4a": {
+   "checked": "2026-12-20T12:32:39Z",
+   "error": "HTTP 403",
+   "fails": 2,
    "fallback_checked": "2026-12-19T12:26:53Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -2264,6 +2290,14 @@
     "description": "At least 19 killed in building collapse in eastern DR Congo-",
     "title": "At least 19 killed in building collapse in eastern DR Congo"
    }
+  },
+  "https://english.news.cn/20261218/a04744a70dad4462b8a4c9bb96398468/c.html": {
+   "checked": "2026-12-20T12:32:39Z",
+   "preview": {
+    "description": "18 killed in road accident in Ghana-",
+    "title": "18 killed in road accident in Ghana"
+   },
+   "via": "fallback"
   },
   "https://english.news.cn/africa/20261113/75a689cf03b845409fd909fec59f84ba/c.html": {
    "checked": "2026-11-19T19:33:46Z",
@@ -4768,6 +4802,24 @@
     "title": "Death toll from mudslide in Peruvian Andes rises to 21"
    }
   },
+  "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations": {
+   "checked": "2026-12-20T12:32:39Z",
+   "preview": {
+    "description": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T083615Z_1287303194_RC2UAPAA9XCU_RTRMADP_3_IRAN-CRISIS-YEMEN-AIRSTRIKES-1797702058.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Houthis claim strikes on Saudi power stations, urge port evacuations"
+   }
+  },
+  "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter": {
+   "checked": "2026-12-20T12:32:39Z",
+   "preview": {
+    "description": "People in besieged Gaza struggle as winter cold causes rising child fatalities, limited aid reaches displaced families.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b263847-1797666887.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Israeli strikes on Gaza kill 11 people, including mother and daughter"
+   }
+  },
   "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement": {
    "checked": "2026-12-03T07:43:13Z",
    "preview": {
@@ -6710,6 +6762,15 @@
     "title": "Former French president Sarkozy loses appeal against conspiracy conviction, will go to top court"
    }
   },
+  "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students": {
+   "checked": "2026-12-20T12:32:39Z",
+   "preview": {
+    "description": "Some 70,000 police officers deployed across France on Saturday for a new round of protests amid fears of unrest that could rival that seen on October 17, the most violent single day since demonstrations…",
+    "image": "https://s.france24.com/media/display/2a695d2c-fbc1-11f1-b5d9-dda51d11c6f2/w:1280/p:16x9/AP26353547404286.jpg",
+    "site": "France 24",
+    "title": "Some 73,000 protest across France in defiance of heavy police presence"
+   }
+  },
   "https://www.france24.com/en/live-news/20261022-canada-opens-free-trade-talks-with-turkey": {
    "checked": "2026-11-21T23:26:18Z",
    "preview": {
@@ -7266,6 +7327,15 @@
     "image": "https://s.france24.com/media/display/fe0b1474-fb74-11f1-9bb4-93f4f5b28d02/w:1280/p:16x9/17eecf206c670912b76eb3c7db50976c884ad9b8.jpg",
     "site": "France 24",
     "title": "Uganda ex-army chief's arrest exposes succession tensions"
+   }
+  },
+  "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths": {
+   "checked": "2026-12-20T12:32:39Z",
+   "preview": {
+    "description": "Bangladesh deployed thousands of security personnel Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile.",
+    "image": "https://s.france24.com/media/display/78edffca-fc43-11f1-9e85-216aed18483f/w:1280/p:16x9/4ae7527b1e72a35be3a8dfb70be8a1fc07faed84.jpg",
+    "site": "France 24",
+    "title": "Bangladesh deploys security personnel after protest deaths"
    }
   },
   "https://www.france24.com/en/middle-east/20261026-iran-talks-mecca-pact-nations-war": {
@@ -8327,14 +8397,14 @@
    "fails": 3
   },
   "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/": {
-   "checked": "2026-12-18T22:08:17Z",
+   "checked": "2026-12-20T12:32:39Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/legal/government/us-designates-maniac-murder-cult-terrorist-organization-2026-12-18/": {
-   "checked": "2026-12-18T22:08:17Z",
+   "checked": "2026-12-20T12:32:39Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/legal/government/us-soldier-convicted-trial-over-polymarket-bets-maduros-ouster-2026-12-18/": {
    "checked": "2026-12-19T21:27:10Z",
@@ -8621,6 +8691,11 @@
    "error": "disallowed by robots.txt",
    "fails": 3
   },
+  "https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/": {
+   "checked": "2026-12-20T12:32:39Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
+  },
   "https://www.reuters.com/world/asia-pacific/german-military-bans-commercially-available-chinese-drones-spiegel-reports-2026-11-10/": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "disallowed by robots.txt",
@@ -8652,9 +8727,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/asia-pacific/iran-investigates-shooting-that-killed-four-friday-prayers-2026-12-18/": {
-   "checked": "2026-12-19T12:26:53Z",
+   "checked": "2026-12-20T12:32:39Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/asia-pacific/iranian-strait-authority-says-sinokor-vessels-will-face-legal-action-2026-10-27/": {
    "checked": "2026-11-23T18:24:10Z",
@@ -8746,6 +8821,11 @@
    "error": "disallowed by robots.txt",
    "fails": 3
   },
+  "https://www.reuters.com/world/china/un-pick-caretaker-chief-after-no-deal-secretary-general-diplomat-says-2026-12-18/": {
+   "checked": "2026-12-20T12:32:39Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
+  },
   "https://www.reuters.com/world/europe/activists-breach-microsoft-data-centre-construction-site-protests-spread-europe-2026-11-06/": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "disallowed by robots.txt",
@@ -8755,6 +8835,11 @@
    "checked": "2026-12-06T15:46:45Z",
    "error": "disallowed by robots.txt",
    "fails": 3
+  },
+  "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/": {
+   "checked": "2026-12-20T12:32:39Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
   },
   "https://www.reuters.com/world/europe/melania-trump-secures-oleshky-ceasefire-between-russia-ukraine-white-house-says-2026-10-23/": {
    "checked": "2026-11-24T17:54:20Z",
@@ -8802,9 +8887,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/four-dead-32-survivors-migrant-shipwreck-off-italys-lampedusa-ansa-says-2026-12-18/": {
-   "checked": "2026-12-18T22:08:17Z",
+   "checked": "2026-12-20T12:32:39Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/frances-le-pen-launches-presidential-bid-protests-rattle-nation-2026-10-25/": {
    "checked": "2026-11-23T18:24:10Z",
@@ -8950,6 +9035,11 @@
    "checked": "2026-11-22T10:14:34Z",
    "error": "disallowed by robots.txt",
    "fails": 3
+  },
+  "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/": {
+   "checked": "2026-12-20T12:32:39Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
   },
   "https://www.reuters.com/world/moldovas-pro-russian-gagauzia-region-elects-new-leader-2026-11-29/": {
    "checked": "2026-12-03T07:43:13Z",
@@ -9559,6 +9649,15 @@
     "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/17/gopalganj_mp_fire.jpg",
     "site": "The Business Standard",
     "title": "BNP MP Zilany's house set on fire in Gopalganj"
+   }
+  },
+  "https://www.tbsnews.net/bangladesh/death-toll-rises-7-al-activists-law-enforcers-clash-gopalganj-madaripur-1637221": {
+   "checked": "2026-12-20T12:32:39Z",
+   "preview": {
+    "description": "Most of the injured suffered gunshot wounds, with 30 sent to Dhaka for advanced treatment; Awami League activists also block roads in Shariatpur's Zajira.",
+    "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/20/p1_madaripur-clash-191226-02_1.jpg",
+    "site": "The Business Standard",
+    "title": "Death toll rises to 7 as AL activists, law enforcers clash in Gopalganj, Madaripur"
    }
   },
   "https://www.tbsnews.net/bangladesh/fire-breaks-out-al-hamra-shopping-city-sylhets-zindabazar-11-firefighting-units-deployed": {
@@ -10571,6 +10670,15 @@
     "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/03/26/H1lVLipMsbe/H1lVLipMsbe_0_313_3000_1688_0_large.jpg",
     "site": "ynetglobal",
     "title": "Israeli artillery fire accidentally kills 3 Nepalese UN peacekeepers, wounds 8 in Syria"
+   }
+  },
+  "https://www.ynetnews.com/article/r1m3z2ezql": {
+   "checked": "2026-12-20T12:32:39Z",
+   "preview": {
+    "description": "Tens of thousands rallied against Eisenkot's government before violent clashes erupted; rioters hurled rocks at police, set fires and damaged vehicles, while a ynet photographer was hospitalized; 45 arrested as highway reopens after six hours",
+    "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/rJPg89NZml/rJPg89NZml_0_312_3000_1689_0_large.jpg",
+    "site": "ynetglobal",
+    "title": "Chaos in Tel Aviv: Police car torched, 43 officers injured as anti-government protests turn violent"
    }
   },
   "https://www.ynetnews.com/article/s1l00peuhgl": {

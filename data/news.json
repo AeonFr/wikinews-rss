@@ -7,6 +7,120 @@
  "stories": [
   {
    "article": {
+    "extract": "This article includes information on actions described as terrorist acts in the Federal Republic of Yugoslavia (FRY, 1992–2003), Serbia and Montenegro (2003–2006) and Serbia (2006-).",
+    "title": "Terrorism in Serbia",
+    "url": "https://en.wikipedia.org/wiki/Terrorism_in_Serbia"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-20-7d6e0aa90bd8",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "US intelligence believes Russia's military intelligence service, the [[GRU] was behind the deadly explosions the Serbian explosives factory, according to a New York Times report.",
+     "id": "2026-12-20-7d6e0aa90bd8",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_20&action=history",
+      "title": "Portal:Current events/2026 December 20",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+     },
+     "sources": [],
+     "topics": [
+      {
+       "label": "Terrorism in Serbia",
+       "links": [
+        {
+         "label": "Terrorism in Serbia",
+         "url": "https://en.wikipedia.org/wiki/Terrorism_in_Serbia"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Terrorism_in_Serbia"
+      },
+      {
+       "label": "2026 Barič explosions",
+       "links": [
+        {
+         "label": "2026 Barič explosions",
+         "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-20-7d6e0aa90bd8",
+   "more_articles": [
+    {
+     "extract": "On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, part of suburban Belgrade, Serbia. The plant mainly recycled high explosive material removed from old munitions.",
+     "location": "Barič, Belgrade, Serbia; 44°39′25″N 20°15′43″E﻿ / ﻿44.65694°N 20.26194°E",
+     "map": {
+      "height": 200,
+      "url": "https://maps.wikimedia.org/img/osm-intl,10,44.656944444444,20.261944444444,270x200.png?lang=en&domain=en.wikipedia.org&title=2026_Bari%C4%8D_explosions&groups=_347cc463ff3f685ea32359e11d19bf4ccf5c92be&parser=legacy",
+      "url2x": "https://maps.wikimedia.org/img/osm-intl,10,44.656944444444,20.261944444444,270x200@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Bari%C4%8D_explosions&groups=_347cc463ff3f685ea32359e11d19bf4ccf5c92be&parser=legacy",
+      "width": 270
+     },
+     "title": "2026 Barič explosions",
+     "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"
+    }
+   ],
+   "pub_date": "2026-12-20T12:32:39Z",
+   "title": "2026 Barič explosions: US intelligence believes Russia's military intelligence service, the [[GRU] was behind the deadly explosions the Serbian explosives factory, according to a New York Times report."
+  },
+  {
+   "article": {
+    "extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
+    "location": "Bangladesh",
+    "title": "2026 Bangladesh political violence",
+    "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-20-84c8c748936d",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Border_Guard_Bangladesh\">Border Guard</a> <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a> deploys 132 <a href=\"https://en.wikipedia.org/wiki/Platoon\">platoons</a> across nine <a href=\"https://en.wikipedia.org/wiki/Districts_of_Bangladesh\">districts</a> amid deadly protests supporting former <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Bangladesh\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Sheikh_Hasina\">Sheikh Hasina</a>'s planned return from <a href=\"https://en.wikipedia.org/wiki/India\">India</a>.",
+     "id": "2026-12-20-84c8c748936d",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_20&action=history",
+      "title": "Portal:Current events/2026 December 20",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+     },
+     "sources": [
+      {
+       "name": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Bangladesh political violence",
+       "links": [
+        {
+         "label": "2026 Bangladesh political violence",
+         "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-20-84c8c748936d",
+   "image": {
+    "link": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths",
+    "source": "AFP via France 24",
+    "url": "https://s.france24.com/media/display/78edffca-fc43-11f1-9e85-216aed18483f/w:1280/p:16x9/4ae7527b1e72a35be3a8dfb70be8a1fc07faed84.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-20T12:32:39Z",
+   "title": "2026 Bangladesh political violence: Border Guard Bangladesh deploys 132 platoons across nine districts amid deadly protests supporting former prime minister Sheikh Hasina's planned return from India."
+  },
+  {
+   "article": {
     "extract": "On 24 February 2022, Russia invaded Ukraine, starting the largest and deadliest war in Europe since World War II, in a major escalation of the existing war between the two countries that began when Russia attacked Ukraine in 2014. The fighting has caused hundreds of thousands of military casualties and tens of thousands of Ukrainian civilian casualties.",
     "location": "Ukraine, Russia, Black Sea",
     "title": "Russo-Ukrainian war (2022–present)",
@@ -75,6 +189,422 @@
   },
   {
    "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-19-c7db64a1bb93",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> attacks result in the deaths of eight <a href=\"https://en.wikipedia.org/wiki/Palestinians\">Palestinians</a>, including a girl and a man who died from wounds sustained the previous night, and three killed in an Israeli strike on a police station in <a href=\"https://en.wikipedia.org/wiki/Khan_Younis\">Khan Younis</a>.",
+     "id": "2026-12-19-c7db64a1bb93",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_19&action=history",
+      "title": "Portal:Current events/2026 December 19",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
+     },
+     "sources": [
+      {
+       "name": "AFP via Anadolu Agency",
+       "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Gaza war",
+       "links": [
+        {
+         "label": "Gaza war",
+         "url": "https://en.wikipedia.org/wiki/Gaza_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Gaza_war"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-19-c7db64a1bb93",
+   "image": {
+    "link": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386",
+    "source": "AFP via Anadolu Agency",
+    "url": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_98a4ab972146aebfa9fa79bd7d439146.jpg"
+   },
+   "more_articles": [
+    {
+     "extract": "The Gaza war is an armed conflict in the Gaza Strip and Israel, fought as part of the unresolved Israeli–Palestinian and Gaza–Israel conflicts. The war began on 7 October 2023, when Palestinian militant group Hamas led an attack on Israel, in which 1,195 Israelis and foreign nationals were killed and 251 were taken hostage.",
+     "location": "Gaza Strip and Israel",
+     "title": "Gaza war",
+     "url": "https://en.wikipedia.org/wiki/Gaza_war"
+    }
+   ],
+   "pub_date": "2026-12-19T00:00:00Z",
+   "title": "Gaza war: Israeli attacks result in the deaths of eight Palestinians, including a girl and a man who died from wounds sustained the previous night, and three killed in an Israeli strike on a police station in…"
+  },
+  {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-19-c7db64a1bb93",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Saudi_Arabia\">Saudi Arabia</a> \"takes action\" against three vessels in <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemeni</a> waters that it accused of smuggling arms to the Houthis.",
+     "id": "2026-12-19-582c7dd6c6d0",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_19&action=history",
+      "title": "Portal:Current events/2026 December 19",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Yemeni civil war",
+       "links": [
+        {
+         "label": "Yemeni civil war",
+         "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+      },
+      {
+       "label": "Houthi–Saudi conflict",
+       "links": [
+        {
+         "label": "Houthi–Saudi conflict",
+         "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+      }
+     ]
+    },
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Seven people are killed and 20 are wounded by <a href=\"https://en.wikipedia.org/wiki/Saudi-led_intervention_in_the_Yemeni_civil_war\">Saudi airstrikes</a> in <a href=\"https://en.wikipedia.org/wiki/Sanaa\">Sanaa</a>, <a href=\"https://en.wikipedia.org/wiki/Houthi-controlled_territory_of_Yemen\">Houthi-controlled Yemen</a>.",
+     "id": "2026-12-19-dc3343920035",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_19&action=history",
+      "title": "Portal:Current events/2026 December 19",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Yemeni civil war",
+       "links": [
+        {
+         "label": "Yemeni civil war",
+         "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+      },
+      {
+       "label": "Houthi–Saudi conflict",
+       "links": [
+        {
+         "label": "Houthi–Saudi conflict",
+         "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+      }
+     ]
+    },
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthis</a> attack three power stations in the <a href=\"https://en.wikipedia.org/wiki/Jazan_Province\">Jazan Province</a>, <a href=\"https://en.wikipedia.org/wiki/Saudi_Arabia\">Saudi Arabia</a>, including at <a href=\"https://en.wikipedia.org/wiki/Al_Madaya\">Al Madaya</a>.",
+     "id": "2026-12-19-bcf5de04e091",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_19&action=history",
+      "title": "Portal:Current events/2026 December 19",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Yemeni civil war",
+       "links": [
+        {
+         "label": "Yemeni civil war",
+         "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+      },
+      {
+       "label": "Houthi–Saudi conflict",
+       "links": [
+        {
+         "label": "Houthi–Saudi conflict",
+         "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-19-bcf5de04e091",
+   "image": {
+    "link": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386",
+    "source": "AFP via Anadolu Agency",
+    "url": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_98a4ab972146aebfa9fa79bd7d439146.jpg"
+   },
+   "more_articles": [
+    {
+     "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council and the Mahdi al-Mashat-led Houthi Supreme Political Council, along with their respective supporters and allies. Both sides claim to constitute the official government of Yemen while the Presidential Leadership Council is recognized by the United Nations as the official government.",
+     "location": "Yemen and Saudi Arabia",
+     "title": "Yemeni civil war (2014–present)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+    },
+    {
+     "extract": "The Houthi–Saudi conflict is an ongoing armed conflict involving the Armed Forces of Saudi Arabia and Houthi forces in Yemen and along the Saudi–Yemeni border, including parts of Asir, Jazan, and Najran in Saudi Arabia and Saada, Al-Jawf, and Hajjah in Yemen. The conflict began following the Saudi-led intervention in Yemen in 2015.",
+     "location": "Yemen and Saudi Arabia",
+     "title": "Houthi–Saudi conflict",
+     "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+    }
+   ],
+   "pub_date": "2026-12-19T00:00:00Z",
+   "title": "Houthi–Saudi conflict: Saudi Arabia \"takes action\" against three vessels in Yemeni waters that it accused of smuggling arms to the Houthis. / Seven people are killed and 20 are wounded by Saudi airstrikes in Sanaa, Houthi-controlled Yemen. / The Houthis attack three power stations in the Jazan Province, Saudi Arabia, including at Al Madaya."
+  },
+  {
+   "article": {
+    "extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
+    "location": "Bangladesh",
+    "title": "2026 Bangladesh political violence",
+    "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-19-990843ef1d90",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "At least seven people are killed and at least 62 others are injured in clashes between <a href=\"https://en.wikipedia.org/wiki/Awami_League\">Awami League</a> supporters and security forces in <a href=\"https://en.wikipedia.org/wiki/Muksudpur_Upazila\">Muksudpur Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Gopalganj_District,_Bangladesh\">Gopalganj District</a>, and <a href=\"https://en.wikipedia.org/wiki/Rajoir_Upazila\">Rajoir Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Madaripur_District\">Madaripur District</a>, <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a>.",
+     "id": "2026-12-19-990843ef1d90",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_19&action=history",
+      "title": "Portal:Current events/2026 December 19",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
+     },
+     "sources": [
+      {
+       "name": "The Business Standard",
+       "url": "https://www.tbsnews.net/bangladesh/death-toll-rises-7-al-activists-law-enforcers-clash-gopalganj-madaripur-1637221"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Bangladesh political violence",
+       "links": [
+        {
+         "label": "2026 Bangladesh political violence",
+         "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-19-990843ef1d90",
+   "image": {
+    "link": "https://www.tbsnews.net/bangladesh/death-toll-rises-7-al-activists-law-enforcers-clash-gopalganj-madaripur-1637221",
+    "source": "The Business Standard",
+    "url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/20/p1_madaripur-clash-191226-02_1.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-19T00:00:00Z",
+   "title": "2026 Bangladesh political violence: At least seven people are killed and at least 62 others are injured in clashes between Awami League supporters and security forces in Muksudpur Upazila, Gopalganj District, and Rajoir Upazila…"
+  },
+  {
+   "article": {
+    "extract": "Since December 2026, there are a series of ongoing right-wing demonstrations against the thirty-eighth government of Israel led by Gadi Eisenkot.",
+    "title": "Protests against Gadi Eisenkot",
+    "url": "https://en.wikipedia.org/wiki/Protests_against_Gadi_Eisenkot"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-19-dae3ac595f4f",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "At least 43 <a href=\"https://en.wikipedia.org/wiki/Israel_Police\">police</a> officers and 24 protesters are injured as thousands of supporters of former Prime Minister <a href=\"https://en.wikipedia.org/wiki/Benjamin_Netanyahu\">Benjamin Netanyahu</a> clash with police in <a href=\"https://en.wikipedia.org/wiki/Tel_Aviv\">Tel Aviv</a>, <a href=\"https://en.wikipedia.org/wiki/Israel\">Israel</a>, blocking the <a href=\"https://en.wikipedia.org/wiki/Ayalon_Highway\">Ayalon Highway</a>, <a href=\"https://en.wikipedia.org/wiki/Arson\">setting fire</a> to a police vehicle, and <a href=\"https://en.wikipedia.org/wiki/Stone_throwing\">throwing rocks</a> and <a href=\"https://en.wikipedia.org/wiki/Pyrotechnics\">pyrotechnics</a> during protests against the <a href=\"https://en.wikipedia.org/wiki/Thirty-eighth_government_of_Israel\">new government</a> of Prime Minister <a href=\"https://en.wikipedia.org/wiki/Gadi_Eisenkot\">Gadi Eisenkot</a>.",
+     "id": "2026-12-19-dae3ac595f4f",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_19&action=history",
+      "title": "Portal:Current events/2026 December 19",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9"
+      },
+      {
+       "name": "Ynet",
+       "url": "https://www.ynetnews.com/article/r1m3z2ezql"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Protests against Gadi Eisenkot",
+       "links": [
+        {
+         "label": "Protests against Gadi Eisenkot",
+         "url": "https://en.wikipedia.org/wiki/Protests_against_Gadi_Eisenkot"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Protests_against_Gadi_Eisenkot"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-19-dae3ac595f4f",
+   "image": {
+    "link": "https://www.ynetnews.com/article/r1m3z2ezql",
+    "source": "Ynet",
+    "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/rJPg89NZml/rJPg89NZml_0_312_3000_1689_0_large.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-19T00:00:00Z",
+   "title": "Protests against Gadi Eisenkot: At least 43 police officers and 24 protesters are injured as thousands of supporters of former Prime Minister Benjamin Netanyahu clash with police in Tel Aviv, Israel, blocking the Ayalon Highway…"
+  },
+  {
+   "article": {
+    "extract": "Since September 2026, demonstrations and protests against poor economic and school conditions by workers and lycée (high school) students have taken place in France. In early October, the protests developed into a nationwide mobilization involving students, teachers, parents, political organizations, the yellow vests and trade unions, with an estimated 575,000–1.57 million people participating nationwide.",
+    "location": "France",
+    "title": "2026 French civil unrest",
+    "url": "https://en.wikipedia.org/wiki/2026_French_civil_unrest"
+   },
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-19-b1a2c40a9d31",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/France\">French</a> <a href=\"https://en.wikipedia.org/wiki/Minister_of_the_Interior_(France)\">interior minister</a> <a href=\"https://en.wikipedia.org/wiki/Laurent_Nu%C3%B1ez\">Laurent Nuñez</a> announces the arrest of 662 people and authorizes the use of <a href=\"https://en.wikipedia.org/wiki/Tear_gas\">tear gas</a> to contain <a href=\"https://en.wikipedia.org/wiki/Cost-of-living_crisis\">cost-of-living protests</a> and riots involving about 73,000 protesters in <a href=\"https://en.wikipedia.org/wiki/Paris\">Paris</a>, and other cities such as <a href=\"https://en.wikipedia.org/wiki/Lyon\">Lyon</a> and <a href=\"https://en.wikipedia.org/wiki/Marseille\">Marseille</a>, amid the deployment of 70,000 security personnel.",
+     "id": "2026-12-19-b1a2c40a9d31",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_19&action=history",
+      "title": "Portal:Current events/2026 December 19",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
+     },
+     "sources": [
+      {
+       "name": "AFP via France 24",
+       "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 French civil unrest",
+       "links": [
+        {
+         "label": "2026 French civil unrest",
+         "url": "https://en.wikipedia.org/wiki/2026_French_civil_unrest"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_French_civil_unrest"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-19-b1a2c40a9d31",
+   "image": {
+    "link": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+    "source": "AFP via France 24",
+    "url": "https://s.france24.com/media/display/2a695d2c-fbc1-11f1-b5d9-dda51d11c6f2/w:1280/p:16x9/AP26353547404286.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-19T00:00:00Z",
+   "title": "2026 French civil unrest: French interior minister Laurent Nuñez announces the arrest of 662 people and authorizes the use of tear gas to contain cost-of-living protests and riots involving about 73,000 protesters in Paris…"
+  },
+  {
+   "article": {
     "extract": "According to the United Nations, human smuggling is defined as \"the procurement, in order to obtain, directly or indirectly, a financial or other material benefit, of the illegal entry of a person into a State Party of which the person is not a national or a permanent resident.\" The terms \"people smuggling\" and \"migrant smuggling\" are often used interchangeably with \"human smuggling\", and follow the same definition provided by the United Nations. Migrant smuggling and human trafficking are distinct offences.",
     "title": "Mediterranean Sea migrant smuggling",
     "url": "https://en.wikipedia.org/wiki/Mediterranean_Sea_migrant_smuggling"
@@ -120,7 +650,7 @@
   },
   {
    "article": {
-    "extract": "== == On December 4, 2024, Brian Thompson, the CEO of the American health insurance company UnitedHealthcare, was murdered by 26-year-old Luigi Mangione outside the New York Hilton Midtown in Manhattan, New York City, where Thompson was heading to attend an investors' meeting. The perpetrator, initially described as a white man wearing a mask, fled the scene.",
+    "extract": "On December 4, 2024, Brian Thompson, the CEO of the American health insurance company UnitedHealthcare, was shot and killed by 26-year-old Luigi Mangione outside the New York Hilton Midtown in Manhattan, New York City, where Thompson was heading to attend an investors' meeting. The perpetrator, initially described as a white man wearing a mask, fled the scene.",
     "location": "40°45′46.2″N 73°58′47.1″W﻿ / ﻿40.762833°N 73.979750°W; Outside the New York Hilton Midtown in Midtown Manhattan, New York City, U.S.",
     "map": {
      "height": 200,
@@ -217,7 +747,7 @@
   },
   {
    "article": {
-    "extract": "On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India. At least 42 workers were killed.",
+    "extract": "On 13 December 2026, around 19:30 IST, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India, owned by Eastern Coalfields Limited, though run by Innovative Mining Project Pvt Ltd under a licencing deal with ECL over the past two years. An estimated 250 workers were present at the site during the blast.",
     "location": "Kulti, West Bengal, India",
     "title": "2026 Kulti coal mine disaster",
     "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
@@ -268,7 +798,7 @@
   },
   {
    "article": {
-    "extract": "Cho Hee-dae (Korean: 조희대; also written \"Jo Hee-de\"; born 6 June 1957) is a South Korean judge who has served as the 17th Chief Justice of the Supreme Court of Korea since his appointment by President Yoon Suk Yeol in December 2023. He was responsible for reading the controversial verdict that overturned the acquittal of Lee Jae-myung regarding his violation of the Public Official Election Act on 1 May 2025.",
+    "extract": "Cho Hee-dae (Korean: 조희대; also written Jo Hee-de; born 6 June 1957) is a South Korean judge who has served as the 17th Chief Justice of the Supreme Court of Korea since his appointment by President Yoon Suk Yeol in December 2023. He was responsible for reading the controversial verdict that overturned the acquittal of Lee Jae-myung regarding his violation of the Public Official Election Act on 1 May 2025.",
     "title": "Cho Hee-dae",
     "url": "https://en.wikipedia.org/wiki/Cho_Hee-dae"
    },
@@ -295,6 +825,55 @@
    "more_articles": [],
    "pub_date": "2026-12-18T12:57:22Z",
    "title": "The National Assembly of South Korea votes to impeach Chief Justice of the Supreme Court Cho Hee-dae for his conduct during the 2024 martial law crisis."
+  },
+  {
+   "article": {
+    "extract": "A United Nations Secretary-General selection is currently being held to choose the next secretary-general of the United Nations. The current secretary-general, António Guterres of Portugal, will complete his second five-year term on 31 December 2026.",
+    "title": "2026 United Nations Secretary-General selection",
+    "url": "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection"
+   },
+   "categories": [
+    "Politics and elections"
+   ],
+   "group": "2026-12-18-87c74cdd1a54",
+   "headlines": [
+    {
+     "category": "Politics and elections",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/United_Nations\">United Nations</a> <a href=\"https://en.wikipedia.org/wiki/United_Nations_Security_Council\">Security Council</a> agrees to begin a process to select a caretaker <a href=\"https://en.wikipedia.org/wiki/Secretary-General_of_the_United_Nations\">secretary general</a> following continued deadlock.",
+     "id": "2026-12-18-87c74cdd1a54",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_18&action=history",
+      "title": "Portal:Current events/2026 December 18",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/un-secretary-general-caretaker-guterres-cb05abe0f85a96b4f96c03bd8e9c9361"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/china/un-pick-caretaker-chief-after-no-deal-secretary-general-diplomat-says-2026-12-18/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 United Nations Secretary-General selection",
+       "links": [
+        {
+         "label": "2026 United Nations Secretary-General selection",
+         "url": "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-18-87c74cdd1a54",
+   "more_articles": [],
+   "pub_date": "2026-12-18T00:00:00Z",
+   "title": "2026 United Nations Secretary-General selection: The United Nations Security Council agrees to begin a process to select a caretaker secretary general following continued deadlock."
   },
   {
    "article": null,
@@ -651,7 +1230,12 @@
    "title": "China reports its first cases of MERS in 11 years, including one death."
   },
   {
-   "article": null,
+   "article": {
+    "extract": "On December 17, 2026 a gunman killed four people (two of whom died from their injuries after the attack) and injured eleven during Friday prayers in a mosque in Hajiabad, in Zirkuh County, Iran. The attack was not considered a terrorist attack, with local governor Ali Amini saying the attacker had \"psychological issues\" but authorities said it was under investigation.",
+    "location": "Hajiabad, Iran",
+    "title": "2026 Hajiabad mosque shooting",
+    "url": "https://en.wikipedia.org/wiki/2026_Hajiabad_mosque_shooting"
+   },
    "categories": [
     "Law and crime"
    ],
@@ -672,13 +1256,24 @@
        "url": "https://www.reuters.com/world/asia-pacific/iran-investigates-shooting-that-killed-four-friday-prayers-2026-12-18/"
       }
      ],
-     "topics": []
+     "topics": [
+      {
+       "label": "2026 Hajiabad mosque shooting",
+       "links": [
+        {
+         "label": "2026 Hajiabad mosque shooting",
+         "url": "https://en.wikipedia.org/wiki/2026_Hajiabad_mosque_shooting"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Hajiabad_mosque_shooting"
+      }
+     ]
     }
    ],
    "id": "2026-12-18-d8c888a6253c",
    "more_articles": [],
    "pub_date": "2026-12-18T00:00:00Z",
-   "title": "Four people are killed and nine more injured in a mass shooting near a mosque in Zirkuh County, Iran."
+   "title": "2026 Hajiabad mosque shooting: Four people are killed and nine more injured in a mass shooting near a mosque in Zirkuh County, Iran."
   },
   {
    "article": {
@@ -852,7 +1447,7 @@
   },
   {
    "article": {
-    "extract": "On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India. At least 42 workers were killed.",
+    "extract": "On 13 December 2026, around 19:30 IST, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India, owned by Eastern Coalfields Limited, though run by Innovative Mining Project Pvt Ltd under a licencing deal with ECL over the past two years. An estimated 250 workers were present at the site during the blast.",
     "location": "Kulti, West Bengal, India",
     "title": "2026 Kulti coal mine disaster",
     "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
@@ -2052,7 +2647,7 @@
   },
   {
    "article": {
-    "extract": "On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India. At least 42 workers were killed.",
+    "extract": "On 13 December 2026, around 19:30 IST, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India, owned by Eastern Coalfields Limited, though run by Innovative Mining Project Pvt Ltd under a licencing deal with ECL over the past two years. An estimated 250 workers were present at the site during the blast.",
     "location": "Kulti, West Bengal, India",
     "title": "2026 Kulti coal mine disaster",
     "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
@@ -2205,6 +2800,36 @@
    "more_articles": [],
    "pub_date": "2026-12-16T02:27:13Z",
    "title": "Indigenous Brazilian leader and environmentalist Raoni Metuktire dies."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-16-a3c6cbb60874",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "At least eighteen people are killed and more than ten others are injured after a truck plunged into a valley in the <a href=\"https://en.wikipedia.org/wiki/Eastern_Region,_Ghana\">Eastern Region</a>, <a href=\"https://en.wikipedia.org/wiki/Ghana\">Ghana</a>.",
+     "id": "2026-12-16-a3c6cbb60874",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_16&action=history",
+      "title": "Portal:Current events/2026 December 16",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     "sources": [
+      {
+       "name": "Xinhua",
+       "url": "https://english.news.cn/20261218/a04744a70dad4462b8a4c9bb96398468/c.html"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-16-a3c6cbb60874",
+   "more_articles": [],
+   "pub_date": "2026-12-16T00:00:00Z",
+   "title": "At least eighteen people are killed and more than ten others are injured after a truck plunged into a valley in the Eastern Region, Ghana."
   },
   {
    "article": null,
@@ -2816,7 +3441,7 @@
   },
   {
    "article": {
-    "extract": "On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, part of suburban Belgrade, Serbia. The plant mainly recycled high explosives material removed from old munitions.",
+    "extract": "On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, part of suburban Belgrade, Serbia. The plant mainly recycled high explosive material removed from old munitions.",
     "location": "Barič, Belgrade, Serbia; 44°39′25″N 20°15′43″E﻿ / ﻿44.65694°N 20.26194°E",
     "map": {
      "height": 200,
@@ -3136,7 +3761,7 @@
   },
   {
    "article": {
-    "extract": "On 13 December 2026, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India. At least 42 workers were killed.",
+    "extract": "On 13 December 2026, around 19:30 IST, a blast occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India, owned by Eastern Coalfields Limited, though run by Innovative Mining Project Pvt Ltd under a licencing deal with ECL over the past two years. An estimated 250 workers were present at the site during the blast.",
     "location": "Kulti, West Bengal, India",
     "title": "2026 Kulti coal mine disaster",
     "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
@@ -50111,5 +50736,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-19T21:27:10Z"
+ "updated": "2026-12-20T12:32:39Z"
 }

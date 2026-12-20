@@ -18,6 +18,12 @@
    "site": "Anadolu Ajansı",
    "title": "ISIS attack on military headquarters kills 2 in northeastern Syria, official says"
   },
+  "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386": {
+   "description": "Israeli violations have killed nearly 1,800 Palestinians, injured 6,490 others since ceasefire took effect in October 2025 | Anadolu",
+   "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_98a4ab972146aebfa9fa79bd7d439146.jpg",
+   "site": "Anadolu Ajansı",
+   "title": "Israeli attacks kill 9 Palestinians, including girl, injure several others in Gaza"
+  },
   "https://aa.com.tr/en/world/floods-in-argentina-kill-2-displace-over-2-000-amid-el-nino/4099759": {
    "description": "Rising rivers threaten communities in northeastern provinces | Anadolu",
    "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/10/24/thumbs_b_c_11941143b3d011f2a27874919abd0643.jpg",
@@ -937,6 +943,10 @@
   "https://english.news.cn/20261214/afcb2c4020cb4db9b3998cdb9ea9c917/c.html": {
    "description": "At least 19 killed in building collapse in eastern DR Congo-",
    "title": "At least 19 killed in building collapse in eastern DR Congo"
+  },
+  "https://english.news.cn/20261218/a04744a70dad4462b8a4c9bb96398468/c.html": {
+   "description": "18 killed in road accident in Ghana-",
+   "title": "18 killed in road accident in Ghana"
   },
   "https://english.news.cn/africa/20261113/75a689cf03b845409fd909fec59f84ba/c.html": {
    "description": "At least 6 killed as building under construction collapses in Nairobi-",
@@ -2404,6 +2414,18 @@
    "site": "Al Jazeera",
    "title": "Death toll from mudslide in Peruvian Andes rises to 21"
   },
+  "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations": {
+   "description": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T083615Z_1287303194_RC2UAPAA9XCU_RTRMADP_3_IRAN-CRISIS-YEMEN-AIRSTRIKES-1797702058.jpg?resize=1920%2C1440",
+   "site": "Al Jazeera",
+   "title": "Houthis claim strikes on Saudi power stations, urge port evacuations"
+  },
+  "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter": {
+   "description": "People in besieged Gaza struggle as winter cold causes rising child fatalities, limited aid reaches displaced families.",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b263847-1797666887.jpg?resize=1920%2C1440",
+   "site": "Al Jazeera",
+   "title": "Israeli strikes on Gaza kill 11 people, including mother and daughter"
+  },
   "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement": {
    "description": "Pact will contribute to the Qatari-Saudi 'defence partnership and enhanced joint coordination', minister says.",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T040222Z_756917507_RC29ZOAP1W1H_RTRMADP_3_IRAN-CRISIS-SAUDI-QATAR-1796188207_7cfd82-1796191855.jpg?resize=1200%2C630&quality=80",
@@ -3635,6 +3657,12 @@
    "site": "France 24",
    "title": "Former French president Sarkozy loses appeal against conspiracy conviction, will go to top court"
   },
+  "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students": {
+   "description": "Some 70,000 police officers deployed across France on Saturday for a new round of protests amid fears of unrest that could rival that seen on October 17, the most violent single day since demonstrations…",
+   "image": "https://s.france24.com/media/display/2a695d2c-fbc1-11f1-b5d9-dda51d11c6f2/w:1280/p:16x9/AP26353547404286.jpg",
+   "site": "France 24",
+   "title": "Some 73,000 protest across France in defiance of heavy police presence"
+  },
   "https://www.france24.com/en/live-news/20261022-canada-opens-free-trade-talks-with-turkey": {
    "description": "Canada, locked in a trade war with the United States, opened talks with Turkey Thursday on a free trade agreement during a landmark visit by Prime Minister Mark Carney.",
    "image": "https://s.france24.com/media/display/c39ba442-ce4d-11f1-aa67-8d87bc3aeb3a/w:1280/p:16x9/5c7eb62e3cc61f7bccf213750bc6e2e3afdf67ae.jpg",
@@ -4006,6 +4034,12 @@
    "image": "https://s.france24.com/media/display/fe0b1474-fb74-11f1-9bb4-93f4f5b28d02/w:1280/p:16x9/17eecf206c670912b76eb3c7db50976c884ad9b8.jpg",
    "site": "France 24",
    "title": "Uganda ex-army chief's arrest exposes succession tensions"
+  },
+  "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths": {
+   "description": "Bangladesh deployed thousands of security personnel Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile.",
+   "image": "https://s.france24.com/media/display/78edffca-fc43-11f1-9e85-216aed18483f/w:1280/p:16x9/4ae7527b1e72a35be3a8dfb70be8a1fc07faed84.jpg",
+   "site": "France 24",
+   "title": "Bangladesh deploys security personnel after protest deaths"
   },
   "https://www.france24.com/en/middle-east/20261026-iran-talks-mecca-pact-nations-war": {
    "description": "Senior officials from Saudi Arabia, Turkey and Pakistan held talks in Iran on Monday aimed at preventing renewed fighting in the Middle East, with Tehran describing discussions as “very good”. The diplomatic…",
@@ -4925,6 +4959,12 @@
    "site": "The Business Standard",
    "title": "BNP MP Zilany's house set on fire in Gopalganj"
   },
+  "https://www.tbsnews.net/bangladesh/death-toll-rises-7-al-activists-law-enforcers-clash-gopalganj-madaripur-1637221": {
+   "description": "Most of the injured suffered gunshot wounds, with 30 sent to Dhaka for advanced treatment; Awami League activists also block roads in Shariatpur's Zajira.",
+   "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/20/p1_madaripur-clash-191226-02_1.jpg",
+   "site": "The Business Standard",
+   "title": "Death toll rises to 7 as AL activists, law enforcers clash in Gopalganj, Madaripur"
+  },
   "https://www.tbsnews.net/bangladesh/fire-breaks-out-al-hamra-shopping-city-sylhets-zindabazar-11-firefighting-units-deployed": {
    "description": "At least 15 people were injured in the incident, while several others reportedly jumped from the building in panic as the fire spread.",
    "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/03/hamra_1.jpg",
@@ -5589,6 +5629,12 @@
    "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/03/26/H1lVLipMsbe/H1lVLipMsbe_0_313_3000_1688_0_large.jpg",
    "site": "ynetglobal",
    "title": "Israeli artillery fire accidentally kills 3 Nepalese UN peacekeepers, wounds 8 in Syria"
+  },
+  "https://www.ynetnews.com/article/r1m3z2ezql": {
+   "description": "Tens of thousands rallied against Eisenkot's government before violent clashes erupted; rioters hurled rocks at police, set fires and damaged vehicles, while a ynet photographer was hospitalized; 45 arrested as highway reopens after six hours",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/rJPg89NZml/rJPg89NZml_0_312_3000_1689_0_large.jpg",
+   "site": "ynetglobal",
+   "title": "Chaos in Tel Aviv: Police car torched, 43 officers injured as anti-government protests turn violent"
   },
   "https://www.ynetnews.com/article/s1l00peuhgl": {
    "description": "Military and Shin Bet say Musa Abd Muhammad Hamouda, involved in planning September 2025 bombing that killed 4 tank crew members, killed in Gaza City airstrike; IDF says he had continued planning attacks and rebuilding Hamas capabilities during ceasefire",
