@@ -452,6 +452,14 @@
    },
    "via": "apify"
   },
+  "https://apnews.com/article/congo-m23-fighting-sange-uvira-c5860a21f769129850bef27d598227f8": {
+   "checked": "2026-12-21T15:41:39Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-21T15:41:39Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
   "https://apnews.com/article/croatia-bus-crash-highway-4943f3e00b96d73414eeff6b8fc39eb8": {
    "checked": "2026-12-12T22:24:52Z",
    "preview": {
@@ -788,9 +796,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9": {
-   "checked": "2026-12-20T12:32:39Z",
+   "checked": "2026-12-21T15:41:39Z",
    "error": "HTTP 403",
-   "fails": 1,
+   "fails": 2,
    "fallback_checked": "2026-12-20T12:32:39Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -913,9 +921,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/mozambique-cholera-outbreak-water-food-2ae0262826374c7fb162fb4352fda1e0": {
-   "checked": "2026-12-20T12:32:39Z",
+   "checked": "2026-12-21T15:41:39Z",
    "error": "HTTP 403",
-   "fails": 2,
+   "fails": 3,
    "fallback_checked": "2026-12-19T12:26:53Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -1569,17 +1577,17 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/un-secretary-general-caretaker-guterres-cb05abe0f85a96b4f96c03bd8e9c9361": {
-   "checked": "2026-12-20T12:32:39Z",
+   "checked": "2026-12-21T15:41:39Z",
    "error": "HTTP 403",
-   "fails": 1,
+   "fails": 2,
    "fallback_checked": "2026-12-20T12:32:39Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
   "https://apnews.com/article/unifil-peacekeeping-force-lebanon-humanitarian-israel-border-762e1fe6b3b99f9b93eb2a7f7686ba4a": {
-   "checked": "2026-12-20T12:32:39Z",
+   "checked": "2026-12-21T15:41:39Z",
    "error": "HTTP 403",
-   "fails": 2,
+   "fails": 3,
    "fallback_checked": "2026-12-19T12:26:53Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -2508,6 +2516,14 @@
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
+  "https://mb.com.ph/2026/12/19/5-killed-in-guimaras-road-crash": {
+   "checked": "2026-12-21T15:41:39Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-21T15:41:39Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
   "https://meduza.io/news/2026/11/16/v-kamyshevahe-zavershili-poisk-zhertv-rossiyskogo-udara-po-punktu-vydachi-gumanitarnoy-pomoschi-chislo-pogibshih-dostiglo-72-chelovek": {
    "checked": "2026-11-19T19:33:46Z",
    "preview": {
@@ -2844,6 +2860,14 @@
     "description": "Over 50 people, including several policemen, were injured as garment workers clashed with police in Savar, Dhaka, on Wednesday while pressing for their demand for a monthly minimum wage of Tk 30,000. During the clashes, protesters set fire to a vehicle belonging to the officer-in-charge (OC) of Sa",
     "image": "https://thefinancialexpress.com.bd/storage/merged/merged_5b3180ab20d15ce8b62dc7bef7228c9f.jpg",
     "title": "Over 50 injured as garment workers clash with police in Savar"
+   }
+  },
+  "https://thefinancialexpress.com.bd/national/tk-1m-disappears-from-bdbl-account-amid-cyber-scare": {
+   "checked": "2026-12-21T15:41:39Z",
+   "preview": {
+    "description": "Money has been transferred from three customers’ accounts at state-owned Bangladesh Development Bank (BDBL), amid reports of attempted cyberattacks on three banks. One customer is Shafiqul Alam, editor of the daily Waadaa and press secretary to the former interim government. He said Tk 1 mi",
+    "image": "https://thefe-bd.sgp1.cdn.digitaloceanspaces.com/posts/186566/20626.jpg",
+    "title": "Tk 1m disappears from BDBL account as ‘cyberattack threats’ rattle banks"
    }
   },
   "https://thefinancialexpress.com.bd/politics/al-men-clash-with-bnp-activists-in-bagerhat": {
@@ -4872,6 +4896,15 @@
     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T130326Z_1549350119_RC2OBPAZ1V2U_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1797772048.jpg?resize=1920%2C1440",
     "site": "Al Jazeera",
     "title": "Lebanon’s president hits back at Hezbollah as power struggle intensifies"
+   }
+  },
+  "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies": {
+   "checked": "2026-12-21T15:41:39Z",
+   "preview": {
+    "description": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b27aea7-1797762727.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies"
    }
   },
   "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest": {
@@ -7815,6 +7848,15 @@
     "title": "Japan court recognizes overseas same-sex marriage"
    }
   },
+  "https://www.manilatimes.net/2026/12/19/regions/7-filipinos-sentenced-to-15-years-in-sabah/2494445/": {
+   "checked": "2026-12-21T15:41:39Z",
+   "preview": {
+    "description": "ZAMBOANGA CITY — A Malaysian court in Lahad Datu, Sabah, sentenced seven Filipino men, including two active officers of the Philippine National Police (PNP), to 15 years in prison each after they pleaded guilty to firearms, ammunition, and immigration offenses following their interception off the Sabah coast.",
+    "image": "https://cdnx.premiumread.com/?url=https://www.manilatimes.net/theme_manilatimes/images/TMT_1920x1008.jpg&w=1920&q=75&f=webp&v=1",
+    "site": "The Manila Times",
+    "title": "7 Filipinos sentenced to 15 years in Sabah"
+   }
+  },
   "https://www.meganoticias.mx/cdmx/noticia/suman-20-muertos-por-enfrentamientos-en-guasave/791118": {
    "checked": "2026-11-22T23:39:34Z",
    "preview": {
@@ -8074,6 +8116,15 @@
     "title": "Spain deports Ceuta African, Asian asylum seekers to Morocco"
    }
   },
+  "https://www.newarab.com/news/yemens-houthis-attack-lpg-firm-saudi-port-jeddah": {
+   "checked": "2026-12-21T15:41:39Z",
+   "preview": {
+    "description": "The Jeddah attack came hours after the group had warned that it would target the kingdom’s Red Sea ports.",
+    "image": "https://www.newarab.com/sites/default/files/styles/new_arab_overlay_medium_16_9/public/2293491157.jpeg?itok=pYqsvqbC",
+    "site": "The New Arab",
+    "title": "Yemen’s Houthis attack LPG firm in Saudi port of Jeddah"
+   }
+  },
   "https://www.nigeriainfo.fm/news/homepageabuja/bandits-kill-12-family-members-in-zamfara-abduct-residents/": {
    "checked": "2026-11-19T19:44:35Z",
    "preview": {
@@ -8120,6 +8171,12 @@
     "title": "Pantone waves in Aqua Splash as Color of the Year 2027"
    },
    "via": "fallback"
+  },
+  "https://www.nst.com.my/amp/news/regional/2026/12/1601131/updated-seven-filipinos-jailed-illegal-entry-sabah-five-given-rotan": {
+   "checked": "2026-12-21T15:41:39Z",
+   "preview": {
+    "title": "[UPDATED] Seven Filipinos jailed for illegal entry off Sabah, five given the rotan | New Straits Times"
+   }
   },
   "https://www.nst.com.my/amp/world/world/2026/11/1576502/us-ukraine-say-europe-join-russia-talks-putin-sticks-hardline-stance": {
    "checked": "2026-11-19T19:44:35Z",
@@ -8341,6 +8398,16 @@
     "title": "Sciopero generale, cortei contro manovra e governo. Landini: \"Oltre 1 milione nelle piazze\""
    }
   },
+  "https://www.rappler.com/philippines/marcos-picks-vicente-tito-sotto-vice-president/": {
+   "checked": "2026-12-21T15:41:39Z",
+   "preview": {
+    "description": "(1st UPDATE) In a video message, Marcos cites Sotto’s extensive experience in local government and the Senate",
+    "image": "https://www.rappler.com/tachyon/2026/12/tito-sotto-sara-duterte-impeachment-december-17-2026-002-scaled.jpg",
+    "site": "RAPPLER",
+    "title": "Marcos picks Tito Sotto as vice president"
+   },
+   "via": "fallback"
+  },
   "https://www.rappler.com/philippines/muntinlupa-city-protest-arrest-asean-2026/": {
    "checked": "2026-11-19T19:33:46Z",
    "preview": {
@@ -8479,14 +8546,14 @@
    "fails": 3
   },
   "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/": {
-   "checked": "2026-12-20T12:32:39Z",
+   "checked": "2026-12-21T15:41:39Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/legal/government/us-designates-maniac-murder-cult-terrorist-organization-2026-12-18/": {
-   "checked": "2026-12-20T12:32:39Z",
+   "checked": "2026-12-21T15:41:39Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/legal/government/us-soldier-convicted-trial-over-polymarket-bets-maduros-ouster-2026-12-18/": {
    "checked": "2026-12-20T21:44:14Z",
@@ -8627,6 +8694,11 @@
    "checked": "2026-11-22T23:39:34Z",
    "error": "disallowed by robots.txt",
    "fails": 3
+  },
+  "https://www.reuters.com/world/africa/more-than-30-killed-gold-mine-collapse-sudan-two-government-officials-say-2026-12-21/": {
+   "checked": "2026-12-21T15:41:39Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
   },
   "https://www.reuters.com/world/africa/nigerian-court-voids-candidacy-opposition-adcs-atiku-2027-election-2026-11-05/": {
    "checked": "2026-11-22T23:39:34Z",
@@ -8774,9 +8846,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/": {
-   "checked": "2026-12-20T12:32:39Z",
+   "checked": "2026-12-21T15:41:39Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/asia-pacific/german-military-bans-commercially-available-chinese-drones-spiegel-reports-2026-11-10/": {
    "checked": "2026-11-22T10:14:34Z",
@@ -8809,9 +8881,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/asia-pacific/iran-investigates-shooting-that-killed-four-friday-prayers-2026-12-18/": {
-   "checked": "2026-12-20T12:32:39Z",
+   "checked": "2026-12-21T15:41:39Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/asia-pacific/iranian-strait-authority-says-sinokor-vessels-will-face-legal-action-2026-10-27/": {
    "checked": "2026-11-23T18:24:10Z",
@@ -8837,6 +8909,11 @@
    "checked": "2026-12-11T23:41:54Z",
    "error": "disallowed by robots.txt",
    "fails": 3
+  },
+  "https://www.reuters.com/world/asia-pacific/philippines-marcos-nominates-vicente-sotto-vice-president-2026-12-21/": {
+   "checked": "2026-12-21T15:41:39Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
   },
   "https://www.reuters.com/world/asia-pacific/sheikh-hasina-seeks-return-bangladesh-december-16-state-carrier-2026-11-24/": {
    "checked": "2026-11-28T01:29:16Z",
@@ -8904,9 +8981,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/china/un-pick-caretaker-chief-after-no-deal-secretary-general-diplomat-says-2026-12-18/": {
-   "checked": "2026-12-20T12:32:39Z",
+   "checked": "2026-12-21T15:41:39Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/europe/activists-breach-microsoft-data-centre-construction-site-protests-spread-europe-2026-11-06/": {
    "checked": "2026-11-22T23:39:34Z",
@@ -8919,9 +8996,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/": {
-   "checked": "2026-12-20T12:32:39Z",
+   "checked": "2026-12-21T15:41:39Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/europe/melania-trump-secures-oleshky-ceasefire-between-russia-ukraine-white-house-says-2026-10-23/": {
    "checked": "2026-11-24T17:54:20Z",
@@ -8969,9 +9046,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/four-dead-32-survivors-migrant-shipwreck-off-italys-lampedusa-ansa-says-2026-12-18/": {
-   "checked": "2026-12-20T12:32:39Z",
+   "checked": "2026-12-21T15:41:39Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/frances-le-pen-launches-presidential-bid-protests-rattle-nation-2026-10-25/": {
    "checked": "2026-11-23T18:24:10Z",
@@ -9124,9 +9201,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/": {
-   "checked": "2026-12-20T12:32:39Z",
+   "checked": "2026-12-21T15:41:39Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/moldovas-pro-russian-gagauzia-region-elects-new-leader-2026-11-29/": {
    "checked": "2026-12-03T07:43:13Z",
@@ -9684,6 +9761,15 @@
     "title": "12 injured as BNP factions clash over 7 November programmes in Sunamganj"
    }
   },
+  "https://www.tbsnews.net/bangladesh/15-injured-clashes-between-two-groups-over-local-dominance-satkhira-1637786": {
+   "checked": "2026-12-21T15:41:39Z",
+   "preview": {
+    "description": "The injured were taken to Satkhira Sadar Hospital, Satkhira Medical College Hospital and local clinics.",
+    "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/20/satkhira_clash.jpg",
+    "site": "The Business Standard",
+    "title": "15 injured in clashes between two groups over local dominance in Satkhira"
+   }
+  },
   "https://www.tbsnews.net/bangladesh/3-police-injured-attack-during-operation-arrest-chhatra-league-leader-sylhet-1628866": {
    "checked": "2026-12-11T19:42:43Z",
    "preview": {
@@ -10191,6 +10277,15 @@
     "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/Munshiganj%20killed.PNG",
     "site": "The Daily Star",
     "title": "One killed, five injured in BNP factional clash in Munshiganj"
+   }
+  },
+  "https://www.thedailystar.net/news/technology/news/cyber-threats-put-banks-alert-4365536": {
+   "checked": "2026-12-21T15:41:39Z",
+   "preview": {
+    "description": "At least 17 Bangladeshi banks have suspended, restricted or warned of disruption to digital services, most citing cyber threats, just days after the government confirmed intrusions into state systems and customers report unauthorised transfers.",
+    "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/cyberattack.png",
+    "site": "The Daily Star",
+    "title": "Banks go offline following cyberattack warning"
    }
   },
   "https://www.thedailystar.net/news/world/news/truck-crash-uae-kills-14-injures-30-4322351": {
