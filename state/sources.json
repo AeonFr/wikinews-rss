@@ -2533,6 +2533,14 @@
     "title": "В Камышевахе завершили поиск жертв российского удара по пункту выдачи гуманитарной помощи. Погибли 72 человека — Meduza"
    }
   },
+  "https://middle-east-online.com/en/msf-condemns-drone-attack-sudans-south-darfur-killed-least-43": {
+   "checked": "2026-12-22T00:45:42Z",
+   "preview": {
+    "image": "https://middle-east-online.com/sites/default/files/styles/social_image/public/2026-12/south%20darfur.jpg?h=22523257&itok=BTAvR2Rx",
+    "site": "MEO",
+    "title": "MSF condemns drone attack in Sudan's South Darfur that killed at least 43 | MEO"
+   }
+  },
   "https://milano.repubblica.it/en/news/2026/12/20/news/brescia_van_crashes_into_stationary_lorry_on_the_a4_three_dead_and_nine_injured-425812360/": {
    "checked": "2026-12-20T21:44:14Z",
    "preview": {
@@ -6029,6 +6037,14 @@
     "title": "Britain’s medieval House of Lords to be replaced with an elected senate – but King Charles has some questions | CNN"
    }
   },
+  "https://www.cnn.com/2026/12/20/middleeast/iran-gta-vi-ban-intl": {
+   "checked": "2026-12-22T00:45:42Z",
+   "preview": {
+    "description": "Iran on Sunday banned the sale and distribution of the “Grand Theft Auto VI” game following a similar move from neighboring Iraq, with the country’s gaming regulator citing concerns over drug and alcohol use among other issues.",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/shutterstock-editorial-17333245f.jpg?c=16x9&q=w_800,c_fill",
+    "title": "Iran bans GTA VI over drug use, sexual content and ‘unconventional relationships’ | CNN"
+   }
+  },
   "https://www.cryptotimes.io/2026/10/29/kucoin-suspends-services-in-russia-and-belarus-with-immediate-effect/": {
    "checked": "2026-11-21T14:45:33Z",
    "preview": {
@@ -7481,6 +7497,15 @@
     "title": "Janet Napoles, 8 others found guilty in P900-M Malampaya fund misuse"
    }
   },
+  "https://www.haaretz.com/middle-east-news/2026-12-21/ty-article/reports-two-iranians-among-four-killed-in-iraq-car-explosion/000001a2-9977-d8db-a7f3-99f79b8a0000": {
+   "checked": "2026-12-22T00:45:42Z",
+   "preview": {
+    "description": "Axios report comes amid rising tensions over Iran-backed militias in Iraq and a standoff between Baghdad and Kataib Hezbollah over the group's refusal to disarm and withdraw from a stronghold",
+    "image": "https://img.haarets.co.il/bs/000001a2-9977-d8db-a7f3-99f79b8a0000/9c/0c/ec9c9a4745dcba2282ac9141493a/whatsapp-image-2026-12-21-at-18-19-42.jpeg?precrop=604,351,x0,y35&width=1200&height=630&cmsprod",
+    "site": "Haaretz",
+    "title": "Reports: Two Iranians among four killed in Iraq car explosion"
+   }
+  },
   "https://www.haaretz.com/middle-east-news/iran/2026-11-22/ty-article/.premium/iran-announces-daily-power-cuts-amid-fuel-shortages-ahead-of-winter/000001a2-0349-d031-a7bb-1febcd9d0000": {
    "checked": "2026-11-30T19:26:35Z",
    "preview": {
@@ -8556,9 +8581,9 @@
    "fails": 3
   },
   "https://www.reuters.com/legal/government/us-soldier-convicted-trial-over-polymarket-bets-maduros-ouster-2026-12-18/": {
-   "checked": "2026-12-20T21:44:14Z",
+   "checked": "2026-12-22T00:45:42Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/legal/litigation/brazil-scientists-map-worlds-largest-tropical-marine-forest-off-its-coast-2026-12-07/": {
    "checked": "2026-12-10T23:00:08Z",
@@ -8695,8 +8720,18 @@
    "error": "disallowed by robots.txt",
    "fails": 3
   },
+  "https://www.reuters.com/world/africa/libyas-khalifa-haftar-cements-family-rule-east-with-handover-son-2026-12-21/": {
+   "checked": "2026-12-22T00:45:42Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
+  },
   "https://www.reuters.com/world/africa/more-than-30-killed-gold-mine-collapse-sudan-two-government-officials-say-2026-12-21/": {
    "checked": "2026-12-21T15:41:39Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
+  },
+  "https://www.reuters.com/world/africa/msf-condemns-deadly-drone-attack-sudan-market-football-pitch-2026-12-21/": {
+   "checked": "2026-12-22T00:45:42Z",
    "error": "disallowed by robots.txt",
    "fails": 1
   },
@@ -8704,6 +8739,11 @@
    "checked": "2026-11-22T23:39:34Z",
    "error": "disallowed by robots.txt",
    "fails": 3
+  },
+  "https://www.reuters.com/world/africa/rwanda-backed-rebels-renew-push-towards-strategic-city-eastern-congo-2026-12-21/": {
+   "checked": "2026-12-22T00:45:42Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
   },
   "https://www.reuters.com/world/africa/suspected-militants-kill-least-30-nigerias-niger-state-residents-say-2026-11-25/": {
    "checked": "2026-11-30T00:25:36Z",
@@ -9081,9 +9121,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/india/hopes-fade-survivors-india-coal-mine-blast-with-42-dead-2026-12-19/": {
-   "checked": "2026-12-20T21:44:14Z",
+   "checked": "2026-12-22T00:45:42Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/india/india-us-likely-sign-trade-deal-monday-afternoon-ani-reports-2026-12-14/": {
    "checked": "2026-12-18T22:08:17Z",
@@ -10450,6 +10490,15 @@
     "title": "US House and Senate override Trump’s veto of Epstein bill to make it law without his approval"
    }
   },
+  "https://www.theguardian.com/us-news/2026/dec/21/payton-gendron-hate-crime-buffalo-shooting/": {
+   "checked": "2026-12-22T00:45:42Z",
+   "preview": {
+    "description": "Charge carries possible death sentence as Payton Gendron, 23, already serving life prison sentence for murder",
+    "image": "https://i.guim.co.uk/img/media/852ffb5789933db4cc3fdd3f64f3f1968022757c/289_0_3843_3075/master/3843.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c074f6dc125993fd4f5f96a61d1e09b0",
+    "site": "the Guardian",
+    "title": "Man who killed 10 at Buffalo grocery store convicted of racial hate crimes"
+   }
+  },
   "https://www.theguardian.com/us-news/2026/nov/02/what-are-midterm-elections": {
    "checked": "2026-11-20T15:34:54Z",
    "preview": {
@@ -10870,6 +10919,14 @@
     "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/rJPg89NZml/rJPg89NZml_0_312_3000_1689_0_large.jpg",
     "site": "ynetglobal",
     "title": "Chaos in Tel Aviv: Police car torched, 43 officers injured as anti-government protests turn violent"
+   }
+  },
+  "https://www.ynetnews.com/article/r2r2w170d": {
+   "checked": "2026-12-22T00:45:42Z",
+   "preview": {
+    "image": "https://ynet-pic1.yit.co.il/picserver6/wcm_upload/2025/08/28/rJik3jpFex/global_defalt.png",
+    "site": "ynetglobal",
+    "title": "Arab reports: Iranians killed in vehicle fire in Iraq, claims of US drone strike"
    }
   },
   "https://www.ynetnews.com/article/s1l00peuhgl": {

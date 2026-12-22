@@ -24,6 +24,16 @@
   "https://en.wikipedia.org/wiki/2019_Bougainvillean_independence_referendum": {
    "checked": "2026-12-18T22:08:17Z"
   },
+  "https://en.wikipedia.org/wiki/2022_Buffalo_shooting": {
+   "checked": "2026-12-22T00:45:42Z",
+   "location": "42°54′35″N 78°51′10″W﻿ / ﻿42.909722°N 78.852778°W; 1275 Jefferson Avenue,; Buffalo, New York, U.S.",
+   "map": {
+    "height": 200,
+    "url": "https://maps.wikimedia.org/img/osm-intl,16,42.909722,-78.852778,250x200.png?lang=en&domain=en.wikipedia.org&title=2022_Buffalo_shooting&groups=_eff732f8b0da32c48d81a34027c1c181cbfa9a45&parser=legacy",
+    "url2x": "https://maps.wikimedia.org/img/osm-intl,16,42.909722,-78.852778,250x200@2x.png?lang=en&domain=en.wikipedia.org&title=2022_Buffalo_shooting&groups=_eff732f8b0da32c48d81a34027c1c181cbfa9a45&parser=legacy",
+    "width": 250
+   }
+  },
   "https://en.wikipedia.org/wiki/2023_Indian_wrestlers%27_protest": {
    "checked": "2026-12-11T19:42:43Z",
    "location": "Jantar Mantar, New Delhi, India"
@@ -392,7 +402,7 @@
    "checked": "2026-12-12T13:59:34Z"
   },
   "https://en.wikipedia.org/wiki/2026_Lebanon_war": {
-   "checked": "2026-12-06T15:46:45Z",
+   "checked": "2026-12-22T00:45:42Z",
    "location": "Lebanon and Israel"
   },
   "https://en.wikipedia.org/wiki/2026_Logan_Circle_shooting": {
@@ -1130,7 +1140,7 @@
    "checked": "2026-12-18T22:08:17Z"
   },
   "https://en.wikipedia.org/wiki/Gaza_war": {
-   "checked": "2026-12-06T15:46:45Z",
+   "checked": "2026-12-22T00:45:42Z",
    "location": "Gaza Strip and Israel"
   },
   "https://en.wikipedia.org/wiki/Gaza_war_protests": {
@@ -1278,6 +1288,10 @@
   "https://en.wikipedia.org/wiki/Iranian_external_operations": {
    "checked": "2026-12-10T23:00:08Z"
   },
+  "https://en.wikipedia.org/wiki/Iraq_in_the_2026_Iran_war": {
+   "checked": "2026-12-22T00:45:42Z",
+   "location": "Iraq"
+  },
   "https://en.wikipedia.org/wiki/Islamist_insurgency_in_Niger": {
    "checked": "2026-12-07T00:20:45Z",
    "location": "Niger"
@@ -1391,6 +1405,10 @@
   "https://en.wikipedia.org/wiki/Leveraged_buyout_of_Electronic_Arts": {
    "checked": "2026-12-12T14:23:48Z"
   },
+  "https://en.wikipedia.org/wiki/Libyan_crisis": {
+   "checked": "2026-12-22T00:45:42Z",
+   "location": "Libya, North Africa, Africa"
+  },
   "https://en.wikipedia.org/wiki/Libyan_financing_in_the_2007_French_presidential_election": {
    "checked": "2026-12-17T13:22:07Z"
   },
@@ -1409,6 +1427,10 @@
   "https://en.wikipedia.org/wiki/Luffy_robberies": {
    "checked": "2026-12-16T02:27:13Z",
    "location": "Japan and the Philippines"
+  },
+  "https://en.wikipedia.org/wiki/M23_campaign_(2022%E2%80%93present)": {
+   "checked": "2026-12-22T00:45:42Z",
+   "location": "North Kivu and South Kivu, Democratic Republic of the Congo (DRC)"
   },
   "https://en.wikipedia.org/wiki/MLS_Cup_2026": {
    "checked": "2026-12-19T12:26:53Z"
@@ -1590,7 +1612,7 @@
    "location": "Ukraine, Russia, and the Black Sea"
   },
   "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)": {
-   "checked": "2026-12-06T15:46:45Z",
+   "checked": "2026-12-22T00:45:42Z",
    "location": "Ukraine, Russia, Black Sea"
   },
   "https://en.wikipedia.org/wiki/Rwanda%E2%80%93United_States_relations": {
@@ -1649,7 +1671,7 @@
    "checked": "2026-12-13T21:52:22Z"
   },
   "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)": {
-   "checked": "2026-12-06T15:46:45Z",
+   "checked": "2026-12-22T00:45:42Z",
    "location": "Sudan (with spillovers into Libya, Egypt, Ethiopia, Chad, South Sudan and Central African Republic)"
   },
   "https://en.wikipedia.org/wiki/Sudanese_nomadic_conflicts": {
@@ -1673,9 +1695,6 @@
   "https://en.wikipedia.org/wiki/Terrorism_in_Kenya": {
    "checked": "2026-12-11T19:48:16Z",
    "location": "Kenya"
-  },
-  "https://en.wikipedia.org/wiki/Terrorism_in_Serbia": {
-   "checked": "2026-12-20T12:32:39Z"
   },
   "https://en.wikipedia.org/wiki/The_Game_Awards_2026": {
    "checked": "2026-12-11T19:42:43Z"
@@ -1761,7 +1780,7 @@
    "checked": "2026-12-10T23:00:08Z"
   },
   "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)": {
-   "checked": "2026-12-06T15:46:45Z",
+   "checked": "2026-12-22T00:45:42Z",
    "location": "Yemen and Saudi Arabia"
   },
   "https://en.wikipedia.org/wiki/Zaporizhzhia_strikes_(2022%E2%80%93present)": {
