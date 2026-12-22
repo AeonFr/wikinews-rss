@@ -39,6 +39,16 @@
    },
    "via": "fallback"
   },
+  "https://aa.com.tr/en/pg/photo-gallery/flooding-kills-5-in-indonesia-s-west-sumatra/171469": {
+   "checked": "2026-12-22T23:15:02Z",
+   "preview": {
+    "description": "SiteDescription",
+    "image": "https://web-cdnprod.aa.com.tr/uploads/PhotoGallery/2026/12/21/thumbs_b2_8a423e06b5fa80d9434e7863b6f91f43.jpg",
+    "site": "Anadolu Ajansı",
+    "title": "Flooding kills 5 In Indonesia’s West Sumatra"
+   },
+   "via": "fallback"
+  },
   "https://aa.com.tr/en/world/floods-in-argentina-kill-2-displace-over-2-000-amid-el-nino/4099759": {
    "checked": "2026-12-12T13:16:48Z",
    "preview": {
@@ -453,10 +463,18 @@
    "via": "apify"
   },
   "https://apnews.com/article/congo-m23-fighting-sange-uvira-c5860a21f769129850bef27d598227f8": {
-   "checked": "2026-12-21T15:41:39Z",
+   "checked": "2026-12-22T23:15:02Z",
+   "error": "HTTP 403",
+   "fails": 2,
+   "fallback_checked": "2026-12-21T15:41:39Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
+  "https://apnews.com/article/crime-murder-russian-pattaya-thailand-79dc8f90e0014a5e4296b08aae693e6d": {
+   "checked": "2026-12-22T23:15:02Z",
    "error": "HTTP 403",
    "fails": 1,
-   "fallback_checked": "2026-12-21T15:41:39Z",
+   "fallback_checked": "2026-12-22T23:15:02Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
@@ -796,9 +814,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9": {
-   "checked": "2026-12-21T15:41:39Z",
+   "checked": "2026-12-22T23:15:02Z",
    "error": "HTTP 403",
-   "fails": 2,
+   "fails": 3,
    "fallback_checked": "2026-12-20T12:32:39Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -997,6 +1015,14 @@
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
+  "https://apnews.com/article/niger-soldiers-killed-attack-fab7f1520d4fab4ec10b2575ddfdab03": {
+   "checked": "2026-12-22T23:15:02Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-22T23:15:02Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
   "https://apnews.com/article/nigeria-electricity-power-grid-collapse-blackout-622ef37ceca68c456f36c0c2e4c375ec": {
    "checked": "2026-12-20T21:44:14Z",
    "error": "HTTP 403",
@@ -1010,6 +1036,14 @@
    "error": "HTTP 403",
    "fails": 3,
    "fallback_checked": "2026-12-12T13:20:17Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
+  "https://apnews.com/article/nigeria-niger-border-closure-nomads-sahel-security-ff8f023560b1520124050f85604036a1": {
+   "checked": "2026-12-22T23:15:02Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-22T23:15:02Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
@@ -1317,6 +1351,14 @@
    },
    "via": "apify"
   },
+  "https://apnews.com/article/serbia-corruption-arrests-belgrade-mayor-811ab89e1beb3c33eec36cf8ef1bbb23": {
+   "checked": "2026-12-22T23:15:02Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-22T23:15:02Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
   "https://apnews.com/article/serbia-election-students-vucic-fdf5def8a20aebc8ae139fd719478775": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
@@ -1577,9 +1619,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/un-secretary-general-caretaker-guterres-cb05abe0f85a96b4f96c03bd8e9c9361": {
-   "checked": "2026-12-21T15:41:39Z",
+   "checked": "2026-12-22T23:15:02Z",
    "error": "HTTP 403",
-   "fails": 2,
+   "fails": 3,
    "fallback_checked": "2026-12-20T12:32:39Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -1725,6 +1767,15 @@
     "image": "https://dailytrust.com/wp-content/uploads/2025/11/BENUE.jpg",
     "site": "Daily Trust",
     "title": "Police arrest 34 foreigners in Benue"
+   }
+  },
+  "https://dailytrust.com/suspected-bandits-kill-4-abduct-4-others-in-kogi/": {
+   "checked": "2026-12-22T23:15:02Z",
+   "preview": {
+    "description": "Armed hoodlums suspected to be bandits have reportedly attacked Tsanawa Community in Kupa District in Lokoja Local Government Area of Kogi State, killing four...",
+    "image": "https://dailytrust.com/wp-content/uploads/2025/11/KOGI.jpg",
+    "site": "Daily Trust",
+    "title": "Suspected bandits kill 4, abduct 4 others in Kogi"
    }
   },
   "https://deadline.com/2026/11/web-summit-cancels-day-two-as-storm-charles-hits-lisbon-1237220064/": {
@@ -2527,9 +2578,9 @@
    "fallback_fails": 2
   },
   "https://mb.com.ph/2026/12/19/5-killed-in-guimaras-road-crash": {
-   "checked": "2026-12-21T15:41:39Z",
+   "checked": "2026-12-22T23:15:02Z",
    "error": "HTTP 403",
-   "fails": 1,
+   "fails": 2,
    "fallback_checked": "2026-12-21T15:41:39Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -2720,6 +2771,15 @@
     "image": "https://cdn.punchng.com/wp-content/uploads/2026/08/21184132/Sokoto-map_1787334092.webp",
     "site": "Punch Newspapers",
     "title": "Bandits kill three, abduct residents in Sokoto"
+   }
+  },
+  "https://punchng.com/gunmen-kill-four-rustle-cattle-in-kogi-community/": {
+   "checked": "2026-12-22T23:15:02Z",
+   "preview": {
+    "description": "Suspected bandits killed four people and rustled cattle in Tsanawa, Lokoja LGA, Kogi State, the Kupa Development Association said. Police are yet to react.",
+    "image": "https://punchng.com/wp-content/uploads/2026/07/images-4_1783180570.webp",
+    "site": "Punch Newspapers",
+    "title": "Gunmen kill four, rustle cattle in Kogi community"
    }
   },
   "https://radiomoldova.md/p/89743/gagauzia-voters-to-elect-governor-and-regional-assembly": {
@@ -3205,6 +3265,16 @@
    },
    "via": "fallback"
   },
+  "https://www.aa.com.tr/en/europe/death-toll-from-factory-explosions-in-serbia-rises-to-20/4167210": {
+   "checked": "2026-12-22T23:15:02Z",
+   "preview": {
+    "description": "Authorities assess damage to hundreds of buildings as EU judicial cooperation agency prepares to join investigation | Anadolu",
+    "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_d28ddbdfc2ecbe252c18afe6fdcdbcd2.jpg",
+    "site": "Anadolu Ajansı",
+    "title": "Death toll from factory explosions in Serbia rises to 20"
+   },
+   "via": "fallback"
+  },
   "https://www.aa.com.tr/en/middle-east/-gaza-storms-kill-at-least-18-palestinians-affect-over-500-000-displaced-people-officials/4162680": {
    "checked": "2026-12-17T22:12:56Z",
    "preview": {
@@ -3222,6 +3292,16 @@
     "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/16/thumbs_b_c_3cde88ec1b4a5e1456a6f5300536fd03.jpg",
     "site": "Anadolu Ajansı",
     "title": "3 Palestinians killed in Israeli attacks across Gaza: Medical sources"
+   },
+   "via": "fallback"
+  },
+  "https://www.aa.com.tr/en/middle-east/gaza-death-toll-from-israeli-war-nears-75-000-as-9-more-palestinians-killed/4167240": {
+   "checked": "2026-12-22T23:15:02Z",
+   "preview": {
+    "description": "At least 176,709 Palestinians injured since October 2023, Health Ministry says | Anadolu",
+    "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_83b147e55593fb26691f1a49a265105f.jpg",
+    "site": "Anadolu Ajansı",
+    "title": "Gaza death toll from Israeli war nears 75,000 as 9 more Palestinians killed"
    },
    "via": "fallback"
   },
@@ -3390,6 +3470,16 @@
    "fallback_checked": "2026-12-12T13:13:11Z",
    "fallback_error": "iframely origin.http.404",
    "fallback_fails": 2
+  },
+  "https://www.afp.com/en/australia-says-hacks-carried-out-opportunistic-criminals": {
+   "checked": "2026-12-22T23:15:02Z",
+   "preview": {
+    "description": "Offshore criminals and not state actors are behind a wave of cyberattacks on Australia's businesses and organisations, intelligence officials said...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/224cd37a9a2d2d40443f64b41822453c-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "Australia says hacks carried out by 'opportunistic' criminals"
+   },
+   "via": "fallback"
   },
   "https://www.afp.com/en/australia-sends-military-aircraft-help-fight-indonesia-fires": {
    "checked": "2026-11-22T23:39:34Z",
@@ -4952,6 +5042,15 @@
     "title": "Truck, bus crash on highway in UAE’s Sharjah, killing 12"
    }
   },
+  "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza": {
+   "checked": "2026-12-22T23:15:02Z",
+   "preview": {
+    "description": "At least three separate Israeli attacks have killed five people across Gaza since dawn on Tuesday.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-4.47.46-PM-1797947297.png?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Israeli drone strike kills three in central Gaza"
+   }
+  },
   "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest": {
    "checked": "2026-12-05T01:03:21Z",
    "preview": {
@@ -5386,6 +5485,14 @@
     "description": "Gregory Mugisha Muntu came fourth in this year's presidential election with 0.5% of the vote.",
     "image": "https://ichef.bbci.co.uk/news/1024/branded_news/4e19/live/b82738b0-f8a0-11f1-bf9a-b5a2f62eb40e.jpg",
     "title": "Gregory Mugisha Muntu: Uganda announces arrest of former army commander"
+   }
+  },
+  "https://www.bbc.com/news/articles/c8755641ylxeo": {
+   "checked": "2026-12-22T23:15:02Z",
+   "preview": {
+    "description": "It comes just five days after at least 25 people were killed in another landslide in the country.",
+    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg",
+    "title": "Peru: At least 23 killed in second deadly mudslide near the Andes"
    }
   },
   "https://www.bbc.com/news/articles/c8y5542lpp35o": {
@@ -6200,6 +6307,15 @@
     "image": "https://i.dawn.com/large/2026/05/03193302cf54476.webp",
     "site": "Dawn",
     "title": "4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO"
+   }
+  },
+  "https://www.dawn.com/news/2053047": {
+   "checked": "2026-12-22T23:15:02Z",
+   "preview": {
+    "description": "Two men taken to hospital after being beaten by soldiers; camp official says operation \"largest\" in years in terms of the number of forces involved.",
+    "image": "https://i.dawn.com/large/2026/12/22192222606df0e.webp",
+    "site": "Dawn",
+    "title": "Israeli forces arrest dozens in raid at West Bank refugee camp, dismantle settler outpost"
    }
   },
   "https://www.democrata.es/en/international/they-warn-of-45-social-leaders-murdered-in-the-first-100-days-of-de-la-espriella-s-government/amp/": {
@@ -7504,6 +7620,15 @@
     "title": "Drone strike in Iraq kills Kataeb Hezbollah commander, 3 Iranians"
    }
   },
+  "https://www.france24.com/en/live-news/20261222-senegal-president-welcomes-2-billion-imf-bailout-loan": {
+   "checked": "2026-12-22T23:15:02Z",
+   "preview": {
+    "description": "Senegal's President Bassirou Diomaye Faye on Tuesday praised the International Monetary Fund's approval of a $2 billion loan, even as he faces fierce criticism from political opponents over the bailout…",
+    "image": "https://s.france24.com/media/display/a601fdf2-fe1b-11f1-b797-216aed18483f/w:1280/p:16x9/eccd043c7e732f013c856e0d1c92cb6541ce9cf1.jpg",
+    "site": "France 24",
+    "title": "Senegal president welcomes $2 billion IMF bailout loan"
+   }
+  },
   "https://www.france24.com/en/middle-east/20261026-iran-talks-mecca-pact-nations-war": {
    "checked": "2026-11-21T14:45:33Z",
    "preview": {
@@ -8048,6 +8173,15 @@
     "title": "Bangladesh: 30 injured in clashes between Awami League, security forces"
    }
   },
+  "https://www.nba.com/news/nba-board-of-governors-awards-las-vegas-expansion-team-to-nancy-and-bill-laurie": {
+   "checked": "2026-12-22T23:15:02Z",
+   "preview": {
+    "description": "The NBA announced that the NBA Board of Governors voted unanimously to award an expansion team in Las Vegas to an ownership group led by Nancy and Bill Laurie.",
+    "image": "https://cdn.nba.com/manage/2025/08/nba-ball-iso.jpg",
+    "site": "NBA.com",
+    "title": "NBA Board of Governors awards Las Vegas expansion team to Nancy and Bill Laurie"
+   }
+  },
   "https://www.nbcnews.com/news/us-news/billboards-urge-boycott-boycott-jewish-owned-businesses-rcna608119": {
    "checked": "2026-11-19T19:44:35Z",
    "preview": {
@@ -8466,6 +8600,15 @@
     "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-11-08%2F27q29jj7%2Fnarayangonj.jpg?rect=0%2C182%2C1600%2C840&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1",
     "site": "Prothomalo",
     "title": "আড়াইহাজারে বিএনপির দুই পক্ষের সংঘর্ষে আহত ১০"
+   }
+  },
+  "https://www.radiookapi.net/2026/12/22/actualite/societe/kinshasa-20-morts-dont-8-enfants-apres-des-eboulements-de-terre-mont": {
+   "checked": "2026-12-22T23:15:02Z",
+   "preview": {
+    "description": "Vingt personnes, dont huit enfants, cinq femmes et sept hommes, ont perdu la vie à la suite d’éboulements de terre survenus dans plusieurs quartiers de la commune de Mont-Ngafula, dans l’ouest de Kinshasa. Ces éboulements ont été provoqués par la pluie diluvienne qui s’est abattue sur la capitale congolaise dans la nuit de dimanche à lundi 21 décembre. Le bilan a été communiqué par le bourgmestre…",
+    "image": "https://photos.radiookapi.net/picture/20260221061341757731_WhatsApp_Image_2026-02-20_at_13.38.22.jpeg",
+    "site": "Radio Okapi",
+    "title": "Kinshasa : 20 morts, dont 8 enfants, après des éboulements de terre à Mont-Ngafula"
    }
   },
   "https://www.radiotamazuj.org/en/news/article/farmer-herder-clashes-leave-5-dead-6-injured-in-east-darfur": {
@@ -8971,9 +9114,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/": {
-   "checked": "2026-12-21T15:41:39Z",
+   "checked": "2026-12-22T23:15:02Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/asia-pacific/german-military-bans-commercially-available-chinese-drones-spiegel-reports-2026-11-10/": {
    "checked": "2026-11-22T10:14:34Z",
@@ -9036,9 +9179,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/asia-pacific/philippines-marcos-nominates-vicente-sotto-vice-president-2026-12-21/": {
-   "checked": "2026-12-21T15:41:39Z",
+   "checked": "2026-12-22T23:15:02Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/asia-pacific/sheikh-hasina-seeks-return-bangladesh-december-16-state-carrier-2026-11-24/": {
    "checked": "2026-11-28T01:29:16Z",
@@ -9106,9 +9249,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/china/un-pick-caretaker-chief-after-no-deal-secretary-general-diplomat-says-2026-12-18/": {
-   "checked": "2026-12-21T15:41:39Z",
+   "checked": "2026-12-22T23:15:02Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/europe/activists-breach-microsoft-data-centre-construction-site-protests-spread-europe-2026-11-06/": {
    "checked": "2026-11-22T23:39:34Z",
@@ -9121,9 +9264,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/": {
-   "checked": "2026-12-21T15:41:39Z",
+   "checked": "2026-12-22T23:15:02Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/europe/melania-trump-secures-oleshky-ceasefire-between-russia-ukraine-white-house-says-2026-10-23/": {
    "checked": "2026-11-24T17:54:20Z",
@@ -9326,9 +9469,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation-2026-12-19/": {
-   "checked": "2026-12-21T15:41:39Z",
+   "checked": "2026-12-22T23:15:02Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/moldovas-pro-russian-gagauzia-region-elects-new-leader-2026-11-29/": {
    "checked": "2026-12-03T07:43:13Z",
@@ -9568,6 +9711,15 @@
     "title": "Australia crush New Zealand 34-10 to win Women's Rugby League World Cup"
    }
   },
+  "https://www.rfi.fr/en/sports/20261222-kenya-toughens-anti-doping-sanctions": {
+   "checked": "2026-12-22T23:15:02Z",
+   "preview": {
+    "description": "Kenyan athletes who dope could face up to three years in prison and large fines, under a new law strengthening anti-doping measures passed Tuesday.",
+    "image": "https://s.rfi.fr/media/display/695b5b8c-fe1b-11f1-b696-c96e65c7c051/w:1280/p:16x9/Part-GTY-2178246268-1-1-2.jpg",
+    "site": "RFI",
+    "title": "Kenya toughens anti-doping sanctions"
+   }
+  },
   "https://www.riotimesonline.com/nigeria-niger-state-reprisals-fulani-killed-2026/": {
    "checked": "2026-11-24T17:54:20Z",
    "preview": {
@@ -9766,6 +9918,15 @@
     "image": "https://cdn.mos.cms.futurecdn.net/mU6Uj6zFSLUib5Rc9gTZVb-1920-80.png",
     "site": "Space",
     "title": "NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal 'just how extraordinarily beautiful the universe really is'"
+   }
+  },
+  "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt": {
+   "checked": "2026-12-22T23:15:02Z",
+   "preview": {
+    "description": "SpaceX made history with the first full recovery of an orbital rocket on Starship Flight 16, the last Starship launch of 2026.",
+    "image": "https://cdn.mos.cms.futurecdn.net/Jkcf4vREwVndatuiiyXndd-1920-80.png",
+    "site": "Space",
+    "title": "SpaceX Starship Flight 16 live updates: TOWER CATCH! SpaceX celebrates Starship double landing success"
    }
   },
   "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites": {
@@ -11016,6 +11177,16 @@
     "image": "https://cdnph.upi.com/sv/ph/og/i/3621796309771/2026/1/17963110156977/v1.5/Haiti-retakes-strategic-facilities-in-offensive-against-gangs.jpg",
     "site": "UPI",
     "title": "Haiti retakes strategic facilities in offensive against gangs - UPI.com"
+   },
+   "via": "fallback"
+  },
+  "https://www.upi.com/Top_News/World-News/2026/12/22/1341797967657/": {
+   "checked": "2026-12-22T23:15:02Z",
+   "preview": {
+    "description": "A mudslide swept away vehicles, including two passenger buses, in Peru's Puno region, killing at least 23 people and injuring 38, officials said.",
+    "image": "https://cdnph.upi.com/sv/ph/og/upi_com/1341797967657/2026/1/2ad1d0418229d072c53d1ff1e1befbe7/v1.5/23-killed-in-Peru-after-mudslide-sweeps-away-vehicles.jpg",
+    "site": "UPI",
+    "title": "23 killed in Peru after mudslide sweeps away vehicles - UPI.com"
    },
    "via": "fallback"
   },
