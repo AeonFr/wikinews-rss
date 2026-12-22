@@ -1645,6 +1645,16 @@
     "title": "| Aristegui Noticias"
    }
   },
+  "https://bangla.dhakatribune.com/bangladesh/115381/": {
+   "checked": "2026-12-22T14:17:13Z",
+   "preview": {
+    "description": "গোপালগঞ্জে আধিপত্য বিস্তার করাকে কেন্দ্র করে গ্রামবাসীর দুই পক্ষের মধ্যে সংঘর্ষে দুই জন নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন অন্তত ১৫ জন। আহতদের গোপালগঞ্জ মেডিকেল কলেজ হাসপাতাল ও ২৫০ শয্যা বিশিষ্ট জেনারেল হাসপাতালে ভর্তি করে চিকিৎসা দেওয়া হচ্ছে। গোপালগঞ্জ সদর...",
+    "image": "https://bcdn.dhakatribune.net/contents/cache/images/1200x630x1xxxxx1/uploads/media/2026/12/22/3750c629bcfabd6498e6d959decbc1a9-6b2a41f80d925.jpg",
+    "site": "Dhaka Tribune",
+    "title": "গোপালগঞ্জে আধিপত্য বিস্তার নিয়ে দুই গ্রুপের সংঘর্ষ, নিহত ২"
+   },
+   "via": "fallback"
+  },
   "https://borneobulletin.com.bn/flash-floods-kill-five-in-syria/": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
@@ -4915,6 +4925,33 @@
     "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies"
    }
   },
+  "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four": {
+   "checked": "2026-12-22T14:17:13Z",
+   "preview": {
+    "description": "Iraq's PM al-Zaidi called the attack a 'flagrant violation' of international law and ordered an immediate investigation.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26355731078273-1797893943.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Iraq orders probe after drone strike kills Iraqi fighter and 3 Iranians"
+   }
+  },
+  "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes": {
+   "checked": "2026-12-22T14:17:13Z",
+   "preview": {
+    "description": "Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26208580409621-1797872386.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Israel orders Palestinians near Jerusalem to demolish their own homes"
+   }
+  },
+  "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12": {
+   "checked": "2026-12-22T14:17:13Z",
+   "preview": {
+    "description": "At least 31 people injured in highway accident, 11 of them seriously, Sharjah police said.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/HaC69YyaoAA-unT-copy-1797845800.jpg?resize=1638%2C1080",
+    "site": "Al Jazeera",
+    "title": "Truck, bus crash on highway in UAE’s Sharjah, killing 12"
+   }
+  },
   "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest": {
    "checked": "2026-12-05T01:03:21Z",
    "preview": {
@@ -5151,6 +5188,15 @@
    },
    "via": "fallback"
   },
+  "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no": {
+   "checked": "2026-12-22T14:17:13Z",
+   "preview": {
+    "description": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+    "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg",
+    "site": "BBC News",
+    "title": "Two polar bears killed in Iceland after rare sighting in country"
+   }
+  },
   "https://www.bbc.co.uk/news/articles/cmdxw051np9jo": {
    "checked": "2026-11-20T15:34:54Z",
    "preview": {
@@ -5340,6 +5386,14 @@
     "description": "Gregory Mugisha Muntu came fourth in this year's presidential election with 0.5% of the vote.",
     "image": "https://ichef.bbci.co.uk/news/1024/branded_news/4e19/live/b82738b0-f8a0-11f1-bf9a-b5a2f62eb40e.jpg",
     "title": "Gregory Mugisha Muntu: Uganda announces arrest of former army commander"
+   }
+  },
+  "https://www.bbc.com/news/articles/c8y5542lpp35o": {
+   "checked": "2026-12-22T14:17:13Z",
+   "preview": {
+    "description": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/1b4a/live/4f769350-fd2e-11f1-bbf3-2f61110603a9.jpg",
+    "title": "Ecuador flash flood leaves 19 dead in fishing town"
    }
   },
   "https://www.bbc.com/news/articles/c9e851dn8516o": {
@@ -7441,6 +7495,15 @@
     "title": "Bangladesh deploys security personnel after protest deaths"
    }
   },
+  "https://www.france24.com/en/live-news/20261222-drone-strike-in-iraq-kills-kataeb-hezbollah-commander-3-iranians": {
+   "checked": "2026-12-22T14:17:13Z",
+   "preview": {
+    "description": "A strike in southern Iraq on Monday killed a commander from the powerful pro-Iran faction Kataeb Hezbollah and three Iranians, according to sources close to the group, an Iraqi official and an Iranian…",
+    "image": "https://s.france24.com/media/display/d5d91c04-fd7b-11f1-a65d-c96e65c7c051/w:1280/p:16x9/0cac0cf563981d502a95f1138bdd294a47edfcc3.jpg",
+    "site": "France 24",
+    "title": "Drone strike in Iraq kills Kataeb Hezbollah commander, 3 Iranians"
+   }
+  },
   "https://www.france24.com/en/middle-east/20261026-iran-talks-mecca-pact-nations-war": {
    "checked": "2026-11-21T14:45:33Z",
    "preview": {
@@ -7497,15 +7560,6 @@
     "title": "Janet Napoles, 8 others found guilty in P900-M Malampaya fund misuse"
    }
   },
-  "https://www.haaretz.com/middle-east-news/2026-12-21/ty-article/reports-two-iranians-among-four-killed-in-iraq-car-explosion/000001a2-9977-d8db-a7f3-99f79b8a0000": {
-   "checked": "2026-12-22T00:45:42Z",
-   "preview": {
-    "description": "Axios report comes amid rising tensions over Iran-backed militias in Iraq and a standoff between Baghdad and Kataib Hezbollah over the group's refusal to disarm and withdraw from a stronghold",
-    "image": "https://img.haarets.co.il/bs/000001a2-9977-d8db-a7f3-99f79b8a0000/9c/0c/ec9c9a4745dcba2282ac9141493a/whatsapp-image-2026-12-21-at-18-19-42.jpeg?precrop=604,351,x0,y35&width=1200&height=630&cmsprod",
-    "site": "Haaretz",
-    "title": "Reports: Two Iranians among four killed in Iraq car explosion"
-   }
-  },
   "https://www.haaretz.com/middle-east-news/iran/2026-11-22/ty-article/.premium/iran-announces-daily-power-cuts-amid-fuel-shortages-ahead-of-winter/000001a2-0349-d031-a7bb-1febcd9d0000": {
    "checked": "2026-11-30T19:26:35Z",
    "preview": {
@@ -7549,6 +7603,15 @@
     "image": "https://image.hurimg.com/i/hurriyet/75/200x200/6a798da22f1329bc8150fe9e.jpg",
     "site": "Hürriyet Daily News",
     "title": "Istanbul officials detained in money-laundering probe - Türkiye News"
+   }
+  },
+  "https://www.ibtimes.co.uk/netanyahu-iran-strike-claims-knesset-inquiry-1840333": {
+   "checked": "2026-12-22T14:17:13Z",
+   "preview": {
+    "description": "Netanyahu's disputed Iran strike claims have prompted calls for a classified Knesset inquiry into military authority, government transition and national security.",
+    "image": "https://d.ibtimes.co.uk/en/full/1852082/gadi-eisenkot.png",
+    "site": "International Business Times UK",
+    "title": "Netanyahu Accuses Eisenkot And Lieberman Of 'Failing To Coordinate Their Lies' Over Alleged Iran Strike Cancellation"
    }
   },
   "https://www.independent.co.uk/asia/south-asia/bangladesh-garment-worker-protest-violence-b3078804.html": {
@@ -7688,6 +7751,15 @@
     "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/741542",
     "site": "The Jerusalem Post | JPost.com",
     "title": "IDF kills four Gaza terrorists, targets Khan Yunis tunnel | The Jerusalem Post"
+   }
+  },
+  "https://www.jpost.com/israel-news/defense-news/article-918885": {
+   "checked": "2026-12-22T14:17:13Z",
+   "preview": {
+    "description": "PM Eisenkot's Yashar party denied Netanyahu's claims, stating that \"Israel's defense establishment heads will attest that no preparations for an attack were canceled, and no strike was called off.\"",
+    "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751702",
+    "site": "The Jerusalem Post | JPost.com",
+    "title": "Benjamin Netanyahu says Gadi Eisenkot, Avigdor Liberman called off imminent major strike on Iran | The Jerusalem Post"
    }
   },
   "https://www.jpost.com/middle-east/iran-news/article-918762": {
@@ -7931,6 +8003,15 @@
     "image": "https://i0.wp.com/www.middleeastmonitor.com/wp-content/uploads/2026/11/AA-20261119-43128341-43128336-COMMERCIAL_SHIPS_WAIT_OFF_GULF_OF_OMAN_COAST_TO_TRANSIT_STRAIT_OF_HORMUZ-1.jpg?fit=1200%2C800&ssl=1",
     "site": "Middle East Monitor",
     "title": "Supertanker catches fire after striking naval mine in Hormuz: Iran’s IRGC"
+   },
+   "via": "fallback"
+  },
+  "https://www.middleeastmonitor.com/20261222-gold-mine-collapse-kills-43-injures-47-in-eastern-sudan/": {
+   "checked": "2026-12-22T14:17:13Z",
+   "preview": {
+    "image": "https://i0.wp.com/www.middleeastmonitor.com/wp-content/uploads/2021/03/sudan-gold-mine.jpg?fit=1200%2C800&ssl=1",
+    "site": "Middle East Monitor",
+    "title": "Gold Mine Collapse Kills 43, Injures 47 in Eastern Sudan"
    },
    "via": "fallback"
   },
@@ -8351,6 +8432,15 @@
     "title": "Russia hits Zaporizhzhia yet again: five killed and 12 injured since morning – photo"
    }
   },
+  "https://www.pravda.com.ua/eng/news/2026/12/21/8068733/": {
+   "checked": "2026-12-22T14:17:13Z",
+   "preview": {
+    "description": "A 51-year-old man and a 24-year-old woman were killed in a Russian strike on the Voznesenivskyi district of Zaporizhzhia on Monday 21 December.",
+    "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/7/6/981522/769905e90fe89a01aca4c759e8458083.jpeg?w=1200&q=85&stamp=1797866764",
+    "site": "Ukrainska Pravda",
+    "title": "Russian strikes on Zaporizhzhia kill two, injure 18: accommodation building and university damaged – photos"
+   }
+  },
   "https://www.prensalibre.com/guatemala/justicia/ejercito-moviliza-hasta-600-soldados-tras-siete-asesinatos-en-zacapa-e-izabal-que-revelan-las-investigaciones-breaking/": {
    "checked": "2026-11-19T19:33:46Z",
    "preview": {
@@ -8722,11 +8812,6 @@
   },
   "https://www.reuters.com/world/africa/libyas-khalifa-haftar-cements-family-rule-east-with-handover-son-2026-12-21/": {
    "checked": "2026-12-22T00:45:42Z",
-   "error": "disallowed by robots.txt",
-   "fails": 1
-  },
-  "https://www.reuters.com/world/africa/more-than-30-killed-gold-mine-collapse-sudan-two-government-officials-say-2026-12-21/": {
-   "checked": "2026-12-21T15:41:39Z",
    "error": "disallowed by robots.txt",
    "fails": 1
   },
@@ -9555,6 +9640,31 @@
     "title": "Más de 120 detenidos y 14 agentes heridos tras los disturbios en el centro de Barcelona"
    }
   },
+  "https://www.sabcnews.com/sabcnews/free-state-govt-saddened-by-bus-crash-that-claimed-five-lives/": {
+   "checked": "2026-12-22T14:17:13Z",
+   "error": "URLError",
+   "fails": 1,
+   "fallback_checked": "2026-12-22T14:17:13Z",
+   "fallback_error": "iframely origin.http.500",
+   "fallback_fails": 1
+  },
+  "https://www.sabcnews.com/sabcnews/ten-of-16-people-killed-in-r36-crash-near-tzaneen-identified/": {
+   "checked": "2026-12-22T14:17:13Z",
+   "error": "URLError",
+   "fails": 1,
+   "fallback_checked": "2026-12-22T14:17:13Z",
+   "fallback_error": "iframely origin.http.500",
+   "fallback_fails": 1
+  },
+  "https://www.sanews.gov.za/south-africa/nine-family-members-killed-horrific-n2-crash": {
+   "checked": "2026-12-22T14:17:13Z",
+   "preview": {
+    "description": "KwaZulu-Natal MEC for Transport and Human Settlements, Siboniso Duma, has expressed his deepest condolences to the families and relatives of nine people who died in a horrific collision involving a Toyota Fortuner and a truck on the N2 in Pongola.",
+    "image": "https://www.sanews.gov.za/sites/default/files/images/news_story_template/202612/pongola-accident.jpg",
+    "site": "SAnews",
+    "title": "Nine family members killed in horrific N2 crash"
+   }
+  },
   "https://www.sankei.com/article/20261028-GGAHQ34HQVPJTOJL32EPYJQTTU/": {
    "checked": "2026-11-21T14:45:33Z",
    "preview": {
@@ -9656,6 +9766,15 @@
     "image": "https://cdn.mos.cms.futurecdn.net/mU6Uj6zFSLUib5Rc9gTZVb-1920-80.png",
     "site": "Space",
     "title": "NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal 'just how extraordinarily beautiful the universe really is'"
+   }
+  },
+  "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites": {
+   "checked": "2026-12-22T14:17:13Z",
+   "preview": {
+    "description": "All eyes are on Ship 43 now.",
+    "image": "https://cdn.mos.cms.futurecdn.net/EH3XagqSA858VsgBua2DGm-1920-80.png",
+    "site": "Space",
+    "title": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)"
    }
   },
   "https://www.spiegel.de/panorama/bad-groenenbach-im-allgaeu-56-verletzte-bei-gottesdienst-wegen-kohlenmonoxid-austritt-a-ebf9cf29-ce27-49f4-8e74-e2d2756f9277": {
@@ -9936,6 +10055,15 @@
     "title": "One killed, 25 injured in clash over onion cultivation, local dominance in Faridpur"
    }
   },
+  "https://www.tbsnews.net/bangladesh/petrol-bombs-hurled-food-ministers-ancestral-home-manikganj-1639931": {
+   "checked": "2026-12-22T14:17:13Z",
+   "preview": {
+    "description": "One device explodes, setting the veranda roof on fire, while police recover another unexploded petrol bomb from the scene.",
+    "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/04/29/afroza_khanam.jpg",
+    "site": "The Business Standard",
+    "title": "Petrol bombs hurled at food minister's ancestral home in Manikganj"
+   }
+  },
   "https://www.tbsnews.net/bangladesh/petrol-bombs-hurled-gazipur-3-mps-ancestral-home-1633966": {
    "checked": "2026-12-16T02:27:13Z",
    "preview": {
@@ -10112,6 +10240,15 @@
     "title": "15 injured as BNP factions clash in Jhenaidah"
    }
   },
+  "https://www.thedailystar.net/news/crime-justice/news/2-killed-30-injured-gopalganj-factional-clash-4366961": {
+   "checked": "2026-12-22T14:17:13Z",
+   "preview": {
+    "description": "Two groups been involved in longstanding dispute, says police",
+    "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Gopalganj%20Two%20Clash%20Murder%20Photo-02%2822.12.2026%29.jpg",
+    "site": "The Daily Star",
+    "title": "2 killed, 30 injured in Gopalganj factional clash"
+   }
+  },
   "https://www.thedailystar.net/news/crime-justice/news/20-injured-fresh-clash-over-local-dominance-brick-kiln-business-narayanganj-4334601": {
    "checked": "2026-11-28T01:29:16Z",
    "preview": {
@@ -10200,6 +10337,15 @@
     "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-09/ISPR.jpg",
     "site": "The Daily Star",
     "title": "Nine ‘Indian’ drones violate Bangladesh airspace"
+   }
+  },
+  "https://www.thedailystar.net/news/crime-justice/news/petrol-bomb-hurled-rizwana-hasans-residence-4366776": {
+   "checked": "2026-12-22T14:17:13Z",
+   "preview": {
+    "description": "No one injured; police review CCTV footage, no arrests made",
+    "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Syeda%20Rizwana.jpg",
+    "site": "The Daily Star",
+    "title": "Petrol bomb hurled at Rizwana Hasan’s residence"
    }
   },
   "https://www.thedailystar.net/news/crime-justice/news/two-houses-former-al-minister-rezaul-karim-set-fire-pirojpur-4327421": {
@@ -10625,6 +10771,24 @@
     "title": "Hundreds of thousands march in France as protests take place across Europe – as it happened"
    }
   },
+  "https://www.thehindu.com/news/cities/Delhi/the-bus-just-wouldnt-stop-eyewitnesses-recount-horror-as-dtc-bus-ploughs-into-vehicles-pedestrians-in-delhi/article71841909.ece": {
+   "checked": "2026-12-22T14:17:13Z",
+   "preview": {
+    "description": "Eyewitnesses recount a DTC bus out of control, crashing into vehicles, pedestrians, and a wall near Hamdard red light in Delhi.",
+    "image": "https://th-i.thgim.com/public/incoming/w91fg5/article71842007.ece/alternates/LANDSCAPE_1200/20261221660L.jpg",
+    "site": "The Hindu",
+    "title": "‘The bus just wouldn’t stop’: Eyewitnesses recount horror as DTC bus ploughs into vehicles, pedestrians in Delhi"
+   }
+  },
+  "https://www.thehindu.com/news/international/former-bangladesh-sheikh-hasina-return-updates/article71843878.ece": {
+   "checked": "2026-12-22T14:17:13Z",
+   "preview": {
+    "description": "Bangladesh's ex-PM Hasina hints at returning December 25-27 amid violence, crackdowns, and international-extradition discussions.",
+    "image": "https://th-i.thgim.com/public/incoming/i9a8jk/article71843911.ece/alternates/LANDSCAPE_1200/2025-11-17T010307Z_1744613124_RC2946ASJNXS_RTRMADP_3_BANGLADESH-POLITICS-HASINA.JPG",
+    "site": "The Hindu",
+    "title": "Sheikh Hasina announces possible return to Bangladesh between Dec. 25 and 27"
+   }
+  },
   "https://www.thehindu.com/news/international/fresh-unrest-in-bangladesh-as-garment-workers-protest-block-highways-for-higher-wages/article71711657.ece": {
    "checked": "2026-11-19T19:33:46Z",
    "preview": {
@@ -10641,6 +10805,15 @@
     "image": "https://th-i.thgim.com/public/incoming/l0h7n1/article71689174.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-11-11%20at%2015.27.36.jpeg",
     "site": "The Hindu",
     "title": "Three CRPF jawans injured in terror attack in Kashmir’s Kulgam"
+   }
+  },
+  "https://www.thejakartapost.com/world/2026/12/21/barisan-nasional-coalition-withdraws-support-for-pm-anwar-ministers-to-resign": {
+   "checked": "2026-12-22T14:17:13Z",
+   "preview": {
+    "description": "Its chairman Ahmad Zahid Hamidi ​in ​a ⁠statement said it ​no ​longer ⁠supports the unity ⁠government.",
+    "image": "https://img.jakpost.net/c/2026/09/14/2026_09_14_179715_1789366169._large.jpg",
+    "site": "The Jakarta Post",
+    "title": "Barisan Nasional coalition withdraws support for PM Anwar, ministers to resign - Asia & Pacific - The Jakarta Post"
    }
   },
   "https://www.themoscowtimes.com/2026/10/24/russia-ukraine-agree-on-ceasefire-in-embattled-oleshky-plan-new-peace-talks-next-month-a94069": {
@@ -10686,6 +10859,14 @@
     "image": "https://www.thenews.com.pk/assets/uploads/2026-12-02/1426099_083731_updates.jpg",
     "site": "The News International",
     "title": "Germany finalises fuel price cap taking effect in January 2027"
+   }
+  },
+  "https://www.thepeoplestribunesxm.com/articles/arthur-dowers-nominated-to-succeed-mike-eman-as-arubas-prime-minister?fbclid=IwY2xjawWWsohleHRuA2FlbQIxMABwZG9mBWJyaWQRMUY4eFRtOTVBV0dmVmZaV3RzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfolwJHG2ZIUSAS4n1VuNtP5DFG3itpavMysDin-Jp_OgT2ZM9_zfZSRVGwgk_aem_eOKXTCSSMKoo7JS-tbH93A": {
+   "checked": "2026-12-22T14:17:13Z",
+   "preview": {
+    "description": "ARUBA--Aruba is preparing for a change in political leadership after the Council of Ministers officially nominated Justice Minister Arthur Dowers to succeed Prime Minister Mike Eman, with the proposed appointment scheduled to take effect on January 1, 2027.",
+    "image": "https://cdn.prod.website-files.com/684779041ba5da6df86fc636/6b2438a5c774a01768acee2c_Copy%20of%20temp2%20-%202026-12-17T153139.590.jpg",
+    "title": "Arthur Dowers nominated to succeed Mike Eman as Aruba’s prime minister"
    }
   },
   "https://www.timesnownews.com/world/europe/russias-shiveluch-volcano-erupts-sends-10-km-high-ash-column-into-the-sky-article-156612457": {
@@ -10919,14 +11100,6 @@
     "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/rJPg89NZml/rJPg89NZml_0_312_3000_1689_0_large.jpg",
     "site": "ynetglobal",
     "title": "Chaos in Tel Aviv: Police car torched, 43 officers injured as anti-government protests turn violent"
-   }
-  },
-  "https://www.ynetnews.com/article/r2r2w170d": {
-   "checked": "2026-12-22T00:45:42Z",
-   "preview": {
-    "image": "https://ynet-pic1.yit.co.il/picserver6/wcm_upload/2025/08/28/rJik3jpFex/global_defalt.png",
-    "site": "ynetglobal",
-    "title": "Arab reports: Iranians killed in vehicle fire in Iraq, claims of US drone strike"
    }
   },
   "https://www.ynetnews.com/article/s1l00peuhgl": {
