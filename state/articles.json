@@ -483,7 +483,7 @@
    "checked": "2026-12-12T13:23:34Z"
   },
   "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election": {
-   "checked": "2026-12-06T15:46:45Z"
+   "checked": "2026-12-23T13:58:54Z"
   },
   "https://en.wikipedia.org/wiki/2026_Ocean_County_shootings": {
    "checked": "2026-12-19T12:26:53Z",
@@ -638,6 +638,10 @@
   },
   "https://en.wikipedia.org/wiki/2026_U.S._Open_Cup_final": {
    "checked": "2026-12-12T14:23:48Z"
+  },
+  "https://en.wikipedia.org/wiki/2026_Ukrainian_counteroffensives": {
+   "checked": "2026-12-23T13:58:54Z",
+   "location": "Eastern and Southern Ukraine; Eastern Dnipropetrovsk Oblast; Northern and Southwestern Donetsk Oblast; Northeastern Zaporizhzhia Oblast"
   },
   "https://en.wikipedia.org/wiki/2026_United_Kingdom_heatwaves": {
    "checked": "2026-12-12T17:04:57Z"
@@ -861,6 +865,10 @@
   "https://en.wikipedia.org/wiki/Blossoming_Chestnut_Trees": {
    "checked": "2026-12-12T14:23:48Z"
   },
+  "https://en.wikipedia.org/wiki/Boko_Haram_insurgency": {
+   "checked": "2026-12-23T13:58:54Z",
+   "location": "Northern Nigeria; Northern Cameroon (from 2012); Northern Mali (2012-2013); Southeast Niger (from 2015); Western Chad (from 2015); Northern Benin (from 2022)"
+  },
   "https://en.wikipedia.org/wiki/Bolivia%E2%80%93Brazil_relations": {
    "checked": "2026-12-08T19:56:14Z"
   },
@@ -938,6 +946,9 @@
   },
   "https://en.wikipedia.org/wiki/Climate_change_in_the_United_Kingdom": {
    "checked": "2026-12-12T14:40:00Z"
+  },
+  "https://en.wikipedia.org/wiki/Clint_Eastwood": {
+   "checked": "2026-12-23T13:58:54Z"
   },
   "https://en.wikipedia.org/wiki/Colombia%E2%80%93Cuba_relations": {
    "checked": "2026-12-18T12:57:22Z"
@@ -1101,8 +1112,14 @@
    "checked": "2026-12-12T13:23:34Z",
    "location": "Ethiopia; Mainly Oromia, Amhara and Tigray Regions with occasional spillover in Sudan, and Eritrea"
   },
+  "https://en.wikipedia.org/wiki/Ethnic_violence_in_South_Sudan": {
+   "checked": "2026-12-23T13:58:54Z"
+  },
   "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_Asia": {
    "checked": "2026-12-09T21:16:34Z"
+  },
+  "https://en.wikipedia.org/wiki/Expansion_of_the_NBA": {
+   "checked": "2026-12-23T13:58:54Z"
   },
   "https://en.wikipedia.org/wiki/Exploration_of_Mercury": {
    "checked": "2026-12-07T19:51:42Z"
@@ -1379,10 +1396,6 @@
    "checked": "2026-12-16T17:22:32Z",
    "location": "Sveio, Vestland, Norway"
   },
-  "https://en.wikipedia.org/wiki/Killings_of_Diana_and_Roman_Nazimova": {
-   "checked": "2026-12-22T23:15:02Z",
-   "location": "Chonburi province, Thailand"
-  },
   "https://en.wikipedia.org/wiki/Kivu_conflict": {
    "checked": "2026-12-17T00:17:00Z",
    "location": "Kivu, Democratic Republic of the Congo (spillover in Rwanda, Burundi and Ituri, Maniema and Tanganyika provinces, DRC)"
@@ -1477,7 +1490,7 @@
    "checked": "2026-12-18T12:57:22Z"
   },
   "https://en.wikipedia.org/wiki/Mexican_drug_war": {
-   "checked": "2026-12-06T15:46:45Z",
+   "checked": "2026-12-23T13:58:54Z",
    "location": "Latin America and the Caribbean"
   },
   "https://en.wikipedia.org/wiki/Mexico%E2%80%93United_States_relations": {
@@ -1498,6 +1511,10 @@
   },
   "https://en.wikipedia.org/wiki/Murder_of_Abby_Choi": {
    "checked": "2026-12-20T21:44:14Z"
+  },
+  "https://en.wikipedia.org/wiki/Murders_of_Diana_and_Roman_Nazimova": {
+   "checked": "2026-12-23T13:58:54Z",
+   "location": "Chonburi province, Thailand"
   },
   "https://en.wikipedia.org/wiki/Myanmar%E2%80%93United_Kingdom_relations": {
    "checked": "2026-12-12T17:04:57Z"

@@ -6,11 +6,121 @@
  "retention_days": 183,
  "stories": [
   {
+   "article": null,
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-23-450dfe73ad60",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "A <a href=\"https://en.wikipedia.org/wiki/Finnish_Air_Force\">Finnish Air Force</a> <a href=\"https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet\">F/A-18 Hornet</a> jet shoots down an <a href=\"https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle\">unmanned aerial vehicle</a> near the town of <a href=\"https://en.wikipedia.org/wiki/Pihtipudas\">Pihtipudas</a> in <a href=\"https://en.wikipedia.org/wiki/Central_Finland\">Central Finland</a>.",
+     "id": "2026-12-23-450dfe73ad60",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "Yle",
+       "url": "https://yle.fi/a/74-20263893?utm_source=social-media-share&utm_medium=social&utm_campaign=ylefiapp"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-23-450dfe73ad60",
+   "image": {
+    "link": "https://yle.fi/a/74-20263893?utm_source=social-media-share&utm_medium=social&utm_campaign=ylefiapp",
+    "source": "Yle",
+    "url": "https://img.img-cdn.yle.fi/crop_extract,w_1615,h_909,x_122,y_0/crop_fill,w_1200,h_628/f_auto/39-17577756b2bb7159c618/1798027295"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-23T13:58:54Z",
+   "title": "A Finnish Air Force F/A-18 Hornet jet shoots down an unmanned aerial vehicle near the town of Pihtipudas in Central Finland."
+  },
+  {
    "article": {
-    "extract": "The Gaza war is an armed conflict in the Gaza Strip and Israel, fought as part of the unresolved Israeli–Palestinian and Gaza–Israel conflicts. The war began on 7 October 2023, when Palestinian militant group Hamas led an attack on Israel, in which 1,195 Israelis and foreign nationals were killed and 251 were taken hostage.",
-    "location": "Gaza Strip and Israel",
-    "title": "Gaza war",
-    "url": "https://en.wikipedia.org/wiki/Gaza_war"
+    "extract": "On December 21, 2026, President Bongbong Marcos nominated Senate president pro tempore Tito Sotto for vice president of the Philippines, following Sara Duterte's removal from office after being convicted by the Senate in an impeachment trial on December 17. The confirmation votes in both chambers were held on December 23, alongside the scheduled ratification of the bicameral conference committee report on the proposed 2027 national budget.",
+    "title": "2026 Philippine vice presidential confirmation",
+    "url": "https://en.wikipedia.org/wiki/2026_Philippine_vice_presidential_confirmation"
+   },
+   "categories": [
+    "Politics and elections"
+   ],
+   "group": "2026-12-23-250d36ab3fb9",
+   "headlines": [
+    {
+     "category": "Politics and elections",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Philippines\">Philippine</a> <a href=\"https://en.wikipedia.org/wiki/Congress_of_the_Philippines\">Congress</a> confirms <a href=\"https://en.wikipedia.org/wiki/Senate_of_the_Philippines\">senator</a> <a href=\"https://en.wikipedia.org/wiki/Tito_Sotto\">Tito Sotto</a> as <a href=\"https://en.wikipedia.org/wiki/Vice_President_of_the_Philippines\">vice president</a>, succeeding <a href=\"https://en.wikipedia.org/wiki/Sara_Duterte\">Sara Duterte</a> who was <a href=\"https://en.wikipedia.org/wiki/Impeachment_trial_of_Sara_Duterte\">convicted by impeachment</a> and removed from office.",
+     "id": "2026-12-23-250d36ab3fb9",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/asia-pacific/philippine-congress-approves-vicente-sotto-vice-president-2026-12-23/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Philippine vice presidential confirmation",
+       "links": [
+        {
+         "label": "2026 Philippine vice presidential confirmation",
+         "url": "https://en.wikipedia.org/wiki/2026_Philippine_vice_presidential_confirmation"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Philippine_vice_presidential_confirmation"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-23-250d36ab3fb9",
+   "more_articles": [],
+   "pub_date": "2026-12-23T13:58:54Z",
+   "title": "2026 Philippine vice presidential confirmation: The Philippine Congress confirms senator Tito Sotto as vice president, succeeding Sara Duterte who was convicted by impeachment and removed from office."
+  },
+  {
+   "article": {
+    "extract": "Clinton Eastwood Jr. (May 31, 1930 – December 22, 2026) was an American actor and filmmaker.",
+    "title": "Clint Eastwood",
+    "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-edf2f9a0c519",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "American actor and filmmaker <b><a href=\"https://en.wikipedia.org/wiki/Clint_Eastwood\">Clint Eastwood</a></b> dies at the age of 96.",
+     "id": "topic-edf2f9a0c519",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-edf2f9a0c519",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-23T13:58:54Z",
+   "title": "American actor and filmmaker Clint Eastwood dies at the age of 96."
+  },
+  {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
    },
    "categories": [
     "Armed conflicts and attacks"
@@ -19,7 +129,7 @@
    "headlines": [
     {
      "category": "Armed conflicts and attacks",
-     "html": "The <a href=\"https://en.wikipedia.org/wiki/Gaza_Health_Ministry\">Gaza Health Ministry</a> announced that <a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> attacks killed nine <a href=\"https://en.wikipedia.org/wiki/Palestinians\">Palestinians</a> and injured 32 others in the <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip\">Gaza Strip</a> over the past 24 hours, while three Palestinians are killed in a missile strike launched by a <a href=\"https://en.wikipedia.org/wiki/Drone_warfare\">drone</a> on a car in <a href=\"https://en.wikipedia.org/wiki/Gaza_City\">Gaza City</a>.",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Gaza_Health_Ministry\">Gaza Health Ministry</a> announces that <a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> attacks killed nine <a href=\"https://en.wikipedia.org/wiki/Palestinians\">Palestinians</a> and injured 32 others in the <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip\">Gaza Strip</a> over the past 24 hours, while three Palestinians are killed in a missile strike launched by a <a href=\"https://en.wikipedia.org/wiki/Drone_warfare\">drone</a> on a car in <a href=\"https://en.wikipedia.org/wiki/Gaza_City\">Gaza City</a>.",
      "id": "2026-12-22-97c7413d1b0a",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_22&action=history",
@@ -37,6 +147,16 @@
       }
      ],
      "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
       {
        "label": "Gaza war",
        "links": [
@@ -72,6 +192,12 @@
    },
    "more_articles": [
     {
+     "extract": "The Gaza war is an armed conflict in the Gaza Strip and Israel, fought as part of the unresolved Israeli–Palestinian and Gaza–Israel conflicts. The war began on 7 October 2023, when Palestinian militant group Hamas led an attack on Israel, in which 1,195 Israelis and foreign nationals were killed and 251 were taken hostage.",
+     "location": "Gaza Strip and Israel",
+     "title": "Gaza war",
+     "url": "https://en.wikipedia.org/wiki/Gaza_war"
+    },
+    {
      "extract": "The Israeli Air Force has conducted numerous concerted aerial bombardment campaigns on the Gaza Strip during the Gaza war. Since the de jure enactment of a ceasefire deal in October 2025, strikes – although less frequently – have continued, in violation of the deal.",
      "location": "31°27′00″N 34°24′00″E﻿ / ﻿31.45000°N 34.40000°E; Gaza Strip, Palestine",
      "title": "Israeli bombing of the Gaza Strip",
@@ -84,14 +210,14 @@
     }
    ],
    "pub_date": "2026-12-22T23:15:02Z",
-   "title": "Israeli bombing of the Gaza Strip, Israeli war crimes: The Gaza Health Ministry announced that Israeli attacks killed nine Palestinians and injured 32 others in the Gaza Strip over the past 24 hours, while three Palestinians are killed in a missile…"
+   "title": "Israeli bombing of the Gaza Strip, Israeli war crimes: The Gaza Health Ministry announces that Israeli attacks killed nine Palestinians and injured 32 others in the Gaza Strip over the past 24 hours, while three Palestinians are killed in a missile…"
   },
   {
    "article": {
-    "extract": "The Gaza war is an armed conflict in the Gaza Strip and Israel, fought as part of the unresolved Israeli–Palestinian and Gaza–Israel conflicts. The war began on 7 October 2023, when Palestinian militant group Hamas led an attack on Israel, in which 1,195 Israelis and foreign nationals were killed and 251 were taken hostage.",
-    "location": "Gaza Strip and Israel",
-    "title": "Gaza war",
-    "url": "https://en.wikipedia.org/wiki/Gaza_war"
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
    },
    "categories": [
     "Armed conflicts and attacks"
@@ -114,6 +240,16 @@
       }
      ],
      "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
       {
        "label": "Gaza war",
        "links": [
@@ -145,6 +281,12 @@
    },
    "more_articles": [
     {
+     "extract": "The Gaza war is an armed conflict in the Gaza Strip and Israel, fought as part of the unresolved Israeli–Palestinian and Gaza–Israel conflicts. The war began on 7 October 2023, when Palestinian militant group Hamas led an attack on Israel, in which 1,195 Israelis and foreign nationals were killed and 251 were taken hostage.",
+     "location": "Gaza Strip and Israel",
+     "title": "Gaza war",
+     "url": "https://en.wikipedia.org/wiki/Gaza_war"
+    },
+    {
      "extract": "Since the outbreak of the Gaza war on October 7, 2023, Israel has carried out mass arrests and detentions of Palestinians. Thousands have been arrested in the Israeli-occupied Palestinian territories and in Israel, based on alleged militant activity, offensive social media postings, or arbitrarily.",
      "location": "Israel, Israeli-occupied Palestinian territories",
      "title": "Mass detentions in the Gaza war",
@@ -156,53 +298,7 @@
   },
   {
    "article": {
-    "extract": "Since 2015, the border area between Burkina Faso, Mali, and Niger has been a hotbed for jihadist forces originating from Mali. The insurgency has taken place in two distinct regions of Niger.",
-    "location": "Niger",
-    "title": "Islamist insurgency in Niger",
-    "url": "https://en.wikipedia.org/wiki/Islamist_insurgency_in_Niger"
-   },
-   "categories": [
-    "Armed conflicts and attacks"
-   ],
-   "group": "2026-12-22-f44caee13f67",
-   "headlines": [
-    {
-     "category": "Armed conflicts and attacks",
-     "html": "Unidentified armed men attack a <a href=\"https://en.wikipedia.org/wiki/Niger\">Nigerien</a> <a href=\"https://en.wikipedia.org/wiki/National_Guard_of_Niger\">National Guard</a> outpost in <a href=\"https://en.wikipedia.org/wiki/Sanam,_Niger\">Sanam</a>, <a href=\"https://en.wikipedia.org/wiki/Tillab%C3%A9ri\">Tillabéri</a>, killing 13 members and wounding 20 others.",
-     "id": "2026-12-22-f44caee13f67",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_22&action=history",
-      "title": "Portal:Current events/2026 December 22",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
-     },
-     "sources": [
-      {
-       "name": "AP",
-       "url": "https://apnews.com/article/niger-soldiers-killed-attack-fab7f1520d4fab4ec10b2575ddfdab03"
-      }
-     ],
-     "topics": [
-      {
-       "label": "Islamist insurgency in Niger",
-       "links": [
-        {
-         "label": "Islamist insurgency in Niger",
-         "url": "https://en.wikipedia.org/wiki/Islamist_insurgency_in_Niger"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/Islamist_insurgency_in_Niger"
-      }
-     ]
-    }
-   ],
-   "id": "2026-12-22-f44caee13f67",
-   "more_articles": [],
-   "pub_date": "2026-12-22T23:15:02Z",
-   "title": "Islamist insurgency in Niger: Unidentified armed men attack a Nigerien National Guard outpost in Sanam, Tillabéri, killing 13 members and wounding 20 others."
-  },
-  {
-   "article": {
-    "extract": "The Senegal hidden debt scandal is a political scandal in Senegal ongoing since 2024 over hidden national debt.",
+    "extract": "A political scandal is ongoing in Senegal since 2024 over hidden national debt.",
     "title": "Senegal hidden debt scandal",
     "url": "https://en.wikipedia.org/wiki/Senegal_hidden_debt_scandal"
    },
@@ -270,7 +366,7 @@
    "headlines": [
     {
      "category": "Disasters and accidents",
-     "html": "The death toll from the explosions at an explsoives manufacturing plant in <a href=\"https://en.wikipedia.org/wiki/Bari%C4%8D\">Barič</a>, <a href=\"https://en.wikipedia.org/wiki/Belgrade\">Belgrade</a>, <a href=\"https://en.wikipedia.org/wiki/Serbia\">Serbia</a>, earlier this month increases to 20 after more people die from their injuries in the hospital.",
+     "html": "The death toll from the explosions at an explosives manufacturing plant in <a href=\"https://en.wikipedia.org/wiki/Bari%C4%8D\">Barič</a>, <a href=\"https://en.wikipedia.org/wiki/Belgrade\">Belgrade</a>, <a href=\"https://en.wikipedia.org/wiki/Serbia\">Serbia</a>, earlier this month increases to 20 after more people die from their injuries in the hospital.",
      "id": "2026-12-22-9a0b4d7af0b9",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_22&action=history",
@@ -305,7 +401,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-22T23:15:02Z",
-   "title": "2026 Barič explosions: The death toll from the explosions at an explsoives manufacturing plant in Barič, Belgrade, Serbia, earlier this month increases to 20 after more people die from their injuries in the hospital."
+   "title": "2026 Barič explosions: The death toll from the explosions at an explosives manufacturing plant in Barič, Belgrade, Serbia, earlier this month increases to 20 after more people die from their injuries in the hospital."
   },
   {
    "article": null,
@@ -316,7 +412,7 @@
    "headlines": [
     {
      "category": "Disasters and accidents",
-     "html": "At least 23 people are killed and several others are still missing following a <a href=\"https://en.wikipedia.org/wiki/Landslide\">landslide</a> in <a href=\"https://en.wikipedia.org/wiki/Puno_(Department_of_Peru)\">Puno Department</a> of <a href=\"https://en.wikipedia.org/wiki/Peru\">Peru</a>. This comes five days after another mudslide killed at least 25 people in <a href=\"https://en.wikipedia.org/wiki/Huancavelica_(Department_of_Peru)\">Huancavelica Department</a>.",
+     "html": "At least 23 people are killed and several others are missing following a <a href=\"https://en.wikipedia.org/wiki/Landslide\">landslide</a> in <a href=\"https://en.wikipedia.org/wiki/Puno_(Department_of_Peru)\">Puno Department</a>, <a href=\"https://en.wikipedia.org/wiki/Peru\">Peru</a>. This comes five days after another mudslide killed at least 25 people in <a href=\"https://en.wikipedia.org/wiki/Huancavelica_(Department_of_Peru)\">Huancavelica Department</a>.",
      "id": "2026-12-22-b19b67701392",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_22&action=history",
@@ -344,7 +440,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-22T23:15:02Z",
-   "title": "At least 23 people are killed and several others are still missing following a landslide in Puno Department of Peru."
+   "title": "At least 23 people are killed and several others are missing following a landslide in Puno Department, Peru."
   },
   {
    "article": {
@@ -466,8 +562,8 @@
    "article": {
     "extract": "Diana Nazimova (Russian: Диана Назимова) and Roman Nazimov (Russian: Роман Назимов) were siblings from Russia living in Thailand. In July 2026, the siblings were killed in Chonburi province, Thailand.",
     "location": "Chonburi province, Thailand",
-    "title": "Killings of Diana and Roman Nazimova",
-    "url": "https://en.wikipedia.org/wiki/Killings_of_Diana_and_Roman_Nazimova"
+    "title": "Murders of Diana and Roman Nazimova",
+    "url": "https://en.wikipedia.org/wiki/Murders_of_Diana_and_Roman_Nazimova"
    },
    "categories": [
     "Law and crime"
@@ -517,7 +613,7 @@
    "headlines": [
     {
      "category": "Law and crime",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Serbia\">Serbian</a> <a href=\"https://en.wikipedia.org/wiki/Government_of_Serbia\">authorities</a> detain Belgrade <a href=\"https://en.wikipedia.org/wiki/Mayor_of_Belgrade\">mayor</a> <a href=\"https://en.wikipedia.org/wiki/Aleksandar_Sapic\">Aleksandar Sapic</a> on allegations of <a href=\"https://en.wikipedia.org/wiki/Corruption_in_Serbia\">corruption</a> and <a href=\"https://en.wikipedia.org/wiki/Abuse_of_power\">abuse of office</a> after he failed to fully disclose his property and provided false information after becoming mayor.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Serbia\">Serbian</a> <a href=\"https://en.wikipedia.org/wiki/Government_of_Serbia\">authorities</a> detain Belgrade <a href=\"https://en.wikipedia.org/wiki/Mayor_of_Belgrade\">mayor</a> <a href=\"https://en.wikipedia.org/wiki/Aleksandar_%C5%A0api%C4%87\">Aleksandar Šapić</a> on allegations of <a href=\"https://en.wikipedia.org/wiki/Corruption_in_Serbia\">corruption</a> and <a href=\"https://en.wikipedia.org/wiki/Abuse_of_power\">abuse of office</a> after he failed to fully disclose his property and provided false information after becoming mayor.",
      "id": "2026-12-22-5473b34e914d",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_22&action=history",
@@ -536,7 +632,7 @@
    "id": "2026-12-22-5473b34e914d",
    "more_articles": [],
    "pub_date": "2026-12-22T23:15:02Z",
-   "title": "Serbian authorities detain Belgrade mayor Aleksandar Sapic on allegations of corruption and abuse of office after he failed to fully disclose his property and provided false information after…"
+   "title": "Serbian authorities detain Belgrade mayor Aleksandar Šapić on allegations of corruption and abuse of office after he failed to fully disclose his property and provided false information after…"
   },
   {
    "article": null,
@@ -547,7 +643,7 @@
    "headlines": [
     {
      "category": "Science and technology",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/SpaceX_Starship\">SpaceX Starship</a> lands <a href=\"https://en.wikipedia.org/wiki/Starship_flight_16\">Flight 16</a> at the <a href=\"https://en.wikipedia.org/wiki/Boca_Chica,_Texas\">Boca Chica</a> <a href=\"https://en.wikipedia.org/wiki/Spaceport\">spaceport</a> in <a href=\"https://en.wikipedia.org/wiki/Texas\">Texas</a>, United States, successfully by propulsive landing tower catch, marking the first ever fully recovered superheavy rocket mission.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/SpaceX_Starship\">SpaceX Starship</a> lands <a href=\"https://en.wikipedia.org/wiki/Starship_flight_16\">Flight 16</a> at the <a href=\"https://en.wikipedia.org/wiki/Boca_Chica,_Texas\">Boca Chica</a> <a href=\"https://en.wikipedia.org/wiki/Spaceport\">spaceport</a> in <a href=\"https://en.wikipedia.org/wiki/Texas\">Texas</a>, <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a>, successfully by propulsive landing tower catch, marking the first fully recovered superheavy rocket mission.",
      "id": "2026-12-22-1c679ebc69d1",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_22&action=history",
@@ -571,7 +667,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-22T23:15:02Z",
-   "title": "SpaceX Starship lands Flight 16 at the Boca Chica spaceport in Texas, United States, successfully by propulsive landing tower catch, marking the first ever fully recovered superheavy rocket mission."
+   "title": "SpaceX Starship lands Flight 16 at the Boca Chica spaceport in Texas, United States, successfully by propulsive landing tower catch, marking the first fully recovered superheavy rocket mission."
   },
   {
    "article": null,
@@ -609,16 +705,20 @@
    "title": "Kenyan president William Ruto signs amendments to the country's anti-doping law to increase penalties for supplying prohibited substances to athletes to fines of at least KSh 5 million (US$38,300)…"
   },
   {
-   "article": null,
+   "article": {
+    "extract": "Legislative elections were held in Israel on 27 October 2026 to elect the 120 members of the 26th Knesset and determine which parties would succeed the 37th government, which was led by Benjamin Netanyahu. The 38th government, led by Gadi Eisenkot, passed a confidence vote and was formed on 10 December.",
+    "title": "2026 Israeli legislative election",
+    "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+   },
    "categories": [
-    "Sports"
+    "Politics and elections"
    ],
-   "group": "2026-12-22-0de108ca2704",
+   "group": "2026-12-22-86ab2e90a5eb",
    "headlines": [
     {
-     "category": "Sports",
-     "html": "The <a href=\"https://en.wikipedia.org/wiki/National_Basketball_Association\">National Basketball Association</a> announces that its Board of Governors approved an expansion team in <a href=\"https://en.wikipedia.org/wiki/Las_Vegas\">Las Vegas</a> to an ownership group led by <a href=\"https://en.wikipedia.org/wiki/Nancy_Walton_Laurie\">Nancy Walton Laurie</a> and her husband <a href=\"https://en.wikipedia.org/wiki/Bill_Laurie\">Bill</a>, to begin play in the 2029–30 season.",
-     "id": "2026-12-22-0de108ca2704",
+     "category": "Politics and elections",
+     "html": "Former <a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Israel\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Benjamin_Netanyahu\">Benjamin Netanyahu</a> confirms that he ordered a new strike on <a href=\"https://en.wikipedia.org/wiki/Iran\">Iran</a> in the final days of <a href=\"https://en.wikipedia.org/wiki/Thirty-seventh_government_of_Israel\">his government</a> and accuses his successor <a href=\"https://en.wikipedia.org/wiki/Gadi_Eisenkot\">Gadi Eisenkot</a> and <a href=\"https://en.wikipedia.org/wiki/Ministry_of_Defense_(Israel)\">defense minister</a> <a href=\"https://en.wikipedia.org/wiki/Avigdor_Lieberman\">Avigdor Lieberman</a> of cancelling the strike. Lieberman says the order was \"manifestly illegal\" and would have \"resulted in the deaths of thousands of civilians and <a href=\"https://en.wikipedia.org/wiki/Israel_Defense_Forces\">IDF</a> soldiers\" if it had gone ahead.",
+     "id": "2026-12-22-86ab2e90a5eb",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_22&action=history",
       "title": "Portal:Current events/2026 December 22",
@@ -626,22 +726,131 @@
      },
      "sources": [
       {
-       "name": "NBA.com",
-       "url": "https://www.nba.com/news/nba-board-of-governors-awards-las-vegas-expansion-team-to-nancy-and-bill-laurie"
+       "name": "International Business Times",
+       "url": "https://www.ibtimes.co.uk/netanyahu-iran-strike-claims-knesset-inquiry-1840333"
+      },
+      {
+       "name": "The Jerusalem Post",
+       "url": "https://www.jpost.com/israel-news/defense-news/article-918885"
       }
      ],
-     "topics": []
+     "topics": [
+      {
+       "label": "2026 Israeli legislative election, Protests against Gadi Eisenkot",
+       "links": [
+        {
+         "label": "2026 Israeli legislative election",
+         "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+        },
+        {
+         "label": "Protests against Gadi Eisenkot",
+         "url": "https://en.wikipedia.org/wiki/Protests_against_Gadi_Eisenkot"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+      }
+     ]
     }
    ],
-   "id": "2026-12-22-0de108ca2704",
+   "id": "2026-12-22-86ab2e90a5eb",
    "image": {
-    "link": "https://www.nba.com/news/nba-board-of-governors-awards-las-vegas-expansion-team-to-nancy-and-bill-laurie",
-    "source": "NBA.com",
-    "url": "https://cdn.nba.com/manage/2025/08/nba-ball-iso.jpg"
+    "link": "https://www.ibtimes.co.uk/netanyahu-iran-strike-claims-knesset-inquiry-1840333",
+    "source": "International Business Times",
+    "url": "https://d.ibtimes.co.uk/en/full/1852082/gadi-eisenkot.png"
    },
-   "more_articles": [],
-   "pub_date": "2026-12-22T23:15:02Z",
-   "title": "The National Basketball Association announces that its Board of Governors approved an expansion team in Las Vegas to an ownership group led by Nancy Walton Laurie and her husband Bill, to begin play…"
+   "more_articles": [
+    {
+     "extract": "Since December 2026, there have been a series of ongoing far-right protests and riots in Israel against Prime Minister Gadi Eisenkot and the thirty-eighth government of Israel. The protests have been encouraged by former prime minister and opposition leader Benjamin Netanyahu.",
+     "title": "Protests against Gadi Eisenkot",
+     "url": "https://en.wikipedia.org/wiki/Protests_against_Gadi_Eisenkot"
+    }
+   ],
+   "pub_date": "2026-12-22T14:17:13Z",
+   "title": "2026 Israeli legislative election, Protests against Gadi Eisenkot: Former Israeli prime minister Benjamin Netanyahu confirms that he ordered a new strike on Iran in the final days of his government and accuses his successor Gadi Eisenkot and defense minister Avigdor…"
+  },
+  {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-22-97c7413d1b0a",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "At least 17 people are killed and 30 are wounded by an attack in the <a href=\"https://en.wikipedia.org/wiki/Bani_Al_Harith_district\">Bani Al Harith district</a> of <a href=\"https://en.wikipedia.org/wiki/Sanaa\">Sanaa</a>, in the <a href=\"https://en.wikipedia.org/wiki/Houthi-controlled_territory_of_Yemen\">Houthi-controlled territory of Yemen</a>. The <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthis</a> accuse <a href=\"https://en.wikipedia.org/wiki/Saudi_Arabia\">Saudi Arabia</a> of the attack; <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a>'s <a href=\"https://en.wikipedia.org/wiki/Presidential_Leadership_Council\">internationally-recognized government</a> accuses the Houthis.",
+     "id": "2026-12-22-15ff77b92ec7",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_22&action=history",
+      "title": "Portal:Current events/2026 December 22",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/attack-sanaa-kills-17-houthis-saudi-backed-yemeni-government-trade-blame-2026-12-22/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Yemeni civil war",
+       "links": [
+        {
+         "label": "Yemeni civil war",
+         "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+      },
+      {
+       "label": "Houthi–Saudi conflict",
+       "links": [
+        {
+         "label": "Houthi–Saudi conflict",
+         "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-22-15ff77b92ec7",
+   "image": {
+    "link": "https://www.aa.com.tr/en/middle-east/gaza-death-toll-from-israeli-war-nears-75-000-as-9-more-palestinians-killed/4167240",
+    "source": "AA",
+    "url": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_83b147e55593fb26691f1a49a265105f.jpg"
+   },
+   "more_articles": [
+    {
+     "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
+     "location": "Yemen and Saudi Arabia",
+     "title": "Yemeni civil war (2014–present)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+    },
+    {
+     "extract": "The Houthi–Saudi conflict is an ongoing armed conflict involving the Armed Forces of Saudi Arabia and Houthi forces in Yemen and along the Saudi–Yemeni border, including parts of Asir, Jazan, and Najran in Saudi Arabia and Saada, Al-Jawf, and Hajjah in Yemen. The conflict began following the Saudi-led intervention in Yemen in 2015.",
+     "location": "Yemen and Saudi Arabia",
+     "title": "Houthi–Saudi conflict",
+     "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+    }
+   ],
+   "pub_date": "2026-12-22T00:00:00Z",
+   "title": "Houthi–Saudi conflict: At least 17 people are killed and 30 are wounded by an attack in the Bani Al Harith district of Sanaa, in the Houthi-controlled territory of Yemen."
   },
   {
    "article": {
@@ -655,6 +864,34 @@
    ],
    "group": "2026-12-22-1a8161db8c28",
    "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "At least six people are injured and multiple shops, houses, and a clinic are <a href=\"https://en.wikipedia.org/wiki/Arson\">set on fire</a> during clashes between <a href=\"https://en.wikipedia.org/wiki/Awami_League\">Awami League</a> and <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party\">Bangladesh Nationalist Party</a> supporters in <a href=\"https://en.wikipedia.org/wiki/Wazirpur_Upazila\">Uzirpur Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Barishal_District\">Barishal District</a>, <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a>.",
+     "id": "2026-12-22-c2d50c4c9739",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_22&action=history",
+      "title": "Portal:Current events/2026 December 22",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
+     },
+     "sources": [
+      {
+       "name": "The Daily Star",
+       "url": "https://www.thedailystar.net/news/news/crowd-gopalganjs-kotalipara-attacks-shops-barishals-uzirpur-4367296"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Bangladesh political violence",
+       "links": [
+        {
+         "label": "2026 Bangladesh political violence",
+         "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+      }
+     ]
+    },
     {
      "category": "Armed conflicts and attacks",
      "html": "Protesters hurl <a href=\"https://en.wikipedia.org/wiki/Molotov_cocktail\">petrol bombs</a> at the residences of <a href=\"https://en.wikipedia.org/wiki/Ministry_of_Food_(Bangladesh)\">food minister</a> <a href=\"https://en.wikipedia.org/wiki/Afroza_Khanam_Rita\">Afroza Khanam Rita</a> in <a href=\"https://en.wikipedia.org/wiki/Harirampur_Upazila\">Harirampur Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Manikganj_District\">Manikganj District</a>, and former <a href=\"https://en.wikipedia.org/wiki/Adviser_(Bangladesh)\">interim government adviser</a> <a href=\"https://en.wikipedia.org/wiki/Rizwana_Hasan\">Rizwana Hasan</a> in <a href=\"https://en.wikipedia.org/wiki/Dhaka\">Dhaka</a>.",
@@ -720,31 +957,32 @@
      ]
     }
    ],
-   "id": "2026-12-22-1a8161db8c28",
+   "id": "2026-12-22-c2d50c4c9739",
    "image": {
-    "link": "https://www.tbsnews.net/bangladesh/petrol-bombs-hurled-food-ministers-ancestral-home-manikganj-1639931",
-    "source": "The Business Standard",
-    "url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/04/29/afroza_khanam.jpg"
+    "link": "https://www.thedailystar.net/news/news/crowd-gopalganjs-kotalipara-attacks-shops-barishals-uzirpur-4367296",
+    "source": "The Daily Star",
+    "url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Uzirpur%20attack.jpeg"
    },
    "more_articles": [],
-   "pub_date": "2026-12-22T14:17:13Z",
-   "title": "2026 Bangladesh political violence: Protesters hurl petrol bombs at the residences of food minister Afroza Khanam Rita in Harirampur Upazila, Manikganj District, and former interim government adviser Rizwana Hasan in Dhaka. / Two people are killed and at least 30 others are injured in clashes between Bangladesh Nationalist Party and Awami League supporters in Gopalganj Sadar Upazila, Gopalganj District, Bangladesh."
+   "pub_date": "2026-12-22T00:00:00Z",
+   "title": "2026 Bangladesh political violence: At least six people are injured and multiple shops, houses, and a clinic are set on fire during clashes between Awami League and Bangladesh Nationalist Party supporters in Uzirpur Upazila, Barishal… / Protesters hurl petrol bombs at the residences of food minister Afroza Khanam Rita in Harirampur Upazila, Manikganj District, and former interim government adviser Rizwana Hasan in Dhaka. / Two people are killed and at least 30 others are injured in clashes between Bangladesh Nationalist Party and Awami League supporters in Gopalganj Sadar Upazila, Gopalganj District, Bangladesh."
   },
   {
    "article": {
-    "extract": "Legislative elections were held in Israel on 27 October 2026 to elect the 120 members of the 26th Knesset and determine which parties would succeed the 37th government, which was led by Benjamin Netanyahu. The 38th government, led by Gadi Eisenkot, passed a confidence vote and was formed on 10 December.",
-    "title": "2026 Israeli legislative election",
-    "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+    "extract": "The Boko Haram insurgency began in July 2009, when the militant Islamist and jihadist rebel group Boko Haram started an armed rebellion against the government of Nigeria. Boko Haram targets both Muslims and Christians.",
+    "location": "Northern Nigeria; Northern Cameroon (from 2012); Northern Mali (2012-2013); Southeast Niger (from 2015); Western Chad (from 2015); Northern Benin (from 2022)",
+    "title": "Boko Haram insurgency",
+    "url": "https://en.wikipedia.org/wiki/Boko_Haram_insurgency"
    },
    "categories": [
-    "Politics and elections"
+    "Armed conflicts and attacks"
    ],
-   "group": "2026-12-22-86ab2e90a5eb",
+   "group": "2026-12-22-67ce2f4cc1de",
    "headlines": [
     {
-     "category": "Politics and elections",
-     "html": "Former <a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Israel\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Benjamin_Netanyahu\">Benjamin Netanyahu</a> confirms that he ordered a new strike on <a href=\"https://en.wikipedia.org/wiki/Iran\">Iran</a> in the final days of <a href=\"https://en.wikipedia.org/wiki/Thirty-seventh_government_of_Israel\">his government</a> and accuses his successor <a href=\"https://en.wikipedia.org/wiki/Gadi_Eisenkot\">Gadi Eisenkot</a> and <a href=\"https://en.wikipedia.org/wiki/Ministry_of_Defense_(Israel)\">defense minister</a> <a href=\"https://en.wikipedia.org/wiki/Avigdor_Lieberman\">Avigdor Lieberman</a> of cancelling the strike. Lieberman says the order was \"manifestly illegal\" and would have \"resulted in the deaths of thousands of civilians and <a href=\"https://en.wikipedia.org/wiki/Israel_Defense_Forces\">IDF</a> soldiers\" if it had gone ahead.",
-     "id": "2026-12-22-86ab2e90a5eb",
+     "category": "Armed conflicts and attacks",
+     "html": "Fourteen insurgents are killed in an <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrike</a> in <a href=\"https://en.wikipedia.org/wiki/Adamawa_State\">Adamawa State</a>, <a href=\"https://en.wikipedia.org/wiki/Nigeria\">Nigeria</a> conducted by state forces as part of the Hadin Kai counterterrorism operation.",
+     "id": "2026-12-22-67ce2f4cc1de",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_22&action=history",
       "title": "Portal:Current events/2026 December 22",
@@ -752,51 +990,172 @@
      },
      "sources": [
       {
-       "name": "International Business Times",
-       "url": "https://www.ibtimes.co.uk/netanyahu-iran-strike-claims-knesset-inquiry-1840333"
-      },
-      {
-       "name": "The Jerusalem Post",
-       "url": "https://www.jpost.com/israel-news/defense-news/article-918885"
+       "name": "PunchNG",
+       "url": "https://punchng.com/troops-repel-terrorist-attack-kill-14-in-adamawa/"
       }
      ],
      "topics": [
       {
-       "label": "2026 Israeli legislative election, Protests against Gadi Eisenkot",
+       "label": "Boko Haram insurgency",
        "links": [
         {
-         "label": "2026 Israeli legislative election",
-         "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
-        },
-        {
-         "label": "Protests against Gadi Eisenkot",
-         "url": "https://en.wikipedia.org/wiki/Protests_against_Gadi_Eisenkot"
+         "label": "Boko Haram insurgency",
+         "url": "https://en.wikipedia.org/wiki/Boko_Haram_insurgency"
         }
        ],
-       "url": "https://en.wikipedia.org/wiki/2026_Israeli_legislative_election"
+       "url": "https://en.wikipedia.org/wiki/Boko_Haram_insurgency"
       }
      ]
     }
    ],
-   "id": "2026-12-22-86ab2e90a5eb",
+   "id": "2026-12-22-67ce2f4cc1de",
    "image": {
-    "link": "https://www.ibtimes.co.uk/netanyahu-iran-strike-claims-knesset-inquiry-1840333",
-    "source": "International Business Times",
-    "url": "https://d.ibtimes.co.uk/en/full/1852082/gadi-eisenkot.png"
+    "link": "https://punchng.com/troops-repel-terrorist-attack-kill-14-in-adamawa/",
+    "source": "PunchNG",
+    "url": "https://cdn.punchng.com/wp-content/uploads/2026/12/22220613/Troops_1797973573-747x630.webp"
    },
-   "more_articles": [
-    {
-     "extract": "Since December 2026, there have been a series of ongoing right-wing demonstrations against the thirty-eighth government of Israel, which is headed by prime minister Gadi Eisenkot. The protests have been encouraged by former prime minister and opposition leader Benjamin Netanyahu.",
-     "title": "Protests against Gadi Eisenkot",
-     "url": "https://en.wikipedia.org/wiki/Protests_against_Gadi_Eisenkot"
-    }
-   ],
-   "pub_date": "2026-12-22T14:17:13Z",
-   "title": "2026 Israeli legislative election, Protests against Gadi Eisenkot: Former Israeli prime minister Benjamin Netanyahu confirms that he ordered a new strike on Iran in the final days of his government and accuses his successor Gadi Eisenkot and defense minister Avigdor…"
+   "more_articles": [],
+   "pub_date": "2026-12-22T00:00:00Z",
+   "title": "Boko Haram insurgency: Fourteen insurgents are killed in an airstrike in Adamawa State, Nigeria conducted by state forces as part of the Hadin Kai counterterrorism operation."
   },
   {
    "article": {
-    "extract": "On December 21, 2026, President Bongbong Marcos nominated Senate president pro tempore Tito Sotto for vice president of the Philippines, following Sara Duterte's removal from office after being convicted by the Senate in an impeachment trial on December 17. The confirmation votes in both chambers are expected to be held on December 23, alongside the scheduled ratification of the bicameral conference committee report on the proposed 2027 national budget.",
+    "extract": "Ethnic violence in South Sudan has a long history among South Sudan's various ethnic groups. South Sudan has 64 tribes with the largest being the Dinka, who constitute about 35% of the population and predominate in government.",
+    "title": "Ethnic violence in South Sudan",
+    "url": "https://en.wikipedia.org/wiki/Ethnic_violence_in_South_Sudan"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-22-e3abd9f96c94",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Around 20 people are killed in clashes in <a href=\"https://en.wikipedia.org/wiki/South_Sudan\">South Sudan</a>'s <a href=\"https://en.wikipedia.org/wiki/Warrap_(state)\">Warrap</a> <a href=\"https://en.wikipedia.org/wiki/States_of_South_Sudan\">state</a>.",
+     "id": "2026-12-22-e3abd9f96c94",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_22&action=history",
+      "title": "Portal:Current events/2026 December 22",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
+     },
+     "sources": [
+      {
+       "name": "The New Arab",
+       "url": "https://www.newarab.com/news/south-sudan-clashes-kill-least-20-warrap-state"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Ethnic violence in South Sudan",
+       "links": [
+        {
+         "label": "Ethnic violence in South Sudan",
+         "url": "https://en.wikipedia.org/wiki/Ethnic_violence_in_South_Sudan"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Ethnic_violence_in_South_Sudan"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-22-e3abd9f96c94",
+   "image": {
+    "link": "https://www.newarab.com/news/south-sudan-clashes-kill-least-20-warrap-state",
+    "source": "The New Arab",
+    "url": "https://www.newarab.com/sites/default/files/styles/new_arab_overlay_medium_16_9/public/2245776427.jpeg?itok=0ttXJEaL"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-22T00:00:00Z",
+   "title": "Ethnic violence in South Sudan: Around 20 people are killed in clashes in South Sudan's Warrap state."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-22-20df25f42749",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "Eighteen people are killed and 22 others are injured after a passenger bus catches fire along <a href=\"https://en.wikipedia.org/w/index.php?title=National_Route_6_(Mali)&amp;action=edit&amp;redlink=1\">National Route 6</a>, near <a href=\"https://en.wikipedia.org/wiki/Fana,_Mali\">Fana</a>, <a href=\"https://en.wikipedia.org/wiki/Mali\">Mali</a>.",
+     "id": "2026-12-22-20df25f42749",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_22&action=history",
+      "title": "Portal:Current events/2026 December 22",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
+     },
+     "sources": [
+      {
+       "name": "AMAP",
+       "url": "https://amap.ml/2026/12/22/dioila-18-morts-et-22-blesses-dans-un-accident-de-la-circulation-a-fana/"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-22-20df25f42749",
+   "image": {
+    "link": "https://amap.ml/2026/12/22/dioila-18-morts-et-22-blesses-dans-un-accident-de-la-circulation-a-fana/",
+    "source": "AMAP",
+    "url": "https://amap.ml/wp-content/uploads/2026/12/Fana-1.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-22T00:00:00Z",
+   "title": "Eighteen people are killed and 22 others are injured after a passenger bus catches fire along National Route 6, near Fana, Mali."
+  },
+  {
+   "article": {
+    "extract": "Since beginning with 11 teams in 1946, the National Basketball Association (NBA) expanded several times before reaching its current 30 teams. The most recent additions were the Charlotte Hornets and Miami Heat (1988), the Minnesota Timberwolves and Orlando Magic (1989), the Toronto Raptors and Vancouver Grizzlies (1995; the latter relocated to Memphis in 2001), and the New Orleans Hornets (2002; now called the Pelicans).",
+    "title": "Expansion of the NBA",
+    "url": "https://en.wikipedia.org/wiki/Expansion_of_the_NBA"
+   },
+   "categories": [
+    "Sports"
+   ],
+   "group": "2026-12-22-65be16065939",
+   "headlines": [
+    {
+     "category": "Sports",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/National_Basketball_Association\">National Basketball Association</a> approves an expansion team in <a href=\"https://en.wikipedia.org/wiki/Las_Vegas\">Las Vegas</a>, <a href=\"https://en.wikipedia.org/wiki/Nevada\">Nevada</a>, U.S., to an ownership group led by <a href=\"https://en.wikipedia.org/wiki/Nancy_Walton_Laurie\">Nancy Walton Laurie</a> and her husband <a href=\"https://en.wikipedia.org/wiki/Bill_Laurie\">Bill</a>, to begin play in the 2029–30 season.",
+     "id": "2026-12-22-65be16065939",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_22&action=history",
+      "title": "Portal:Current events/2026 December 22",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
+     },
+     "sources": [
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/nba-approves-las-vegas-expansion-franchise-tip-2029"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Expansion of the NBA",
+       "links": [
+        {
+         "label": "Expansion of the NBA",
+         "url": "https://en.wikipedia.org/wiki/Expansion_of_the_NBA"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Expansion_of_the_NBA"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-22-65be16065939",
+   "image": {
+    "link": "https://www.afp.com/en/nba-approves-las-vegas-expansion-franchise-tip-2029",
+    "source": "AFP",
+    "url": "https://www.afp.com/sites/default/files/afp-stories/8d09562aea3eafa2752c2634461ac7c7-0-hi.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-22T00:00:00Z",
+   "title": "Expansion of the NBA: The National Basketball Association approves an expansion team in Las Vegas, Nevada, U.S., to an ownership group led by Nancy Walton Laurie and her husband Bill, to begin play in the 2029–30 season."
+  },
+  {
+   "article": {
+    "extract": "On December 21, 2026, President Bongbong Marcos nominated Senate president pro tempore Tito Sotto for vice president of the Philippines, following Sara Duterte's removal from office after being convicted by the Senate in an impeachment trial on December 17. The confirmation votes in both chambers were held on December 23, alongside the scheduled ratification of the bicameral conference committee report on the proposed 2027 national budget.",
     "title": "2026 Philippine vice presidential confirmation",
     "url": "https://en.wikipedia.org/wiki/2026_Philippine_vice_presidential_confirmation"
    },
@@ -914,7 +1273,76 @@
    "kind": "topic",
    "more_articles": [],
    "pub_date": "2026-12-21T15:41:39Z",
+   "retired": true,
    "title": "Explosions at an explosives manufacturing plant in Barič, Serbia, kill at least 16 people and injure more than 1,700 others."
+  },
+  {
+   "article": {
+    "extract": "On 24 February 2022, Russia invaded Ukraine, starting the largest and deadliest war in Europe since World War II, in a major escalation of the existing war between the two countries that began when Russia attacked Ukraine in 2014. The fighting has caused hundreds of thousands of military casualties and tens of thousands of Ukrainian civilian casualties.",
+    "location": "Ukraine, Russia, Black Sea",
+    "title": "Russo-Ukrainian war (2022–present)",
+    "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-21-e8ac12324793",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Ukraine announces the recapture of three villages and 100 square kilometers of territory from Russian-occupied areas of the <a href=\"https://en.wikipedia.org/wiki/Donetsk_People%27s_Republic\">Donetsk</a> and <a href=\"https://en.wikipedia.org/wiki/Luhansk_People%27s_Republic\">Luhansk</a> oblasts, as part of the fifth stage of \"Operation Vivaldi\". Ukraine also claims that the operation eliminated more than 5,000 Russian troops.",
+     "id": "2026-12-21-64201c600360",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_21&action=history",
+      "title": "Portal:Current events/2026 December 21",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
+     },
+     "sources": [
+      {
+       "name": "Kyiv Independent",
+       "url": "https://kyivindependent.com/ukraine-retakes-another-100-square-kilometers-in-donbas-eliminates-over-5-000-russian-troops-in-operation-vivaldi-military-says/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Russo-Ukrainian war",
+       "links": [
+        {
+         "label": "Russo-Ukrainian war",
+         "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
+      },
+      {
+       "label": "2026 Ukrainian counteroffensives § Operation Vivaldi",
+       "links": [
+        {
+         "label": "2026 Ukrainian counteroffensives § Operation Vivaldi",
+         "url": "https://en.wikipedia.org/wiki/2026_Ukrainian_counteroffensives"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Ukrainian_counteroffensives"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-21-64201c600360",
+   "image": {
+    "link": "https://kyivindependent.com/ukraine-retakes-another-100-square-kilometers-in-donbas-eliminates-over-5-000-russian-troops-in-operation-vivaldi-military-says/",
+    "source": "Kyiv Independent",
+    "url": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2291009874_20261221-093603_20261221-093848-16x9.jpg"
+   },
+   "more_articles": [
+    {
+     "extract": "In February 2026, Ukraine launched a local counteroffensive on the southern front of the Russo-Ukrainian war with the goal of expelling Russian forces from the Dnipropetrovsk Oblast. The offensive later extended into Donetsk Oblast and aimed to disrupt Russia’s 2026 spring-summer offensive.",
+     "location": "Eastern and Southern Ukraine; Eastern Dnipropetrovsk Oblast; Northern and Southwestern Donetsk Oblast; Northeastern Zaporizhzhia Oblast",
+     "title": "2026 Ukrainian counteroffensives",
+     "url": "https://en.wikipedia.org/wiki/2026_Ukrainian_counteroffensives"
+    }
+   ],
+   "pub_date": "2026-12-21T00:00:00Z",
+   "title": "2026 Ukrainian counteroffensives § Operation Vivaldi: Ukraine announces the recapture of three villages and 100 square kilometers of territory from Russian-occupied areas of the Donetsk and Luhansk oblasts, as part of the fifth stage of \"Operation…"
   },
   {
    "article": null,
@@ -1200,9 +1628,9 @@
    ],
    "id": "2026-12-21-e8ac12324793",
    "image": {
-    "link": "https://www.pravda.com.ua/eng/news/2026/12/21/8068733/",
-    "source": "Ukrainska Pravda",
-    "url": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/7/6/981522/769905e90fe89a01aca4c759e8458083.jpeg?w=1200&q=85&stamp=1797866764"
+    "link": "https://kyivindependent.com/ukraine-retakes-another-100-square-kilometers-in-donbas-eliminates-over-5-000-russian-troops-in-operation-vivaldi-military-says/",
+    "source": "Kyiv Independent",
+    "url": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2291009874_20261221-093603_20261221-093848-16x9.jpg"
    },
    "more_articles": [
     {
@@ -2070,7 +2498,7 @@
    "headlines": [
     {
      "category": "Law and crime",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Jordan\">Jordan</a> <a href=\"https://en.wikipedia.org/wiki/Capital_punishment\">executes</a> nine prisoners convicted of terrorism offenses, including the perpetrator of <a href=\"https://en.wikipedia.org/wiki/2026_Amman_stabbing\">a stabbing</a> at the <a href=\"https://en.wikipedia.org/wiki/Sri_Lankan_embassy\">Sri Lankan embassy</a> in <a href=\"https://en.wikipedia.org/wiki/Amman\">Amman</a> that killed one security officer in November, the three perpetrators of <a href=\"https://en.wikipedia.org/wiki/2026_Karak_church_shooting\">a church shooting</a> in <a href=\"https://en.wikipedia.org/wiki/Hamoud,_Karak\">Hamoud</a> that killed ten people in October, and two perpetrators in <a href=\"https://en.wikipedia.org/wiki/2016_Karak_attack\">a 2016 attack</a> in <a href=\"https://en.wikipedia.org/wiki/Al-Karak\">Al-Karak</a> that killed ten.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Jordan\">Jordan</a> <a href=\"https://en.wikipedia.org/wiki/Capital_punishment\">executes</a> nine prisoners convicted of terrorism offenses, including the perpetrator of <a href=\"https://en.wikipedia.org/wiki/2026_Amman_stabbing\">a stabbing</a> at the <a href=\"https://en.wikipedia.org/wiki/Sri_Lankan_embassy\">Sri Lankan embassy</a> in <a href=\"https://en.wikipedia.org/wiki/Amman\">Amman</a> that killed one security officer in November, the three perpetrators of <a href=\"https://en.wikipedia.org/wiki/2026_Karak_church_shooting\">a church shooting</a> in <a href=\"https://en.wikipedia.org/wiki/Hamoud,_Karak\">Hamoud</a> that killed ten people in October, and two perpetrators in <a href=\"https://en.wikipedia.org/wiki/2016_Karak_attack\">a 2016 attack</a> in <a href=\"https://en.wikipedia.org/wiki/Al-Karak\">Al-Karak</a> that killed fourteen.",
      "id": "2026-12-20-230a374d839c",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_20&action=history",
@@ -3235,7 +3663,7 @@
   },
   {
    "article": {
-    "extract": "Since December 2026, there have been a series of ongoing right-wing demonstrations against the thirty-eighth government of Israel, which is headed by prime minister Gadi Eisenkot. The protests have been encouraged by former prime minister and opposition leader Benjamin Netanyahu.",
+    "extract": "Since December 2026, there have been a series of ongoing far-right protests and riots in Israel against Prime Minister Gadi Eisenkot and the thirty-eighth government of Israel. The protests have been encouraged by former prime minister and opposition leader Benjamin Netanyahu.",
     "title": "Protests against Gadi Eisenkot",
     "url": "https://en.wikipedia.org/wiki/Protests_against_Gadi_Eisenkot"
    },
@@ -53566,5 +53994,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-22T23:15:02Z"
+ "updated": "2026-12-23T13:58:54Z"
 }

@@ -203,6 +203,15 @@
     "title": "Nigeria Declares End of Ebola Outbreak"
    }
   },
+  "https://amap.ml/2026/12/22/dioila-18-morts-et-22-blesses-dans-un-accident-de-la-circulation-a-fana/": {
+   "checked": "2026-12-23T13:58:54Z",
+   "preview": {
+    "description": "Dioila, 22 décembre (AMAP) Dix-huit (18) personnes ont trouvé la mort et 22 autres blessées dans un accident de la circulation ce mardi, à Fana, dans la région de Dioila, a appris l’AMAP de source sécuritaire. La même source précise qu’aux environs de 7 heures un bus d’une compagnie de transport se rendant vers Ségou a pris feu dans la ville de Fana entre la station Yarra et la brigade de la…",
+    "image": "https://amap.ml/wp-content/uploads/2026/12/Fana-1.jpg",
+    "site": "amap",
+    "title": "Dioila : 18 morts et 22 blessés dans un accident de la circulation à Fana - amap"
+   }
+  },
   "https://amcostarica.com/Costa%20Rica%20News%20Deadly%20Bus%20Crash%20in%20Costa%20Rica%20Leaves%20Three%20Dead,%2054%20Injured%20102926.html": {
    "checked": "2026-11-21T14:45:33Z",
    "preview": {
@@ -1012,14 +1021,6 @@
    "error": "HTTP 403",
    "fails": 3,
    "fallback_checked": "2026-12-12T13:13:11Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
-  },
-  "https://apnews.com/article/niger-soldiers-killed-attack-fab7f1520d4fab4ec10b2575ddfdab03": {
-   "checked": "2026-12-22T23:15:02Z",
-   "error": "HTTP 403",
-   "fails": 1,
-   "fallback_checked": "2026-12-22T23:15:02Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
@@ -2551,6 +2552,15 @@
     "title": "'Terror for the sake of terror' — Russian missile strike on Kharkiv bus station kills 6, injures 13"
    }
   },
+  "https://kyivindependent.com/ukraine-retakes-another-100-square-kilometers-in-donbas-eliminates-over-5-000-russian-troops-in-operation-vivaldi-military-says/": {
+   "checked": "2026-12-23T13:58:54Z",
+   "preview": {
+    "description": "The latest gains bring the total territory reclaimed during Operation Vivaldi to around 400 square kilometers (154 square miles), according to Brig. Gen. Andrii Biletskyi.",
+    "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2291009874_20261221-093603_20261221-093848-16x9.jpg",
+    "site": "The Kyiv Independent",
+    "title": "Ukraine retakes another 100 square kilometers in Donbas, eliminates over 5,000 Russian troops in Operation Vivaldi, military says"
+   }
+  },
   "https://kyivindependent.com/ukraine-war-latest-ukraine-russia-agree-to-local-ceasefire-for-russian-occupied-oleshky-mediated-by-melania-trump/": {
    "checked": "2026-11-21T23:26:18Z",
    "preview": {
@@ -2780,6 +2790,15 @@
     "image": "https://punchng.com/wp-content/uploads/2026/07/images-4_1783180570.webp",
     "site": "Punch Newspapers",
     "title": "Gunmen kill four, rustle cattle in Kogi community"
+   }
+  },
+  "https://punchng.com/troops-repel-terrorist-attack-kill-14-in-adamawa/": {
+   "checked": "2026-12-23T13:58:54Z",
+   "preview": {
+    "description": "Operation Hadin Kai troops killed 14 terrorists in a ground and air operation at Zangula-Kilba Junction, Gombi LGA, Adamawa, the military said on Tuesday.",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/22220613/Troops_1797973573-747x630.webp",
+    "site": "Punch Newspapers",
+    "title": "Troops repel terrorist attack, kill 14 in Adamawa"
    }
   },
   "https://radiomoldova.md/p/89743/gagauzia-voters-to-elect-governor-and-regional-assembly": {
@@ -3904,6 +3923,16 @@
     "image": "https://www.afp.com/sites/default/files/afp-stories/03f28deadf3b7c06be46155081a9a77f-0-hi.jpg",
     "site": "AFP.com",
     "title": "Nauru imposes mandatory HIV testing for travellers from Fiji"
+   },
+   "via": "fallback"
+  },
+  "https://www.afp.com/en/nba-approves-las-vegas-expansion-franchise-tip-2029": {
+   "checked": "2026-12-23T13:58:54Z",
+   "preview": {
+    "description": "NBA owners on Tuesday accepted a reported $13 billion bid from a group led by Walmart heiress Nancy Laurie and her husband, Bill Laurie, to...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/8d09562aea3eafa2752c2634461ac7c7-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "NBA approves Las Vegas expansion franchise to tip off in 2029"
    },
    "via": "fallback"
   },
@@ -8173,15 +8202,6 @@
     "title": "Bangladesh: 30 injured in clashes between Awami League, security forces"
    }
   },
-  "https://www.nba.com/news/nba-board-of-governors-awards-las-vegas-expansion-team-to-nancy-and-bill-laurie": {
-   "checked": "2026-12-22T23:15:02Z",
-   "preview": {
-    "description": "The NBA announced that the NBA Board of Governors voted unanimously to award an expansion team in Las Vegas to an ownership group led by Nancy and Bill Laurie.",
-    "image": "https://cdn.nba.com/manage/2025/08/nba-ball-iso.jpg",
-    "site": "NBA.com",
-    "title": "NBA Board of Governors awards Las Vegas expansion team to Nancy and Bill Laurie"
-   }
-  },
   "https://www.nbcnews.com/news/us-news/billboards-urge-boycott-boycott-jewish-owned-businesses-rcna608119": {
    "checked": "2026-11-19T19:44:35Z",
    "preview": {
@@ -8346,6 +8366,15 @@
    "fallback_checked": "2026-12-11T23:41:54Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
+  },
+  "https://www.newarab.com/news/south-sudan-clashes-kill-least-20-warrap-state": {
+   "checked": "2026-12-23T13:58:54Z",
+   "preview": {
+    "description": "At least 25 people have been killed in ongoing intercommunal clashes between rival communities in South Sudan’s Warrap State, officials warn.",
+    "image": "https://www.newarab.com/sites/default/files/styles/new_arab_overlay_medium_16_9/public/2245776427.jpeg?itok=0ttXJEaL",
+    "site": "The New Arab",
+    "title": "South Sudan clashes kill at least 20 in Warrap state"
+   }
   },
   "https://www.newarab.com/news/spain-deports-ceuta-african-asian-asylum-seekers-morocco": {
    "checked": "2026-11-20T15:34:54Z",
@@ -8954,14 +8983,14 @@
    "fails": 3
   },
   "https://www.reuters.com/world/africa/libyas-khalifa-haftar-cements-family-rule-east-with-handover-son-2026-12-21/": {
-   "checked": "2026-12-22T00:45:42Z",
+   "checked": "2026-12-23T13:58:54Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/africa/msf-condemns-deadly-drone-attack-sudan-market-football-pitch-2026-12-21/": {
-   "checked": "2026-12-22T00:45:42Z",
+   "checked": "2026-12-23T13:58:54Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/africa/nigerian-court-voids-candidacy-opposition-adcs-atiku-2027-election-2026-11-05/": {
    "checked": "2026-11-22T23:39:34Z",
@@ -8969,9 +8998,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/africa/rwanda-backed-rebels-renew-push-towards-strategic-city-eastern-congo-2026-12-21/": {
-   "checked": "2026-12-22T00:45:42Z",
+   "checked": "2026-12-23T13:58:54Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/africa/suspected-militants-kill-least-30-nigerias-niger-state-residents-say-2026-11-25/": {
    "checked": "2026-11-30T00:25:36Z",
@@ -9173,6 +9202,11 @@
    "error": "disallowed by robots.txt",
    "fails": 3
   },
+  "https://www.reuters.com/world/asia-pacific/philippine-congress-approves-vicente-sotto-vice-president-2026-12-23/": {
+   "checked": "2026-12-23T13:58:54Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
+  },
   "https://www.reuters.com/world/asia-pacific/philippine-court-orders-senators-arrest-ahead-duterte-impeachment-verdict-2026-12-09/": {
    "checked": "2026-12-11T23:41:54Z",
    "error": "disallowed by robots.txt",
@@ -9349,9 +9383,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/india/hopes-fade-survivors-india-coal-mine-blast-with-42-dead-2026-12-19/": {
-   "checked": "2026-12-22T00:45:42Z",
+   "checked": "2026-12-23T13:58:54Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/india/india-us-likely-sign-trade-deal-monday-afternoon-ani-reports-2026-12-14/": {
    "checked": "2026-12-18T22:08:17Z",
@@ -9392,6 +9426,11 @@
    "checked": "2026-11-22T10:14:34Z",
    "error": "disallowed by robots.txt",
    "fails": 3
+  },
+  "https://www.reuters.com/world/middle-east/attack-sanaa-kills-17-houthis-saudi-backed-yemeni-government-trade-blame-2026-12-22/": {
+   "checked": "2026-12-23T13:58:54Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
   },
   "https://www.reuters.com/world/middle-east/bomb-threat-prompts-checks-israel-bound-cruise-ship-greek-port-2026-11-03/": {
    "checked": "2026-11-22T23:39:34Z",
@@ -10581,6 +10620,15 @@
     "title": "BGB deploys 96 platoons in seven districts"
    }
   },
+  "https://www.thedailystar.net/news/news/crowd-gopalganjs-kotalipara-attacks-shops-barishals-uzirpur-4367296": {
+   "checked": "2026-12-23T13:58:54Z",
+   "preview": {
+    "description": "Locals claim 6 hurt in clashes, 10 shops set on fire; probe body formed, says upazila administration",
+    "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Uzirpur%20attack.jpeg",
+    "site": "The Daily Star",
+    "title": "Crowd from Gopalganj's Kotalipara attacks shops in Barishal's Uzirpur"
+   }
+  },
   "https://www.thedailystar.net/news/news/gazipur-garment-workers-block-road-police-fire-tear-gas-4325191": {
    "checked": "2026-11-19T19:33:46Z",
    "preview": {
@@ -11307,6 +11355,15 @@
     "title": "Korean Air completes merger with Asiana Airlines | NHK WORLD-JAPAN News"
    },
    "via": "fallback"
+  },
+  "https://yle.fi/a/74-20263893?utm_source=social-media-share&utm_medium=social&utm_campaign=ylefiapp": {
+   "checked": "2026-12-23T13:58:54Z",
+   "preview": {
+    "description": "The device was tracked by Finnish authorities before it was intercepted by Hornet fighter jets in an area where it posed as little danger to the civilian population as possible.",
+    "image": "https://img.img-cdn.yle.fi/crop_extract,w_1615,h_909,x_122,y_0/crop_fill,w_1200,h_628/f_auto/39-17577756b2bb7159c618/1798027295",
+    "site": "News",
+    "title": "Air Force shoots down probable drone suspected of violating Finnish airspace"
+   }
   },
   "https://zero.pl/news/narodowe-swieto-niepodleglosci-obchody-i-marsz-niepodleglosci": {
    "checked": "2026-11-19T19:44:35Z",
