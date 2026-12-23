@@ -588,7 +588,7 @@
    "checked": "2026-12-17T13:22:07Z"
   },
   "https://en.wikipedia.org/wiki/2026_Swedish_government_formation": {
-   "checked": "2026-12-06T15:46:45Z",
+   "checked": "2026-12-23T23:10:36Z",
    "location": "Sweden"
   },
   "https://en.wikipedia.org/wiki/2026_Swiss_Federal_Council_election": {
@@ -779,6 +779,10 @@
   },
   "https://en.wikipedia.org/wiki/Abortion_in_Poland": {
    "checked": "2026-12-18T22:08:17Z"
+  },
+  "https://en.wikipedia.org/wiki/Afghanistan%E2%80%93Pakistan_border_skirmishes": {
+   "checked": "2026-12-23T23:10:36Z",
+   "location": "Eastern Afghanistan and Khyber Pakhtunkhwa, along the international border"
   },
   "https://en.wikipedia.org/wiki/Aftermath_of_the_July_Uprising": {
    "checked": "2026-12-07T00:20:45Z",
@@ -1027,7 +1031,7 @@
    "location": "Crimea"
   },
   "https://en.wikipedia.org/wiki/Crisis_in_Venezuela": {
-   "checked": "2026-12-06T15:46:45Z",
+   "checked": "2026-12-23T23:10:36Z",
    "location": "Venezuela"
   },
   "https://en.wikipedia.org/wiki/Cross-strait_relations": {
@@ -1200,7 +1204,7 @@
    "location": "Haiti (spillover to Turks and Caicos Islands)"
   },
   "https://en.wikipedia.org/wiki/Haitian_crisis": {
-   "checked": "2026-12-06T15:46:45Z",
+   "checked": "2026-12-23T23:10:36Z",
    "location": "Haiti"
   },
   "https://en.wikipedia.org/wiki/Haitian_independence_debt": {
@@ -1238,6 +1242,9 @@
   },
   "https://en.wikipedia.org/wiki/Immigration_to_Spain": {
    "checked": "2026-12-11T19:57:21Z"
+  },
+  "https://en.wikipedia.org/wiki/Impact_of_the_COVID-19_pandemic_on_cinema": {
+   "checked": "2026-12-23T23:10:36Z"
   },
   "https://en.wikipedia.org/wiki/Impeachment_trial_of_Sara_Duterte": {
    "checked": "2026-12-17T13:22:07Z"
@@ -1349,9 +1356,6 @@
   },
   "https://en.wikipedia.org/wiki/Israeli_settler_violence": {
    "checked": "2026-12-07T00:20:45Z"
-  },
-  "https://en.wikipedia.org/wiki/Israeli_war_crimes": {
-   "checked": "2026-12-22T23:15:02Z"
   },
   "https://en.wikipedia.org/wiki/Japan%E2%80%93Saudi_Arabia_relations": {
    "checked": "2026-12-07T19:51:42Z"
@@ -1605,8 +1609,9 @@
    "checked": "2026-12-08T19:56:14Z",
    "location": "Worldwide"
   },
-  "https://en.wikipedia.org/wiki/Protests_against_Gadi_Eisenkot": {
-   "checked": "2026-12-20T12:32:39Z"
+  "https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government": {
+   "checked": "2026-12-23T23:10:36Z",
+   "location": "Israel"
   },
   "https://en.wikipedia.org/wiki/Protests_against_the_Russo-Ukrainian_war_(2022%E2%80%93present)": {
    "checked": "2026-12-11T23:41:54Z",
@@ -1684,6 +1689,9 @@
   "https://en.wikipedia.org/wiki/Saudi_Arabia%E2%80%93United_States_relations": {
    "checked": "2026-12-12T14:14:37Z"
   },
+  "https://en.wikipedia.org/wiki/Saudi_Arabia%E2%80%93Yemen_relations": {
+   "checked": "2026-12-23T23:10:36Z"
+  },
   "https://en.wikipedia.org/wiki/Senegal_hidden_debt_scandal": {
    "checked": "2026-12-22T23:15:02Z"
   },
@@ -1697,6 +1705,10 @@
   "https://en.wikipedia.org/wiki/Shia_insurgency_in_Bahrain": {
    "checked": "2026-12-08T19:56:14Z",
    "location": "Bahrain"
+  },
+  "https://en.wikipedia.org/wiki/Siege_of_Taiz": {
+   "checked": "2026-12-23T23:10:36Z",
+   "location": "Taiz Governorate, Yemen13°35′N 44°01′E﻿ / ﻿13.58°N 44.02°E"
   },
   "https://en.wikipedia.org/wiki/Somali_Civil_War_(2009%E2%80%93present)": {
    "checked": "2026-12-07T19:51:42Z",

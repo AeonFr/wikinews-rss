@@ -6,7 +6,834 @@
  "retention_days": 183,
  "stories": [
   {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-23-2e6a6a811f9e",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Islamic_Revolutionary_Guard_Corps_Navy\">Islamic Revolutionary Guard Corps Navy</a> says that four <a href=\"https://en.wikipedia.org/wiki/Oil\">oil</a> <a href=\"https://en.wikipedia.org/wiki/Tanker_(ship)\">tankers</a> caught fire after hitting <a href=\"https://en.wikipedia.org/wiki/Naval_mine\">naval mines</a> near the <a href=\"https://en.wikipedia.org/wiki/Strait_of_Hormuz\">Strait of Hormuz</a>.",
+     "id": "2026-12-23-2e6a6a811f9e",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://aje.news/uocksi?update=5271828"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "2026 Iran war",
+       "links": [
+        {
+         "label": "2026 Iran war",
+         "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+      },
+      {
+       "label": "2026 Strait of Hormuz crisis",
+       "links": [
+        {
+         "label": "2026 Strait of Hormuz crisis",
+         "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-23-2e6a6a811f9e",
+   "image": {
+    "link": "https://aje.news/uocksi?update=5271828",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T084144Z_53206523_RC2HDPA26BM1_RTRMADP_3_IRAN-CRISIS-YEMEN-AFTERMATH-1798054294.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [
+    {
+     "extract": "Since 28 February 2026, the United States and Israel have been at war with Iran and its regional allies. The war was preceded by the Twelve-Day War in June 2025 and sporadic fighting during the Middle Eastern crisis sparked by the Gaza war, which began in 2023.",
+     "location": "West Asia",
+     "map": {
+      "height": 295,
+      "url": "https://maps.wikimedia.org/img/osm-intl,3,30,47,295x295.png?lang=en&domain=en.wikipedia.org&title=2026_Iran_war&groups=_44adc35176c326053c7025a4520ec1d824a75f51&parser=legacy",
+      "url2x": "https://maps.wikimedia.org/img/osm-intl,3,30,47,295x295@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Iran_war&groups=_44adc35176c326053c7025a4520ec1d824a75f51&parser=legacy",
+      "width": 295
+     },
+     "title": "2026 Iran war",
+     "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+    },
+    {
+     "extract": "Shipping traffic through the Strait of Hormuz, a major maritime choke point for world energy trade, has been largely blocked by Iran since 28 February 2026, when the United States and Israel launched an air war against Iran. In retaliation, the Iranian Revolutionary Guard Corps (IRGC) issued warnings forbidding passage through the strait, boarded and attacked merchant ships, and laid sea mines in the strait.",
+     "location": "Strait of Hormuz, Persian Gulf, and Gulf of Oman",
+     "map": {
+      "height": 200,
+      "url": "https://maps.wikimedia.org/img/osm-intl,4,a,a,270x200.png?lang=en&domain=en.wikipedia.org&title=2026_Strait_of_Hormuz_crisis&groups=_4b3558fae93e7b8a782016e784d3e4476ba348e3&parser=legacy",
+      "url2x": "https://maps.wikimedia.org/img/osm-intl,4,a,a,270x200@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Strait_of_Hormuz_crisis&groups=_4b3558fae93e7b8a782016e784d3e4476ba348e3&parser=legacy",
+      "width": 270
+     },
+     "title": "2026 Strait of Hormuz crisis",
+     "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+    }
+   ],
+   "pub_date": "2026-12-23T23:10:36Z",
+   "title": "2026 Strait of Hormuz crisis: The Islamic Revolutionary Guard Corps Navy says that four oil tankers caught fire after hitting naval mines near the Strait of Hormuz."
+  },
+  {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-23-2e6a6a811f9e",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Three oil tankers are attacked by projectiles in <a href=\"https://en.wikipedia.org/wiki/Iraq\">Iraqi</a> <a href=\"https://en.wikipedia.org/wiki/Territorial_waters\">territorial waters</a> near the <a href=\"https://en.wikipedia.org/wiki/Al_Ba%C5%9Frah_Oil_Terminal\">Basra Oil Terminal</a>. The <a href=\"https://en.wikipedia.org/wiki/Basra_Governorate\">Basra Provincial Council</a> reports that the attacks did not originate in Iraqi territory.",
+     "id": "2026-12-23-5e2fe0a91889",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://aje.news/uocksi?update=5271730"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://aje.news/uocksi?update=5271904"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://aje.news/uocksi?update=5271402"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "2026 Iran war",
+       "links": [
+        {
+         "label": "2026 Iran war",
+         "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+      },
+      {
+       "label": "Iraq in the 2026 Iran war",
+       "links": [
+        {
+         "label": "Iraq in the 2026 Iran war",
+         "url": "https://en.wikipedia.org/wiki/Iraq_in_the_2026_Iran_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Iraq_in_the_2026_Iran_war"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-23-5e2fe0a91889",
+   "image": {
+    "link": "https://aje.news/uocksi?update=5271828",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T084144Z_53206523_RC2HDPA26BM1_RTRMADP_3_IRAN-CRISIS-YEMEN-AFTERMATH-1798054294.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [
+    {
+     "extract": "Since 28 February 2026, the United States and Israel have been at war with Iran and its regional allies. The war was preceded by the Twelve-Day War in June 2025 and sporadic fighting during the Middle Eastern crisis sparked by the Gaza war, which began in 2023.",
+     "location": "West Asia",
+     "map": {
+      "height": 295,
+      "url": "https://maps.wikimedia.org/img/osm-intl,3,30,47,295x295.png?lang=en&domain=en.wikipedia.org&title=2026_Iran_war&groups=_44adc35176c326053c7025a4520ec1d824a75f51&parser=legacy",
+      "url2x": "https://maps.wikimedia.org/img/osm-intl,3,30,47,295x295@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Iran_war&groups=_44adc35176c326053c7025a4520ec1d824a75f51&parser=legacy",
+      "width": 295
+     },
+     "title": "2026 Iran war",
+     "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+    },
+    {
+     "extract": "The 2026 Iran war has involved Iraq, where Iranian forces and allied militias based in the country have conducted missile and drone strikes against facilities primarily of the United States, mostly in the Kurdistan Region and Baghdad.",
+     "location": "Iraq",
+     "title": "Iraq in the 2026 Iran war",
+     "url": "https://en.wikipedia.org/wiki/Iraq_in_the_2026_Iran_war"
+    }
+   ],
+   "pub_date": "2026-12-23T23:10:36Z",
+   "title": "Iraq in the 2026 Iran war: Three oil tankers are attacked by projectiles in Iraqi territorial waters near the Basra Oil Terminal."
+  },
+  {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-23-2e6a6a811f9e",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Five civilians are injured by shelling in <a href=\"https://en.wikipedia.org/wiki/Taiz\">Taiz</a>, <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a>.",
+     "id": "2026-12-23-c504013e707d",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://aje.news/uocksi?update=5271627"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Yemeni civil war",
+       "links": [
+        {
+         "label": "Yemeni civil war",
+         "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+      },
+      {
+       "label": "Siege of Taiz",
+       "links": [
+        {
+         "label": "Siege of Taiz",
+         "url": "https://en.wikipedia.org/wiki/Siege_of_Taiz"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Siege_of_Taiz"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-23-c504013e707d",
+   "image": {
+    "link": "https://aje.news/uocksi?update=5271828",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T084144Z_53206523_RC2HDPA26BM1_RTRMADP_3_IRAN-CRISIS-YEMEN-AFTERMATH-1798054294.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [
+    {
+     "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
+     "location": "Yemen and Saudi Arabia",
+     "title": "Yemeni civil war (2014–present)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+    },
+    {
+     "extract": "The Siege of Taiz is an ongoing military confrontation between opposing Yemeni forces in the city of Taiz for control of the city and surrounding area. The battle began one month after the start of the Yemeni Civil War.",
+     "location": "Taiz Governorate, Yemen13°35′N 44°01′E﻿ / ﻿13.58°N 44.02°E",
+     "title": "Siege of Taiz",
+     "url": "https://en.wikipedia.org/wiki/Siege_of_Taiz"
+    }
+   ],
+   "pub_date": "2026-12-23T23:10:36Z",
+   "title": "Siege of Taiz: Five civilians are injured by shelling in Taiz, Yemen."
+  },
+  {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-23-2e6a6a811f9e",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Saudi_Arabia\">Saudi Arabia</a> intercepts four drones launched by the <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthis</a> towards the <a href=\"https://en.wikipedia.org/wiki/Riyadh_Governorate\">Riyadh Governorate</a>.",
+     "id": "2026-12-23-b706e1eec216",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://aje.news/uocksi?update=5272238"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Yemeni civil war",
+       "links": [
+        {
+         "label": "Yemeni civil war",
+         "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+      },
+      {
+       "label": "Houthi–Saudi conflict",
+       "links": [
+        {
+         "label": "Houthi–Saudi conflict",
+         "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+      }
+     ]
+    },
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Supreme_Political_Council\">Houthi-led government</a> spokesman <a href=\"https://en.wikipedia.org/wiki/Yahya_Saree\">Yahya Saree</a> says that <a href=\"https://en.wikipedia.org/wiki/Royal_Saudi_Air_Force\">Saudi warplanes</a> have launched 156 <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrikes</a> and missile attacks in the past 24 hours, including at <a href=\"https://en.wikipedia.org/wiki/Sanaa\">Sanaa</a>, causing \"dozens\" of casualties.",
+     "id": "2026-12-23-6cbeaf7e898d",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://aje.news/uocksi?update=5272045"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://aje.news/uocksi?update=5271944"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Yemeni civil war",
+       "links": [
+        {
+         "label": "Yemeni civil war",
+         "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+      },
+      {
+       "label": "Houthi–Saudi conflict",
+       "links": [
+        {
+         "label": "Houthi–Saudi conflict",
+         "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-23-6cbeaf7e898d",
+   "image": {
+    "link": "https://aje.news/uocksi?update=5271828",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T084144Z_53206523_RC2HDPA26BM1_RTRMADP_3_IRAN-CRISIS-YEMEN-AFTERMATH-1798054294.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [
+    {
+     "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
+     "location": "Yemen and Saudi Arabia",
+     "title": "Yemeni civil war (2014–present)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+    },
+    {
+     "extract": "The Houthi–Saudi conflict is an ongoing armed conflict involving the Armed Forces of Saudi Arabia and Houthi forces in Yemen and along the Saudi–Yemeni border, including parts of Asir, Jazan, and Najran in Saudi Arabia and Saada, Al-Jawf, and Hajjah in Yemen. The conflict began following the Saudi-led intervention in Yemen in 2015.",
+     "location": "Yemen and Saudi Arabia",
+     "title": "Houthi–Saudi conflict",
+     "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+    }
+   ],
+   "pub_date": "2026-12-23T23:10:36Z",
+   "title": "Houthi–Saudi conflict: Saudi Arabia intercepts four drones launched by the Houthis towards the Riyadh Governorate. / Houthi-led government spokesman Yahya Saree says that Saudi warplanes have launched 156 airstrikes and missile attacks in the past 24 hours, including at Sanaa, causing \"dozens\" of casualties."
+  },
+  {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-23-2e6a6a811f9e",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Yemen's <a href=\"https://en.wikipedia.org/wiki/Presidential_Leadership_Council\">internationally-recognized government</a> says that 649 Houthis have been eliminated and 116 pieces of equipment have been destroyed in recent operations.",
+     "id": "2026-12-23-4e815a203eed",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "Middle East Eye",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strikes-sanaa-taiz-intensify-injuring-several-people"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Yemeni civil war",
+       "links": [
+        {
+         "label": "Yemeni civil war",
+         "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-23-4e815a203eed",
+   "image": {
+    "link": "https://aje.news/uocksi?update=5271828",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T084144Z_53206523_RC2HDPA26BM1_RTRMADP_3_IRAN-CRISIS-YEMEN-AFTERMATH-1798054294.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [
+    {
+     "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
+     "location": "Yemen and Saudi Arabia",
+     "title": "Yemeni civil war (2014–present)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+    }
+   ],
+   "pub_date": "2026-12-23T23:10:36Z",
+   "title": "Yemeni civil war: Yemen's internationally-recognized government says that 649 Houthis have been eliminated and 116 pieces of equipment have been destroyed in recent operations."
+  },
+  {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-23-2e6a6a811f9e",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "At least six Palestinians are killed by <a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> strikes in the previous 24 hours, according to <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip\">Gaza</a>'s <a href=\"https://en.wikipedia.org/wiki/Ministry_of_Health_(Gaza)\">health ministry</a>.",
+     "id": "2026-12-23-5884004adef4",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://aje.news/uocksi?update=5271436"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Gaza war",
+       "links": [
+        {
+         "label": "Gaza war",
+         "url": "https://en.wikipedia.org/wiki/Gaza_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Gaza_war"
+      },
+      {
+       "label": "Israeli bombing of the Gaza Strip",
+       "links": [
+        {
+         "label": "Israeli bombing of the Gaza Strip",
+         "url": "https://en.wikipedia.org/wiki/Israeli_bombing_of_the_Gaza_Strip"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Israeli_bombing_of_the_Gaza_Strip"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-23-5884004adef4",
+   "image": {
+    "link": "https://aje.news/uocksi?update=5271828",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T084144Z_53206523_RC2HDPA26BM1_RTRMADP_3_IRAN-CRISIS-YEMEN-AFTERMATH-1798054294.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [
+    {
+     "extract": "The Gaza war is an armed conflict in the Gaza Strip and Israel, fought as part of the unresolved Israeli–Palestinian and Gaza–Israel conflicts. The war began on 7 October 2023, when Palestinian militant group Hamas led an attack on Israel, in which 1,195 Israelis and foreign nationals were killed and 251 were taken hostage.",
+     "location": "Gaza Strip and Israel",
+     "title": "Gaza war",
+     "url": "https://en.wikipedia.org/wiki/Gaza_war"
+    },
+    {
+     "extract": "The Israeli Air Force has conducted numerous concerted aerial bombardment campaigns on the Gaza Strip during the Gaza war. Since the de jure enactment of a ceasefire deal in October 2025, strikes – although less frequently – have continued, in violation of the deal.",
+     "location": "31°27′00″N 34°24′00″E﻿ / ﻿31.45000°N 34.40000°E; Gaza Strip, Palestine",
+     "title": "Israeli bombing of the Gaza Strip",
+     "url": "https://en.wikipedia.org/wiki/Israeli_bombing_of_the_Gaza_Strip"
+    }
+   ],
+   "pub_date": "2026-12-23T23:10:36Z",
+   "title": "Israeli bombing of the Gaza Strip: At least six Palestinians are killed by Israeli strikes in the previous 24 hours, according to Gaza's health ministry."
+  },
+  {
+   "article": {
+    "extract": "The Afghanistan–Pakistan skirmishes are a series of armed skirmishes between Afghanistan and the Pakistan since 1949, along the Afghanistan–Pakistan border. The latest round of hostilities between the two countries began in April 2007.",
+    "location": "Eastern Afghanistan and Khyber Pakhtunkhwa, along the international border",
+    "title": "Afghanistan–Pakistan border skirmishes",
+    "url": "https://en.wikipedia.org/wiki/Afghanistan%E2%80%93Pakistan_border_skirmishes"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-23-815e728e9d0e",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "At least 8 civilians are killed and 19 are injured, according to the <a href=\"https://en.wikipedia.org/wiki/United_Nations\">United Nations</a>, by a <a href=\"https://en.wikipedia.org/wiki/Pakistan\">Pakistani</a> airstrike in <a href=\"https://en.wikipedia.org/wiki/Afghanistan\">Afghanistan</a>, which Pakistan says targeted militants. The Afghan <a href=\"https://en.wikipedia.org/wiki/Taliban\">Taliban</a> government says that most of the victims were women and children.",
+     "id": "2026-12-23-815e728e9d0e",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrike-afghanistan-kills-12-taliban-government-says-2026-12-23/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Afghanistan–Pakistan conflict",
+       "links": [
+        {
+         "label": "Afghanistan–Pakistan conflict",
+         "url": "https://en.wikipedia.org/wiki/Afghanistan%E2%80%93Pakistan_conflict"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Afghanistan%E2%80%93Pakistan_conflict"
+      },
+      {
+       "label": "2026 Afghanistan–Pakistan war",
+       "links": [
+        {
+         "label": "2026 Afghanistan–Pakistan war",
+         "url": "https://en.wikipedia.org/wiki/2026_Afghanistan%E2%80%93Pakistan_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Afghanistan%E2%80%93Pakistan_war"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-23-815e728e9d0e",
+   "more_articles": [
+    {
+     "extract": "Since February 2026, Pakistan and Afghanistan have been engaged in the most sustained cross-border conflict between the two countries since the Taliban's 2021 return to power in Afghanistan. The conflict began with Pakistani airstrikes on alleged Pakistani Taliban (TTP) and Islamic State – Khorasan Province camps in eastern Afghanistan, and escalated within a week into what Pakistan's defence minister, Khawaja Asif, called an \"open war\" fought under the codename Operation Ghazab lil-Haq, beginning on 26 February.",
+     "location": "Afghanistan; Pakistan",
+     "title": "2026 Afghanistan–Pakistan war",
+     "url": "https://en.wikipedia.org/wiki/2026_Afghanistan%E2%80%93Pakistan_war"
+    }
+   ],
+   "pub_date": "2026-12-23T23:10:36Z",
+   "title": "2026 Afghanistan–Pakistan war: At least 8 civilians are killed and 19 are injured, according to the United Nations, by a Pakistani airstrike in Afghanistan, which Pakistan says targeted militants."
+  },
+  {
    "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-23-942f413f8c6b",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "At least two people are killed in an explosion at a chemical plant in <a href=\"https://en.wikipedia.org/wiki/Xinjiang_County\">Xinjiang County</a>, <a href=\"https://en.wikipedia.org/wiki/Shanxi\">Shanxi</a>, <a href=\"https://en.wikipedia.org/wiki/China\">China</a>.",
+     "id": "2026-12-23-942f413f8c6b",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "Xinhua in Chinese",
+       "url": "https://www.news.cn/local/20261224/2cebaab87ea14daa8edc88ce2e0954e7/c.html"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-23-942f413f8c6b",
+   "more_articles": [],
+   "pub_date": "2026-12-23T23:10:36Z",
+   "title": "At least two people are killed in an explosion at a chemical plant in Xinjiang County, Shanxi, China."
+  },
+  {
+   "article": {
+    "extract": "The 2026 Ebola epidemic is an outbreak of the Ebola virus disease (EVD) mainly in the eastern Democratic Republic of the Congo (DRC) and neighbouring countries. Initial cases were reported on 14 May 2026 in the Ituri Province.",
+    "location": "Democratic Republic of the Congo, Uganda, France, Kenya, and Nigeria",
+    "title": "2026 Ebola epidemic",
+    "url": "https://en.wikipedia.org/wiki/2026_Ebola_epidemic"
+   },
+   "categories": [
+    "Health and environment"
+   ],
+   "group": "2026-12-23-9ed0561ae558",
+   "headlines": [
+    {
+     "category": "Health and environment",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Kenya\">Kenya</a>'s <a href=\"https://en.wikipedia.org/wiki/Ministry_of_Health_(Kenya)\">Ministry of Health</a> declares the country <a href=\"https://en.wikipedia.org/wiki/Ebola\">Ebola</a>-free after forty-two days of no new infections.",
+     "id": "2026-12-23-9ed0561ae558",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "BBC",
+       "url": "https://www.bbc.com/news/articles/cqm22902kn23o"
+      },
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/kenya-declares-end-ebola-outbreak-after-42-day-countdown-2026-12-23/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Ebola epidemic",
+       "links": [
+        {
+         "label": "2026 Ebola epidemic",
+         "url": "https://en.wikipedia.org/wiki/2026_Ebola_epidemic"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Ebola_epidemic"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-23-9ed0561ae558",
+   "image": {
+    "link": "https://www.bbc.com/news/articles/cqm22902kn23o",
+    "source": "BBC",
+    "url": "https://ichef.bbci.co.uk/news/1024/branded_news/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-23T23:10:36Z",
+   "title": "2026 Ebola epidemic: Kenya's Ministry of Health declares the country Ebola-free after forty-two days of no new infections."
+  },
+  {
+   "article": {
+    "extract": "A United Nations Secretary-General selection is currently being held to choose the next secretary-general of the United Nations. The current secretary-general, António Guterres of Portugal, will complete his second five-year term on 31 December 2026.",
+    "title": "2026 United Nations Secretary-General selection",
+    "url": "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection"
+   },
+   "categories": [
+    "International relations"
+   ],
+   "group": "2026-12-23-596b2c0c5e12",
+   "headlines": [
+    {
+     "category": "International relations",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Catherine_Pollard\">Catherine Pollard</a> of Guyana is sworn in to a two-month caretaker term as <a href=\"https://en.wikipedia.org/wiki/United_Nations_Secretary-General\">United Nations Secretary-General</a>.",
+     "id": "2026-12-23-596b2c0c5e12",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 United Nations Secretary-General selection",
+       "links": [
+        {
+         "label": "2026 United Nations Secretary-General selection",
+         "url": "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-23-596b2c0c5e12",
+   "image": {
+    "link": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general",
+    "source": "Euronews",
+    "url": "https://images.euronews.com/articles/stories/10/04/68/29/1200x675_cmsv2_7baef04e-062c-5b59-923f-368157d16082-10046829.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-23T23:10:36Z",
+   "title": "2026 United Nations Secretary-General selection: Catherine Pollard of Guyana is sworn in to a two-month caretaker term as United Nations Secretary-General."
+  },
+  {
+   "article": {
+    "extract": "Saudi Arabia–Yemen relations refers to the current and historical relationship between the neighbouring sovereign states of Saudi Arabia and Yemen. The two countries at one time did enjoy good relations and closely cooperated in military, economic and cultural issues.",
+    "title": "Saudi Arabia–Yemen relations",
+    "url": "https://en.wikipedia.org/wiki/Saudi_Arabia%E2%80%93Yemen_relations"
+   },
+   "categories": [
+    "International relations"
+   ],
+   "group": "2026-12-23-9cef88eb6d65",
+   "headlines": [
+    {
+     "category": "International relations",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Saudi_Arabia\">Saudi Arabia</a> provides <a href=\"https://en.wikipedia.org/wiki/United_States_dollar\">US$</a>59.6 million (224 million <a href=\"https://en.wikipedia.org/wiki/Saudi_riyal\">SAR</a>) in funding to <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a>'s <a href=\"https://en.wikipedia.org/wiki/Presidential_Leadership_Council\">internationally-recognized government</a> for economic stability and development in the country, and to strengthen state institutions, according to <a href=\"https://en.wikipedia.org/wiki/President_of_Yemen\">Yemeni president</a> <a href=\"https://en.wikipedia.org/wiki/Rashad_al-Alimi\">Rashad al-Alimi</a>.",
+     "id": "2026-12-23-9cef88eb6d65",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "Al Arabiya",
+       "url": "https://english.alarabiya.net/News/middle-east/2026/12/23/saudi-arabia-provides-over-596-mln-in-fresh-budget-support-to-yemen"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://aje.news/uocksi?update=5271398"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Saudi Arabia–Yemen relations",
+       "links": [
+        {
+         "label": "Saudi Arabia–Yemen relations",
+         "url": "https://en.wikipedia.org/wiki/Saudi_Arabia%E2%80%93Yemen_relations"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Saudi_Arabia%E2%80%93Yemen_relations"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-23-9cef88eb6d65",
+   "image": {
+    "link": "https://english.alarabiya.net/News/middle-east/2026/12/23/saudi-arabia-provides-over-596-mln-in-fresh-budget-support-to-yemen",
+    "source": "Al Arabiya",
+    "url": "https://vid.alarabiya.net/images/2026/09/03/31031c7f-13e7-4cb0-8f45-5bf2985f5ee2/31031c7f-13e7-4cb0-8f45-5bf2985f5ee2_16x9_600x338.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-23T23:10:36Z",
+   "title": "Saudi Arabia–Yemen relations: Saudi Arabia provides US$59.6 million (224 million SAR) in funding to Yemen's internationally-recognized government for economic stability and development in the country, and to strengthen state…"
+  },
+  {
+   "article": {
+    "extract": "In March and May 2026, several Ukrainian or suspected Ukrainian military drones entered the airspace of NATO member states in the Baltic region, including the Baltic states and Finland, after crossing from Russia during Ukrainian long-range attacks on Russian targets in the Baltic Sea region. The incidents occurred during a wider Ukrainian campaign against Russian oil export infrastructure, including repeated drone strikes on the ports of Ust-Luga and Primorsk.",
+    "location": "Lithuania, Latvia, Estonia and Finland",
+    "title": "2026 drone incursions into the Baltic states and Finland",
+    "url": "https://en.wikipedia.org/wiki/2026_drone_incursions_into_the_Baltic_states_and_Finland"
+   },
    "categories": [
     "Armed conflicts and attacks"
    ],
@@ -27,7 +854,18 @@
        "url": "https://yle.fi/a/74-20263893?utm_source=social-media-share&utm_medium=social&utm_campaign=ylefiapp"
       }
      ],
-     "topics": []
+     "topics": [
+      {
+       "label": "2026 drone incursions into the Baltic states and Finland",
+       "links": [
+        {
+         "label": "2026 drone incursions into the Baltic states and Finland",
+         "url": "https://en.wikipedia.org/wiki/2026_drone_incursions_into_the_Baltic_states_and_Finland"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_drone_incursions_into_the_Baltic_states_and_Finland"
+      }
+     ]
     }
    ],
    "id": "2026-12-23-450dfe73ad60",
@@ -38,7 +876,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-23T13:58:54Z",
-   "title": "A Finnish Air Force F/A-18 Hornet jet shoots down an unmanned aerial vehicle near the town of Pihtipudas in Central Finland."
+   "title": "2026 drone incursions into the Baltic states and Finland: A Finnish Air Force F/A-18 Hornet jet shoots down an unmanned aerial vehicle near the town of Pihtipudas in Central Finland."
   },
   {
    "article": {
@@ -129,103 +967,6 @@
    "headlines": [
     {
      "category": "Armed conflicts and attacks",
-     "html": "The <a href=\"https://en.wikipedia.org/wiki/Gaza_Health_Ministry\">Gaza Health Ministry</a> announces that <a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> attacks killed nine <a href=\"https://en.wikipedia.org/wiki/Palestinians\">Palestinians</a> and injured 32 others in the <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip\">Gaza Strip</a> over the past 24 hours, while three Palestinians are killed in a missile strike launched by a <a href=\"https://en.wikipedia.org/wiki/Drone_warfare\">drone</a> on a car in <a href=\"https://en.wikipedia.org/wiki/Gaza_City\">Gaza City</a>.",
-     "id": "2026-12-22-97c7413d1b0a",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_22&action=history",
-      "title": "Portal:Current events/2026 December 22",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
-     },
-     "sources": [
-      {
-       "name": "AA",
-       "url": "https://www.aa.com.tr/en/middle-east/gaza-death-toll-from-israeli-war-nears-75-000-as-9-more-palestinians-killed/4167240"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza"
-      }
-     ],
-     "topics": [
-      {
-       "label": "Middle Eastern crisis",
-       "links": [
-        {
-         "label": "Middle Eastern crisis",
-         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
-      },
-      {
-       "label": "Gaza war",
-       "links": [
-        {
-         "label": "Gaza war",
-         "url": "https://en.wikipedia.org/wiki/Gaza_war"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/Gaza_war"
-      },
-      {
-       "label": "Israeli bombing of the Gaza Strip, Israeli war crimes",
-       "links": [
-        {
-         "label": "Israeli bombing of the Gaza Strip",
-         "url": "https://en.wikipedia.org/wiki/Israeli_bombing_of_the_Gaza_Strip"
-        },
-        {
-         "label": "Israeli war crimes",
-         "url": "https://en.wikipedia.org/wiki/Israeli_war_crimes"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/Israeli_bombing_of_the_Gaza_Strip"
-      }
-     ]
-    }
-   ],
-   "id": "2026-12-22-97c7413d1b0a",
-   "image": {
-    "link": "https://www.aa.com.tr/en/middle-east/gaza-death-toll-from-israeli-war-nears-75-000-as-9-more-palestinians-killed/4167240",
-    "source": "AA",
-    "url": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_83b147e55593fb26691f1a49a265105f.jpg"
-   },
-   "more_articles": [
-    {
-     "extract": "The Gaza war is an armed conflict in the Gaza Strip and Israel, fought as part of the unresolved Israeli–Palestinian and Gaza–Israel conflicts. The war began on 7 October 2023, when Palestinian militant group Hamas led an attack on Israel, in which 1,195 Israelis and foreign nationals were killed and 251 were taken hostage.",
-     "location": "Gaza Strip and Israel",
-     "title": "Gaza war",
-     "url": "https://en.wikipedia.org/wiki/Gaza_war"
-    },
-    {
-     "extract": "The Israeli Air Force has conducted numerous concerted aerial bombardment campaigns on the Gaza Strip during the Gaza war. Since the de jure enactment of a ceasefire deal in October 2025, strikes – although less frequently – have continued, in violation of the deal.",
-     "location": "31°27′00″N 34°24′00″E﻿ / ﻿31.45000°N 34.40000°E; Gaza Strip, Palestine",
-     "title": "Israeli bombing of the Gaza Strip",
-     "url": "https://en.wikipedia.org/wiki/Israeli_bombing_of_the_Gaza_Strip"
-    },
-    {
-     "extract": "Israeli war crimes are violations of international criminal law, including war crimes, crimes against humanity and the crime of genocide, which Israeli security forces have committed or been accused of committing since the founding of Israel in 1948. These have included murder, intentional targeting of civilians, killing prisoners of war and surrendered combatants, indiscriminate attacks, collective punishment, starvation, persecution, the use of human shields, sexual violence and rape, torture, pillage, forced transfer, breach of medical neutrality, enforced disappearance, targeting journalists, attacking civilian and protected objects, wanton destruction, incitement to genocide, and genocide.",
-     "title": "Israeli war crimes",
-     "url": "https://en.wikipedia.org/wiki/Israeli_war_crimes"
-    }
-   ],
-   "pub_date": "2026-12-22T23:15:02Z",
-   "title": "Israeli bombing of the Gaza Strip, Israeli war crimes: The Gaza Health Ministry announces that Israeli attacks killed nine Palestinians and injured 32 others in the Gaza Strip over the past 24 hours, while three Palestinians are killed in a missile…"
-  },
-  {
-   "article": {
-    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
-    "location": "Middle East",
-    "title": "Middle Eastern crisis (2023–present)",
-    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
-   },
-   "categories": [
-    "Armed conflicts and attacks"
-   ],
-   "group": "2026-12-22-97c7413d1b0a",
-   "headlines": [
-    {
-     "category": "Armed conflicts and attacks",
      "html": "<a href=\"https://en.wikipedia.org/wiki/Israeli_forces\">Israeli forces</a> detain dozens of Palestinians at the <a href=\"https://en.wikipedia.org/wiki/Balata_refugee_camp\">Balata refugee camp</a> near <a href=\"https://en.wikipedia.org/wiki/Nablus\">Nablus</a>, <a href=\"https://en.wikipedia.org/wiki/West_Bank\">West Bank</a>, and separately dismantle an <a href=\"https://en.wikipedia.org/wiki/Israeli_outpost\">unauthorized settler outpost</a>, arresting eight people.",
      "id": "2026-12-22-103e2d9315ec",
      "page": {
@@ -275,9 +1016,9 @@
    ],
    "id": "2026-12-22-103e2d9315ec",
    "image": {
-    "link": "https://www.aa.com.tr/en/middle-east/gaza-death-toll-from-israeli-war-nears-75-000-as-9-more-palestinians-killed/4167240",
-    "source": "AA",
-    "url": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_83b147e55593fb26691f1a49a265105f.jpg"
+    "link": "https://www.dawn.com/news/2053047",
+    "source": "AFP via Dawn",
+    "url": "https://i.dawn.com/large/2026/12/22192222606df0e.webp"
    },
    "more_articles": [
     {
@@ -760,13 +1501,64 @@
    },
    "more_articles": [
     {
-     "extract": "Since December 2026, there have been a series of ongoing far-right protests and riots in Israel against Prime Minister Gadi Eisenkot and the thirty-eighth government of Israel. The protests have been encouraged by former prime minister and opposition leader Benjamin Netanyahu.",
-     "title": "Protests against Gadi Eisenkot",
-     "url": "https://en.wikipedia.org/wiki/Protests_against_Gadi_Eisenkot"
+     "extract": "Following the 10 December 2026 formation of the Israel's thirty-eighth government, led by Prime Minister Gadi Eisenkot, a series of far-right protests and riots have taken place in Israel against the new government. The protests have been encouraged by ousted prime minister and opposition leader Benjamin Netanyahu.",
+     "location": "Israel",
+     "title": "Protests against the Eisenkot government",
+     "url": "https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government"
     }
    ],
    "pub_date": "2026-12-22T14:17:13Z",
    "title": "2026 Israeli legislative election, Protests against Gadi Eisenkot: Former Israeli prime minister Benjamin Netanyahu confirms that he ordered a new strike on Iran in the final days of his government and accuses his successor Gadi Eisenkot and defense minister Avigdor…"
+  },
+  {
+   "article": {
+    "extract": "The COVID-19 pandemic had a negative effect on certain films in the early 2020s, mirroring its impacts across all arts sectors. Across the world, and to varying degrees, cinemas and movie theaters were closed, festivals were cancelled or postponed, and film releases were moved to future dates or delayed indefinitely.",
+    "title": "Impact of the COVID-19 pandemic on cinema",
+    "url": "https://en.wikipedia.org/wiki/Impact_of_the_COVID-19_pandemic_on_cinema"
+   },
+   "categories": [
+    "Arts and culture"
+   ],
+   "group": "2026-12-22-48eefd71b12f",
+   "headlines": [
+    {
+     "category": "Arts and culture",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Rentrak\">Rentrak</a> reports that the <a href=\"https://en.wikipedia.org/wiki/List_of_highest-grossing_films_in_the_United_States_and_Canada\">North American box office</a> will surpass $10 billion revenue mark for the first time since 2019, a year before the <a href=\"https://en.wikipedia.org/wiki/COVID-19_pandemic\">COVID-19 pandemic</a>.",
+     "id": "2026-12-22-48eefd71b12f",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_22&action=history",
+      "title": "Portal:Current events/2026 December 22",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
+     },
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/22/hollywood-domestic-box-office-10-billion"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Impact of the COVID-19 pandemic on cinema",
+       "links": [
+        {
+         "label": "Impact of the COVID-19 pandemic on cinema",
+         "url": "https://en.wikipedia.org/wiki/Impact_of_the_COVID-19_pandemic_on_cinema"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Impact_of_the_COVID-19_pandemic_on_cinema"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-22-48eefd71b12f",
+   "image": {
+    "link": "https://www.axios.com/2026/12/22/hollywood-domestic-box-office-10-billion",
+    "source": "Axios",
+    "url": "https://images.axios.com/Bbu-ksgo2e7btyRZKxKJKObY5Gs=/0x0:1600x900/1366x768/2026/12/23/1798048791371.png"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-22T00:00:00Z",
+   "title": "Impact of the COVID-19 pandemic on cinema: Rentrak reports that the North American box office will surpass $10 billion revenue mark for the first time since 2019, a year before the COVID-19 pandemic."
   },
   {
    "article": {
@@ -831,9 +1623,9 @@
    ],
    "id": "2026-12-22-15ff77b92ec7",
    "image": {
-    "link": "https://www.aa.com.tr/en/middle-east/gaza-death-toll-from-israeli-war-nears-75-000-as-9-more-palestinians-killed/4167240",
-    "source": "AA",
-    "url": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_83b147e55593fb26691f1a49a265105f.jpg"
+    "link": "https://www.dawn.com/news/2053047",
+    "source": "AFP via Dawn",
+    "url": "https://i.dawn.com/large/2026/12/22192222606df0e.webp"
    },
    "more_articles": [
     {
@@ -1290,7 +2082,7 @@
    "headlines": [
     {
      "category": "Armed conflicts and attacks",
-     "html": "Ukraine announces the recapture of three villages and 100 square kilometers of territory from Russian-occupied areas of the <a href=\"https://en.wikipedia.org/wiki/Donetsk_People%27s_Republic\">Donetsk</a> and <a href=\"https://en.wikipedia.org/wiki/Luhansk_People%27s_Republic\">Luhansk</a> oblasts, as part of the fifth stage of \"Operation Vivaldi\". Ukraine also claims that the operation eliminated more than 5,000 Russian troops.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Armed_Forces_of_Ukraine\">Ukrainian forces</a> recapture three villages and 100 square kilometers of territory from <a href=\"https://en.wikipedia.org/wiki/Russian_occupation_of_Ukraine\">Russian-occupied</a> areas of the <a href=\"https://en.wikipedia.org/wiki/Donetsk_People%27s_Republic\">Donetsk</a> and <a href=\"https://en.wikipedia.org/wiki/Luhansk_People%27s_Republic\">Luhansk</a> oblasts, as part of the fifth stage of \"Operation Vivaldi\". Ukraine also claims that the operation eliminated more than 5,000 <a href=\"https://en.wikipedia.org/wiki/Russian_Ground_Forces\">Russian troops</a>.",
      "id": "2026-12-21-64201c600360",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_21&action=history",
@@ -1342,7 +2134,7 @@
     }
    ],
    "pub_date": "2026-12-21T00:00:00Z",
-   "title": "2026 Ukrainian counteroffensives § Operation Vivaldi: Ukraine announces the recapture of three villages and 100 square kilometers of territory from Russian-occupied areas of the Donetsk and Luhansk oblasts, as part of the fifth stage of \"Operation…"
+   "title": "2026 Ukrainian counteroffensives § Operation Vivaldi: Ukrainian forces recapture three villages and 100 square kilometers of territory from Russian-occupied areas of the Donetsk and Luhansk oblasts, as part of the fifth stage of \"Operation Vivaldi\"."
   },
   {
    "article": null,
@@ -2100,7 +2892,7 @@
   },
   {
    "article": {
-    "extract": "On May 14, 2022, a mass shooting occurred in Buffalo, New York, United States, at a Tops Friendly Markets supermarket in the East Side neighborhood. Ten people, all of whom were black, were murdered, and three people were injured.",
+    "extract": "On May 14, 2022, a racially motivated mass shooting occurred in Buffalo, New York, United States, at a Tops Friendly Markets supermarket in the East Side neighborhood. Ten people, all of whom were black, were murdered, and three people were injured.",
     "location": "42°54′35″N 78°51′10″W﻿ / ﻿42.909722°N 78.852778°W; 1275 Jefferson Avenue,; Buffalo, New York, U.S.",
     "map": {
      "height": 200,
@@ -3663,9 +4455,10 @@
   },
   {
    "article": {
-    "extract": "Since December 2026, there have been a series of ongoing far-right protests and riots in Israel against Prime Minister Gadi Eisenkot and the thirty-eighth government of Israel. The protests have been encouraged by former prime minister and opposition leader Benjamin Netanyahu.",
-    "title": "Protests against Gadi Eisenkot",
-    "url": "https://en.wikipedia.org/wiki/Protests_against_Gadi_Eisenkot"
+    "extract": "Following the 10 December 2026 formation of the Israel's thirty-eighth government, led by Prime Minister Gadi Eisenkot, a series of far-right protests and riots have taken place in Israel against the new government. The protests have been encouraged by ousted prime minister and opposition leader Benjamin Netanyahu.",
+    "location": "Israel",
+    "title": "Protests against the Eisenkot government",
+    "url": "https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government"
    },
    "categories": [
     "Armed conflicts and attacks"
@@ -53994,5 +54787,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-23T13:58:54Z"
+ "updated": "2026-12-23T23:10:36Z"
 }
