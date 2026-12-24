@@ -132,19 +132,7 @@
    "site": "Al Jazeera",
    "title": "Strikes on Sanaa, Yemen cause ‘dozens’ of casualties; ships burn in Hormuz"
   },
-  "https://aje.news/uocksi?update=5271730": {
-   "description": "The IRGC Navy says passage through the strait failed despite US combat aircraft escorting two of the tankers.",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T084144Z_53206523_RC2HDPA26BM1_RTRMADP_3_IRAN-CRISIS-YEMEN-AFTERMATH-1798054294.jpg?resize=1920%2C1440",
-   "site": "Al Jazeera",
-   "title": "Strikes on Sanaa, Yemen cause ‘dozens’ of casualties; ships burn in Hormuz"
-  },
   "https://aje.news/uocksi?update=5271828": {
-   "description": "The IRGC Navy says passage through the strait failed despite US combat aircraft escorting two of the tankers.",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T084144Z_53206523_RC2HDPA26BM1_RTRMADP_3_IRAN-CRISIS-YEMEN-AFTERMATH-1798054294.jpg?resize=1920%2C1440",
-   "site": "Al Jazeera",
-   "title": "Strikes on Sanaa, Yemen cause ‘dozens’ of casualties; ships burn in Hormuz"
-  },
-  "https://aje.news/uocksi?update=5271904": {
    "description": "The IRGC Navy says passage through the strait failed despite US combat aircraft escorting two of the tankers.",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T084144Z_53206523_RC2HDPA26BM1_RTRMADP_3_IRAN-CRISIS-YEMEN-AFTERMATH-1798054294.jpg?resize=1920%2C1440",
    "site": "Al Jazeera",
@@ -1710,6 +1698,12 @@
    "site": "ABS-CBN",
    "title": "Canada says it was targeted by 'AI-enabled' cyberattack | ABS-CBN News"
   },
+  "https://www.afp.com/en/11-hong-kong-democracy-activists-cleared-appeal-convictions": {
+   "description": "A Hong Kong court approved on Thursday petitions by 11 democracy campaigners to appeal against their subversion convictions, according to a...",
+   "image": "https://www.afp.com/sites/default/files/afp-stories/ca39f9119b2145b0b4bd838053245c3d-0-hi.jpg",
+   "site": "AFP.com",
+   "title": "11 Hong Kong democracy activists cleared to appeal convictions"
+  },
   "https://www.afp.com/en/albanian-police-clash-anti-govt-protesters-tirana": {
    "description": "Albanian police fired tear gas and water cannon at protesters in Tirana on Saturday as masked anti-government demonstrators attacked government buildings, setting at least...",
    "image": "https://www.afp.com/sites/default/files/afp-stories/24cbd440a59b80d850bb607eea198f10-0-hi.jpg",
@@ -1769,6 +1763,12 @@
    "image": "https://www.afp.com/sites/default/files/afp-stories/56af1fabb0fb0f3f3dea6d11b57eda08-0-hi.jpg",
    "site": "AFP.com",
    "title": "Central Tokyo logs record annual rainfall"
+  },
+  "https://www.afp.com/en/chile-closes-anglo-american-mine-over-toxic-spill": {
+   "description": "Chile on Wednesday ordered the closure of an Anglo American copper mine that polluted the capital's drinking water until the company halts all toxic discharges and...",
+   "image": "https://www.afp.com/sites/default/files/afp-stories/86fedf70b4eb6bc9c065548a5d7b4c0b-0-hi.jpg",
+   "site": "AFP.com",
+   "title": "Chile closes Anglo American mine over toxic spill"
   },
   "https://www.afp.com/en/china-space-station-receives-pakistani-astronaut-historic-mission": {
    "description": "China's space station welcomed its first foreign lodger on Wednesday as a Pakistani astronaut boarded the Tiangong with his Shenzhou-24...",
@@ -2069,6 +2069,12 @@
    "image": "https://www.afp.com/sites/default/files/afp-stories/d72cdd51277e38eddbfc0f9df4d4c44d-0-hi.jpg",
    "site": "AFP.com",
    "title": "US ex-national security advisor Bolton sentenced to six months in prison"
+  },
+  "https://www.afp.com/en/us-says-china-trade-truce-extended-until-july-10": {
+   "description": "The United States and China agreed to prolong a trade truce by six months, freezing tariff levels through July 10, US President Donald Trump said Wednesday, extending a...",
+   "image": "https://www.afp.com/sites/default/files/afp-stories/964e7cc5bb322ac4e9d69b65293e6f25-0-hi.jpg",
+   "site": "AFP.com",
+   "title": "US says China trade truce extended until July 10"
   },
   "https://www.afp.com/en/us-sets-four-more-world-short-course-records-dazzling-night-beijing": {
    "description": "The United States set four world records to dominate the last night of the short-course world swimming championships in Beijing on Sunday, with Australia's Lani Pallister and French...",
@@ -2621,6 +2627,12 @@
    "site": "Al Jazeera",
    "title": "Truck, bus crash on highway in UAE’s Sharjah, killing 12"
   },
+  "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan": {
+   "description": "Local official says attack in Qambar Khel village in Khyber Pakhtunkhwa province was a suicide bombing.",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-24T100235Z_961723887_RC29EPAEJ8P1_RTRMADP_3_PAKISTAN-ATTACK-1798108962.jpg?resize=1920%2C1440",
+   "site": "Al Jazeera",
+   "title": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan"
+  },
   "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest": {
    "description": "Separatist violence and rioting flaring in the annexed region after independence rallies confronted by security forces.",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b102e900cde-1796222608.jpg?resize=1920%2C1440",
@@ -2715,6 +2727,12 @@
    "description": "Yemeni army reports 854 operations against Houthi forces, claims 193 killed or wounded",
    "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1795192780357-7a5c26c6ad556b9d.png",
    "title": "Yemeni army reports 854 operations against Houthi forces, claims 193 killed or wounded"
+  },
+  "https://www.arabnews.com/middle-east/yemeni-forces-launch-913-operations-against-houthis-neutralizing-649-targets-3017569": {
+   "description": "Yemeni armed forces conducted 913 operations against Houthi targets, including 80 airstrikes and 733 artillery strikes, resulting in the neutralization of 649 Houthi commanders and fighters and the destruction of significant military equipment. During operations in Taiz, Yemeni forces repelled Houthi attacks, leading to the elimination of 549 militants, while the Houthis continued to target…",
+   "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798051873693-1ba15b1de52c62f5.png",
+   "site": "arabnews",
+   "title": "Yemeni forces launch 913 operations against Houthis, neutralizing 649 targets"
   },
   "https://www.arabnews.com/world/24-dead-in-nigeria-when-boat-capsizes-while-carrying-people-to-a-funeral-3013419": {
    "description": "A boat carrying people to a funeral in Nigeria’s Bayelsa State capsized, resulting in at least 24 deaths. Search and rescue operations continue with some missing persons unaccounted for.",
@@ -3022,11 +3040,6 @@
    "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
    "title": "Epstein files bill becomes law after Congress overrides Trump veto"
-  },
-  "https://www.bbc.com/news/articles/cqm22902kn23o": {
-   "description": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-   "image": "https://ichef.bbci.co.uk/news/1024/branded_news/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png",
-   "title": "Ebola outbreak: Kenya declares itself free of the virus after 42 days with no new cases"
   },
   "https://www.bbc.com/news/articles/cqn06n30l406o": {
    "description": "It is not yet clear who was behind the attack, which appears to have targeted a military base.",
@@ -4298,6 +4311,12 @@
    "site": "France 24",
    "title": "Senegal president welcomes $2 billion IMF bailout loan"
   },
+  "https://www.france24.com/en/live-news/20261223-nigeria-court-upholds-bar-on-opposition-presidential-hopeful-abubakar": {
+   "description": "A Nigerian appeals court Wednesday upheld a lower court ruling voiding the presidential candidacy of opposition figure Atiku Abubakar with just weeks until the election, though his party insisted he…",
+   "image": "https://s.france24.com/media/display/394d7b80-fef9-11f1-9975-c96e65c7c051/w:1280/p:16x9/84478805d6e173eae0ec1bccb709d83eace6d9ca.jpg",
+   "site": "France 24",
+   "title": "Nigeria court upholds bar on opposition presidential hopeful Abubakar"
+  },
   "https://www.france24.com/en/middle-east/20261026-iran-talks-mecca-pact-nations-war": {
    "description": "Senior officials from Saudi Arabia, Turkey and Pakistan held talks in Iran on Monday aimed at preventing renewed fighting in the Middle East, with Tehran describing discussions as “very good”. The diplomatic…",
    "image": "https://s.france24.com/media/display/484996fa-cd8f-11f1-8da3-4da0d2c6855d/w:1280/p:16x9/2f310afab0f2ee355e67e96c836f9f342820c590.jpg",
@@ -5042,6 +5061,12 @@
    "site": "RFI",
    "title": "South Korea lawmakers impeach chief justice in historic first"
   },
+  "https://www.rfi.fr/en/international-news/20261224-suspended-sentence-for-japanese-patriot-who-stormed-china-embassy": {
+   "description": "A Japanese court found an ex-soldier guilty on Thursday of breaking into the Chinese embassy in Tokyo with a knife and of threatening to have fellow patriots kill its diplomats.",
+   "image": "https://s.rfi.fr/media/display/f29e3fa0-ff73-11f1-aa33-b345180e84f4/w:1280/p:16x9/434e15f79ed1ac6b1d32397dffb2f6b57bb145b8.jpg",
+   "site": "RFI",
+   "title": "Suspended sentence for Japanese 'patriot' who stormed China embassy"
+  },
   "https://www.rfi.fr/en/middle-east/20261112-iran-pair-guilty-of-spying-on-london-based-journalists-for-tehran": {
    "description": "A UK jury on Thursday found two Iranian men guilty of spying for Iran's intelligence service, as a chief prosecutor said it showed Tehran's willingness to use \"proxies\" to target the regime's critics…",
    "image": "https://s.rfi.fr/media/display/904f05b8-c171-11f1-aec3-73f176a2394c/w:1280/p:16x9/1634af79e8d97b4b0455cf7ff7b740f4dc6d7691.jpg",
@@ -5214,6 +5239,12 @@
    "image": "https://cassette.sphdigital.com.sg/image/straitstimes/9f5004a494b37570053ea0925f7a0889e030d7e24e6272530cd91f4b5b88a1c0?t=og",
    "site": "The Straits Times",
    "title": "Thailand sets noise, water use limits for data centres"
+  },
+  "https://www.straitstimes.com/singapore/driver-of-bus-involved-in-multiple-accidents-secured-by-police-on-bke-no-evidence-of-terror-act": {
+   "description": "Police stop bus on BKE after multiple accidents; driver injured and roads closed, with police advising motorists to avoid the area. Read more at straitstimes.com.",
+   "image": "https://cassette.sphdigital.com.sg/image/straitstimes/2ce8128acdf94a8ff037b239d14cb188739cca366d5048df028314f6c48627b2?t=og",
+   "site": "The Straits Times",
+   "title": "Police stop bus on BKE after multiple accidents; shots fired, driver injured"
   },
   "https://www.straitstimes.com/sport/russia-to-host-2030-world-weightlifting-champs-in-olympic-federation-first": {
    "description": "Moscow to host 2030 world weightlifting championships in first Olympic federation event in Russia since 2022. Read more at straitstimes.com.",

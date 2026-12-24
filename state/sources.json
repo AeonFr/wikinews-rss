@@ -203,25 +203,7 @@
     "title": "Strikes on Sanaa, Yemen cause ‘dozens’ of casualties; ships burn in Hormuz"
    }
   },
-  "https://aje.news/uocksi?update=5271730": {
-   "checked": "2026-12-23T23:10:36Z",
-   "preview": {
-    "description": "The IRGC Navy says passage through the strait failed despite US combat aircraft escorting two of the tankers.",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T084144Z_53206523_RC2HDPA26BM1_RTRMADP_3_IRAN-CRISIS-YEMEN-AFTERMATH-1798054294.jpg?resize=1920%2C1440",
-    "site": "Al Jazeera",
-    "title": "Strikes on Sanaa, Yemen cause ‘dozens’ of casualties; ships burn in Hormuz"
-   }
-  },
   "https://aje.news/uocksi?update=5271828": {
-   "checked": "2026-12-23T23:10:36Z",
-   "preview": {
-    "description": "The IRGC Navy says passage through the strait failed despite US combat aircraft escorting two of the tankers.",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T084144Z_53206523_RC2HDPA26BM1_RTRMADP_3_IRAN-CRISIS-YEMEN-AFTERMATH-1798054294.jpg?resize=1920%2C1440",
-    "site": "Al Jazeera",
-    "title": "Strikes on Sanaa, Yemen cause ‘dozens’ of casualties; ships burn in Hormuz"
-   }
-  },
-  "https://aje.news/uocksi?update=5271904": {
    "checked": "2026-12-23T23:10:36Z",
    "preview": {
     "description": "The IRGC Navy says passage through the strait failed despite US combat aircraft escorting two of the tankers.",
@@ -562,17 +544,17 @@
    "via": "apify"
   },
   "https://apnews.com/article/congo-m23-fighting-sange-uvira-c5860a21f769129850bef27d598227f8": {
-   "checked": "2026-12-22T23:15:02Z",
+   "checked": "2026-12-24T14:01:52Z",
    "error": "HTTP 403",
-   "fails": 2,
+   "fails": 3,
    "fallback_checked": "2026-12-21T15:41:39Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
   "https://apnews.com/article/crime-murder-russian-pattaya-thailand-79dc8f90e0014a5e4296b08aae693e6d": {
-   "checked": "2026-12-22T23:15:02Z",
+   "checked": "2026-12-24T14:01:52Z",
    "error": "HTTP 403",
-   "fails": 1,
+   "fails": 2,
    "fallback_checked": "2026-12-22T23:15:02Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -1131,9 +1113,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/nigeria-niger-border-closure-nomads-sahel-security-ff8f023560b1520124050f85604036a1": {
-   "checked": "2026-12-22T23:15:02Z",
+   "checked": "2026-12-24T14:01:52Z",
    "error": "HTTP 403",
-   "fails": 1,
+   "fails": 2,
    "fallback_checked": "2026-12-22T23:15:02Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -1443,9 +1425,9 @@
    "via": "apify"
   },
   "https://apnews.com/article/serbia-corruption-arrests-belgrade-mayor-811ab89e1beb3c33eec36cf8ef1bbb23": {
-   "checked": "2026-12-22T23:15:02Z",
+   "checked": "2026-12-24T14:01:52Z",
    "error": "HTTP 403",
-   "fails": 1,
+   "fails": 2,
    "fallback_checked": "2026-12-22T23:15:02Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -2688,9 +2670,9 @@
    "fallback_fails": 2
   },
   "https://mb.com.ph/2026/12/19/5-killed-in-guimaras-road-crash": {
-   "checked": "2026-12-22T23:15:02Z",
+   "checked": "2026-12-24T14:01:52Z",
    "error": "HTTP 403",
-   "fails": 2,
+   "fails": 3,
    "fallback_checked": "2026-12-21T15:41:39Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -3562,6 +3544,16 @@
    },
    "via": "fallback"
   },
+  "https://www.afp.com/en/11-hong-kong-democracy-activists-cleared-appeal-convictions": {
+   "checked": "2026-12-24T14:01:52Z",
+   "preview": {
+    "description": "A Hong Kong court approved on Thursday petitions by 11 democracy campaigners to appeal against their subversion convictions, according to a...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/ca39f9119b2145b0b4bd838053245c3d-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "11 Hong Kong democracy activists cleared to appeal convictions"
+   },
+   "via": "fallback"
+  },
   "https://www.afp.com/en/albanian-police-clash-anti-govt-protesters-tirana": {
    "checked": "2026-12-11T19:57:21Z",
    "preview": {
@@ -3707,6 +3699,16 @@
     "image": "https://www.afp.com/sites/default/files/afp-stories/56af1fabb0fb0f3f3dea6d11b57eda08-0-hi.jpg",
     "site": "AFP.com",
     "title": "Central Tokyo logs record annual rainfall"
+   },
+   "via": "fallback"
+  },
+  "https://www.afp.com/en/chile-closes-anglo-american-mine-over-toxic-spill": {
+   "checked": "2026-12-24T14:01:52Z",
+   "preview": {
+    "description": "Chile on Wednesday ordered the closure of an Anglo American copper mine that polluted the capital's drinking water until the company halts all toxic discharges and...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/86fedf70b4eb6bc9c065548a5d7b4c0b-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "Chile closes Anglo American mine over toxic spill"
    },
    "via": "fallback"
   },
@@ -4321,6 +4323,16 @@
    "fallback_checked": "2026-12-12T13:16:48Z",
    "fallback_error": "iframely origin.http.404",
    "fallback_fails": 2
+  },
+  "https://www.afp.com/en/us-says-china-trade-truce-extended-until-july-10": {
+   "checked": "2026-12-24T14:01:52Z",
+   "preview": {
+    "description": "The United States and China agreed to prolong a trade truce by six months, freezing tariff levels through July 10, US President Donald Trump said Wednesday, extending a...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/964e7cc5bb322ac4e9d69b65293e6f25-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "US says China trade truce extended until July 10"
+   },
+   "via": "fallback"
   },
   "https://www.afp.com/en/us-sets-four-more-world-short-course-records-dazzling-night-beijing": {
    "checked": "2026-12-11T19:48:16Z",
@@ -5161,6 +5173,15 @@
     "title": "Truck, bus crash on highway in UAE’s Sharjah, killing 12"
    }
   },
+  "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan": {
+   "checked": "2026-12-24T14:01:52Z",
+   "preview": {
+    "description": "Local official says attack in Qambar Khel village in Khyber Pakhtunkhwa province was a suicide bombing.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-24T100235Z_961723887_RC29EPAEJ8P1_RTRMADP_3_PAKISTAN-ATTACK-1798108962.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan"
+   }
+  },
   "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest": {
    "checked": "2026-12-05T01:03:21Z",
    "preview": {
@@ -5307,6 +5328,16 @@
     "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1795192780357-7a5c26c6ad556b9d.png",
     "title": "Yemeni army reports 854 operations against Houthi forces, claims 193 killed or wounded"
    }
+  },
+  "https://www.arabnews.com/middle-east/yemeni-forces-launch-913-operations-against-houthis-neutralizing-649-targets-3017569": {
+   "checked": "2026-12-24T14:01:52Z",
+   "preview": {
+    "description": "Yemeni armed forces conducted 913 operations against Houthi targets, including 80 airstrikes and 733 artillery strikes, resulting in the neutralization of 649 Houthi commanders and fighters and the destruction of significant military equipment. During operations in Taiz, Yemeni forces repelled Houthi attacks, leading to the elimination of 549 militants, while the Houthis continued to target…",
+    "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798051873693-1ba15b1de52c62f5.png",
+    "site": "arabnews",
+    "title": "Yemeni forces launch 913 operations against Houthis, neutralizing 649 targets"
+   },
+   "via": "fallback"
   },
   "https://www.arabnews.com/world/24-dead-in-nigeria-when-boat-capsizes-while-carrying-people-to-a-funeral-3013419": {
    "checked": "2026-12-11T23:41:54Z",
@@ -5797,14 +5828,6 @@
     "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
     "image": "https://ichef.bbci.co.uk/news/1024/branded_news/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
     "title": "Epstein files bill becomes law after Congress overrides Trump veto"
-   }
-  },
-  "https://www.bbc.com/news/articles/cqm22902kn23o": {
-   "checked": "2026-12-23T23:10:36Z",
-   "preview": {
-    "description": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png",
-    "title": "Ebola outbreak: Kenya declares itself free of the virus after 42 days with no new cases"
    }
   },
   "https://www.bbc.com/news/articles/cqn06n30l406o": {
@@ -7775,6 +7798,16 @@
     "title": "Senegal president welcomes $2 billion IMF bailout loan"
    }
   },
+  "https://www.france24.com/en/live-news/20261223-nigeria-court-upholds-bar-on-opposition-presidential-hopeful-abubakar": {
+   "checked": "2026-12-24T14:01:52Z",
+   "preview": {
+    "description": "A Nigerian appeals court Wednesday upheld a lower court ruling voiding the presidential candidacy of opposition figure Atiku Abubakar with just weeks until the election, though his party insisted he…",
+    "image": "https://s.france24.com/media/display/394d7b80-fef9-11f1-9975-c96e65c7c051/w:1280/p:16x9/84478805d6e173eae0ec1bccb709d83eace6d9ca.jpg",
+    "site": "France 24",
+    "title": "Nigeria court upholds bar on opposition presidential hopeful Abubakar"
+   },
+   "via": "fallback"
+  },
   "https://www.france24.com/en/middle-east/20261026-iran-talks-mecca-pact-nations-war": {
    "checked": "2026-11-21T14:45:33Z",
    "preview": {
@@ -9120,14 +9153,14 @@
    "fails": 3
   },
   "https://www.reuters.com/world/africa/libyas-khalifa-haftar-cements-family-rule-east-with-handover-son-2026-12-21/": {
-   "checked": "2026-12-23T13:58:54Z",
+   "checked": "2026-12-24T14:01:52Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/africa/msf-condemns-deadly-drone-attack-sudan-market-football-pitch-2026-12-21/": {
-   "checked": "2026-12-23T13:58:54Z",
+   "checked": "2026-12-24T14:01:52Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/africa/nigerian-court-voids-candidacy-opposition-adcs-atiku-2027-election-2026-11-05/": {
    "checked": "2026-11-22T23:39:34Z",
@@ -9135,9 +9168,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/africa/rwanda-backed-rebels-renew-push-towards-strategic-city-eastern-congo-2026-12-21/": {
-   "checked": "2026-12-23T13:58:54Z",
+   "checked": "2026-12-24T14:01:52Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/africa/suspected-militants-kill-least-30-nigerias-niger-state-residents-say-2026-11-25/": {
    "checked": "2026-11-30T00:25:36Z",
@@ -9345,9 +9378,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/asia-pacific/philippine-congress-approves-vicente-sotto-vice-president-2026-12-23/": {
-   "checked": "2026-12-23T13:58:54Z",
+   "checked": "2026-12-24T14:01:52Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/asia-pacific/philippine-court-orders-senators-arrest-ahead-duterte-impeachment-verdict-2026-12-09/": {
    "checked": "2026-12-11T23:41:54Z",
@@ -9355,9 +9388,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/asia-pacific/philippines-marcos-nominates-vicente-sotto-vice-president-2026-12-21/": {
-   "checked": "2026-12-22T23:15:02Z",
+   "checked": "2026-12-24T14:01:52Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/asia-pacific/sheikh-hasina-seeks-return-bangladesh-december-16-state-carrier-2026-11-24/": {
    "checked": "2026-11-28T01:29:16Z",
@@ -9570,9 +9603,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/middle-east/attack-sanaa-kills-17-houthis-saudi-backed-yemeni-government-trade-blame-2026-12-22/": {
-   "checked": "2026-12-23T13:58:54Z",
+   "checked": "2026-12-24T14:01:52Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/middle-east/bomb-threat-prompts-checks-israel-bound-cruise-ship-greek-port-2026-11-03/": {
    "checked": "2026-11-22T23:39:34Z",
@@ -9874,6 +9907,15 @@
     "title": "South Korea lawmakers impeach chief justice in historic first"
    }
   },
+  "https://www.rfi.fr/en/international-news/20261224-suspended-sentence-for-japanese-patriot-who-stormed-china-embassy": {
+   "checked": "2026-12-24T14:01:52Z",
+   "preview": {
+    "description": "A Japanese court found an ex-soldier guilty on Thursday of breaking into the Chinese embassy in Tokyo with a knife and of threatening to have fellow patriots kill its diplomats.",
+    "image": "https://s.rfi.fr/media/display/f29e3fa0-ff73-11f1-aa33-b345180e84f4/w:1280/p:16x9/434e15f79ed1ac6b1d32397dffb2f6b57bb145b8.jpg",
+    "site": "RFI",
+    "title": "Suspended sentence for Japanese 'patriot' who stormed China embassy"
+   }
+  },
   "https://www.rfi.fr/en/middle-east/20261112-iran-pair-guilty-of-spying-on-london-based-journalists-for-tehran": {
    "checked": "2026-11-19T19:44:35Z",
    "preview": {
@@ -10152,6 +10194,15 @@
     "image": "https://cassette.sphdigital.com.sg/image/straitstimes/9f5004a494b37570053ea0925f7a0889e030d7e24e6272530cd91f4b5b88a1c0?t=og",
     "site": "The Straits Times",
     "title": "Thailand sets noise, water use limits for data centres"
+   }
+  },
+  "https://www.straitstimes.com/singapore/driver-of-bus-involved-in-multiple-accidents-secured-by-police-on-bke-no-evidence-of-terror-act": {
+   "checked": "2026-12-24T14:01:52Z",
+   "preview": {
+    "description": "Police stop bus on BKE after multiple accidents; driver injured and roads closed, with police advising motorists to avoid the area. Read more at straitstimes.com.",
+    "image": "https://cassette.sphdigital.com.sg/image/straitstimes/2ce8128acdf94a8ff037b239d14cb188739cca366d5048df028314f6c48627b2?t=og",
+    "site": "The Straits Times",
+    "title": "Police stop bus on BKE after multiple accidents; shots fired, driver injured"
    }
   },
   "https://www.straitstimes.com/sport/russia-to-host-2030-world-weightlifting-champs-in-olympic-federation-first": {

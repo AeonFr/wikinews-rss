@@ -7,6 +7,154 @@
  "stories": [
   {
    "article": {
+    "extract": "Since 2004, an insurgency has been fought in the Pakistani province of Khyber Pakhtunkhwa by Islamist militant groups such as the Tehrik-i-Taliban Pakistan (TTP), Jundallah, Lashkar-e-Islam (LeI), the Tehreek-e-Nafaz-e-Shariat-e-Mohammadi (TNSM), Al-Qaeda, and their Central Asian allies such as the Islamic State – Khorasan Province (ISKP), Islamic Movement of Uzbekistan, East Turkistan Movement, Jamaat-ul-Ahrar, Ittihad-ul-Mujahideen Pakistan, and elements of organised crime. Before being transformed into an insurgency in 2017, the conflict was a war.",
+    "location": "Khyber Pakhtunkhwa, Pakistan",
+    "title": "Insurgency in Khyber Pakhtunkhwa",
+    "url": "https://en.wikipedia.org/wiki/Insurgency_in_Khyber_Pakhtunkhwa"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-24-23b2186776c9",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "A <a href=\"https://en.wikipedia.org/wiki/Suicide_attack\">suicide bomber</a> blows himself up at a funeral in Qambar Khel, <a href=\"https://en.wikipedia.org/wiki/Khyber_Pakhtunkhwa\">Khyber Pakhtunkhwa</a>, <a href=\"https://en.wikipedia.org/wiki/Pakistan\">Pakistan</a>, killing 27 people and injuring 52 others.",
+     "id": "2026-12-24-23b2186776c9",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&action=history",
+      "title": "Portal:Current events/2026 December 24",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Insurgency in Khyber Pakhtunkhwa",
+       "links": [
+        {
+         "label": "Insurgency in Khyber Pakhtunkhwa",
+         "url": "https://en.wikipedia.org/wiki/Insurgency_in_Khyber_Pakhtunkhwa"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Insurgency_in_Khyber_Pakhtunkhwa"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-24-23b2186776c9",
+   "image": {
+    "link": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-24T100235Z_961723887_RC29EPAEJ8P1_RTRMADP_3_PAKISTAN-ATTACK-1798108962.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-24T14:01:52Z",
+   "title": "Insurgency in Khyber Pakhtunkhwa: A suicide bomber blows himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 27 people and injuring 52 others."
+  },
+  {
+   "article": {
+    "extract": "Relations between China and Japan entered a state of crisis in November 2025, after Japanese prime minister Sanae Takaichi said in the Japanese parliament that a Chinese attack on Taiwan could potentially constitute an \"existential crisis for Japan\" under the Legislation for Peace and Security, allowing Japan to take military action in collective self-defence. Following these remarks, the Chinese consul general in Osaka, Xue Jian, made threatening comments against Takaichi on X, triggering a diplomatic row between the countries.",
+    "location": "China and Japan",
+    "title": "2025–2026 China–Japan diplomatic crisis",
+    "url": "https://en.wikipedia.org/wiki/2025%E2%80%932026_China%E2%80%93Japan_diplomatic_crisis"
+   },
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-24-3c997797a5eb",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Tokyo_District_Court\">Tokyo District Court</a> in <a href=\"https://en.wikipedia.org/wiki/Japan\">Japan</a> sentences a former <a href=\"https://en.wikipedia.org/wiki/Japan_Ground_Self-Defense_Force\">army</a> officer to 18 months in <a href=\"https://en.wikipedia.org/wiki/Penal_system_of_Japan\">prison</a>, suspended for four years, for unlawfully entering the <a href=\"https://en.wikipedia.org/wiki/China\">Chinese</a> <a href=\"https://en.wikipedia.org/wiki/Embassy_of_China,_Tokyo\">embassy</a> in <a href=\"https://en.wikipedia.org/wiki/Tokyo\">Tokyo</a> and threatening its diplomats.",
+     "id": "2026-12-24-3c997797a5eb",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&action=history",
+      "title": "Portal:Current events/2026 December 24",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+     },
+     "sources": [
+      {
+       "name": "AFP via RFI",
+       "url": "https://www.rfi.fr/en/international-news/20261224-suspended-sentence-for-japanese-patriot-who-stormed-china-embassy"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2025–2026 China–Japan diplomatic crisis, Chinese Embassy in Tokyo attack",
+       "links": [
+        {
+         "label": "2025–2026 China–Japan diplomatic crisis",
+         "url": "https://en.wikipedia.org/wiki/2025%E2%80%932026_China%E2%80%93Japan_diplomatic_crisis"
+        },
+        {
+         "label": "Chinese Embassy in Tokyo attack",
+         "url": "https://en.wikipedia.org/wiki/Chinese_Embassy_in_Tokyo_attack"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2025%E2%80%932026_China%E2%80%93Japan_diplomatic_crisis"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-24-3c997797a5eb",
+   "image": {
+    "link": "https://www.rfi.fr/en/international-news/20261224-suspended-sentence-for-japanese-patriot-who-stormed-china-embassy",
+    "source": "AFP via RFI",
+    "url": "https://s.rfi.fr/media/display/f29e3fa0-ff73-11f1-aa33-b345180e84f4/w:1280/p:16x9/434e15f79ed1ac6b1d32397dffb2f6b57bb145b8.jpg"
+   },
+   "more_articles": [
+    {
+     "extract": "On 24 March 2026, a member of the Japan Ground Self-Defense Force armed with a knife broke into the Embassy of China in Japan, located in Minato, Tokyo. Although no one was injured, the incident attracted attention from media outlets in both China and Japan.",
+     "location": "Tokyo, Japan",
+     "title": "2026 intrusion at the Embassy of China, Tokyo",
+     "url": "https://en.wikipedia.org/wiki/2026_intrusion_at_the_Embassy_of_China,_Tokyo"
+    }
+   ],
+   "pub_date": "2026-12-24T14:01:52Z",
+   "title": "2025–2026 China–Japan diplomatic crisis, Chinese Embassy in Tokyo attack: The Tokyo District Court in Japan sentences a former army officer to 18 months in prison, suspended for four years, for unlawfully entering the Chinese embassy in Tokyo and threatening its diplomats."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-24-abf459668db5",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Hong_Kong\">Hong Kong</a> <a href=\"https://en.wikipedia.org/wiki/Hong_Kong_Court_of_Final_Appeal\">Court of Final Appeal</a> grants eleven <a href=\"https://en.wikipedia.org/wiki/Pro-democracy_camp_(Hong_Kong)\">pro-democracy</a> activists permission to appeal their 2024 convictions for <a href=\"https://en.wikipedia.org/wiki/Inciting_subversion_of_state_power\">conspiracy to commit subversion</a> in connection with their involvement in an unofficial <a href=\"https://en.wikipedia.org/wiki/2020_Hong_Kong_pro-democracy_primaries\">primary election in 2020</a>.",
+     "id": "2026-12-24-abf459668db5",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&action=history",
+      "title": "Portal:Current events/2026 December 24",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+     },
+     "sources": [
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/11-hong-kong-democracy-activists-cleared-appeal-convictions"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-24-abf459668db5",
+   "image": {
+    "link": "https://www.afp.com/en/11-hong-kong-democracy-activists-cleared-appeal-convictions",
+    "source": "AFP",
+    "url": "https://www.afp.com/sites/default/files/afp-stories/ca39f9119b2145b0b4bd838053245c3d-0-hi.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-24T14:01:52Z",
+   "title": "The Hong Kong Court of Final Appeal grants eleven pro-democracy activists permission to appeal their 2024 convictions for conspiracy to commit subversion in connection with their involvement in an…"
+  },
+  {
+   "article": {
     "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
     "location": "Middle East",
     "title": "Middle Eastern crisis (2023–present)",
@@ -125,14 +273,6 @@
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://aje.news/uocksi?update=5271730"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://aje.news/uocksi?update=5271904"
-      },
-      {
-       "name": "Al Jazeera",
        "url": "https://aje.news/uocksi?update=5271402"
       }
      ],
@@ -198,90 +338,6 @@
    ],
    "pub_date": "2026-12-23T23:10:36Z",
    "title": "Iraq in the 2026 Iran war: Three oil tankers are attacked by projectiles in Iraqi territorial waters near the Basra Oil Terminal."
-  },
-  {
-   "article": {
-    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
-    "location": "Middle East",
-    "title": "Middle Eastern crisis (2023–present)",
-    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
-   },
-   "categories": [
-    "Armed conflicts and attacks"
-   ],
-   "group": "2026-12-23-2e6a6a811f9e",
-   "headlines": [
-    {
-     "category": "Armed conflicts and attacks",
-     "html": "Five civilians are injured by shelling in <a href=\"https://en.wikipedia.org/wiki/Taiz\">Taiz</a>, <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a>.",
-     "id": "2026-12-23-c504013e707d",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
-      "title": "Portal:Current events/2026 December 23",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
-     },
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://aje.news/uocksi?update=5271627"
-      }
-     ],
-     "topics": [
-      {
-       "label": "Middle Eastern crisis",
-       "links": [
-        {
-         "label": "Middle Eastern crisis",
-         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
-      },
-      {
-       "label": "Yemeni civil war",
-       "links": [
-        {
-         "label": "Yemeni civil war",
-         "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
-      },
-      {
-       "label": "Siege of Taiz",
-       "links": [
-        {
-         "label": "Siege of Taiz",
-         "url": "https://en.wikipedia.org/wiki/Siege_of_Taiz"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/Siege_of_Taiz"
-      }
-     ]
-    }
-   ],
-   "id": "2026-12-23-c504013e707d",
-   "image": {
-    "link": "https://aje.news/uocksi?update=5271828",
-    "source": "Al Jazeera",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T084144Z_53206523_RC2HDPA26BM1_RTRMADP_3_IRAN-CRISIS-YEMEN-AFTERMATH-1798054294.jpg?resize=1920%2C1440"
-   },
-   "more_articles": [
-    {
-     "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
-     "location": "Yemen and Saudi Arabia",
-     "title": "Yemeni civil war (2014–present)",
-     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
-    },
-    {
-     "extract": "The Siege of Taiz is an ongoing military confrontation between opposing Yemeni forces in the city of Taiz for control of the city and surrounding area. The battle began one month after the start of the Yemeni Civil War.",
-     "location": "Taiz Governorate, Yemen13°35′N 44°01′E﻿ / ﻿13.58°N 44.02°E",
-     "title": "Siege of Taiz",
-     "url": "https://en.wikipedia.org/wiki/Siege_of_Taiz"
-    }
-   ],
-   "pub_date": "2026-12-23T23:10:36Z",
-   "title": "Siege of Taiz: Five civilians are injured by shelling in Taiz, Yemen."
   },
   {
    "article": {
@@ -433,74 +489,6 @@
    "headlines": [
     {
      "category": "Armed conflicts and attacks",
-     "html": "Yemen's <a href=\"https://en.wikipedia.org/wiki/Presidential_Leadership_Council\">internationally-recognized government</a> says that 649 Houthis have been eliminated and 116 pieces of equipment have been destroyed in recent operations.",
-     "id": "2026-12-23-4e815a203eed",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
-      "title": "Portal:Current events/2026 December 23",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
-     },
-     "sources": [
-      {
-       "name": "Middle East Eye",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strikes-sanaa-taiz-intensify-injuring-several-people"
-      }
-     ],
-     "topics": [
-      {
-       "label": "Middle Eastern crisis",
-       "links": [
-        {
-         "label": "Middle Eastern crisis",
-         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
-      },
-      {
-       "label": "Yemeni civil war",
-       "links": [
-        {
-         "label": "Yemeni civil war",
-         "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
-      }
-     ]
-    }
-   ],
-   "id": "2026-12-23-4e815a203eed",
-   "image": {
-    "link": "https://aje.news/uocksi?update=5271828",
-    "source": "Al Jazeera",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T084144Z_53206523_RC2HDPA26BM1_RTRMADP_3_IRAN-CRISIS-YEMEN-AFTERMATH-1798054294.jpg?resize=1920%2C1440"
-   },
-   "more_articles": [
-    {
-     "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
-     "location": "Yemen and Saudi Arabia",
-     "title": "Yemeni civil war (2014–present)",
-     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
-    }
-   ],
-   "pub_date": "2026-12-23T23:10:36Z",
-   "title": "Yemeni civil war: Yemen's internationally-recognized government says that 649 Houthis have been eliminated and 116 pieces of equipment have been destroyed in recent operations."
-  },
-  {
-   "article": {
-    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
-    "location": "Middle East",
-    "title": "Middle Eastern crisis (2023–present)",
-    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
-   },
-   "categories": [
-    "Armed conflicts and attacks"
-   ],
-   "group": "2026-12-23-2e6a6a811f9e",
-   "headlines": [
-    {
-     "category": "Armed conflicts and attacks",
      "html": "At least six Palestinians are killed by <a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> strikes in the previous 24 hours, according to <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip\">Gaza</a>'s <a href=\"https://en.wikipedia.org/wiki/Ministry_of_Health_(Gaza)\">health ministry</a>.",
      "id": "2026-12-23-5884004adef4",
      "page": {
@@ -573,10 +561,10 @@
   },
   {
    "article": {
-    "extract": "The Afghanistan–Pakistan skirmishes are a series of armed skirmishes between Afghanistan and the Pakistan since 1949, along the Afghanistan–Pakistan border. The latest round of hostilities between the two countries began in April 2007.",
-    "location": "Eastern Afghanistan and Khyber Pakhtunkhwa, along the international border",
-    "title": "Afghanistan–Pakistan border skirmishes",
-    "url": "https://en.wikipedia.org/wiki/Afghanistan%E2%80%93Pakistan_border_skirmishes"
+    "extract": "Since February 2026, Pakistan and Afghanistan have been engaged in the most sustained cross-border conflict between the two countries since the Taliban's 2021 return to power in Afghanistan. The conflict began with Pakistani airstrikes on alleged Pakistani Taliban (TTP) and Islamic State – Khorasan Province camps in eastern Afghanistan, and escalated within a week into what Pakistan's defence minister, Khawaja Asif, called an \"open war\" fought under the codename Operation Ghazab lil-Haq, beginning on 26 February.",
+    "location": "Afghanistan; Pakistan",
+    "title": "2026 Afghanistan–Pakistan war",
+    "url": "https://en.wikipedia.org/wiki/2026_Afghanistan%E2%80%93Pakistan_war"
    },
    "categories": [
     "Armed conflicts and attacks"
@@ -600,16 +588,6 @@
      ],
      "topics": [
       {
-       "label": "Afghanistan–Pakistan conflict",
-       "links": [
-        {
-         "label": "Afghanistan–Pakistan conflict",
-         "url": "https://en.wikipedia.org/wiki/Afghanistan%E2%80%93Pakistan_conflict"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/Afghanistan%E2%80%93Pakistan_conflict"
-      },
-      {
        "label": "2026 Afghanistan–Pakistan war",
        "links": [
         {
@@ -623,14 +601,7 @@
     }
    ],
    "id": "2026-12-23-815e728e9d0e",
-   "more_articles": [
-    {
-     "extract": "Since February 2026, Pakistan and Afghanistan have been engaged in the most sustained cross-border conflict between the two countries since the Taliban's 2021 return to power in Afghanistan. The conflict began with Pakistani airstrikes on alleged Pakistani Taliban (TTP) and Islamic State – Khorasan Province camps in eastern Afghanistan, and escalated within a week into what Pakistan's defence minister, Khawaja Asif, called an \"open war\" fought under the codename Operation Ghazab lil-Haq, beginning on 26 February.",
-     "location": "Afghanistan; Pakistan",
-     "title": "2026 Afghanistan–Pakistan war",
-     "url": "https://en.wikipedia.org/wiki/2026_Afghanistan%E2%80%93Pakistan_war"
-    }
-   ],
+   "more_articles": [],
    "pub_date": "2026-12-23T23:10:36Z",
    "title": "2026 Afghanistan–Pakistan war: At least 8 civilians are killed and 19 are injured, according to the United Nations, by a Pakistani airstrike in Afghanistan, which Pakistan says targeted militants."
   },
@@ -643,7 +614,7 @@
    "headlines": [
     {
      "category": "Disasters and accidents",
-     "html": "At least two people are killed in an explosion at a chemical plant in <a href=\"https://en.wikipedia.org/wiki/Xinjiang_County\">Xinjiang County</a>, <a href=\"https://en.wikipedia.org/wiki/Shanxi\">Shanxi</a>, <a href=\"https://en.wikipedia.org/wiki/China\">China</a>.",
+     "html": "At least two people are killed in an explosion at a chemical plant in <a href=\"https://en.wikipedia.org/wiki/Xinjiang_County\">Xinjiang County</a>, <a href=\"https://en.wikipedia.org/wiki/Shanxi\">Shanxi</a>, China.",
      "id": "2026-12-23-942f413f8c6b",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
@@ -687,11 +658,7 @@
      },
      "sources": [
       {
-       "name": "BBC",
-       "url": "https://www.bbc.com/news/articles/cqm22902kn23o"
-      },
-      {
-       "name": "Deutsche Welle",
+       "name": "DW",
        "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318"
       },
       {
@@ -715,9 +682,9 @@
    ],
    "id": "2026-12-23-9ed0561ae558",
    "image": {
-    "link": "https://www.bbc.com/news/articles/cqm22902kn23o",
-    "source": "BBC",
-    "url": "https://ichef.bbci.co.uk/news/1024/branded_news/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png"
+    "link": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318",
+    "source": "DW",
+    "url": "https://static.dw.com/image/79742817_6.jpg"
    },
    "more_articles": [],
    "pub_date": "2026-12-23T23:10:36Z",
@@ -736,7 +703,7 @@
    "headlines": [
     {
      "category": "International relations",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Catherine_Pollard\">Catherine Pollard</a> of Guyana is sworn in to a two-month caretaker term as <a href=\"https://en.wikipedia.org/wiki/United_Nations_Secretary-General\">United Nations Secretary-General</a>.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Catherine_Pollard\">Catherine Pollard</a> of <a href=\"https://en.wikipedia.org/wiki/Guyana\">Guyana</a> is sworn in to a two-month caretaker term as <a href=\"https://en.wikipedia.org/wiki/United_Nations_Secretary-General\">United Nations Secretary-General</a>.",
      "id": "2026-12-23-596b2c0c5e12",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
@@ -829,7 +796,7 @@
   },
   {
    "article": {
-    "extract": "In March and May 2026, several Ukrainian or suspected Ukrainian military drones entered the airspace of NATO member states in the Baltic region, including the Baltic states and Finland, after crossing from Russia during Ukrainian long-range attacks on Russian targets in the Baltic Sea region. The incidents occurred during a wider Ukrainian campaign against Russian oil export infrastructure, including repeated drone strikes on the ports of Ust-Luga and Primorsk.",
+    "extract": "Since March 2026, several Ukrainian or suspected Ukrainian military drones entered the airspace of NATO member states in the Baltic region, including the Baltic states and Finland, after crossing from Russia during Ukrainian long-range attacks on Russian targets in the Baltic Sea region. The incidents occurred during a wider Ukrainian campaign against Russian oil export infrastructure, including repeated drone strikes on the ports of Ust-Luga and Primorsk.",
     "location": "Lithuania, Latvia, Estonia and Finland",
     "title": "2026 drone incursions into the Baltic states and Finland",
     "url": "https://en.wikipedia.org/wiki/2026_drone_incursions_into_the_Baltic_states_and_Finland"
@@ -952,6 +919,327 @@
    "more_articles": [],
    "pub_date": "2026-12-23T13:58:54Z",
    "title": "American actor and filmmaker Clint Eastwood dies at the age of 96."
+  },
+  {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-23-2e6a6a811f9e",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Five civilians are injured by shelling in Taiz, Yemen.",
+     "id": "2026-12-23-c504013e707d",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://aje.news/uocksi?update=5271627"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Yemeni civil war",
+       "links": [
+        {
+         "label": "Yemeni civil war",
+         "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+      },
+      {
+       "label": "2026 Yemen offensives, Siege of Taiz",
+       "links": [
+        {
+         "label": "2026 Yemen offensives",
+         "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+        },
+        {
+         "label": "Siege of Taiz",
+         "url": "https://en.wikipedia.org/wiki/Siege_of_Taiz"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+      }
+     ]
+    },
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a>'s <a href=\"https://en.wikipedia.org/wiki/Presidential_Leadership_Council\">internationally-recognized government</a> says that 649 Houthis have been eliminated and 116 pieces of equipment have been destroyed in recent operations across Yemen, the majority of which were in <a href=\"https://en.wikipedia.org/wiki/Taiz\">Taiz</a>.",
+     "id": "2026-12-23-9651657cfc55",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "Arab News",
+       "url": "https://www.arabnews.com/middle-east/yemeni-forces-launch-913-operations-against-houthis-neutralizing-649-targets-3017569"
+      },
+      {
+       "name": "Middle East Eye",
+       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strikes-sanaa-taiz-intensify-injuring-several-people"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Yemeni civil war",
+       "links": [
+        {
+         "label": "Yemeni civil war",
+         "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+      },
+      {
+       "label": "2026 Yemen offensives, Siege of Taiz",
+       "links": [
+        {
+         "label": "2026 Yemen offensives",
+         "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+        },
+        {
+         "label": "Siege of Taiz",
+         "url": "https://en.wikipedia.org/wiki/Siege_of_Taiz"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-23-9651657cfc55",
+   "image": {
+    "link": "https://aje.news/uocksi?update=5271828",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T084144Z_53206523_RC2HDPA26BM1_RTRMADP_3_IRAN-CRISIS-YEMEN-AFTERMATH-1798054294.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [
+    {
+     "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
+     "location": "Yemen and Saudi Arabia",
+     "title": "Yemeni civil war (2014–present)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+    },
+    {
+     "extract": "On 3 September 2026, the Iran-backed Houthis (officially known as Ansar Allah) launched an offensive against the Saudi-backed Presidential Leadership Council (PLC), the internationally recognized government of Yemen, amid the ongoing Yemeni civil war. Clashes began in Taiz Governorate, prompting a PLC counter-offensive against the Houthis in the Al-Jawf and Al-Bayda governorates.",
+     "location": "Al-Bayda, Al-Hudaydah, Al-Jawf, Dhale, Marib, Taiz, and Lahej Governorates, Yemen",
+     "title": "2026 Yemen offensives",
+     "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+    },
+    {
+     "extract": "The Siege of Taiz is an ongoing military confrontation between opposing Yemeni forces in the city of Taiz for control of the city and surrounding area. The battle began one month after the start of the Yemeni Civil War.",
+     "location": "Taiz Governorate, Yemen13°35′N 44°01′E﻿ / ﻿13.58°N 44.02°E",
+     "title": "Siege of Taiz",
+     "url": "https://en.wikipedia.org/wiki/Siege_of_Taiz"
+    }
+   ],
+   "pub_date": "2026-12-23T00:00:00Z",
+   "title": "2026 Yemen offensives, Siege of Taiz: Five civilians are injured by shelling in Taiz, Yemen. / Yemen's internationally-recognized government says that 649 Houthis have been eliminated and 116 pieces of equipment have been destroyed in recent operations across Yemen, the majority of which were…"
+  },
+  {
+   "article": {
+    "extract": "An economic conflict between China and the United States has been ongoing since January 2018, when US president Donald Trump, began imposing tariffs and other trade barriers on China with the aim of forcing it to make changes to what the US has said are longstanding unfair trade practices and intellectual property theft. The first Trump administration stated that these practices may contribute to the US–China trade deficit, and that the Chinese government requires the transfer of American technology to China.",
+    "location": "China; United States",
+    "title": "China–United States trade war",
+    "url": "https://en.wikipedia.org/wiki/China%E2%80%93United_States_trade_war"
+   },
+   "categories": [
+    "Business and economy"
+   ],
+   "group": "2026-12-23-cc0a68954238",
+   "headlines": [
+    {
+     "category": "Business and economy",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a> <a href=\"https://en.wikipedia.org/wiki/President_of_the_United_States\">president</a> <a href=\"https://en.wikipedia.org/wiki/Donald_Trump\">Donald Trump</a> announces that <a href=\"https://en.wikipedia.org/wiki/China\">China</a> and the U.S. have agreed to extend their <a href=\"https://en.wikipedia.org/wiki/Trade_agreement\">trade truce</a> under the <a href=\"https://en.wikipedia.org/wiki/2025_China%E2%80%93United_States_summit_in_Busan\">Busan Agreement</a> for six months, maintaining existing <a href=\"https://en.wikipedia.org/wiki/Tariff\">tariff</a> rates until July 10, 2027.",
+     "id": "2026-12-23-cc0a68954238",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/us-says-china-trade-truce-extended-until-july-10"
+      }
+     ],
+     "topics": [
+      {
+       "label": "China–United States trade war",
+       "links": [
+        {
+         "label": "China–United States trade war",
+         "url": "https://en.wikipedia.org/wiki/China%E2%80%93United_States_trade_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/China%E2%80%93United_States_trade_war"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-23-cc0a68954238",
+   "image": {
+    "link": "https://www.afp.com/en/us-says-china-trade-truce-extended-until-july-10",
+    "source": "AFP",
+    "url": "https://www.afp.com/sites/default/files/afp-stories/964e7cc5bb322ac4e9d69b65293e6f25-0-hi.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-23T00:00:00Z",
+   "title": "China–United States trade war: United States president Donald Trump announces that China and the U.S. have agreed to extend their trade truce under the Busan Agreement for six months, maintaining existing tariff rates until July…"
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-23-d19bf2d7b994",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "A <a href=\"https://en.wikipedia.org/wiki/2026_BKE-CTE_bus_crash\">road accident</a> involving a runaway bus damages at least 45 vehicles across the <a href=\"https://en.wikipedia.org/wiki/Central_Expressway,_Singapore\">Central</a> and <a href=\"https://en.wikipedia.org/wiki/Bukit_Timah_Expressway\">Bukit Timah Expressways</a> in <a href=\"https://en.wikipedia.org/wiki/Singapore\">Singapore</a>, causing at least 20 injuries. The bus driver involved in the crash was fatally shot by the <a href=\"https://en.wikipedia.org/wiki/Singapore_Police_Force\">police</a> around two hours later.",
+     "id": "2026-12-23-d19bf2d7b994",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "The Straits Times",
+       "url": "https://www.straitstimes.com/singapore/driver-of-bus-involved-in-multiple-accidents-secured-by-police-on-bke-no-evidence-of-terror-act"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-23-d19bf2d7b994",
+   "image": {
+    "link": "https://www.straitstimes.com/singapore/driver-of-bus-involved-in-multiple-accidents-secured-by-police-on-bke-no-evidence-of-terror-act",
+    "source": "The Straits Times",
+    "url": "https://cassette.sphdigital.com.sg/image/straitstimes/2ce8128acdf94a8ff037b239d14cb188739cca366d5048df028314f6c48627b2?t=og"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-23T00:00:00Z",
+   "title": "A road accident involving a runaway bus damages at least 45 vehicles across the Central and Bukit Timah Expressways in Singapore, causing at least 20 injuries."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Health and environment"
+   ],
+   "group": "2026-12-23-9fd30118b817",
+   "headlines": [
+    {
+     "category": "Health and environment",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Chile\">Chile</a>'s <a href=\"https://en.wikipedia.org/wiki/Ministry_of_Mining_(Chile)\">Ministry of Mining</a> orders the <a href=\"https://en.wikipedia.org/wiki/Los_Bronces_mine\">Los Bronces mine</a> to remain closed until it complies with four safety requirements following repeated <a href=\"https://en.wikipedia.org/wiki/Acid_mine_drainage\">discharges of acidic solution</a> into a <a href=\"https://en.wikipedia.org/wiki/Tributary\">tributary</a> of the <a href=\"https://en.wikipedia.org/wiki/Mapocho_River\">Mapocho River</a>, contaminating <a href=\"https://en.wikipedia.org/wiki/Santiago\">Santiago</a>'s <a href=\"https://en.wikipedia.org/wiki/Water_supply_and_sanitation_in_Chile\">drinking water</a>.",
+     "id": "2026-12-23-9fd30118b817",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/chile-closes-anglo-american-mine-over-toxic-spill"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-23-9fd30118b817",
+   "image": {
+    "link": "https://www.afp.com/en/chile-closes-anglo-american-mine-over-toxic-spill",
+    "source": "AFP",
+    "url": "https://www.afp.com/sites/default/files/afp-stories/86fedf70b4eb6bc9c065548a5d7b4c0b-0-hi.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-23T00:00:00Z",
+   "title": "Chile's Ministry of Mining orders the Los Bronces mine to remain closed until it complies with four safety requirements following repeated discharges of acidic solution into a tributary of the…"
+  },
+  {
+   "article": {
+    "extract": "The 2027 Nigerian presidential election is scheduled to take place on 16 January 2027 to elect the president and vice president of Nigeria. The election will be held as part of the country's 2027 general elections.",
+    "title": "2027 Nigerian presidential election",
+    "url": "https://en.wikipedia.org/wiki/2027_Nigerian_presidential_election"
+   },
+   "categories": [
+    "Politics and elections"
+   ],
+   "group": "2026-12-23-1704785d7098",
+   "headlines": [
+    {
+     "category": "Politics and elections",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Nigeria\">Nigerian</a> <a href=\"https://en.wikipedia.org/wiki/Nigerian_Courts_of_Appeal\">Court of Appeal</a> upholds a ruling invalidating the <a href=\"https://en.wikipedia.org/wiki/African_Democratic_Congress\">African Democratic Congress</a>'s nomination of former <a href=\"https://en.wikipedia.org/wiki/Vice_President_of_Nigeria\">vice president</a> <a href=\"https://en.wikipedia.org/wiki/Atiku_Abubakar\">Atiku Abubakar</a> for the 2027 <a href=\"https://en.wikipedia.org/wiki/President_of_Nigeria\">presidential</a> election over a party leadership dispute. The party maintains that he remains its candidate.",
+     "id": "2026-12-23-1704785d7098",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261223-nigeria-court-upholds-bar-on-opposition-presidential-hopeful-abubakar"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2027 Nigerian presidential election",
+       "links": [
+        {
+         "label": "2027 Nigerian presidential election",
+         "url": "https://en.wikipedia.org/wiki/2027_Nigerian_presidential_election"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2027_Nigerian_presidential_election"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-23-1704785d7098",
+   "image": {
+    "link": "https://www.france24.com/en/live-news/20261223-nigeria-court-upholds-bar-on-opposition-presidential-hopeful-abubakar",
+    "source": "AFP via France 24",
+    "url": "https://s.france24.com/media/display/394d7b80-fef9-11f1-9975-c96e65c7c051/w:1280/p:16x9/84478805d6e173eae0ec1bccb709d83eace6d9ca.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-23T00:00:00Z",
+   "title": "2027 Nigerian presidential election: The Nigerian Court of Appeal upholds a ruling invalidating the African Democratic Congress's nomination of former vice president Atiku Abubakar for the 2027 presidential election over a party…"
   },
   {
    "article": {
@@ -1313,7 +1601,7 @@
    "headlines": [
     {
      "category": "Law and crime",
-     "html": "The <a href=\"https://en.wikipedia.org/wiki/Judiciary_of_Thailand\">provincial court</a> in <a href=\"https://en.wikipedia.org/wiki/Pattaya\">Pattaya</a>, <a href=\"https://en.wikipedia.org/wiki/Thailand\">Thailand</a>, sentences two <a href=\"https://en.wikipedia.org/wiki/Thai_people\">Thai</a> men to <a href=\"https://en.wikipedia.org/wiki/Life_imprisonment\">life in prison</a> for killing three members of a Thai family and two <a href=\"https://en.wikipedia.org/wiki/Russians_in_Thailand\">Russian siblings</a> in <a href=\"https://en.wikipedia.org/wiki/Chonburi_province\">Chonburi province</a> in July.",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Judiciary_of_Thailand\">provincial court</a> in <a href=\"https://en.wikipedia.org/wiki/Pattaya\">Pattaya</a>, <a href=\"https://en.wikipedia.org/wiki/Thailand\">Thailand</a>, sentences two <a href=\"https://en.wikipedia.org/wiki/Thai_people\">Thai</a> men to <a href=\"https://en.wikipedia.org/wiki/Death_sentence\">death</a> for killing three members of a Thai family and two <a href=\"https://en.wikipedia.org/wiki/Russians_in_Thailand\">Russian siblings</a> in <a href=\"https://en.wikipedia.org/wiki/Chonburi_province\">Chonburi province</a> in July.",
      "id": "2026-12-22-d708f2930a58",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_22&action=history",
@@ -1343,7 +1631,7 @@
    "id": "2026-12-22-d708f2930a58",
    "more_articles": [],
    "pub_date": "2026-12-22T23:15:02Z",
-   "title": "Killings of Diana and Roman Nazimova: The provincial court in Pattaya, Thailand, sentences two Thai men to life in prison for killing three members of a Thai family and two Russian siblings in Chonburi province in July."
+   "title": "Killings of Diana and Roman Nazimova: The provincial court in Pattaya, Thailand, sentences two Thai men to death for killing three members of a Thai family and two Russian siblings in Chonburi province in July."
   },
   {
    "article": null,
@@ -1501,7 +1789,7 @@
    },
    "more_articles": [
     {
-     "extract": "Following the 10 December 2026 formation of the Israel's thirty-eighth government, led by Prime Minister Gadi Eisenkot, a series of far-right protests and riots have taken place in Israel against the new government. The protests have been encouraged by ousted prime minister and opposition leader Benjamin Netanyahu.",
+     "extract": "Following the 10 December 2026 formation of Israel's thirty-eighth government led by Prime Minister Gadi Eisenkot, a series of far-right protests and riots have taken place in Israel against the new government. The protests have been encouraged by ousted prime minister and opposition leader Benjamin Netanyahu.",
      "location": "Israel",
      "title": "Protests against the Eisenkot government",
      "url": "https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government"
@@ -2001,7 +2289,7 @@
   },
   {
    "article": {
-    "extract": "At around 19:30 IST on 13 December 2026, an explosion occurred at the Chinakuri Number 3 Colliery in Kulti, owned by Eastern Coalfields Limited near Asansol in West Bengal, India. The explosion killed at least 50 workers and left at least 21 others missing.",
+    "extract": "At around 19:30 IST on 13 December 2026, an explosion occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India. The mine was owned by Eastern Coalfields Limited (ECL), a subsidiary of state-owned Coal India Ltd., and operated by a private company, Innovative Mining Projects Private Limited (IMPPL).",
     "location": "Kulti, West Bengal, India",
     "title": "2026 Kulti coal mine disaster",
     "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
@@ -4061,7 +4349,7 @@
   },
   {
    "article": {
-    "extract": "At around 19:30 IST on 13 December 2026, an explosion occurred at the Chinakuri Number 3 Colliery in Kulti, owned by Eastern Coalfields Limited near Asansol in West Bengal, India. The explosion killed at least 50 workers and left at least 21 others missing.",
+    "extract": "At around 19:30 IST on 13 December 2026, an explosion occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India. The mine was owned by Eastern Coalfields Limited (ECL), a subsidiary of state-owned Coal India Ltd., and operated by a private company, Innovative Mining Projects Private Limited (IMPPL).",
     "location": "Kulti, West Bengal, India",
     "title": "2026 Kulti coal mine disaster",
     "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
@@ -4455,7 +4743,7 @@
   },
   {
    "article": {
-    "extract": "Following the 10 December 2026 formation of the Israel's thirty-eighth government, led by Prime Minister Gadi Eisenkot, a series of far-right protests and riots have taken place in Israel against the new government. The protests have been encouraged by ousted prime minister and opposition leader Benjamin Netanyahu.",
+    "extract": "Following the 10 December 2026 formation of Israel's thirty-eighth government led by Prime Minister Gadi Eisenkot, a series of far-right protests and riots have taken place in Israel against the new government. The protests have been encouraged by ousted prime minister and opposition leader Benjamin Netanyahu.",
     "location": "Israel",
     "title": "Protests against the Eisenkot government",
     "url": "https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government"
@@ -4707,7 +4995,7 @@
   },
   {
    "article": {
-    "extract": "At around 19:30 IST on 13 December 2026, an explosion occurred at the Chinakuri Number 3 Colliery in Kulti, owned by Eastern Coalfields Limited near Asansol in West Bengal, India. The explosion killed at least 50 workers and left at least 21 others missing.",
+    "extract": "At around 19:30 IST on 13 December 2026, an explosion occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India. The mine was owned by Eastern Coalfields Limited (ECL), a subsidiary of state-owned Coal India Ltd., and operated by a private company, Innovative Mining Projects Private Limited (IMPPL).",
     "location": "Kulti, West Bengal, India",
     "title": "2026 Kulti coal mine disaster",
     "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
@@ -5459,6 +5747,36 @@
   },
   {
    "article": {
+    "extract": "On 14 December 2026 at 05:13 CST, a Mw 5.4 earthquake struck Huining County in Gansu, China. At least 64 people died and 154 were injured, including 12 critically.",
+    "title": "2026 Huining earthquake",
+    "url": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-c10cbfad5159",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "At least 64 people are killed in <b><a href=\"https://en.wikipedia.org/wiki/2026_Huining_earthquake\">a 5.4 magnitude earthquake</a></b> in <a href=\"https://en.wikipedia.org/wiki/Gansu\">Gansu province</a>, China.",
+     "id": "topic-c10cbfad5159",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-c10cbfad5159",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-17T13:22:07Z",
+   "title": "At least 64 people are killed in a 5.4 magnitude earthquake in Gansu province, China."
+  },
+  {
+   "article": {
     "extract": "Sara Duterte, the 15th vice president of the Philippines, was convicted in an impeachment trial by the Senate on December 17, 2026. She is the first vice president of the country to be impeached, the first Philippine public official to be impeached twice, and the second impeached official to be convicted.",
     "title": "Impeachment trial of Sara Duterte",
     "url": "https://en.wikipedia.org/wiki/Impeachment_trial_of_Sara_Duterte"
@@ -5510,36 +5828,6 @@
    "more_articles": [],
    "pub_date": "2026-12-17T13:22:07Z",
    "title": "Impeachment trial of Sara Duterte: The Philippine Senate votes 15–4 with one abstention to convict vice president Sara Duterte for betrayal of public trust and culpable violation of the constitution, removing her from the position…"
-  },
-  {
-   "article": {
-    "extract": "On 14 December 2026 at 05:13 local time, a Mw 5.4 earthquake struck Huining County in Gansu, China. At least 64 people died and 154 were injured, including 12 critically.",
-    "title": "2026 Huining earthquake",
-    "url": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
-   },
-   "categories": [
-    "Topics in the news"
-   ],
-   "group": "topic-c10cbfad5159",
-   "headlines": [
-    {
-     "category": "Topics in the news",
-     "html": "At least 64 people are killed in <b><a href=\"https://en.wikipedia.org/wiki/2026_Huining_earthquake\">a 5.4 magnitude earthquake</a></b> in <a href=\"https://en.wikipedia.org/wiki/Gansu\">Gansu province</a>, China.",
-     "id": "topic-c10cbfad5159",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
-     },
-     "sources": [],
-     "topics": []
-    }
-   ],
-   "id": "topic-c10cbfad5159",
-   "kind": "topic",
-   "more_articles": [],
-   "pub_date": "2026-12-17T13:22:07Z",
-   "title": "At least 64 people are killed in a 5.4 magnitude earthquake in Gansu province, China."
   },
   {
    "article": null,
@@ -54787,5 +55075,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-23T23:10:36Z"
+ "updated": "2026-12-24T14:01:52Z"
 }
