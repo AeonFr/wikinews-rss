@@ -476,6 +476,14 @@
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
+  "https://apnews.com/article/china-explosion-chemical-plant-shanxi-dexin-yuncheng-d01b7036356b9b1ea9f406787e017bca": {
+   "checked": "2026-12-24T23:02:29Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-24T23:02:29Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
   "https://apnews.com/article/colombia-bomb-police-injured-cucuta-a2c539f7b5be172f0c6c211cc776405e": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
@@ -2036,6 +2044,14 @@
     "title": "For the first time, the UK has banned citizens of an entire country from visiting | CNN"
    }
   },
+  "https://edition.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl": {
+   "checked": "2026-12-24T23:02:29Z",
+   "preview": {
+    "description": "A court in the Netherlands has ordered the US tech giant Meta to immediately stop selling its smart glasses, ruling that the devices can be used to record others without their knowledge or consent and infringe on their privacy.",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2282560044.jpg?c=16x9&q=w_800,c_fill",
+    "title": "Dutch court orders Meta to stop selling smart glasses over privacy infringement | CNN"
+   }
+  },
   "https://edmontonjournal.com/sports/football/cfl/edmonton-elks/edmonton-elks-grey-cup-montreal-alouettes": {
    "checked": "2026-11-19T19:33:46Z",
    "preview": {
@@ -2210,6 +2226,14 @@
     "description": "Jordan hanged nine people convicted of terrorism offenses on Sunday, a government spokesperson said, in the country's largest mass execution in nearly a decade. \"At dawn on Sunday, 20 December 2026, death sentences by hanging were carried out at the Sawaqa prison against nine individuals convicted of terrorist offenses,\" Jordanian government spokesman Mohammed al-Momani said. Three of the people…",
     "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1918726.jpeg.webp?VersionId=3xDIcd2iCpfCsp1X6NbgR4nLyAHxGiHS",
     "title": "Jordan Hangs Nine Convicted of Terrorism Offenses"
+   }
+  },
+  "https://english.aawsat.com/world/5356343-iran%E2%80%99s-revolutionary-guards-say-they-destroyed-us-unmanned-vessel-strait-hormuz": {
+   "checked": "2026-12-24T23:02:29Z",
+   "preview": {
+    "description": "Iran's Revolutionary Guards navy on Thursday said it has destroyed a ‌US GARC ‌autonomous unmanned surface ‌vessel ⁠in the Strait ⁠of Hormuz, the fourth US ⁠unmanned vessel it ‌said ‌it had ‌destroyed ‌or seized. It said the US Navy ‌has been using such ⁠vessels ⁠to guide ships through the southern route of the waterway.",
+    "image": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1923349.jpeg.webp?VersionId=B0uHxQ4Qna2QvMcl179m_F5FKztumMYC",
+    "title": "Iran’s Revolutionary Guards Say They Destroyed US Unmanned Vessel in Strait of Hormuz"
    }
   },
   "https://english.alarabiya.net/News/middle-east/2026/12/18/houthis-attacked-power-distribution-station-in-jazan-saudiled-coalition-says": {
@@ -2458,6 +2482,29 @@
     "title": "18 killed in road accident in Ghana"
    },
    "via": "fallback"
+  },
+  "https://english.news.cn/20261224/a8f8f97ca33f4bb4a4a1a6b2529fca4d/c.html": {
+   "checked": "2026-12-24T23:02:29Z",
+   "preview": {
+    "description": "Urgent: At least 30 civilians killed by armed men in eastern Burkina Faso: media-",
+    "title": "Urgent: At least 30 civilians killed by armed men in eastern Burkina Faso: media"
+   },
+   "via": "fallback"
+  },
+  "https://english.news.cn/20261224/d00086806a5445a99a83320bd7f7fba0/c.html": {
+   "checked": "2026-12-24T23:02:29Z",
+   "preview": {
+    "description": "3 killed in helicopter crash in Republic of Congo-",
+    "title": "3 killed in helicopter crash in Republic of Congo"
+   },
+   "via": "fallback"
+  },
+  "https://english.news.cn/20261225/7b6a9830586d4c10b451ffe880f4228c/c.html": {
+   "checked": "2026-12-24T23:02:29Z",
+   "preview": {
+    "description": "Update: Floods in DR Congo's capital leave 115 dead, 12 missing: local media-",
+    "title": "Update: Floods in DR Congo's capital leave 115 dead, 12 missing: local media"
+   }
   },
   "https://english.news.cn/africa/20261113/75a689cf03b845409fd909fec59f84ba/c.html": {
    "checked": "2026-11-19T19:33:46Z",
@@ -5182,6 +5229,24 @@
     "title": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan"
    }
   },
+  "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq": {
+   "checked": "2026-12-24T23:02:29Z",
+   "preview": {
+    "description": "Iraqi army reports 'explosion' in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d712a2169-1798140202.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq"
+   }
+  },
+  "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus": {
+   "checked": "2026-12-24T23:02:29Z",
+   "preview": {
+    "description": "Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-9.43.46-AM-1798136273.jpeg?resize=1200%2C675",
+    "site": "Al Jazeera",
+    "title": "Three killed, seven injured in car explosion in Syria’s Damascus"
+   }
+  },
   "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest": {
    "checked": "2026-12-05T01:03:21Z",
    "preview": {
@@ -6237,6 +6302,15 @@
     "image": "https://dam.mediacorp.sg/image/upload/s--O4OeshUp--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-17T083827Z_2_LYNXNPEMBG0Q1_RTROPTP_3_CHINA-REGULATION-OFFSHORE-LISTINGS.JPG?itok=0dwtEBPe",
     "site": "CNA",
     "title": "China reports first Mers cases since 2015, with one death"
+   }
+  },
+  "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791": {
+   "checked": "2026-12-24T23:02:29Z",
+   "preview": {
+    "description": "Information accessed includes names, contact details, NRIC numbers, ages and administrative codes for chronic diseases. Patient medical records, credit card details and banking information were not accessed.",
+    "image": "https://dam.mediacorp.sg/image/upload/s--ZnVX0-fG--/c_crop,h_1125,w_2000,x_0,y_1/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/10/13/_wal7967.jpg?itok=2d8pN_DU",
+    "site": "CNA",
+    "title": "Personal data of about 1.1 million people accessed in NHG Health cyber breach"
    }
   },
   "https://www.channelnewsasia.com/world/man-threatens-blow-up-car-in-front-brazils-foreign-ministry-police-6641531": {
@@ -7989,6 +8063,13 @@
     "title": "Iraq seizes 181 drones near Baghdad amid crackdown on Iran-backed militias"
    }
   },
+  "https://www.iranintl.com/en/202612241188": {
+   "checked": "2026-12-24T23:02:29Z",
+   "preview": {
+    "image": "https://i.iranintl.com/images/rdk9umy0/production/3b9de3a0f30ba0778bcd4d9d83738d709ea22f5c-500x372.png?rect=0,74,500,263&w=1200&h=630&q=66&fit=max&auto=format",
+    "title": "Tanker reports security incident exiting Strait of Hormuz, UKMTO says"
+   }
+  },
   "https://www.itv.com/news/2026-11-28/dwp-confirms-it-was-targeted-by-cyber-attack": {
    "checked": "2026-12-11T19:57:21Z",
    "preview": {
@@ -8550,13 +8631,6 @@
     "image": "https://www.newarab.com/sites/default/files/styles/new_arab_overlay_medium_16_9/public/2293491157.jpeg?itok=pYqsvqbC",
     "site": "The New Arab",
     "title": "Yemen’s Houthis attack LPG firm in Saudi port of Jeddah"
-   }
-  },
-  "https://www.news.cn/local/20261224/2cebaab87ea14daa8edc88ce2e0954e7/c.html": {
-   "checked": "2026-12-23T23:10:36Z",
-   "preview": {
-    "description": "山西新绛一化工厂爆炸目前至少造成2人死亡-",
-    "title": "山西新绛一化工厂爆炸目前至少造成2人死亡-新华网"
    }
   },
   "https://www.nigeriainfo.fm/news/homepageabuja/bandits-kill-12-family-members-in-zamfara-abduct-residents/": {
@@ -9970,6 +10044,15 @@
     "title": "Election 2026 final results: Coalition loses majority, another election possible"
    }
   },
+  "https://www.rnz.co.nz/news/world/3351375/indian-police-arrest-two-more-over-fatal-coal-mine-blast": {
+   "checked": "2026-12-24T23:02:29Z",
+   "preview": {
+    "description": "Indian police have arrested two more company executives over a coal mine explosion that killed at least 42 workers, authorities say, as rescuers search flooded tunnels for those still missing.",
+    "image": "https://media.rnztools.nz/rnz/image/upload/s--pvo5xSd2--/t_tohu-badge-facebook/f_auto/q_auto/4JDHTF5_AFP__20261216__E2N29FC__v1__HighRes__IndiaAccidentMining_jpg",
+    "site": "RNZ",
+    "title": "Indian police arrest two more over fatal coal mine blast"
+   }
+  },
   "https://www.rte.ie/news/2026/1110/1598675-walliams-named-in-failed-injunction/": {
    "checked": "2026-11-19T19:44:35Z",
    "preview": {
@@ -11306,6 +11389,16 @@
     "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/F261214CG829-e1797293097342.jpg",
     "site": "The Times of Israel",
     "title": "28 injured in blaze at Jerusalem high-rise that hadn’t passed fire inspection in a decade; 82 rescued"
+   },
+   "via": "fallback"
+  },
+  "https://www.timesofisrael.com/iran-backed-houthis-seize-key-peak-overlooking-besieged-yemen-city/": {
+   "checked": "2026-12-24T23:02:29Z",
+   "preview": {
+    "description": "Terror group's latest advance raises fears it might push into Taiz, where UN chief says one million people 'effectively trapped by fighting and cut off from essential supplies'",
+    "image": "https://static-cdn.toi-media.com/www/uploads/2026/10/AFP__20261026__D4GV6L2__v1__HighRes__YemenSaudiIsranUsIsraelWar.jpg",
+    "site": "The Times of Israel",
+    "title": "Iran-backed Houthis seize key peak overlooking besieged Yemen city"
    },
    "via": "fallback"
   },

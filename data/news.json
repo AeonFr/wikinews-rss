@@ -7,6 +7,514 @@
  "stories": [
   {
    "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-24-173f1d2e36eb",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "A <a href=\"https://en.wikipedia.org/wiki/Tanker_(ship)\">tanker</a> is attacked while transiting the Strait of Hormuz.",
+     "id": "2026-12-24-56f4f2661bca",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&action=history",
+      "title": "Portal:Current events/2026 December 24",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+     },
+     "sources": [
+      {
+       "name": "Iran International",
+       "url": "https://www.iranintl.com/en/202612241188"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "2026 Iran war",
+       "links": [
+        {
+         "label": "2026 Iran war",
+         "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+      },
+      {
+       "label": "2026 Strait of Hormuz crisis",
+       "links": [
+        {
+         "label": "2026 Strait of Hormuz crisis",
+         "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+      }
+     ]
+    },
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Islamic_Revolutionary_Guard_Corps_Navy\">Islamic Revolutionary Guard Corps Navy</a> says it destroyed a <a href=\"https://en.wikipedia.org/wiki/United_States_Navy\">United States Navy</a> <a href=\"https://en.wikipedia.org/wiki/Unmanned_surface_vehicle#Military_applications\">autonomous unmanned surface vessel</a> in the <a href=\"https://en.wikipedia.org/wiki/Strait_of_Hormuz\">Strait of Hormuz</a>.",
+     "id": "2026-12-24-173f1d2e36eb",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&action=history",
+      "title": "Portal:Current events/2026 December 24",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+     },
+     "sources": [
+      {
+       "name": "Asharq al-Awsat",
+       "url": "https://english.aawsat.com/world/5356343-iran%E2%80%99s-revolutionary-guards-say-they-destroyed-us-unmanned-vessel-strait-hormuz"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "2026 Iran war",
+       "links": [
+        {
+         "label": "2026 Iran war",
+         "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+      },
+      {
+       "label": "2026 Strait of Hormuz crisis",
+       "links": [
+        {
+         "label": "2026 Strait of Hormuz crisis",
+         "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-24-173f1d2e36eb",
+   "image": {
+    "link": "https://www.iranintl.com/en/202612241188",
+    "source": "Iran International",
+    "url": "https://i.iranintl.com/images/rdk9umy0/production/3b9de3a0f30ba0778bcd4d9d83738d709ea22f5c-500x372.png?rect=0,74,500,263&w=1200&h=630&q=66&fit=max&auto=format"
+   },
+   "more_articles": [
+    {
+     "extract": "Since 28 February 2026, the United States and Israel have been at war with Iran and its regional allies. The war was preceded by the Twelve-Day War in June 2025 and sporadic fighting during the Middle Eastern crisis sparked by the Gaza war, which began in 2023.",
+     "location": "West Asia",
+     "map": {
+      "height": 295,
+      "url": "https://maps.wikimedia.org/img/osm-intl,3,30,47,295x295.png?lang=en&domain=en.wikipedia.org&title=2026_Iran_war&groups=_44adc35176c326053c7025a4520ec1d824a75f51&parser=legacy",
+      "url2x": "https://maps.wikimedia.org/img/osm-intl,3,30,47,295x295@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Iran_war&groups=_44adc35176c326053c7025a4520ec1d824a75f51&parser=legacy",
+      "width": 295
+     },
+     "title": "2026 Iran war",
+     "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+    },
+    {
+     "extract": "Shipping traffic through the Strait of Hormuz, a major maritime choke point for world energy trade, has been largely blocked by Iran since 28 February 2026, when the United States and Israel launched an air war against Iran. In retaliation, the Iranian Revolutionary Guard Corps (IRGC) issued warnings forbidding passage through the strait, boarded and attacked merchant ships, and laid sea mines in the strait.",
+     "location": "Strait of Hormuz, Persian Gulf, and Gulf of Oman",
+     "map": {
+      "height": 200,
+      "url": "https://maps.wikimedia.org/img/osm-intl,4,a,a,270x200.png?lang=en&domain=en.wikipedia.org&title=2026_Strait_of_Hormuz_crisis&groups=_4b3558fae93e7b8a782016e784d3e4476ba348e3&parser=legacy",
+      "url2x": "https://maps.wikimedia.org/img/osm-intl,4,a,a,270x200@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Strait_of_Hormuz_crisis&groups=_4b3558fae93e7b8a782016e784d3e4476ba348e3&parser=legacy",
+      "width": 270
+     },
+     "title": "2026 Strait of Hormuz crisis",
+     "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+    }
+   ],
+   "pub_date": "2026-12-24T23:02:29Z",
+   "title": "2026 Strait of Hormuz crisis: A tanker is attacked while transiting the Strait of Hormuz. / The Islamic Revolutionary Guard Corps Navy says it destroyed a United States Navy autonomous unmanned surface vessel in the Strait of Hormuz."
+  },
+  {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-24-173f1d2e36eb",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Five people are killed after <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrikes</a> against two vehicles targeting <a href=\"https://en.wikipedia.org/wiki/Kata%27ib_Hezbollah\">Kata'ib Hezbollah</a> militants in <a href=\"https://en.wikipedia.org/wiki/Jurf_al-Sakhar\">Jurf al-Sakhar</a>, <a href=\"https://en.wikipedia.org/wiki/Iraq\">Iraq</a>.",
+     "id": "2026-12-24-1edb338a32f7",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&action=history",
+      "title": "Portal:Current events/2026 December 24",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Iraq in the 2026 Iran war",
+       "links": [
+        {
+         "label": "Iraq in the 2026 Iran war",
+         "url": "https://en.wikipedia.org/wiki/Iraq_in_the_2026_Iran_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Iraq_in_the_2026_Iran_war"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-24-1edb338a32f7",
+   "image": {
+    "link": "https://www.iranintl.com/en/202612241188",
+    "source": "Iran International",
+    "url": "https://i.iranintl.com/images/rdk9umy0/production/3b9de3a0f30ba0778bcd4d9d83738d709ea22f5c-500x372.png?rect=0,74,500,263&w=1200&h=630&q=66&fit=max&auto=format"
+   },
+   "more_articles": [
+    {
+     "extract": "The 2026 Iran war has involved Iraq, where Iranian forces and allied militias based in the country have conducted missile and drone strikes against facilities primarily of the United States, mostly in the Kurdistan Region and Baghdad.",
+     "location": "Iraq",
+     "title": "Iraq in the 2026 Iran war",
+     "url": "https://en.wikipedia.org/wiki/Iraq_in_the_2026_Iran_war"
+    }
+   ],
+   "pub_date": "2026-12-24T23:02:29Z",
+   "title": "Iraq in the 2026 Iran war: Five people are killed after airstrikes against two vehicles targeting Kata'ib Hezbollah militants in Jurf al-Sakhar, Iraq."
+  },
+  {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-24-173f1d2e36eb",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthis</a> attempt to storm <a href=\"https://en.wikipedia.org/wiki/Taiz\">Taiz</a> after capturing the highest point near the city, resulting in the deaths of at least 25 <a href=\"https://en.wikipedia.org/wiki/Yemeni_Armed_Forces\">troops</a> of <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a>'s <a href=\"https://en.wikipedia.org/wiki/Presidential_Leadership_Council\">internationally-recognized government</a> and 92 Houthi fighters, the latter mostly from <a href=\"https://en.wikipedia.org/wiki/Saudi-led_intervention_in_the_Yemeni_civil_war\">Saudi-led coalition</a> <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrikes</a>.",
+     "id": "2026-12-24-30071f37c470",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&action=history",
+      "title": "Portal:Current events/2026 December 24",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+     },
+     "sources": [
+      {
+       "name": "Times of Israel",
+       "url": "https://www.timesofisrael.com/iran-backed-houthis-seize-key-peak-overlooking-besieged-yemen-city/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Yemeni civil war",
+       "links": [
+        {
+         "label": "Yemeni civil war",
+         "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+      },
+      {
+       "label": "2026 Yemen offensives, Siege of Taiz",
+       "links": [
+        {
+         "label": "2026 Yemen offensives",
+         "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+        },
+        {
+         "label": "Siege of Taiz",
+         "url": "https://en.wikipedia.org/wiki/Siege_of_Taiz"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-24-30071f37c470",
+   "image": {
+    "link": "https://www.iranintl.com/en/202612241188",
+    "source": "Iran International",
+    "url": "https://i.iranintl.com/images/rdk9umy0/production/3b9de3a0f30ba0778bcd4d9d83738d709ea22f5c-500x372.png?rect=0,74,500,263&w=1200&h=630&q=66&fit=max&auto=format"
+   },
+   "more_articles": [
+    {
+     "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
+     "location": "Yemen and Saudi Arabia",
+     "title": "Yemeni civil war (2014–present)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+    },
+    {
+     "extract": "On 3 September 2026, the Iran-backed Houthis (officially known as Ansar Allah) launched an offensive against the Saudi-backed Presidential Leadership Council (PLC), the internationally recognized government of Yemen, amid the ongoing Yemeni civil war. Clashes began in Taiz Governorate, prompting a PLC counter-offensive against the Houthis in the Al-Jawf and Al-Bayda governorates.",
+     "location": "Al-Bayda, Al-Hudaydah, Al-Jawf, Dhale, Marib, Taiz, and Lahej Governorates, Yemen",
+     "title": "2026 Yemen offensives",
+     "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+    },
+    {
+     "extract": "The Siege of Taiz is an ongoing military confrontation between opposing Yemeni forces in the city of Taiz for control of the city and surrounding area. The battle began one month after the start of the Yemeni Civil War.",
+     "location": "Taiz Governorate, Yemen13°35′N 44°01′E﻿ / ﻿13.58°N 44.02°E",
+     "title": "Siege of Taiz",
+     "url": "https://en.wikipedia.org/wiki/Siege_of_Taiz"
+    }
+   ],
+   "pub_date": "2026-12-24T23:02:29Z",
+   "title": "2026 Yemen offensives, Siege of Taiz: The Houthis attempt to storm Taiz after capturing the highest point near the city, resulting in the deaths of at least 25 troops of Yemen's internationally-recognized government and 92 Houthi…"
+  },
+  {
+   "article": {
+    "extract": "Disputes and clashes in Syria have continued following the fall of the Assad regime in December 2024, which many sources consider the end of the Syrian civil war. Numerous actors are involved, including clashes between the newly-formed Syrian caretaker government and later the Syrian transitional government led by the former emir of Hay'at Tahrir al-Sham (HTS) and incumbent president Ahmed al-Sharaa, Assad loyalists, Alawite groups, and Druze insurgents; clashes between elements of the Turkish-backed Syrian National Army (SNA) and the government on one side, and formerly the Kurdish-led Syrian Democratic Forces (SDF) on the other; as well as an Israeli invasion and occupation of the demilitarized buffer zone in southwestern Syria.",
+    "location": "Syria",
+    "title": "Factional violence in Syria (2024–present)",
+    "url": "https://en.wikipedia.org/wiki/Factional_violence_in_Syria_(2024%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-24-2ffe98aad9dc",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "At least three people are killed and seven others are injured in a <a href=\"https://en.wikipedia.org/wiki/Car_bomb\">car bombing</a> in <a href=\"https://en.wikipedia.org/wiki/Mezzeh\">Mezzeh</a>, <a href=\"https://en.wikipedia.org/wiki/Damascus\">Damascus</a>, <a href=\"https://en.wikipedia.org/wiki/Syria\">Syria</a>.",
+     "id": "2026-12-24-2ffe98aad9dc",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&action=history",
+      "title": "Portal:Current events/2026 December 24",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Aftermath of the Syrian civil war",
+       "links": [
+        {
+         "label": "Aftermath of the Syrian civil war",
+         "url": "https://en.wikipedia.org/wiki/Aftermath_of_the_Syrian_civil_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Aftermath_of_the_Syrian_civil_war"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-24-2ffe98aad9dc",
+   "image": {
+    "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-9.43.46-AM-1798136273.jpeg?resize=1200%2C675"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-24T23:02:29Z",
+   "title": "Aftermath of the Syrian civil war: At least three people are killed and seven others are injured in a car bombing in Mezzeh, Damascus, Syria."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-24-01d493e94303",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "The death toll from significant flooding in recent days across <a href=\"https://en.wikipedia.org/wiki/Kinshasa\">Kinshasa</a>, <a href=\"https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo\">Democratic Republic of the Congo</a>, rises to 115, with 12 others reported missing.",
+     "id": "2026-12-24-01d493e94303",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&action=history",
+      "title": "Portal:Current events/2026 December 24",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+     },
+     "sources": [
+      {
+       "name": "Xinhua",
+       "url": "https://english.news.cn/20261225/7b6a9830586d4c10b451ffe880f4228c/c.html"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-24-01d493e94303",
+   "more_articles": [],
+   "pub_date": "2026-12-24T23:02:29Z",
+   "title": "The death toll from significant flooding in recent days across Kinshasa, Democratic Republic of the Congo, rises to 115, with 12 others reported missing."
+  },
+  {
+   "article": {
+    "extract": "At around 19:30 IST on 13 December 2026, an explosion occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India. The mine was owned by Eastern Coalfields Limited (ECL), a subsidiary of state-owned Coal India Ltd., and operated by a private company, Innovative Mining Projects Private Limited (IMPPL).",
+    "location": "Kulti, West Bengal, India",
+    "title": "2026 Kulti coal mine disaster",
+    "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+   },
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-24-7609e2017bf3",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/India\">Indian</a> <a href=\"https://en.wikipedia.org/wiki/Law_enforcement_in_India\">police</a> arrest two executives of the Innovative Mining Projects over the December 13 explosion at the Chinakuri <a href=\"https://en.wikipedia.org/wiki/Coal_in_India\">coal</a> <a href=\"https://en.wikipedia.org/wiki/Mining_in_India\">mine</a> in <a href=\"https://en.wikipedia.org/wiki/Kulti\">Kulti</a>, <a href=\"https://en.wikipedia.org/wiki/West_Bengal\">West Bengal</a>, which killed at least 42 workers, bringing total arrests to ten.",
+     "id": "2026-12-24-7609e2017bf3",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&action=history",
+      "title": "Portal:Current events/2026 December 24",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+     },
+     "sources": [
+      {
+       "name": "AFP via RNZ",
+       "url": "https://www.rnz.co.nz/news/world/3351375/indian-police-arrest-two-more-over-fatal-coal-mine-blast"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Kulti coal mine disaster",
+       "links": [
+        {
+         "label": "2026 Kulti coal mine disaster",
+         "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-24-7609e2017bf3",
+   "image": {
+    "link": "https://www.rnz.co.nz/news/world/3351375/indian-police-arrest-two-more-over-fatal-coal-mine-blast",
+    "source": "AFP via RNZ",
+    "url": "https://media.rnztools.nz/rnz/image/upload/s--pvo5xSd2--/t_tohu-badge-facebook/f_auto/q_auto/4JDHTF5_AFP__20261216__E2N29FC__v1__HighRes__IndiaAccidentMining_jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-24T23:02:29Z",
+   "title": "2026 Kulti coal mine disaster: Indian police arrest two executives of the Innovative Mining Projects over the December 13 explosion at the Chinakuri coal mine in Kulti, West Bengal, which killed at least 42 workers, bringing total…"
+  },
+  {
+   "article": null,
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-24-fc529eafa044",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Judiciary_of_the_Netherlands#District_Courts\">district court</a> in <a href=\"https://en.wikipedia.org/wiki/Amsterdam\">Amsterdam</a>, <a href=\"https://en.wikipedia.org/wiki/Netherlands\">Netherlands</a>, bans sales of <a href=\"https://en.wikipedia.org/wiki/Meta_smart_glasses\">Meta smart glasses</a> in the country over <a href=\"https://en.wikipedia.org/wiki/Privacy_concerns_with_Facebook\">privacy concerns</a> and prohibits the company from using recordings of Dutch residents to train <a href=\"https://en.wikipedia.org/wiki/Artificial_intelligence\">artificial intelligence</a> models.",
+     "id": "2026-12-24-fc529eafa044",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&action=history",
+      "title": "Portal:Current events/2026 December 24",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+     },
+     "sources": [
+      {
+       "name": "CNN",
+       "url": "https://edition.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-24-fc529eafa044",
+   "image": {
+    "link": "https://edition.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl",
+    "source": "CNN",
+    "url": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2282560044.jpg?c=16x9&q=w_800,c_fill"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-24T23:02:29Z",
+   "title": "The district court in Amsterdam, Netherlands, bans sales of Meta smart glasses in the country over privacy concerns and prohibits the company from using recordings of Dutch residents to train…"
+  },
+  {
+   "article": null,
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-24-7b1e97333761",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "In <a href=\"https://en.wikipedia.org/wiki/Singapore\">Singapore</a>, the personal information of 1.1 million <a href=\"https://en.wikipedia.org/wiki/NHG_Health\">NHG Health</a> customers was accessed without authorisation, including their names, contact details, and <a href=\"https://en.wikipedia.org/wiki/National_Registration_Identity_Card\">National Registration Identity Card</a> numbers.",
+     "id": "2026-12-24-7b1e97333761",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&action=history",
+      "title": "Portal:Current events/2026 December 24",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+     },
+     "sources": [
+      {
+       "name": "CNA",
+       "url": "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-24-7b1e97333761",
+   "image": {
+    "link": "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791",
+    "source": "CNA",
+    "url": "https://dam.mediacorp.sg/image/upload/s--ZnVX0-fG--/c_crop,h_1125,w_2000,x_0,y_1/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/10/13/_wal7967.jpg?itok=2d8pN_DU"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-24T23:02:29Z",
+   "title": "In Singapore, the personal information of 1.1 million NHG Health customers was accessed without authorisation, including their names, contact details, and National Registration Identity Card numbers."
+  },
+  {
+   "article": {
     "extract": "Since 2004, an insurgency has been fought in the Pakistani province of Khyber Pakhtunkhwa by Islamist militant groups such as the Tehrik-i-Taliban Pakistan (TTP), Jundallah, Lashkar-e-Islam (LeI), the Tehreek-e-Nafaz-e-Shariat-e-Mohammadi (TNSM), Al-Qaeda, and their Central Asian allies such as the Islamic State – Khorasan Province (ISKP), Islamic Movement of Uzbekistan, East Turkistan Movement, Jamaat-ul-Ahrar, Ittihad-ul-Mujahideen Pakistan, and elements of organised crime. Before being transformed into an insurgency in 2017, the conflict was a war.",
     "location": "Khyber Pakhtunkhwa, Pakistan",
     "title": "Insurgency in Khyber Pakhtunkhwa",
@@ -42,6 +550,16 @@
         }
        ],
        "url": "https://en.wikipedia.org/wiki/Insurgency_in_Khyber_Pakhtunkhwa"
+      },
+      {
+       "label": "2026 Qambar Khel bombing",
+       "links": [
+        {
+         "label": "2026 Qambar Khel bombing",
+         "url": "https://en.wikipedia.org/wiki/2026_Qambar_Khel_bombing"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Qambar_Khel_bombing"
       }
      ]
     }
@@ -52,16 +570,23 @@
     "source": "Al Jazeera",
     "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-24T100235Z_961723887_RC29EPAEJ8P1_RTRMADP_3_PAKISTAN-ATTACK-1798108962.jpg?resize=1920%2C1440"
    },
-   "more_articles": [],
+   "more_articles": [
+    {
+     "extract": "On 24 December 2026, a suicide bombing took place during funeral prayers in Qambar Khel, in the Bara tehsil of Khyber District, Khyber Pakhtunkhwa, Pakistan. The attack killed at least 27 people and injured dozens of others.",
+     "location": "Qambar Khel, Bara, Khyber District, Khyber Pakhtunkhwa, Pakistan",
+     "title": "2026 Qambar Khel funeral bombing",
+     "url": "https://en.wikipedia.org/wiki/2026_Qambar_Khel_funeral_bombing"
+    }
+   ],
    "pub_date": "2026-12-24T14:01:52Z",
-   "title": "Insurgency in Khyber Pakhtunkhwa: A suicide bomber blows himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 27 people and injuring 52 others."
+   "title": "2026 Qambar Khel bombing: A suicide bomber blows himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 27 people and injuring 52 others."
   },
   {
    "article": {
-    "extract": "Relations between China and Japan entered a state of crisis in November 2025, after Japanese prime minister Sanae Takaichi said in the Japanese parliament that a Chinese attack on Taiwan could potentially constitute an \"existential crisis for Japan\" under the Legislation for Peace and Security, allowing Japan to take military action in collective self-defence. Following these remarks, the Chinese consul general in Osaka, Xue Jian, made threatening comments against Takaichi on X, triggering a diplomatic row between the countries.",
-    "location": "China and Japan",
-    "title": "2025–2026 China–Japan diplomatic crisis",
-    "url": "https://en.wikipedia.org/wiki/2025%E2%80%932026_China%E2%80%93Japan_diplomatic_crisis"
+    "extract": "On 24 March 2026, a member of the Japan Ground Self-Defense Force armed with a knife broke into the Embassy of China in Japan, located in Minato, Tokyo. Although no one was injured, the incident attracted attention from media outlets in both China and Japan.",
+    "location": "Tokyo, Japan",
+    "title": "2026 intrusion at the Embassy of China, Tokyo",
+    "url": "https://en.wikipedia.org/wiki/2026_intrusion_at_the_Embassy_of_China,_Tokyo"
    },
    "categories": [
     "Law and crime"
@@ -85,18 +610,14 @@
      ],
      "topics": [
       {
-       "label": "2025–2026 China–Japan diplomatic crisis, Chinese Embassy in Tokyo attack",
+       "label": "2026 intrusion at the Embassy of China, Tokyo",
        "links": [
         {
-         "label": "2025–2026 China–Japan diplomatic crisis",
-         "url": "https://en.wikipedia.org/wiki/2025%E2%80%932026_China%E2%80%93Japan_diplomatic_crisis"
-        },
-        {
-         "label": "Chinese Embassy in Tokyo attack",
-         "url": "https://en.wikipedia.org/wiki/Chinese_Embassy_in_Tokyo_attack"
+         "label": "2026 intrusion at the Embassy of China, Tokyo",
+         "url": "https://en.wikipedia.org/wiki/2026_intrusion_at_the_Embassy_of_China,_Tokyo"
         }
        ],
-       "url": "https://en.wikipedia.org/wiki/2025%E2%80%932026_China%E2%80%93Japan_diplomatic_crisis"
+       "url": "https://en.wikipedia.org/wiki/2026_intrusion_at_the_Embassy_of_China,_Tokyo"
       }
      ]
     }
@@ -107,16 +628,9 @@
     "source": "AFP via RFI",
     "url": "https://s.rfi.fr/media/display/f29e3fa0-ff73-11f1-aa33-b345180e84f4/w:1280/p:16x9/434e15f79ed1ac6b1d32397dffb2f6b57bb145b8.jpg"
    },
-   "more_articles": [
-    {
-     "extract": "On 24 March 2026, a member of the Japan Ground Self-Defense Force armed with a knife broke into the Embassy of China in Japan, located in Minato, Tokyo. Although no one was injured, the incident attracted attention from media outlets in both China and Japan.",
-     "location": "Tokyo, Japan",
-     "title": "2026 intrusion at the Embassy of China, Tokyo",
-     "url": "https://en.wikipedia.org/wiki/2026_intrusion_at_the_Embassy_of_China,_Tokyo"
-    }
-   ],
+   "more_articles": [],
    "pub_date": "2026-12-24T14:01:52Z",
-   "title": "2025–2026 China–Japan diplomatic crisis, Chinese Embassy in Tokyo attack: The Tokyo District Court in Japan sentences a former army officer to 18 months in prison, suspended for four years, for unlawfully entering the Chinese embassy in Tokyo and threatening its diplomats."
+   "title": "2026 intrusion at the Embassy of China, Tokyo: The Tokyo District Court in Japan sentences a former army officer to 18 months in prison, suspended for four years, for unlawfully entering the Chinese embassy in Tokyo and threatening its diplomats."
   },
   {
    "article": null,
@@ -606,36 +1120,6 @@
    "title": "2026 Afghanistan–Pakistan war: At least 8 civilians are killed and 19 are injured, according to the United Nations, by a Pakistani airstrike in Afghanistan, which Pakistan says targeted militants."
   },
   {
-   "article": null,
-   "categories": [
-    "Disasters and accidents"
-   ],
-   "group": "2026-12-23-942f413f8c6b",
-   "headlines": [
-    {
-     "category": "Disasters and accidents",
-     "html": "At least two people are killed in an explosion at a chemical plant in <a href=\"https://en.wikipedia.org/wiki/Xinjiang_County\">Xinjiang County</a>, <a href=\"https://en.wikipedia.org/wiki/Shanxi\">Shanxi</a>, China.",
-     "id": "2026-12-23-942f413f8c6b",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
-      "title": "Portal:Current events/2026 December 23",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
-     },
-     "sources": [
-      {
-       "name": "Xinhua in Chinese",
-       "url": "https://www.news.cn/local/20261224/2cebaab87ea14daa8edc88ce2e0954e7/c.html"
-      }
-     ],
-     "topics": []
-    }
-   ],
-   "id": "2026-12-23-942f413f8c6b",
-   "more_articles": [],
-   "pub_date": "2026-12-23T23:10:36Z",
-   "title": "At least two people are killed in an explosion at a chemical plant in Xinjiang County, Shanxi, China."
-  },
-  {
    "article": {
     "extract": "The 2026 Ebola epidemic is an outbreak of the Ebola virus disease (EVD) mainly in the eastern Democratic Republic of the Congo (DRC) and neighbouring countries. Initial cases were reported on 14 May 2026 in the Ituri Province.",
     "location": "Democratic Republic of the Congo, Uganda, France, Kenya, and Nigeria",
@@ -921,6 +1405,66 @@
    "title": "American actor and filmmaker Clint Eastwood dies at the age of 96."
   },
   {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-23-438526ffa511",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "Three people are killed and several others are seriously injured when a helicopter crashes near Inoni Falaise, <a href=\"https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo\">Democratic Republic of the Congo</a>.",
+     "id": "2026-12-23-438526ffa511",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "Xinhua",
+       "url": "https://english.news.cn/20261224/d00086806a5445a99a83320bd7f7fba0/c.html"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-23-438526ffa511",
+   "more_articles": [],
+   "pub_date": "2026-12-23T00:00:00Z",
+   "title": "Three people are killed and several others are seriously injured when a helicopter crashes near Inoni Falaise, Democratic Republic of the Congo."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-23-f9673d0aef37",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "At least two people are killed, another is injured and five are reported missing in a massive explosion at a chemical plant in <a href=\"https://en.wikipedia.org/wiki/Xinjiang_County\">Xinjiang County</a>, <a href=\"https://en.wikipedia.org/wiki/Shanxi\">Shanxi</a>, China.",
+     "id": "2026-12-23-f9673d0aef37",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/china-explosion-chemical-plant-shanxi-dexin-yuncheng-d01b7036356b9b1ea9f406787e017bca"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-23-f9673d0aef37",
+   "more_articles": [],
+   "pub_date": "2026-12-23T00:00:00Z",
+   "title": "At least two people are killed, another is injured and five are reported missing in a massive explosion at a chemical plant in Xinjiang County, Shanxi, China."
+  },
+  {
    "article": {
     "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
     "location": "Middle East",
@@ -1122,7 +1666,12 @@
    "title": "China–United States trade war: United States president Donald Trump announces that China and the U.S. have agreed to extend their trade truce under the Busan Agreement for six months, maintaining existing tariff rates until July…"
   },
   {
-   "article": null,
+   "article": {
+    "extract": "On 23 December 2026, a vehicle-ramming attack occurred in Singapore, along the stretch between the Moulmein area in the Central Expressway and the Mandai exit in Bukit Timah Expressway. The bus driver, a 40-year old Indian national, was shot by the Special Operations Command unit of the Singapore Police Force (SPF) at around 9.10pm, and succumbed to injuries minutes later.",
+    "location": "Central Expressway; Bukit Timah Expressway",
+    "title": "2026 BKE-CTE bus crash",
+    "url": "https://en.wikipedia.org/wiki/2026_BKE-CTE_bus_crash"
+   },
    "categories": [
     "Disasters and accidents"
    ],
@@ -1130,7 +1679,7 @@
    "headlines": [
     {
      "category": "Disasters and accidents",
-     "html": "A <a href=\"https://en.wikipedia.org/wiki/2026_BKE-CTE_bus_crash\">road accident</a> involving a runaway bus damages at least 45 vehicles across the <a href=\"https://en.wikipedia.org/wiki/Central_Expressway,_Singapore\">Central</a> and <a href=\"https://en.wikipedia.org/wiki/Bukit_Timah_Expressway\">Bukit Timah Expressways</a> in <a href=\"https://en.wikipedia.org/wiki/Singapore\">Singapore</a>, causing at least 20 injuries. The bus driver involved in the crash was fatally shot by the <a href=\"https://en.wikipedia.org/wiki/Singapore_Police_Force\">police</a> around two hours later.",
+     "html": "A <a href=\"https://en.wikipedia.org/wiki/Vehicle-ramming_attack\">vehicle ramming attack</a> involving a runaway bus damages at least 45 vehicles across the <a href=\"https://en.wikipedia.org/wiki/Central_Expressway,_Singapore\">Central</a> and <a href=\"https://en.wikipedia.org/wiki/Bukit_Timah_Expressway\">Bukit Timah Expressways</a> in <a href=\"https://en.wikipedia.org/wiki/Singapore\">Singapore</a>, causing 21 injuries. The bus driver involved in the crash was fatally shot by the <a href=\"https://en.wikipedia.org/wiki/Singapore_Police_Force\">police</a> around two hours later.",
      "id": "2026-12-23-d19bf2d7b994",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
@@ -1143,7 +1692,18 @@
        "url": "https://www.straitstimes.com/singapore/driver-of-bus-involved-in-multiple-accidents-secured-by-police-on-bke-no-evidence-of-terror-act"
       }
      ],
-     "topics": []
+     "topics": [
+      {
+       "label": "2026 BKE-CTE bus crash",
+       "links": [
+        {
+         "label": "2026 BKE-CTE bus crash",
+         "url": "https://en.wikipedia.org/wiki/2026_BKE-CTE_bus_crash"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_BKE-CTE_bus_crash"
+      }
+     ]
     }
    ],
    "id": "2026-12-23-d19bf2d7b994",
@@ -1154,7 +1714,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-23T00:00:00Z",
-   "title": "A road accident involving a runaway bus damages at least 45 vehicles across the Central and Bukit Timah Expressways in Singapore, causing at least 20 injuries."
+   "title": "2026 BKE-CTE bus crash: A vehicle ramming attack involving a runaway bus damages at least 45 vehicles across the Central and Bukit Timah Expressways in Singapore, causing 21 injuries."
   },
   {
    "article": null,
@@ -1255,7 +1815,7 @@
    "headlines": [
     {
      "category": "Armed conflicts and attacks",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Israeli_forces\">Israeli forces</a> detain dozens of Palestinians at the <a href=\"https://en.wikipedia.org/wiki/Balata_refugee_camp\">Balata refugee camp</a> near <a href=\"https://en.wikipedia.org/wiki/Nablus\">Nablus</a>, <a href=\"https://en.wikipedia.org/wiki/West_Bank\">West Bank</a>, and separately dismantle an <a href=\"https://en.wikipedia.org/wiki/Israeli_outpost\">unauthorized settler outpost</a>, arresting eight people.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Israeli_forces\">Israeli forces</a> detain dozens of Palestinians at the <a href=\"https://en.wikipedia.org/wiki/Balata_Camp\">Balata refugee camp</a> near <a href=\"https://en.wikipedia.org/wiki/Nablus\">Nablus</a>, <a href=\"https://en.wikipedia.org/wiki/West_Bank\">West Bank</a>, and separately dismantle an <a href=\"https://en.wikipedia.org/wiki/Israeli_outpost\">unauthorized settler outpost</a>, arresting eight people.",
      "id": "2026-12-22-103e2d9315ec",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_22&action=history",
@@ -2353,8 +2913,52 @@
    "kind": "topic",
    "more_articles": [],
    "pub_date": "2026-12-21T15:41:39Z",
-   "retired": true,
    "title": "Explosions at an explosives manufacturing plant in Barič, Serbia, kill at least 16 people and injure more than 1,700 others."
+  },
+  {
+   "article": {
+    "extract": "Terrorism in Burkina Faso refers to non-state actor violence in Burkina Faso carried out with the intent of causing fear and spreading extremist ideology. As of 2026, Burkina Faso faces significant danger from terrorist groups, mainly from Islamic extremist groups such as Jama'at Nusrat al-Islam wal-Muslimin (JNIM) and the Islamic State, and is widely regarded as one of the countries most impacted by terrorism.",
+    "title": "Terrorism in Burkina Faso",
+    "url": "https://en.wikipedia.org/wiki/Terrorism_in_Burkina_Faso"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-21-6ea94bbed4ba",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "At least 30 civilians, including children, are killed in an attack by unidentified gunmen in eastern <a href=\"https://en.wikipedia.org/wiki/Burkina_Faso\">Burkina Faso</a>.",
+     "id": "2026-12-21-6ea94bbed4ba",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_21&action=history",
+      "title": "Portal:Current events/2026 December 21",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
+     },
+     "sources": [
+      {
+       "name": "Xinhua",
+       "url": "https://english.news.cn/20261224/a8f8f97ca33f4bb4a4a1a6b2529fca4d/c.html"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Terrorism in Burkina Faso",
+       "links": [
+        {
+         "label": "Terrorism in Burkina Faso",
+         "url": "https://en.wikipedia.org/wiki/Terrorism_in_Burkina_Faso"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Terrorism_in_Burkina_Faso"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-21-6ea94bbed4ba",
+   "more_articles": [],
+   "pub_date": "2026-12-21T00:00:00Z",
+   "title": "Terrorism in Burkina Faso: At least 30 civilians, including children, are killed in an attack by unidentified gunmen in eastern Burkina Faso."
   },
   {
    "article": {
@@ -4995,6 +5599,37 @@
   },
   {
    "article": {
+    "extract": "Cho Hee-dae (Korean: 조희대; also written Jo Hee-de; born 6 June 1957) is a South Korean judge who has served as the 17th Chief Justice of the Supreme Court of Korea since his appointment by President Yoon Suk Yeol in December 2023. He was responsible for reading the controversial verdict that overturned the acquittal of Lee Jae-myung regarding his violation of the Public Official Election Act on 1 May 2025.",
+    "title": "Cho Hee-dae",
+    "url": "https://en.wikipedia.org/wiki/Cho_Hee-dae"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-74bb328e211a",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/National_Assembly_(South_Korea)\">National Assembly of South Korea</a> votes to <a href=\"https://en.wikipedia.org/wiki/Impeachment_in_South_Korea\">impeach</a> Chief Justice of the Supreme Court <b><a href=\"https://en.wikipedia.org/wiki/Cho_Hee-dae\">Cho Hee-dae</a></b> for his conduct during the <a href=\"https://en.wikipedia.org/wiki/2024_South_Korean_martial_law_crisis\">2024 martial law crisis</a>.",
+     "id": "topic-74bb328e211a",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-74bb328e211a",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-18T12:57:22Z",
+   "retired": true,
+   "title": "The National Assembly of South Korea votes to impeach Chief Justice of the Supreme Court Cho Hee-dae for his conduct during the 2024 martial law crisis."
+  },
+  {
+   "article": {
     "extract": "At around 19:30 IST on 13 December 2026, an explosion occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India. The mine was owned by Eastern Coalfields Limited (ECL), a subsidiary of state-owned Coal India Ltd., and operated by a private company, Innovative Mining Projects Private Limited (IMPPL).",
     "location": "Kulti, West Bengal, India",
     "title": "2026 Kulti coal mine disaster",
@@ -5043,37 +5678,6 @@
    "more_articles": [],
    "pub_date": "2026-12-18T12:57:22Z",
    "title": "2026 Kulti coal mine disaster: Rescuers locate six more bodies inside a coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 42."
-  },
-  {
-   "article": {
-    "extract": "Cho Hee-dae (Korean: 조희대; also written Jo Hee-de; born 6 June 1957) is a South Korean judge who has served as the 17th Chief Justice of the Supreme Court of Korea since his appointment by President Yoon Suk Yeol in December 2023. He was responsible for reading the controversial verdict that overturned the acquittal of Lee Jae-myung regarding his violation of the Public Official Election Act on 1 May 2025.",
-    "title": "Cho Hee-dae",
-    "url": "https://en.wikipedia.org/wiki/Cho_Hee-dae"
-   },
-   "categories": [
-    "Topics in the news"
-   ],
-   "group": "topic-74bb328e211a",
-   "headlines": [
-    {
-     "category": "Topics in the news",
-     "html": "The <a href=\"https://en.wikipedia.org/wiki/National_Assembly_(South_Korea)\">National Assembly of South Korea</a> votes to <a href=\"https://en.wikipedia.org/wiki/Impeachment_in_South_Korea\">impeach</a> Chief Justice of the Supreme Court <b><a href=\"https://en.wikipedia.org/wiki/Cho_Hee-dae\">Cho Hee-dae</a></b> for his conduct during the <a href=\"https://en.wikipedia.org/wiki/2024_South_Korean_martial_law_crisis\">2024 martial law crisis</a>.",
-     "id": "topic-74bb328e211a",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
-     },
-     "sources": [],
-     "topics": []
-    }
-   ],
-   "id": "topic-74bb328e211a",
-   "kind": "topic",
-   "more_articles": [],
-   "pub_date": "2026-12-18T12:57:22Z",
-   "retired": true,
-   "title": "The National Assembly of South Korea votes to impeach Chief Justice of the Supreme Court Cho Hee-dae for his conduct during the 2024 martial law crisis."
   },
   {
    "article": {
@@ -5259,7 +5863,7 @@
    "headlines": [
     {
      "category": "Law and crime",
-     "html": "A jury in the <a href=\"https://en.wikipedia.org/wiki/United_States_District_Court_for_the_Southern_District_of_New_York\">Manhattan federal court</a> convicts <a href=\"https://en.wikipedia.org/wiki/United_States_Armed_Forces\">U.S. soldier</a> Gannon Ken Van Dyke of <a href=\"https://en.wikipedia.org/wiki/Wire_fraud\">wire fraud</a> for using <a href=\"https://en.wikipedia.org/wiki/Operational_security\">insider knowledge</a> to bet on the ousting of former <a href=\"https://en.wikipedia.org/wiki/Venezuela\">Venezuelan</a> <a href=\"https://en.wikipedia.org/wiki/President_of_Venezuela\">president</a> <a href=\"https://en.wikipedia.org/wiki/Nicol%C3%A1s_Maduro\">Nicolás Maduro</a> and win over $400,000 on <a href=\"https://en.wikipedia.org/wiki/Polymarket\">Polymarket</a>. Van Dyke was <a href=\"https://en.wikipedia.org/wiki/Acquittal\">acquitted</a> of charges of four other charges related to <a href=\"https://en.wikipedia.org/wiki/Fraud\">fraud</a>.",
+     "html": "A jury in the <a href=\"https://en.wikipedia.org/wiki/United_States_District_Court_for_the_Southern_District_of_New_York\">Manhattan federal court</a> convicts <a href=\"https://en.wikipedia.org/wiki/United_States_Armed_Forces\">U.S. soldier</a> Gannon Ken Van Dyke of <a href=\"https://en.wikipedia.org/wiki/Wire_fraud\">wire fraud</a> for using <a href=\"https://en.wikipedia.org/wiki/Operational_security\">insider knowledge</a> to bet on the ousting of former <a href=\"https://en.wikipedia.org/wiki/Venezuela\">Venezuelan</a> <a href=\"https://en.wikipedia.org/wiki/President_of_Venezuela\">president</a> <a href=\"https://en.wikipedia.org/wiki/Nicol%C3%A1s_Maduro\">Nicolás Maduro</a> and win over $400,000 on <a href=\"https://en.wikipedia.org/wiki/Polymarket\">Polymarket</a>. Van Dyke was <a href=\"https://en.wikipedia.org/wiki/Acquittal\">acquitted</a> of four other charges related to <a href=\"https://en.wikipedia.org/wiki/Fraud\">fraud</a>.",
      "id": "2026-12-18-02e8d64d0272",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_18&action=history",
@@ -5747,36 +6351,6 @@
   },
   {
    "article": {
-    "extract": "On 14 December 2026 at 05:13 CST, a Mw 5.4 earthquake struck Huining County in Gansu, China. At least 64 people died and 154 were injured, including 12 critically.",
-    "title": "2026 Huining earthquake",
-    "url": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
-   },
-   "categories": [
-    "Topics in the news"
-   ],
-   "group": "topic-c10cbfad5159",
-   "headlines": [
-    {
-     "category": "Topics in the news",
-     "html": "At least 64 people are killed in <b><a href=\"https://en.wikipedia.org/wiki/2026_Huining_earthquake\">a 5.4 magnitude earthquake</a></b> in <a href=\"https://en.wikipedia.org/wiki/Gansu\">Gansu province</a>, China.",
-     "id": "topic-c10cbfad5159",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
-     },
-     "sources": [],
-     "topics": []
-    }
-   ],
-   "id": "topic-c10cbfad5159",
-   "kind": "topic",
-   "more_articles": [],
-   "pub_date": "2026-12-17T13:22:07Z",
-   "title": "At least 64 people are killed in a 5.4 magnitude earthquake in Gansu province, China."
-  },
-  {
-   "article": {
     "extract": "Sara Duterte, the 15th vice president of the Philippines, was convicted in an impeachment trial by the Senate on December 17, 2026. She is the first vice president of the country to be impeached, the first Philippine public official to be impeached twice, and the second impeached official to be convicted.",
     "title": "Impeachment trial of Sara Duterte",
     "url": "https://en.wikipedia.org/wiki/Impeachment_trial_of_Sara_Duterte"
@@ -5828,6 +6402,36 @@
    "more_articles": [],
    "pub_date": "2026-12-17T13:22:07Z",
    "title": "Impeachment trial of Sara Duterte: The Philippine Senate votes 15–4 with one abstention to convict vice president Sara Duterte for betrayal of public trust and culpable violation of the constitution, removing her from the position…"
+  },
+  {
+   "article": {
+    "extract": "On 14 December 2026 at 05:13 CST, a Mw 5.4 earthquake struck Huining County in Gansu, China. At least 64 people died and 154 were injured, including 12 critically.",
+    "title": "2026 Huining earthquake",
+    "url": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-c10cbfad5159",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "At least 64 people are killed in <b><a href=\"https://en.wikipedia.org/wiki/2026_Huining_earthquake\">a 5.4 magnitude earthquake</a></b> in <a href=\"https://en.wikipedia.org/wiki/Gansu\">Gansu province</a>, China.",
+     "id": "topic-c10cbfad5159",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-c10cbfad5159",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-17T13:22:07Z",
+   "title": "At least 64 people are killed in a 5.4 magnitude earthquake in Gansu province, China."
   },
   {
    "article": null,
@@ -55075,5 +55679,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-24T14:01:52Z"
+ "updated": "2026-12-24T23:02:29Z"
 }
