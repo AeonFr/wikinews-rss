@@ -7,6 +7,91 @@
  "stories": [
   {
    "article": {
+    "extract": "The 2026 wildfire season involves wildfires on multiple continents. Below is an ongoing list of articles on wildfires from around the world in the year 2026.",
+    "title": "Wildfires in 2026",
+    "url": "https://en.wikipedia.org/wiki/Wildfires_in_2026"
+   },
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-25-45467eec0b77",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "A state of emergency is declared in <a href=\"https://en.wikipedia.org/wiki/Christchurch\">Christchurch</a> and neighbouring <a href=\"https://en.wikipedia.org/wiki/Selwyn_District\">Selwyn District</a> in <a href=\"https://en.wikipedia.org/wiki/New_Zealand\">New Zealand</a> as a bushfire threatens the town of <a href=\"https://en.wikipedia.org/wiki/West_Melton,_New_Zealand\">West Melton</a>, burning through 2,300 hectares and destroying homes.",
+     "id": "2026-12-25-45467eec0b77",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_25&action=history",
+      "title": "Portal:Current events/2026 December 25",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+     },
+     "sources": [
+      {
+       "name": "One News New Zealand",
+       "url": "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Wildfires in 2026",
+       "links": [
+        {
+         "label": "Wildfires in 2026",
+         "url": "https://en.wikipedia.org/wiki/Wildfires_in_2026"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Wildfires_in_2026"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-25-45467eec0b77",
+   "image": {
+    "link": "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/",
+    "source": "One News New Zealand",
+    "url": "https://tvnz-1-news-prod.cdn.arcpublishing.com/resizer/v2/a-west-melton-house-was-seen-up-in-flames-77M6TPQ2KZH5NJWP26EGL2PRJE.png?auth=7aa327d8b2c29ab662c8626e36723cd7ca2edaf20dce3094db2261aaef897d2d&quality=70&width=600&height=315&focal=784%2C566"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-25T13:58:58Z",
+   "title": "Wildfires in 2026: A state of emergency is declared in Christchurch and neighbouring Selwyn District in New Zealand as a bushfire threatens the town of West Melton, burning through 2,300 hectares and destroying homes."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-25-9893c9cbbc69",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "A residential building collapses in <a href=\"https://en.wikipedia.org/wiki/Asyut\">Asyut</a>, <a href=\"https://en.wikipedia.org/wiki/Egypt\">Egypt</a>, killing two people and wounding six more.",
+     "id": "2026-12-25-9893c9cbbc69",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_25&action=history",
+      "title": "Portal:Current events/2026 December 25",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/amp/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-25-9893c9cbbc69",
+   "image": {
+    "link": "https://www.aljazeera.com/amp/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798179403.jpg?resize=1920%2C1080&quality=80"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-25T13:58:58Z",
+   "title": "A residential building collapses in Asyut, Egypt, killing two people and wounding six more."
+  },
+  {
+   "article": {
     "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
     "location": "Middle East",
     "title": "Middle Eastern crisis (2023–present)",
@@ -363,7 +448,12 @@
    "title": "Aftermath of the Syrian civil war: At least three people are killed and seven others are injured in a car bombing in Mezzeh, Damascus, Syria."
   },
   {
-   "article": null,
+   "article": {
+    "extract": "From December 21 to 24, 2026, torrential rains caused devastating flooding in Kinshasa, the capital of the Democratic Republic of the Congo.",
+    "location": "Democratic Republic of the Congo",
+    "title": "2026 Kinshasa floods",
+    "url": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods"
+   },
    "categories": [
     "Disasters and accidents"
    ],
@@ -384,13 +474,24 @@
        "url": "https://english.news.cn/20261225/7b6a9830586d4c10b451ffe880f4228c/c.html"
       }
      ],
-     "topics": []
+     "topics": [
+      {
+       "label": "2026 Kinshasa floods",
+       "links": [
+        {
+         "label": "2026 Kinshasa floods",
+         "url": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods"
+      }
+     ]
     }
    ],
    "id": "2026-12-24-01d493e94303",
    "more_articles": [],
    "pub_date": "2026-12-24T23:02:29Z",
-   "title": "The death toll from significant flooding in recent days across Kinshasa, Democratic Republic of the Congo, rises to 115, with 12 others reported missing."
+   "title": "2026 Kinshasa floods: The death toll from significant flooding in recent days across Kinshasa, Democratic Republic of the Congo, rises to 115, with 12 others reported missing."
   },
   {
    "article": {
@@ -527,7 +628,7 @@
    "headlines": [
     {
      "category": "Armed conflicts and attacks",
-     "html": "A <a href=\"https://en.wikipedia.org/wiki/Suicide_attack\">suicide bomber</a> blows himself up at a funeral in Qambar Khel, <a href=\"https://en.wikipedia.org/wiki/Khyber_Pakhtunkhwa\">Khyber Pakhtunkhwa</a>, <a href=\"https://en.wikipedia.org/wiki/Pakistan\">Pakistan</a>, killing 27 people and injuring 52 others.",
+     "html": "An unknown <a href=\"https://en.wikipedia.org/wiki/Suicide_attack\">suicide bomber</a> blows himself up at a funeral in Qambar Khel, <a href=\"https://en.wikipedia.org/wiki/Khyber_Pakhtunkhwa\">Khyber Pakhtunkhwa</a>, <a href=\"https://en.wikipedia.org/wiki/Pakistan\">Pakistan</a>, killing 27 people and injuring several others.",
      "id": "2026-12-24-23b2186776c9",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&action=history",
@@ -579,7 +680,7 @@
     }
    ],
    "pub_date": "2026-12-24T14:01:52Z",
-   "title": "2026 Qambar Khel bombing: A suicide bomber blows himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 27 people and injuring 52 others."
+   "title": "2026 Qambar Khel bombing: An unknown suicide bomber blows himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 27 people and injuring several others."
   },
   {
    "article": {
@@ -666,6 +767,71 @@
    "more_articles": [],
    "pub_date": "2026-12-24T14:01:52Z",
    "title": "The Hong Kong Court of Final Appeal grants eleven pro-democracy activists permission to appeal their 2024 convictions for conspiracy to commit subversion in connection with their involvement in an…"
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-24-77b743cdc6de",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "The death toll from a <a href=\"https://en.wikipedia.org/wiki/Landslide\">landslide</a> two days ago in <a href=\"https://en.wikipedia.org/wiki/San_Gaban_District\">San Gaban District</a>, <a href=\"https://en.wikipedia.org/wiki/Peru\">Peru</a>, increases to 64 people.",
+     "id": "2026-12-24-77b743cdc6de",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&action=history",
+      "title": "Portal:Current events/2026 December 24",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-24-77b743cdc6de",
+   "image": {
+    "link": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2e0b82-1798179714.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-24T00:00:00Z",
+   "title": "The death toll from a landslide two days ago in San Gaban District, Peru, increases to 64 people."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-24-4b5db42c07ba",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "Nine <a href=\"https://en.wikipedia.org/wiki/Illegal_mining\">illegal miners</a> are found shot and killed <a href=\"https://en.wikipedia.org/wiki/Johannesburg\">Johannesburg</a>, <a href=\"https://en.wikipedia.org/wiki/South_Africa\">South Africa</a>, with reports of a <a href=\"https://en.wikipedia.org/wiki/Shootout\">shootout</a> with police.",
+     "id": "2026-12-24-4b5db42c07ba",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&action=history",
+      "title": "Portal:Current events/2026 December 24",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/south-africa-shooting-illegal-mining-police-5dd6d081df64953a8c7dd7f1cd19139e"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-24-4b5db42c07ba",
+   "more_articles": [],
+   "pub_date": "2026-12-24T00:00:00Z",
+   "title": "Nine illegal miners are found shot and killed Johannesburg, South Africa, with reports of a shootout with police."
   },
   {
    "article": {
@@ -1280,57 +1446,6 @@
   },
   {
    "article": {
-    "extract": "Since March 2026, several Ukrainian or suspected Ukrainian military drones entered the airspace of NATO member states in the Baltic region, including the Baltic states and Finland, after crossing from Russia during Ukrainian long-range attacks on Russian targets in the Baltic Sea region. The incidents occurred during a wider Ukrainian campaign against Russian oil export infrastructure, including repeated drone strikes on the ports of Ust-Luga and Primorsk.",
-    "location": "Lithuania, Latvia, Estonia and Finland",
-    "title": "2026 drone incursions into the Baltic states and Finland",
-    "url": "https://en.wikipedia.org/wiki/2026_drone_incursions_into_the_Baltic_states_and_Finland"
-   },
-   "categories": [
-    "Armed conflicts and attacks"
-   ],
-   "group": "2026-12-23-450dfe73ad60",
-   "headlines": [
-    {
-     "category": "Armed conflicts and attacks",
-     "html": "A <a href=\"https://en.wikipedia.org/wiki/Finnish_Air_Force\">Finnish Air Force</a> <a href=\"https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet\">F/A-18 Hornet</a> jet shoots down an <a href=\"https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle\">unmanned aerial vehicle</a> near the town of <a href=\"https://en.wikipedia.org/wiki/Pihtipudas\">Pihtipudas</a> in <a href=\"https://en.wikipedia.org/wiki/Central_Finland\">Central Finland</a>.",
-     "id": "2026-12-23-450dfe73ad60",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
-      "title": "Portal:Current events/2026 December 23",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
-     },
-     "sources": [
-      {
-       "name": "Yle",
-       "url": "https://yle.fi/a/74-20263893?utm_source=social-media-share&utm_medium=social&utm_campaign=ylefiapp"
-      }
-     ],
-     "topics": [
-      {
-       "label": "2026 drone incursions into the Baltic states and Finland",
-       "links": [
-        {
-         "label": "2026 drone incursions into the Baltic states and Finland",
-         "url": "https://en.wikipedia.org/wiki/2026_drone_incursions_into_the_Baltic_states_and_Finland"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/2026_drone_incursions_into_the_Baltic_states_and_Finland"
-      }
-     ]
-    }
-   ],
-   "id": "2026-12-23-450dfe73ad60",
-   "image": {
-    "link": "https://yle.fi/a/74-20263893?utm_source=social-media-share&utm_medium=social&utm_campaign=ylefiapp",
-    "source": "Yle",
-    "url": "https://img.img-cdn.yle.fi/crop_extract,w_1615,h_909,x_122,y_0/crop_fill,w_1200,h_628/f_auto/39-17577756b2bb7159c618/1798027295"
-   },
-   "more_articles": [],
-   "pub_date": "2026-12-23T13:58:54Z",
-   "title": "2026 drone incursions into the Baltic states and Finland: A Finnish Air Force F/A-18 Hornet jet shoots down an unmanned aerial vehicle near the town of Pihtipudas in Central Finland."
-  },
-  {
-   "article": {
     "extract": "On December 21, 2026, President Bongbong Marcos nominated Senate president pro tempore Tito Sotto for vice president of the Philippines, following Sara Duterte's removal from office after being convicted by the Senate in an impeachment trial on December 17. The confirmation votes in both chambers were held on December 23, alongside the scheduled ratification of the bicameral conference committee report on the proposed 2027 national budget.",
     "title": "2026 Philippine vice presidential confirmation",
     "url": "https://en.wikipedia.org/wiki/2026_Philippine_vice_presidential_confirmation"
@@ -1403,6 +1518,101 @@
    "more_articles": [],
    "pub_date": "2026-12-23T13:58:54Z",
    "title": "American actor and filmmaker Clint Eastwood dies at the age of 96."
+  },
+  {
+   "article": {
+    "extract": "Since March 2026, several Ukrainian or suspected Ukrainian military drones entered the airspace of NATO member states in the Baltic region, including the Baltic states and Finland, after crossing from Russia during Ukrainian long-range attacks on Russian targets in the Baltic Sea region. The incidents occurred during a wider Ukrainian campaign against Russian oil export infrastructure, including repeated drone strikes on the ports of Ust-Luga and Primorsk.",
+    "location": "Lithuania, Latvia, Estonia and Finland",
+    "title": "2026 drone incursions into the Baltic states and Finland",
+    "url": "https://en.wikipedia.org/wiki/2026_drone_incursions_into_the_Baltic_states_and_Finland"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-23-4bc0b70767da",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "A <a href=\"https://en.wikipedia.org/wiki/Finnish_Air_Force\">Finnish Air Force</a> <a href=\"https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet\">F/A-18 Hornet</a> fighter jet shoots down a Russian <a href=\"https://en.wikipedia.org/wiki/Kh-101\">Kh-101</a> cruise missile near the town of <a href=\"https://en.wikipedia.org/wiki/Pihtipudas\">Pihtipudas</a> in <a href=\"https://en.wikipedia.org/wiki/Central_Finland\">Central Finland</a>.",
+     "id": "2026-12-23-4bc0b70767da",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "Yle",
+       "url": "https://yle.fi/a/74-20263893"
+      },
+      {
+       "name": "Yle",
+       "url": "https://yle.fi/a/74-20264001"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 drone incursions into the Baltic states and Finland, Finland–Russia relations",
+       "links": [
+        {
+         "label": "2026 drone incursions into the Baltic states and Finland",
+         "url": "https://en.wikipedia.org/wiki/2026_drone_incursions_into_the_Baltic_states_and_Finland"
+        },
+        {
+         "label": "Finland–Russia relations",
+         "url": "https://en.wikipedia.org/wiki/Finland%E2%80%93Russia_relations"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_drone_incursions_into_the_Baltic_states_and_Finland"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-23-4bc0b70767da",
+   "image": {
+    "link": "https://yle.fi/a/74-20263893",
+    "source": "Yle",
+    "url": "https://img.img-cdn.yle.fi/crop_extract,w_2607,h_1466,x_0,y_165/crop_fill,w_1200,h_628/f_auto/39-17578286b2bd74e920ab/1798035313"
+   },
+   "more_articles": [
+    {
+     "extract": "Relations between Finland and Russia have been conducted over many centuries, from wars between Sweden and Russia in the early 18th century, to the planned and realized creation and annexation of the Grand Duchy of Finland during Napoleonic times in the early 19th century, to the dissolution of the personal union between Russia and Finland after the forced abdication of Russia's last tsar in 1917, and subsequent birth of modern Finland. Finland had its own civil war with involvement by Soviet Russia, was later invaded by the USSR, and had its internal politics influenced by it.",
+     "title": "Finland–Russia relations",
+     "url": "https://en.wikipedia.org/wiki/Finland%E2%80%93Russia_relations"
+    }
+   ],
+   "pub_date": "2026-12-23T00:00:00Z",
+   "title": "2026 drone incursions into the Baltic states and Finland, Finland–Russia relations: A Finnish Air Force F/A-18 Hornet fighter jet shoots down a Russian Kh-101 cruise missile near the town of Pihtipudas in Central Finland."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-23-80f2e3400a6a",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "Six people are killed and eleven more injured during a <a href=\"https://en.wikipedia.org/wiki/Lightning_strike\">lightning strike</a> at a <a href=\"https://en.wikipedia.org/wiki/Pitch_(sports_field)\">sports field</a> in Raphahlelo, <a href=\"https://en.wikipedia.org/wiki/Limpopo\">Limpopo</a>, <a href=\"https://en.wikipedia.org/wiki/South_Africa\">South Africa</a>.",
+     "id": "2026-12-23-80f2e3400a6a",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&action=history",
+      "title": "Portal:Current events/2026 December 23",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/south-africa-lightning-deaths-soccer-tournament-301551d5a367b71904a35561d833d2c3"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-23-80f2e3400a6a",
+   "more_articles": [],
+   "pub_date": "2026-12-23T00:00:00Z",
+   "title": "Six people are killed and eleven more injured during a lightning strike at a sports field in Raphahlelo, Limpopo, South Africa."
   },
   {
    "article": null,
@@ -1616,7 +1826,7 @@
   },
   {
    "article": {
-    "extract": "An economic conflict between China and the United States has been ongoing since January 2018, when US president Donald Trump, began imposing tariffs and other trade barriers on China with the aim of forcing it to make changes to what the US has said are longstanding unfair trade practices and intellectual property theft. The first Trump administration stated that these practices may contribute to the US–China trade deficit, and that the Chinese government requires the transfer of American technology to China.",
+    "extract": "Dece An economic conflict between China and the United States has been ongoing since January 2018, when US president Donald Trump, began imposing tariffs and other trade barriers on China with the aim of forcing it to make changes to what the US has said are longstanding unfair trade practices and intellectual property theft. The first Trump administration stated that these practices may contribute to the US–China trade deficit, and that the Chinese government requires the transfer of American technology to China.",
     "location": "China; United States",
     "title": "China–United States trade war",
     "url": "https://en.wikipedia.org/wiki/China%E2%80%93United_States_trade_war"
@@ -1667,10 +1877,10 @@
   },
   {
    "article": {
-    "extract": "On 23 December 2026, a vehicle-ramming attack occurred in Singapore, along the stretch between the Moulmein area in the Central Expressway and the Mandai exit in Bukit Timah Expressway. The bus driver, a 40-year old Indian national, was shot by the Special Operations Command unit of the Singapore Police Force (SPF) at around 9.10pm, and succumbed to injuries minutes later.",
+    "extract": "On 23 December 2026, a vehicle-ramming attack occurred in Singapore, along the stretch between the Moulmein area on the Central Expressway and the Mandai exit on the Bukit Timah Expressway. The bus driver, a 40-year-old Indian national, damaged 45 vehicles and injured 21 people before he was shot by the Special Operations Command unit of the Singapore Police Force (SPF) at around 9.10pm.",
     "location": "Central Expressway; Bukit Timah Expressway",
-    "title": "2026 BKE-CTE bus crash",
-    "url": "https://en.wikipedia.org/wiki/2026_BKE-CTE_bus_crash"
+    "title": "2026 BKE-CTE bus attack",
+    "url": "https://en.wikipedia.org/wiki/2026_BKE-CTE_bus_attack"
    },
    "categories": [
     "Disasters and accidents"
@@ -3029,7 +3239,12 @@
    "title": "2026 Ukrainian counteroffensives § Operation Vivaldi: Ukrainian forces recapture three villages and 100 square kilometers of territory from Russian-occupied areas of the Donetsk and Luhansk oblasts, as part of the fifth stage of \"Operation Vivaldi\"."
   },
   {
-   "article": null,
+   "article": {
+    "extract": "From December 21 to 24, 2026, torrential rains caused devastating flooding in Kinshasa, the capital of the Democratic Republic of the Congo.",
+    "location": "Democratic Republic of the Congo",
+    "title": "2026 Kinshasa floods",
+    "url": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods"
+   },
    "categories": [
     "Disasters and accidents"
    ],
@@ -3050,7 +3265,18 @@
        "url": "https://www.radiookapi.net/2026/12/22/actualite/societe/kinshasa-20-morts-dont-8-enfants-apres-des-eboulements-de-terre-mont"
       }
      ],
-     "topics": []
+     "topics": [
+      {
+       "label": "2026 Kinshasa floods",
+       "links": [
+        {
+         "label": "2026 Kinshasa floods",
+         "url": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods"
+      }
+     ]
     }
    ],
    "id": "2026-12-21-893896ae11c7",
@@ -3061,7 +3287,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-21T00:00:00Z",
-   "title": "Twenty people, including eight children, are killed in landslides after torrential rains across several neighborhoods in western Kinshasa, Democratic Republic of the Congo."
+   "title": "2026 Kinshasa floods: Twenty people, including eight children, are killed in landslides after torrential rains across several neighborhoods in western Kinshasa, Democratic Republic of the Congo."
   },
   {
    "article": null,
@@ -6351,6 +6577,36 @@
   },
   {
    "article": {
+    "extract": "On 14 December 2026 at 05:13 CST, a Mw 5.4 earthquake struck Huining County in Gansu, China. At least 64 people died and 154 were injured, including 12 critically.",
+    "title": "2026 Huining earthquake",
+    "url": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-c10cbfad5159",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "At least 64 people are killed in <b><a href=\"https://en.wikipedia.org/wiki/2026_Huining_earthquake\">a 5.4 magnitude earthquake</a></b> in <a href=\"https://en.wikipedia.org/wiki/Gansu\">Gansu province</a>, China.",
+     "id": "topic-c10cbfad5159",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-c10cbfad5159",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-17T13:22:07Z",
+   "title": "At least 64 people are killed in a 5.4 magnitude earthquake in Gansu province, China."
+  },
+  {
+   "article": {
     "extract": "Sara Duterte, the 15th vice president of the Philippines, was convicted in an impeachment trial by the Senate on December 17, 2026. She is the first vice president of the country to be impeached, the first Philippine public official to be impeached twice, and the second impeached official to be convicted.",
     "title": "Impeachment trial of Sara Duterte",
     "url": "https://en.wikipedia.org/wiki/Impeachment_trial_of_Sara_Duterte"
@@ -6402,36 +6658,6 @@
    "more_articles": [],
    "pub_date": "2026-12-17T13:22:07Z",
    "title": "Impeachment trial of Sara Duterte: The Philippine Senate votes 15–4 with one abstention to convict vice president Sara Duterte for betrayal of public trust and culpable violation of the constitution, removing her from the position…"
-  },
-  {
-   "article": {
-    "extract": "On 14 December 2026 at 05:13 CST, a Mw 5.4 earthquake struck Huining County in Gansu, China. At least 64 people died and 154 were injured, including 12 critically.",
-    "title": "2026 Huining earthquake",
-    "url": "https://en.wikipedia.org/wiki/2026_Huining_earthquake"
-   },
-   "categories": [
-    "Topics in the news"
-   ],
-   "group": "topic-c10cbfad5159",
-   "headlines": [
-    {
-     "category": "Topics in the news",
-     "html": "At least 64 people are killed in <b><a href=\"https://en.wikipedia.org/wiki/2026_Huining_earthquake\">a 5.4 magnitude earthquake</a></b> in <a href=\"https://en.wikipedia.org/wiki/Gansu\">Gansu province</a>, China.",
-     "id": "topic-c10cbfad5159",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
-     },
-     "sources": [],
-     "topics": []
-    }
-   ],
-   "id": "topic-c10cbfad5159",
-   "kind": "topic",
-   "more_articles": [],
-   "pub_date": "2026-12-17T13:22:07Z",
-   "title": "At least 64 people are killed in a 5.4 magnitude earthquake in Gansu province, China."
   },
   {
    "article": null,
@@ -55679,5 +55905,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-24T23:02:29Z"
+ "updated": "2026-12-25T13:58:58Z"
 }

@@ -1570,6 +1570,12 @@
    "site": "WP Wiadomości",
    "title": "Ważny komunikat z UE. Wybór ośmiu sędziów TK zgodny z konstytucją [RELACJA NA ŻYWO]"
   },
+  "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/": {
+   "description": "A state of emergency has been declared for Christchurch and Selwyn District.",
+   "image": "https://tvnz-1-news-prod.cdn.arcpublishing.com/resizer/v2/a-west-melton-house-was-seen-up-in-flames-77M6TPQ2KZH5NJWP26EGL2PRJE.png?auth=7aa327d8b2c29ab662c8626e36723cd7ca2edaf20dce3094db2261aaef897d2d&quality=70&width=600&height=315&focal=784%2C566",
+   "site": "1News",
+   "title": "'Like the apocalypse': Canterbury blaze grows to 2900ha"
+  },
   "https://www.20minutos.es/nacional/registros-uco-directo-uco-registra-casa-abalos-valencia-un-nuevo-operativo-caso-koldo_7057529_6.html": {
    "description": "Última hora sobre los registros de la Unidad Central Operativa de la Guardia Civil en el marco de las investigaciones del caso Koldo.",
    "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/05/6aeca4ffcaaa53-83895471.jpeg",
@@ -2163,6 +2169,12 @@
    "site": "Al Jazeera",
    "title": "Bangladesh workers clash with police in protests over low pay"
   },
+  "https://www.aljazeera.com/amp/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate": {
+   "description": "A surveillance camera captures the moment a three-story residential building collapsed in Egypt’s Assiut governorate.",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798179403.jpg?resize=1920%2C1080&quality=80",
+   "site": "Al Jazeera",
+   "title": "Moment building collapses in Egypt’s Assiut governorate"
+  },
   "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar": {
    "description": "The Iranian government has printed money to plug budget holes, amid economic crisis.",
    "image": "https://www.aljazeera.com/wp-content/uploads/2022/06/000_1AJ432.jpg?resize=1920%2C1440",
@@ -2666,6 +2678,12 @@
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-9.43.46-AM-1798136273.jpeg?resize=1200%2C675",
    "site": "Al Jazeera",
    "title": "Three killed, seven injured in car explosion in Syria’s Damascus"
+  },
+  "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue": {
+   "description": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2e0b82-1798179714.jpg?resize=1920%2C1440",
+   "site": "Al Jazeera",
+   "title": "Peru landslide death toll climbs to 64 as rescue operations continue"
   },
   "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest": {
    "description": "Separatist violence and rioting flaring in the annexed region after independence rallies confronted by security forces.",
@@ -6177,11 +6195,17 @@
    "site": "NHK WORLD",
    "title": "Korean Air completes merger with Asiana Airlines | NHK WORLD-JAPAN News"
   },
-  "https://yle.fi/a/74-20263893?utm_source=social-media-share&utm_medium=social&utm_campaign=ylefiapp": {
-   "description": "The device was tracked by Finnish authorities before it was intercepted by Hornet fighter jets in an area where it posed as little danger to the civilian population as possible.",
-   "image": "https://img.img-cdn.yle.fi/crop_extract,w_1615,h_909,x_122,y_0/crop_fill,w_1200,h_628/f_auto/39-17577756b2bb7159c618/1798027295",
+  "https://yle.fi/a/74-20263893": {
+   "description": "The device is believed to have crossed Finland's eastern border before it was intercepted by Hornet fighter jets near the town of Pihtipudas.",
+   "image": "https://img.img-cdn.yle.fi/crop_extract,w_2607,h_1466,x_0,y_165/crop_fill,w_1200,h_628/f_auto/39-17578286b2bd74e920ab/1798035313",
    "site": "News",
-   "title": "Air Force shoots down probable drone suspected of violating Finnish airspace"
+   "title": "Finland shoots down probable drone suspected of violating Finnish airspace"
+  },
+  "https://yle.fi/a/74-20264001": {
+   "description": "While describing the incident as serious and exceptional, the Finnish President emphasised that Finland is not facing any direct military threat.",
+   "image": "https://img.img-cdn.yle.fi/crop_extract,w_5357,h_3013,x_9,y_0/crop_fill,w_1200,h_628/f_auto/39-17579676b2e4cef26cc6/1798196676",
+   "site": "News",
+   "title": "Stubb: Object shot down by Finland \"highly likely\" a Russian cruise missile"
   },
   "https://zero.pl/news/narodowe-swieto-niepodleglosci-obchody-i-marsz-niepodleglosci": {
    "description": "Zakończyły się uroczystości związane z obchodami Narodowego Święta Niepodległości. Marsz Niepodległości dotarł na błonia Stadionu Narodowego. Przez całą drogę uczestnikom towarzyszyła ekipa Kanału Zero. W pochodzie wziął udział m.in. prezydent Karol Nawrocki.",

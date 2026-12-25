@@ -1507,6 +1507,22 @@
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
+  "https://apnews.com/article/south-africa-lightning-deaths-soccer-tournament-301551d5a367b71904a35561d833d2c3": {
+   "checked": "2026-12-25T13:58:58Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-25T13:58:58Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
+  "https://apnews.com/article/south-africa-shooting-illegal-mining-police-5dd6d081df64953a8c7dd7f1cd19139e": {
+   "checked": "2026-12-25T13:58:58Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-25T13:58:58Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
   "https://apnews.com/article/south-africa-shootings-pretoria-1d8c73c660ebe7feda8d4c3848f6ac4f": {
    "apify_checked": "2026-12-12T14:40:00Z",
    "apify_error": "apify no item (SUCCEEDED)",
@@ -3345,6 +3361,15 @@
     "title": "Ważny komunikat z UE. Wybór ośmiu sędziów TK zgodny z konstytucją [RELACJA NA ŻYWO]"
    }
   },
+  "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/": {
+   "checked": "2026-12-25T13:58:58Z",
+   "preview": {
+    "description": "A state of emergency has been declared for Christchurch and Selwyn District.",
+    "image": "https://tvnz-1-news-prod.cdn.arcpublishing.com/resizer/v2/a-west-melton-house-was-seen-up-in-flames-77M6TPQ2KZH5NJWP26EGL2PRJE.png?auth=7aa327d8b2c29ab662c8626e36723cd7ca2edaf20dce3094db2261aaef897d2d&quality=70&width=600&height=315&focal=784%2C566",
+    "site": "1News",
+    "title": "'Like the apocalypse': Canterbury blaze grows to 2900ha"
+   }
+  },
   "https://www.20minutos.es/nacional/registros-uco-directo-uco-registra-casa-abalos-valencia-un-nuevo-operativo-caso-koldo_7057529_6.html": {
    "checked": "2026-11-20T15:34:54Z",
    "preview": {
@@ -4491,6 +4516,15 @@
     "title": "Bangladesh workers clash with police in protests over low pay"
    }
   },
+  "https://www.aljazeera.com/amp/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate": {
+   "checked": "2026-12-25T13:58:58Z",
+   "preview": {
+    "description": "A surveillance camera captures the moment a three-story residential building collapsed in Egypt’s Assiut governorate.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798179403.jpg?resize=1920%2C1080&quality=80",
+    "site": "Al Jazeera",
+    "title": "Moment building collapses in Egypt’s Assiut governorate"
+   }
+  },
   "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar": {
    "checked": "2026-11-30T19:26:35Z",
    "preview": {
@@ -5245,6 +5279,15 @@
     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-9.43.46-AM-1798136273.jpeg?resize=1200%2C675",
     "site": "Al Jazeera",
     "title": "Three killed, seven injured in car explosion in Syria’s Damascus"
+   }
+  },
+  "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue": {
+   "checked": "2026-12-25T13:58:58Z",
+   "preview": {
+    "description": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2e0b82-1798179714.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Peru landslide death toll climbs to 64 as rescue operations continue"
    }
   },
   "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest": {
@@ -9037,9 +9080,9 @@
    "fails": 3
   },
   "https://www.reuters.com/business/healthcare-pharmaceuticals/kenya-declares-end-ebola-outbreak-after-42-day-countdown-2026-12-23/": {
-   "checked": "2026-12-23T23:10:36Z",
+   "checked": "2026-12-25T13:58:58Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/business/healthcare-pharmaceuticals/us-fda-orders-new-eye-risk-warnings-ozempic-zepbound-2026-11-09/": {
    "checked": "2026-11-22T10:14:34Z",
@@ -9437,9 +9480,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/asia-pacific/pakistani-airstrike-afghanistan-kills-12-taliban-government-says-2026-12-23/": {
-   "checked": "2026-12-23T23:10:36Z",
+   "checked": "2026-12-25T13:58:58Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/": {
    "checked": "2026-12-10T23:00:08Z",
@@ -10099,17 +10142,17 @@
    }
   },
   "https://www.sabcnews.com/sabcnews/free-state-govt-saddened-by-bus-crash-that-claimed-five-lives/": {
-   "checked": "2026-12-23T23:10:36Z",
+   "checked": "2026-12-25T13:58:58Z",
    "error": "URLError",
-   "fails": 2,
+   "fails": 3,
    "fallback_checked": "2026-12-23T23:10:36Z",
    "fallback_error": "iframely origin.http.500",
    "fallback_fails": 2
   },
   "https://www.sabcnews.com/sabcnews/ten-of-16-people-killed-in-r36-crash-near-tzaneen-identified/": {
-   "checked": "2026-12-23T23:10:36Z",
+   "checked": "2026-12-25T13:58:58Z",
    "error": "URLError",
-   "fails": 2,
+   "fails": 3,
    "fallback_checked": "2026-12-23T23:10:36Z",
    "fallback_error": "iframely origin.http.500",
    "fallback_fails": 2
@@ -11642,13 +11685,22 @@
    },
    "via": "fallback"
   },
-  "https://yle.fi/a/74-20263893?utm_source=social-media-share&utm_medium=social&utm_campaign=ylefiapp": {
-   "checked": "2026-12-23T13:58:54Z",
+  "https://yle.fi/a/74-20263893": {
+   "checked": "2026-12-25T13:58:58Z",
    "preview": {
-    "description": "The device was tracked by Finnish authorities before it was intercepted by Hornet fighter jets in an area where it posed as little danger to the civilian population as possible.",
-    "image": "https://img.img-cdn.yle.fi/crop_extract,w_1615,h_909,x_122,y_0/crop_fill,w_1200,h_628/f_auto/39-17577756b2bb7159c618/1798027295",
+    "description": "The device is believed to have crossed Finland's eastern border before it was intercepted by Hornet fighter jets near the town of Pihtipudas.",
+    "image": "https://img.img-cdn.yle.fi/crop_extract,w_2607,h_1466,x_0,y_165/crop_fill,w_1200,h_628/f_auto/39-17578286b2bd74e920ab/1798035313",
     "site": "News",
-    "title": "Air Force shoots down probable drone suspected of violating Finnish airspace"
+    "title": "Finland shoots down probable drone suspected of violating Finnish airspace"
+   }
+  },
+  "https://yle.fi/a/74-20264001": {
+   "checked": "2026-12-25T13:58:58Z",
+   "preview": {
+    "description": "While describing the incident as serious and exceptional, the Finnish President emphasised that Finland is not facing any direct military threat.",
+    "image": "https://img.img-cdn.yle.fi/crop_extract,w_5357,h_3013,x_9,y_0/crop_fill,w_1200,h_628/f_auto/39-17579676b2e4cef26cc6/1798196676",
+    "site": "News",
+    "title": "Stubb: Object shot down by Finland \"highly likely\" a Russian cruise missile"
    }
   },
   "https://zero.pl/news/narodowe-swieto-niepodleglosci-obchody-i-marsz-niepodleglosci": {
