@@ -6,23 +6,75 @@
     <description>News items from Wikipedia's Portal:Current events, one item per entry of the daily pages. Text from Wikipedia contributors, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). (history: https://en.wikipedia.org/w/index.php?title=Portal:Current_events&amp;action=history)</description>
     <language>en</language>
     <copyright>Text from Wikipedia contributors, licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 13:58:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:01:47 GMT</lastBuildDate>
     <generator>wikipedia-noticias-rss</generator>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <ttl>60</ttl>
     <atom:link href="https://wikinews.francanobr.com/feeds/en.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Wildfires in 2026: A state of emergency is declared in Christchurch and neighbouring Selwyn District in New Zealand as a bushfire threatens the town of West Melton, burning through 2,300 hectares and destroying homes.</title>
+      <title>2026 Yemen offensives, Houthi–Saudi conflict: A Saudi-led coalition airstrike hits a vessel unloading fuel at a port in the Houthi-controlled territory of Yemen, killing two people and injuring 10.</title>
+      <link>https://wikinews.francanobr.com/articles/2026-12-25-5a350fbab99a/</link>
+      <description>&lt;p&gt;&lt;a href="https://www.newarab.com/news/vessel-struck-yemens-ras-isa-port"&gt;&lt;img src="https://www.newarab.com/sites/default/files/styles/new_arab_overlay_medium_16_9/public/1497985265.jpeg?itok=M-SpLr8C" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: The New Arab&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;A &lt;a href="https://en.wikipedia.org/wiki/Saudi-led_intervention_in_the_Yemeni_civil_war"&gt;Saudi-led coalition&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Airstrike"&gt;airstrike&lt;/a&gt; hits a vessel unloading fuel at a port in the &lt;a href="https://en.wikipedia.org/wiki/Houthi-controlled_territory_of_Yemen"&gt;Houthi-controlled territory of Yemen&lt;/a&gt;, killing two people and injuring 10.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.newarab.com/news/vessel-struck-yemens-ras-isa-port"&gt;The New Arab&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"&gt;Yemeni civil war&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/2026_Yemen_offensives"&gt;2026 Yemen offensives&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"&gt;Houthi–Saudi conflict&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"&gt;Portal:Current events/2026 December 25&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_25&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-25:5a350fbab99a</guid>
+      <pubDate>Fri, 25 Dec 2026 23:01:47 GMT</pubDate>
+      <category>Armed conflicts and attacks</category>
+      <category>2026 Yemen offensives, Houthi–Saudi conflict</category>
+      <media:content url="https://www.newarab.com/sites/default/files/styles/new_arab_overlay_medium_16_9/public/1497985265.jpeg?itok=M-SpLr8C" medium="image" />
+    </item>
+    <item>
+      <title>Sudanese civil war: The Sudanese People's Armed Forces defeats a cross-border attack from Ethiopia by the Rapid Support Forces and claims to have killed and wounded dozens of militants.</title>
+      <link>https://wikinews.francanobr.com/articles/2026-12-25-ee4a15354529/</link>
+      <description>&lt;p&gt;The &lt;a href="https://en.wikipedia.org/wiki/Sudanese_Armed_Forces"&gt;Sudanese People's Armed Forces&lt;/a&gt; defeats a cross-border attack from Ethiopia by the &lt;a href="https://en.wikipedia.org/wiki/Rapid_Support_Forces"&gt;Rapid Support Forces&lt;/a&gt; and claims to have killed and wounded dozens of militants.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.reuters.com/world/africa/sudans-military-says-rsf-crossed-border-ethiopia-fighting-continues-2026-12-25/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)"&gt;Sudanese civil war&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"&gt;Portal:Current events/2026 December 25&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_25&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-25:ee4a15354529</guid>
+      <pubDate>Fri, 25 Dec 2026 23:01:47 GMT</pubDate>
+      <category>Armed conflicts and attacks</category>
+      <category>Sudanese civil war</category>
+    </item>
+    <item>
+      <title>2026 Bangladesh political violence: A local Bangladesh Nationalist Party leader is killed and over 50 others, including MP Sarowar Alamgir, an Upazila Nirbahi Officer, and seven police, are injured in clashes over the reopening of a…</title>
+      <link>https://wikinews.francanobr.com/articles/2026-12-25-d12ee029614a/</link>
+      <description>&lt;p&gt;&lt;a href="https://www.tbsnews.net/bangladesh/bnp-leader-killed-ctg-2-mp-among-over-50-hurt-fatikchhari-mosque-clash-section-144"&gt;&lt;img src="https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/25/fatikchchari_clash.jpg" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: The Business Standard&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;A local &lt;a href="https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party"&gt;Bangladesh Nationalist Party&lt;/a&gt; leader is killed and over 50 others, including &lt;a href="https://en.wikipedia.org/wiki/Member_of_Parliament_(Bangladesh)"&gt;MP&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Sarwar_Alamgir"&gt;Sarowar Alamgir&lt;/a&gt;, an &lt;a href="https://en.wikipedia.org/wiki/Upazila_Nirbahi_Officer"&gt;Upazila Nirbahi Officer&lt;/a&gt;, and seven &lt;a href="https://en.wikipedia.org/wiki/Bangladesh_Police"&gt;police&lt;/a&gt;, are injured in clashes over the reopening of a &lt;a href="https://en.wikipedia.org/wiki/Mosque"&gt;mosque&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Fatikchhari_Upazila"&gt;Fatikchhari Upazila&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Chittagong_District"&gt;Chattogram District&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Bangladesh"&gt;Bangladesh&lt;/a&gt;, leading authorities to impose &lt;a href="https://en.wikipedia.org/wiki/Section_144"&gt;Section 144&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.tbsnews.net/bangladesh/bnp-leader-killed-ctg-2-mp-among-over-50-hurt-fatikchhari-mosque-clash-section-144"&gt;The Business Standard&lt;/a&gt;, &lt;a href="https://www.thedailystar.net/news/crime-justice/news/1-killed-mp-uno-oc-injured-clash-after-mosque-reopening-fatikchhari-section-144-imposed-4369361"&gt;The Daily Star&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"&gt;2026 Bangladesh political violence&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"&gt;Portal:Current events/2026 December 25&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_25&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-25:d12ee029614a</guid>
+      <pubDate>Fri, 25 Dec 2026 23:01:47 GMT</pubDate>
+      <category>Armed conflicts and attacks</category>
+      <category>2026 Bangladesh political violence</category>
+      <media:content url="https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/25/fatikchchari_clash.jpg" medium="image" />
+    </item>
+    <item>
+      <title>2026 Calabar crowd crush: Nineteen people are killed and 12 more injured in a crowd crush in Calabar, Nigeria, amid erroneous information circulated about a rice distribution.</title>
+      <link>https://wikinews.francanobr.com/articles/2026-12-25-aeaec29508ed/</link>
+      <description>&lt;p&gt;Nineteen people are killed and 12 more injured in a &lt;a href="https://en.wikipedia.org/wiki/Crowd_collapses_and_crushes"&gt;crowd crush&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Calabar"&gt;Calabar&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Nigeria"&gt;Nigeria&lt;/a&gt;, amid erroneous information circulated about a rice distribution.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Calabar_crowd_crush"&gt;2026 Calabar crowd crush&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"&gt;Portal:Current events/2026 December 25&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_25&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-25:aeaec29508ed</guid>
+      <pubDate>Fri, 25 Dec 2026 23:01:47 GMT</pubDate>
+      <category>Disasters and accidents</category>
+      <category>2026 Calabar crowd crush</category>
+    </item>
+    <item>
+      <title>2026 Canterbury wildfires: A state of emergency is declared in Christchurch and neighbouring Selwyn District in New Zealand as a bushfire threatens the town of West Melton, burning through 2,300 hectares and destroying homes.</title>
       <link>https://wikinews.francanobr.com/articles/2026-12-25-45467eec0b77/</link>
       <description>&lt;p&gt;&lt;a href="https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/"&gt;&lt;img src="https://tvnz-1-news-prod.cdn.arcpublishing.com/resizer/v2/a-west-melton-house-was-seen-up-in-flames-77M6TPQ2KZH5NJWP26EGL2PRJE.png?auth=7aa327d8b2c29ab662c8626e36723cd7ca2edaf20dce3094db2261aaef897d2d&amp;amp;quality=70&amp;amp;width=600&amp;amp;height=315&amp;amp;focal=784%2C566" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: One News New Zealand&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;A state of emergency is declared in &lt;a href="https://en.wikipedia.org/wiki/Christchurch"&gt;Christchurch&lt;/a&gt; and neighbouring &lt;a href="https://en.wikipedia.org/wiki/Selwyn_District"&gt;Selwyn District&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/New_Zealand"&gt;New Zealand&lt;/a&gt; as a bushfire threatens the town of &lt;a href="https://en.wikipedia.org/wiki/West_Melton,_New_Zealand"&gt;West Melton&lt;/a&gt;, burning through 2,300 hectares and destroying homes.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/"&gt;One News New Zealand&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Wildfires_in_2026"&gt;Wildfires in 2026&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Wildfires_in_2026"&gt;Wildfires in 2026&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/2026_Canterbury_wildfires"&gt;2026 Canterbury wildfires&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"&gt;Portal:Current events/2026 December 25&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_25&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">wikipedia:en:2026-12-25:45467eec0b77</guid>
       <pubDate>Fri, 25 Dec 2026 13:58:58 GMT</pubDate>
       <category>Disasters and accidents</category>
-      <category>Wildfires in 2026</category>
+      <category>2026 Canterbury wildfires</category>
       <media:content url="https://tvnz-1-news-prod.cdn.arcpublishing.com/resizer/v2/a-west-melton-house-was-seen-up-in-flames-77M6TPQ2KZH5NJWP26EGL2PRJE.png?auth=7aa327d8b2c29ab662c8626e36723cd7ca2edaf20dce3094db2261aaef897d2d&amp;quality=70&amp;width=600&amp;height=315&amp;focal=784%2C566" medium="image" />
     </item>
     <item>
@@ -59,7 +111,7 @@
       <description>&lt;p&gt;&lt;a href="https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq"&gt;&lt;img src="https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d712a2169-1798140202.jpg?resize=1920%2C1440" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: Al Jazeera&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;Five people are killed after &lt;a href="https://en.wikipedia.org/wiki/Airstrike"&gt;airstrikes&lt;/a&gt; against two vehicles targeting &lt;a href="https://en.wikipedia.org/wiki/Kata%27ib_Hezbollah"&gt;Kata'ib Hezbollah&lt;/a&gt; militants in &lt;a href="https://en.wikipedia.org/wiki/Jurf_al-Sakhar"&gt;Jurf al-Sakhar&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Iraq"&gt;Iraq&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq"&gt;Al Jazeera&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"&gt;Middle Eastern crisis&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/Iraq_in_the_2026_Iran_war"&gt;Iraq in the 2026 Iran war&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"&gt;Middle Eastern crisis&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/2026_Iran_war"&gt;2026 Iran war&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/Iraq_in_the_2026_Iran_war"&gt;Iraq in the 2026 Iran war&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"&gt;Portal:Current events/2026 December 24&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">wikipedia:en:2026-12-24:1edb338a32f7</guid>
       <pubDate>Thu, 24 Dec 2026 23:02:29 GMT</pubDate>
@@ -82,10 +134,10 @@
       <media:content url="https://static-cdn.toi-media.com/www/uploads/2026/10/AFP__20261026__D4GV6L2__v1__HighRes__YemenSaudiIsranUsIsraelWar.jpg" medium="image" />
     </item>
     <item>
-      <title>Aftermath of the Syrian civil war: At least three people are killed and seven others are injured in a car bombing in Mezzeh, Damascus, Syria.</title>
+      <title>Aftermath of the Syrian civil war: Three people are killed and seven others are injured in a car bombing in Mezzeh, Damascus, Syria.</title>
       <link>https://wikinews.francanobr.com/articles/2026-12-24-2ffe98aad9dc/</link>
       <description>&lt;p&gt;&lt;a href="https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus"&gt;&lt;img src="https://www.aljazeera.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-9.43.46-AM-1798136273.jpeg?resize=1200%2C675" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: Al Jazeera&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;At least three people are killed and seven others are injured in a &lt;a href="https://en.wikipedia.org/wiki/Car_bomb"&gt;car bombing&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Mezzeh"&gt;Mezzeh&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Damascus"&gt;Damascus&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Syria"&gt;Syria&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Three people are killed and seven others are injured in a &lt;a href="https://en.wikipedia.org/wiki/Car_bomb"&gt;car bombing&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Mezzeh"&gt;Mezzeh&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Damascus"&gt;Damascus&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Syria"&gt;Syria&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus"&gt;Al Jazeera&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Aftermath_of_the_Syrian_civil_war"&gt;Aftermath of the Syrian civil war&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"&gt;Portal:Current events/2026 December 24&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
@@ -96,9 +148,9 @@
       <media:content url="https://www.aljazeera.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-24-at-9.43.46-AM-1798136273.jpeg?resize=1200%2C675" medium="image" />
     </item>
     <item>
-      <title>2026 Kinshasa floods: The death toll from significant flooding in recent days across Kinshasa, Democratic Republic of the Congo, rises to 115, with 12 others reported missing.</title>
+      <title>2026 Kinshasa floods: The toll from significant flooding in recent days across Kinshasa, Democratic Republic of the Congo, rises to 115 people killed and 12 others are missing.</title>
       <link>https://wikinews.francanobr.com/articles/2026-12-24-01d493e94303/</link>
-      <description>&lt;p&gt;The death toll from significant flooding in recent days across &lt;a href="https://en.wikipedia.org/wiki/Kinshasa"&gt;Kinshasa&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo"&gt;Democratic Republic of the Congo&lt;/a&gt;, rises to 115, with 12 others reported missing.&lt;/p&gt;
+      <description>&lt;p&gt;The toll from significant flooding in recent days across &lt;a href="https://en.wikipedia.org/wiki/Kinshasa"&gt;Kinshasa&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo"&gt;Democratic Republic of the Congo&lt;/a&gt;, rises to 115 people killed and 12 others are missing.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://english.news.cn/20261225/7b6a9830586d4c10b451ffe880f4228c/c.html"&gt;Xinhua&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Kinshasa_floods"&gt;2026 Kinshasa floods&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"&gt;Portal:Current events/2026 December 24&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
@@ -146,17 +198,17 @@
       <media:content url="https://dam.mediacorp.sg/image/upload/s--ZnVX0-fG--/c_crop,h_1125,w_2000,x_0,y_1/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/10/13/_wal7967.jpg?itok=2d8pN_DU" medium="image" />
     </item>
     <item>
-      <title>2026 Qambar Khel bombing: An unknown suicide bomber blows himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 27 people and injuring several others.</title>
+      <title>2026 Qambar Khel funeral bombing: An unknown suicide bomber blows himself up at a funeral in Qambar Khel, Khyber Pakhtunkhwa, Pakistan, killing 27 people and injuring several others.</title>
       <link>https://wikinews.francanobr.com/articles/2026-12-24-23b2186776c9/</link>
       <description>&lt;p&gt;&lt;a href="https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"&gt;&lt;img src="https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-24T100235Z_961723887_RC29EPAEJ8P1_RTRMADP_3_PAKISTAN-ATTACK-1798108962.jpg?resize=1920%2C1440" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: Al Jazeera&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;An unknown &lt;a href="https://en.wikipedia.org/wiki/Suicide_attack"&gt;suicide bomber&lt;/a&gt; blows himself up at a funeral in Qambar Khel, &lt;a href="https://en.wikipedia.org/wiki/Khyber_Pakhtunkhwa"&gt;Khyber Pakhtunkhwa&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Pakistan"&gt;Pakistan&lt;/a&gt;, killing 27 people and injuring several others.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"&gt;Al Jazeera&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Insurgency_in_Khyber_Pakhtunkhwa"&gt;Insurgency in Khyber Pakhtunkhwa&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/2026_Qambar_Khel_bombing"&gt;2026 Qambar Khel bombing&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Insurgency_in_Khyber_Pakhtunkhwa"&gt;Insurgency in Khyber Pakhtunkhwa&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/2026_Qambar_Khel_funeral_bombing"&gt;2026 Qambar Khel funeral bombing&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"&gt;Portal:Current events/2026 December 24&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">wikipedia:en:2026-12-24:23b2186776c9</guid>
       <pubDate>Thu, 24 Dec 2026 14:01:52 GMT</pubDate>
       <category>Armed conflicts and attacks</category>
-      <category>2026 Qambar Khel bombing</category>
+      <category>2026 Qambar Khel funeral bombing</category>
       <media:content url="https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-24T100235Z_961723887_RC29EPAEJ8P1_RTRMADP_3_PAKISTAN-ATTACK-1798108962.jpg?resize=1920%2C1440" medium="image" />
     </item>
     <item>
@@ -186,10 +238,24 @@
       <media:content url="https://www.afp.com/sites/default/files/afp-stories/ca39f9119b2145b0b4bd838053245c3d-0-hi.jpg" medium="image" />
     </item>
     <item>
-      <title>The death toll from a landslide two days ago in San Gaban District, Peru, increases to 64 people.</title>
+      <title>2026 Bangladesh political violence: Over 100 people, including at least 17 police officers, are injured during clashes between Awami League and Bangladesh Nationalist Party supporters, and police in Barguna, Bangladesh, during which…</title>
+      <link>https://wikinews.francanobr.com/articles/2026-12-24-b7f3ab557566/</link>
+      <description>&lt;p&gt;&lt;a href="https://www.thedailystar.net/news/crime-justice/news/awami-league-activists-clash-bnp-police-barguna-bnp-office-set-fire-4368631"&gt;&lt;img src="https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/VID-20261224-WA0090%281%29.jpg" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: The Daily Star&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;Over 100 people, including at least 17 &lt;a href="https://en.wikipedia.org/wiki/Bangladesh_Police"&gt;police&lt;/a&gt; officers, are injured during clashes between &lt;a href="https://en.wikipedia.org/wiki/Awami_League"&gt;Awami League&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party"&gt;Bangladesh Nationalist Party&lt;/a&gt; supporters, and police in &lt;a href="https://en.wikipedia.org/wiki/Barguna_Sadar_Upazila"&gt;Barguna&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Bangladesh"&gt;Bangladesh&lt;/a&gt;, during which over 100 &lt;a href="https://en.wikipedia.org/wiki/Improvised_explosive_device"&gt;crude bombs&lt;/a&gt; are detonated and a district BNP office is &lt;a href="https://en.wikipedia.org/wiki/Arson"&gt;set on fire&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Sources: &lt;a href="https://www.newagebd.net/post/law-order/328395/17-cops-among-over-100-hurt-as-al-police-bnp-clash-in-barguna"&gt;New Age&lt;/a&gt;, &lt;a href="https://www.thedailystar.net/news/crime-justice/news/awami-league-activists-clash-bnp-police-barguna-bnp-office-set-fire-4368631"&gt;The Daily Star&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"&gt;2026 Bangladesh political violence&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"&gt;Portal:Current events/2026 December 24&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
+      <guid isPermaLink="false">wikipedia:en:2026-12-24:b7f3ab557566</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Armed conflicts and attacks</category>
+      <category>2026 Bangladesh political violence</category>
+      <media:content url="https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/VID-20261224-WA0090%281%29.jpg" medium="image" />
+    </item>
+    <item>
+      <title>The death toll from a landslide two days ago in San Gaban District, Puno, Peru, increases to 64 people.</title>
       <link>https://wikinews.francanobr.com/articles/2026-12-24-77b743cdc6de/</link>
       <description>&lt;p&gt;&lt;a href="https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue"&gt;&lt;img src="https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2e0b82-1798179714.jpg?resize=1920%2C1440" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: Al Jazeera&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;The death toll from a &lt;a href="https://en.wikipedia.org/wiki/Landslide"&gt;landslide&lt;/a&gt; two days ago in &lt;a href="https://en.wikipedia.org/wiki/San_Gaban_District"&gt;San Gaban District&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Peru"&gt;Peru&lt;/a&gt;, increases to 64 people.&lt;/p&gt;
+&lt;p&gt;The death toll from a &lt;a href="https://en.wikipedia.org/wiki/Landslide"&gt;landslide&lt;/a&gt; two days ago in &lt;a href="https://en.wikipedia.org/wiki/San_Gaban_District"&gt;San Gaban District&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Department_of_Puno"&gt;Puno&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Peru"&gt;Peru&lt;/a&gt;, increases to 64 people.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue"&gt;Al Jazeera&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"&gt;Portal:Current events/2026 December 24&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">wikipedia:en:2026-12-24:77b743cdc6de</guid>
@@ -198,9 +264,9 @@
       <media:content url="https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2e0b82-1798179714.jpg?resize=1920%2C1440" medium="image" />
     </item>
     <item>
-      <title>Nine illegal miners are found shot and killed Johannesburg, South Africa, with reports of a shootout with police.</title>
+      <title>Nine illegal miners are found shot and killed in Johannesburg, South Africa, with reports of a shootout with police.</title>
       <link>https://wikinews.francanobr.com/articles/2026-12-24-4b5db42c07ba/</link>
-      <description>&lt;p&gt;Nine &lt;a href="https://en.wikipedia.org/wiki/Illegal_mining"&gt;illegal miners&lt;/a&gt; are found shot and killed &lt;a href="https://en.wikipedia.org/wiki/Johannesburg"&gt;Johannesburg&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/South_Africa"&gt;South Africa&lt;/a&gt;, with reports of a &lt;a href="https://en.wikipedia.org/wiki/Shootout"&gt;shootout&lt;/a&gt; with police.&lt;/p&gt;
+      <description>&lt;p&gt;Nine &lt;a href="https://en.wikipedia.org/wiki/Illegal_mining"&gt;illegal miners&lt;/a&gt; are found shot and killed in &lt;a href="https://en.wikipedia.org/wiki/Johannesburg"&gt;Johannesburg&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/South_Africa"&gt;South Africa&lt;/a&gt;, with reports of a &lt;a href="https://en.wikipedia.org/wiki/Shootout"&gt;shootout&lt;/a&gt; with police.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://apnews.com/article/south-africa-shooting-illegal-mining-police-5dd6d081df64953a8c7dd7f1cd19139e"&gt;AP&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"&gt;Portal:Current events/2026 December 24&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">wikipedia:en:2026-12-24:4b5db42c07ba</guid>
@@ -415,17 +481,17 @@
       <media:content url="https://www.afp.com/sites/default/files/afp-stories/964e7cc5bb322ac4e9d69b65293e6f25-0-hi.jpg" medium="image" />
     </item>
     <item>
-      <title>2026 BKE-CTE bus crash: A vehicle ramming attack involving a runaway bus damages at least 45 vehicles across the Central and Bukit Timah Expressways in Singapore, causing 21 injuries.</title>
+      <title>2026 BKE-CTE bus attack: A vehicle ramming attack involving a runaway bus damages at least 45 vehicles across the Central and Bukit Timah Expressways in Singapore, causing 21 injuries.</title>
       <link>https://wikinews.francanobr.com/articles/2026-12-23-d19bf2d7b994/</link>
       <description>&lt;p&gt;&lt;a href="https://www.straitstimes.com/singapore/driver-of-bus-involved-in-multiple-accidents-secured-by-police-on-bke-no-evidence-of-terror-act"&gt;&lt;img src="https://cassette.sphdigital.com.sg/image/straitstimes/2ce8128acdf94a8ff037b239d14cb188739cca366d5048df028314f6c48627b2?t=og" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: The Straits Times&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;A &lt;a href="https://en.wikipedia.org/wiki/Vehicle-ramming_attack"&gt;vehicle ramming attack&lt;/a&gt; involving a runaway bus damages at least 45 vehicles across the &lt;a href="https://en.wikipedia.org/wiki/Central_Expressway,_Singapore"&gt;Central&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Bukit_Timah_Expressway"&gt;Bukit Timah Expressways&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Singapore"&gt;Singapore&lt;/a&gt;, causing 21 injuries. The bus driver involved in the crash was fatally shot by the &lt;a href="https://en.wikipedia.org/wiki/Singapore_Police_Force"&gt;police&lt;/a&gt; around two hours later.&lt;/p&gt;
 &lt;p&gt;Sources: &lt;a href="https://www.straitstimes.com/singapore/driver-of-bus-involved-in-multiple-accidents-secured-by-police-on-bke-no-evidence-of-terror-act"&gt;The Straits Times&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_BKE-CTE_bus_crash"&gt;2026 BKE-CTE bus crash&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_BKE-CTE_bus_attack"&gt;2026 BKE-CTE bus attack&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"&gt;Portal:Current events/2026 December 23&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_23&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
       <guid isPermaLink="false">wikipedia:en:2026-12-23:d19bf2d7b994</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Disasters and accidents</category>
-      <category>2026 BKE-CTE bus crash</category>
+      <category>2026 BKE-CTE bus attack</category>
       <media:content url="https://cassette.sphdigital.com.sg/image/straitstimes/2ce8128acdf94a8ff037b239d14cb188739cca366d5048df028314f6c48627b2?t=og" medium="image" />
     </item>
     <item>
@@ -593,78 +659,6 @@
       <category>Politics and elections</category>
       <category>2026 Israeli legislative election, Protests against Gadi Eisenkot</category>
       <media:content url="https://d.ibtimes.co.uk/en/full/1852082/gadi-eisenkot.png" medium="image" />
-    </item>
-    <item>
-      <title>Impact of the COVID-19 pandemic on cinema: Rentrak reports that the North American box office will surpass $10 billion revenue mark for the first time since 2019, a year before the COVID-19 pandemic.</title>
-      <link>https://wikinews.francanobr.com/articles/2026-12-22-48eefd71b12f/</link>
-      <description>&lt;p&gt;&lt;a href="https://www.axios.com/2026/12/22/hollywood-domestic-box-office-10-billion"&gt;&lt;img src="https://images.axios.com/Bbu-ksgo2e7btyRZKxKJKObY5Gs=/0x0:1600x900/1366x768/2026/12/23/1798048791371.png" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: Axios&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Rentrak"&gt;Rentrak&lt;/a&gt; reports that the &lt;a href="https://en.wikipedia.org/wiki/List_of_highest-grossing_films_in_the_United_States_and_Canada"&gt;North American box office&lt;/a&gt; will surpass $10 billion revenue mark for the first time since 2019, a year before the &lt;a href="https://en.wikipedia.org/wiki/COVID-19_pandemic"&gt;COVID-19 pandemic&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.axios.com/2026/12/22/hollywood-domestic-box-office-10-billion"&gt;Axios&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Impact_of_the_COVID-19_pandemic_on_cinema"&gt;Impact of the COVID-19 pandemic on cinema&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"&gt;Portal:Current events/2026 December 22&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_22&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-12-22:48eefd71b12f</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Arts and culture</category>
-      <category>Impact of the COVID-19 pandemic on cinema</category>
-      <media:content url="https://images.axios.com/Bbu-ksgo2e7btyRZKxKJKObY5Gs=/0x0:1600x900/1366x768/2026/12/23/1798048791371.png" medium="image" />
-    </item>
-    <item>
-      <title>Houthi–Saudi conflict: At least 17 people are killed and 30 are wounded by an attack in the Bani Al Harith district of Sanaa, in the Houthi-controlled territory of Yemen.</title>
-      <link>https://wikinews.francanobr.com/articles/2026-12-22-15ff77b92ec7/</link>
-      <description>&lt;p&gt;At least 17 people are killed and 30 are wounded by an attack in the &lt;a href="https://en.wikipedia.org/wiki/Bani_Al_Harith_district"&gt;Bani Al Harith district&lt;/a&gt; of &lt;a href="https://en.wikipedia.org/wiki/Sanaa"&gt;Sanaa&lt;/a&gt;, in the &lt;a href="https://en.wikipedia.org/wiki/Houthi-controlled_territory_of_Yemen"&gt;Houthi-controlled territory of Yemen&lt;/a&gt;. The &lt;a href="https://en.wikipedia.org/wiki/Houthis"&gt;Houthis&lt;/a&gt; accuse &lt;a href="https://en.wikipedia.org/wiki/Saudi_Arabia"&gt;Saudi Arabia&lt;/a&gt; of the attack; &lt;a href="https://en.wikipedia.org/wiki/Yemen"&gt;Yemen&lt;/a&gt;'s &lt;a href="https://en.wikipedia.org/wiki/Presidential_Leadership_Council"&gt;internationally-recognized government&lt;/a&gt; accuses the Houthis.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.reuters.com/world/middle-east/attack-sanaa-kills-17-houthis-saudi-backed-yemeni-government-trade-blame-2026-12-22/"&gt;Reuters&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"&gt;Middle Eastern crisis&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"&gt;Yemeni civil war&lt;/a&gt; › &lt;a href="https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"&gt;Houthi–Saudi conflict&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"&gt;Portal:Current events/2026 December 22&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_22&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-12-22:15ff77b92ec7</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Armed conflicts and attacks</category>
-      <category>Houthi–Saudi conflict</category>
-    </item>
-    <item>
-      <title>2026 Bangladesh political violence: At least six people are injured and multiple shops, houses, and a clinic are set on fire during clashes between Awami League and Bangladesh Nationalist Party supporters in Uzirpur Upazila, Barishal… / Protesters hurl petrol bombs at the residences of food minister Afroza Khanam Rita in Harirampur Upazila, Manikganj District, and former interim government adviser Rizwana Hasan in Dhaka. / Two people are killed and at least 30 others are injured in clashes between Bangladesh Nationalist Party and Awami League supporters in Gopalganj Sadar Upazila, Gopalganj District, Bangladesh.</title>
-      <link>https://wikinews.francanobr.com/articles/2026-12-22-c2d50c4c9739/</link>
-      <description>&lt;p&gt;&lt;a href="https://www.thedailystar.net/news/news/crowd-gopalganjs-kotalipara-attacks-shops-barishals-uzirpur-4367296"&gt;&lt;img src="https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Uzirpur%20attack.jpeg" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: The Daily Star&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;At least six people are injured and multiple shops, houses, and a clinic are &lt;a href="https://en.wikipedia.org/wiki/Arson"&gt;set on fire&lt;/a&gt; during clashes between &lt;a href="https://en.wikipedia.org/wiki/Awami_League"&gt;Awami League&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party"&gt;Bangladesh Nationalist Party&lt;/a&gt; supporters in &lt;a href="https://en.wikipedia.org/wiki/Wazirpur_Upazila"&gt;Uzirpur Upazila&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Barishal_District"&gt;Barishal District&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Bangladesh"&gt;Bangladesh&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.thedailystar.net/news/news/crowd-gopalganjs-kotalipara-attacks-shops-barishals-uzirpur-4367296"&gt;The Daily Star&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Protesters hurl &lt;a href="https://en.wikipedia.org/wiki/Molotov_cocktail"&gt;petrol bombs&lt;/a&gt; at the residences of &lt;a href="https://en.wikipedia.org/wiki/Ministry_of_Food_(Bangladesh)"&gt;food minister&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Afroza_Khanam_Rita"&gt;Afroza Khanam Rita&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Harirampur_Upazila"&gt;Harirampur Upazila&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Manikganj_District"&gt;Manikganj District&lt;/a&gt;, and former &lt;a href="https://en.wikipedia.org/wiki/Adviser_(Bangladesh)"&gt;interim government adviser&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/Rizwana_Hasan"&gt;Rizwana Hasan&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Dhaka"&gt;Dhaka&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.tbsnews.net/bangladesh/petrol-bombs-hurled-food-ministers-ancestral-home-manikganj-1639931"&gt;The Business Standard&lt;/a&gt;, &lt;a href="https://www.thedailystar.net/news/crime-justice/news/petrol-bomb-hurled-rizwana-hasans-residence-4366776"&gt;The Daily Star&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Two people are killed and at least 30 others are injured in clashes between &lt;a href="https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party"&gt;Bangladesh Nationalist Party&lt;/a&gt; and &lt;a href="https://en.wikipedia.org/wiki/Awami_League"&gt;Awami League&lt;/a&gt; supporters in &lt;a href="https://en.wikipedia.org/wiki/Gopalganj_Sadar_Upazila"&gt;Gopalganj Sadar Upazila&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Gopalganj_District,_Bangladesh"&gt;Gopalganj District&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Bangladesh"&gt;Bangladesh&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.thedailystar.net/news/crime-justice/news/2-killed-30-injured-gopalganj-factional-clash-4366961"&gt;The Daily Star&lt;/a&gt;, &lt;a href="https://bangla.dhakatribune.com/bangladesh/115381/"&gt;Dhaka Tribune in Bengali&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"&gt;2026 Bangladesh political violence&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"&gt;Portal:Current events/2026 December 22&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_22&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-12-22:c2d50c4c9739</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Armed conflicts and attacks</category>
-      <category>2026 Bangladesh political violence</category>
-      <media:content url="https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/Uzirpur%20attack.jpeg" medium="image" />
-    </item>
-    <item>
-      <title>Boko Haram insurgency: Fourteen insurgents are killed in an airstrike in Adamawa State, Nigeria conducted by state forces as part of the Hadin Kai counterterrorism operation.</title>
-      <link>https://wikinews.francanobr.com/articles/2026-12-22-67ce2f4cc1de/</link>
-      <description>&lt;p&gt;&lt;a href="https://punchng.com/troops-repel-terrorist-attack-kill-14-in-adamawa/"&gt;&lt;img src="https://cdn.punchng.com/wp-content/uploads/2026/12/22220613/Troops_1797973573-747x630.webp" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: PunchNG&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;Fourteen insurgents are killed in an &lt;a href="https://en.wikipedia.org/wiki/Airstrike"&gt;airstrike&lt;/a&gt; in &lt;a href="https://en.wikipedia.org/wiki/Adamawa_State"&gt;Adamawa State&lt;/a&gt;, &lt;a href="https://en.wikipedia.org/wiki/Nigeria"&gt;Nigeria&lt;/a&gt; conducted by state forces as part of the Hadin Kai counterterrorism operation.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://punchng.com/troops-repel-terrorist-attack-kill-14-in-adamawa/"&gt;PunchNG&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Boko_Haram_insurgency"&gt;Boko Haram insurgency&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"&gt;Portal:Current events/2026 December 22&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_22&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-12-22:67ce2f4cc1de</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Armed conflicts and attacks</category>
-      <category>Boko Haram insurgency</category>
-      <media:content url="https://cdn.punchng.com/wp-content/uploads/2026/12/22220613/Troops_1797973573-747x630.webp" medium="image" />
-    </item>
-    <item>
-      <title>Ethnic violence in South Sudan: Around 20 people are killed in clashes in South Sudan's Warrap state.</title>
-      <link>https://wikinews.francanobr.com/articles/2026-12-22-e3abd9f96c94/</link>
-      <description>&lt;p&gt;&lt;a href="https://www.newarab.com/news/south-sudan-clashes-kill-least-20-warrap-state"&gt;&lt;img src="https://www.newarab.com/sites/default/files/styles/new_arab_overlay_medium_16_9/public/2245776427.jpeg?itok=0ttXJEaL" alt=""&gt;&lt;/a&gt;&lt;br&gt;&lt;small&gt;Image: The New Arab&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;Around 20 people are killed in clashes in &lt;a href="https://en.wikipedia.org/wiki/South_Sudan"&gt;South Sudan&lt;/a&gt;'s &lt;a href="https://en.wikipedia.org/wiki/Warrap_(state)"&gt;Warrap&lt;/a&gt; &lt;a href="https://en.wikipedia.org/wiki/States_of_South_Sudan"&gt;state&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Sources: &lt;a href="https://www.newarab.com/news/south-sudan-clashes-kill-least-20-warrap-state"&gt;The New Arab&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Topics: &lt;a href="https://en.wikipedia.org/wiki/Ethnic_violence_in_South_Sudan"&gt;Ethnic violence in South Sudan&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;From Wikipedia's &lt;a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"&gt;Portal:Current events/2026 December 22&lt;/a&gt; (&lt;a href="https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_22&amp;amp;action=history"&gt;history&lt;/a&gt;). Text licensed under &lt;a href="https://creativecommons.org/licenses/by-sa/4.0/"&gt;CC BY-SA 4.0&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">wikipedia:en:2026-12-22:e3abd9f96c94</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Armed conflicts and attacks</category>
-      <category>Ethnic violence in South Sudan</category>
-      <media:content url="https://www.newarab.com/sites/default/files/styles/new_arab_overlay_medium_16_9/public/2245776427.jpeg?itok=0ttXJEaL" medium="image" />
     </item>
   </channel>
 </rss>
