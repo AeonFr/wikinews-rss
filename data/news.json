@@ -7,16 +7,444 @@
  "stories": [
   {
    "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-26-bdf0567777db",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Seven people are killed and 60 others are injured in a <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthi</a> <a href=\"https://en.wikipedia.org/wiki/Drone_warfare\">drone strike</a> on a school in <a href=\"https://en.wikipedia.org/wiki/Taiz\">Taiz</a>, <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a>.",
+     "id": "2026-12-26-f292558e9dc4",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_26&action=history",
+      "title": "Portal:Current events/2026 December 26",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Yemeni civil war",
+       "links": [
+        {
+         "label": "Yemeni civil war",
+         "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+      },
+      {
+       "label": "2026 Yemen offensives, Houthi–Saudi conflict",
+       "links": [
+        {
+         "label": "2026 Yemen offensives",
+         "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+        },
+        {
+         "label": "Houthi–Saudi conflict",
+         "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+      }
+     ]
+    },
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Debris from an intercepted <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthi</a> missile killed two women, an <a href=\"https://en.wikipedia.org/wiki/Egypt\">Egyptian</a> and a <a href=\"https://en.wikipedia.org/wiki/Syria\">Syrian</a>, and injures 24 other people in <a href=\"https://en.wikipedia.org/wiki/Riyadh\">Riyadh</a>, <a href=\"https://en.wikipedia.org/wiki/Saudi_Arabia\">Saudi Arabia</a>.",
+     "id": "2026-12-26-bdf0567777db",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_26&action=history",
+      "title": "Portal:Current events/2026 December 26",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Yemeni civil war",
+       "links": [
+        {
+         "label": "Yemeni civil war",
+         "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+      },
+      {
+       "label": "2026 Yemen offensives, Houthi–Saudi conflict",
+       "links": [
+        {
+         "label": "2026 Yemen offensives",
+         "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+        },
+        {
+         "label": "Houthi–Saudi conflict",
+         "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-26-bdf0567777db",
+   "image": {
+    "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+    "source": "The Guardian",
+    "url": "https://i.guim.co.uk/img/media/9891ce70e9f80f65074ded66062c735a7f2fd3b8/331_0_3308_2647/master/3308.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=64d1413eb16aa101d2fcb957a9b024ce"
+   },
+   "more_articles": [
+    {
+     "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
+     "location": "Yemen and Saudi Arabia",
+     "title": "Yemeni civil war (2014–present)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+    },
+    {
+     "extract": "On 3 September 2026, the Iran-backed Houthis (officially known as Ansar Allah) launched an offensive against the Saudi-backed Presidential Leadership Council (PLC), the internationally recognized government of Yemen, amid the ongoing Yemeni civil war. Clashes began in Taiz Governorate, prompting a PLC counter-offensive against the Houthis in the Al-Jawf and Al-Bayda governorates.",
+     "location": "Al-Bayda, Al-Hudaydah, Al-Jawf, Dhale, Marib, Taiz, and Lahej Governorates, Yemen",
+     "title": "2026 Yemen offensives",
+     "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+    },
+    {
+     "extract": "The Houthi–Saudi conflict is an ongoing armed conflict involving the Armed Forces of Saudi Arabia and Houthi forces in Yemen and along the Saudi–Yemeni border, including parts of Asir, Jazan, and Najran in Saudi Arabia and Saada, Al-Jawf, and Hajjah in Yemen. The conflict began following the Saudi-led intervention in Yemen in 2015.",
+     "location": "Yemen and Saudi Arabia",
+     "title": "Houthi–Saudi conflict",
+     "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+    }
+   ],
+   "pub_date": "2026-12-26T21:59:15Z",
+   "title": "2026 Yemen offensives, Houthi–Saudi conflict: Seven people are killed and 60 others are injured in a Houthi drone strike on a school in Taiz, Yemen. / Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and injures 24 other people in Riyadh, Saudi Arabia."
+  },
+  {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-26-bdf0567777db",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Israeli_Air_Force\">Israeli Air Force</a> carries out a strike in <a href=\"https://en.wikipedia.org/wiki/Beirut\">Beirut</a>, <a href=\"https://en.wikipedia.org/wiki/Lebanon\">Lebanon</a>, killing a prominent <a href=\"https://en.wikipedia.org/wiki/Hezbollah\">Hezbollah</a> figure.",
+     "id": "2026-12-26-8de1c4bd78bb",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_26&action=history",
+      "title": "Portal:Current events/2026 December 26",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "2026 Lebanon war",
+       "links": [
+        {
+         "label": "2026 Lebanon war",
+         "url": "https://en.wikipedia.org/wiki/2026_Lebanon_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Lebanon_war"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-26-8de1c4bd78bb",
+   "image": {
+    "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+    "source": "The Guardian",
+    "url": "https://i.guim.co.uk/img/media/9891ce70e9f80f65074ded66062c735a7f2fd3b8/331_0_3308_2647/master/3308.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=64d1413eb16aa101d2fcb957a9b024ce"
+   },
+   "more_articles": [
+    {
+     "extract": "Since 2 March 2026, there has been an ongoing war in Lebanon between Israel and the militant group Hezbollah, with Israel invading parts of Lebanon. It is a resumption of major fighting in the Hezbollah–Israel conflict, and part of the wider conflict in the Middle East.",
+     "location": "Lebanon and Israel",
+     "title": "2026 Lebanon war",
+     "url": "https://en.wikipedia.org/wiki/2026_Lebanon_war"
+    }
+   ],
+   "pub_date": "2026-12-26T21:59:15Z",
+   "title": "2026 Lebanon war: The Israeli Air Force carries out a strike in Beirut, Lebanon, killing a prominent Hezbollah figure."
+  },
+  {
+   "article": {
+    "extract": "On 26 December 2026, a crowd crush occurred in Bauchi State, Nigeria during a Boxing Day ceremony. At the charity event held at the Government House, thousands of attendees rushed forward and broke through the gate causing many to be trampled.",
+    "location": "Bauchi State, Nigeria",
+    "title": "2026 Bauchi crowd crush",
+    "url": "https://en.wikipedia.org/wiki/2026_Bauchi_crowd_crush"
+   },
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-26-5c08c9afe3d6",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "At least 21 people are killed and multiple others are injured in a <a href=\"https://en.wikipedia.org/wiki/Crowd_collapses_and_crushes\">crowd crush</a> in <a href=\"https://en.wikipedia.org/wiki/Bauchi_State\">Bauchi State</a>, <a href=\"https://en.wikipedia.org/wiki/Nigeria\">Nigeria</a>, amid <a href=\"https://en.wikipedia.org/wiki/Food_distribution\">food distribution</a>. It is the second such event in the country in two days.",
+     "id": "2026-12-26-5c08c9afe3d6",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_26&action=history",
+      "title": "Portal:Current events/2026 December 26",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Bauchi crowd crush",
+       "links": [
+        {
+         "label": "2026 Bauchi crowd crush",
+         "url": "https://en.wikipedia.org/wiki/2026_Bauchi_crowd_crush"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Bauchi_crowd_crush"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-26-5c08c9afe3d6",
+   "more_articles": [],
+   "pub_date": "2026-12-26T21:59:15Z",
+   "title": "2026 Bauchi crowd crush: At least 21 people are killed and multiple others are injured in a crowd crush in Bauchi State, Nigeria, amid food distribution."
+  },
+  {
+   "article": {
+    "extract": "The 2026–2027 El Niño is an ongoing El Niño event, with its onset declared on 2 June 2026 by the World Meteorological Organization (WMO). It is the strongest El Niño on record, with it being classified as a \"very strong El Niño\", also known as a Super El Niño.",
+    "title": "2026–2027 El Niño event",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event"
+   },
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-26-20337f51eeec",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Paraguay\">Paraguayan</a> <a href=\"https://en.wikipedia.org/wiki/Government_of_Paraguay\">government</a> announces the voluntary evacuation of all 7,500 residents of <a href=\"https://en.wikipedia.org/wiki/Alberdi,_Paraguay\">Alberdi</a>, <a href=\"https://en.wikipedia.org/wiki/%C3%91eembuc%C3%BA_Department\">Ñeembucú Department</a>, as rising <a href=\"https://en.wikipedia.org/wiki/Paraguay_River\">Paraguay River</a> levels, caused by rainfall associated with <a href=\"https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation\">El Niño</a>, threaten to flood the town's only road connection.",
+     "id": "2026-12-26-20337f51eeec",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_26&action=history",
+      "title": "Portal:Current events/2026 December 26",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     "sources": [
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/paraguay-evacuates-town-7500-amid-floods-linked-el-nino"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026–2027 El Niño event",
+       "links": [
+        {
+         "label": "2026–2027 El Niño event",
+         "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-26-20337f51eeec",
+   "image": {
+    "link": "https://www.afp.com/en/paraguay-evacuates-town-7500-amid-floods-linked-el-nino",
+    "source": "AFP",
+    "url": "https://www.afp.com/sites/default/files/afp-stories/c161ec900999bdd8e87fc6888cd049ba-0-hi.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-26T21:59:15Z",
+   "title": "2026–2027 El Niño event: The Paraguayan government announces the voluntary evacuation of all 7,500 residents of Alberdi, Ñeembucú Department, as rising Paraguay River levels, caused by rainfall associated with El Niño…"
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-26-81f898198b35",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "Seven people are killed in an <a href=\"https://en.wikipedia.org/wiki/Avalanche\">avalanche</a> and by a falling boulder in <a href=\"https://en.wikipedia.org/wiki/Kashmir\">Kashmir</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>.",
+     "id": "2026-12-26-81f898198b35",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_26&action=history",
+      "title": "Portal:Current events/2026 December 26",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     "sources": [
+      {
+       "name": "The Standard",
+       "url": "https://www.thestandard.com.hk/world/article/352379/Avalanche-falling-boulder-kill-7-in-Indian-Kashmir-after-heavy-snowfall"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-26-81f898198b35",
+   "image": {
+    "link": "https://www.thestandard.com.hk/world/article/352379/Avalanche-falling-boulder-kill-7-in-Indian-Kashmir-after-heavy-snowfall",
+    "source": "The Standard",
+    "url": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/d82fe92d9a943477d959ba790069ea69/2026-12/st_3652166_hero.jpeg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-26T21:59:15Z",
+   "title": "Seven people are killed in an avalanche and by a falling boulder in Kashmir, India."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-26-f1465488dcff",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "Two people are rescued and others are reported missing when an iron bridge over the <a href=\"https://en.wikipedia.org/wiki/Neelum_River\">Neelum River</a> collapses in <a href=\"https://en.wikipedia.org/wiki/Neelum_District\">Neelum District</a>, <a href=\"https://en.wikipedia.org/wiki/Azad_Kashmir\">Azad Kashmir</a>, <a href=\"https://en.wikipedia.org/wiki/Pakistan\">Pakistan</a>.",
+     "id": "2026-12-26-f1465488dcff",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_26&action=history",
+      "title": "Portal:Current events/2026 December 26",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     "sources": [
+      {
+       "name": "UrduPoint",
+       "url": "https://www.urdupoint.com/en/pakistan/sharda-bridge-collapse-neelum-river-2320896.html"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-26-f1465488dcff",
+   "image": {
+    "link": "https://www.urdupoint.com/en/pakistan/sharda-bridge-collapse-neelum-river-2320896.html",
+    "source": "UrduPoint",
+    "url": "https://photo-cdn.urdupoint.com/media-up/2026/_1/1200x675/sharda-bridge-collapse-1798309604.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-26T21:59:15Z",
+   "title": "Two people are rescued and others are reported missing when an iron bridge over the Neelum River collapses in Neelum District, Azad Kashmir, Pakistan."
+  },
+  {
+   "article": {
+    "extract": "On December 26, 2026, a mass stabbing occurred in St. Petersburg, Florida, United States.",
+    "location": "St. Petersburg, Florida, US",
+    "title": "2026 St. Petersburg, Florida, stabbing",
+    "url": "https://en.wikipedia.org/wiki/2026_St._Petersburg,_Florida,_stabbing"
+   },
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-26-49199d7f0d12",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "Four people, three children and a woman, are killed in a stabbing attack at an apartment in <a href=\"https://en.wikipedia.org/wiki/St._Petersburg,_Florida\">St. Petersburg, Florida</a>, United States.",
+     "id": "2026-12-26-49199d7f0d12",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_26&action=history",
+      "title": "Portal:Current events/2026 December 26",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/us/three-children-one-adult-killed-florida-mass-stabbing-2026-12-26/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 St. Petersburg, Florida, stabbing",
+       "links": [
+        {
+         "label": "2026 St. Petersburg, Florida, stabbing",
+         "url": "https://en.wikipedia.org/wiki/2026_St._Petersburg,_Florida,_stabbing"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_St._Petersburg,_Florida,_stabbing"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-26-49199d7f0d12",
+   "more_articles": [],
+   "pub_date": "2026-12-26T21:59:15Z",
+   "title": "2026 St. Petersburg, Florida, stabbing: Four people, three children and a woman, are killed in a stabbing attack at an apartment in St. Petersburg, Florida, United States."
+  },
+  {
+   "article": {
     "extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in November 2026 between supporters of the banned Awami League (AL) and the ruling Bangladesh Nationalist Party (BNP), Bangladesh Jamaat-e-Islami and the National Citizen Party (NCP). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
     "location": "Bangladesh",
     "title": "2026 Bangladesh political violence",
     "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
    },
-   "categories": [],
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
    "group": "2026-12-26-f063a66730ad",
    "headlines": [
     {
-     "category": null,
+     "category": "Armed conflicts and attacks",
      "html": "Seven <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party\">Bangladesh Nationalist Party</a> members are injured when masked assailants on <a href=\"https://en.wikipedia.org/wiki/Motorboat\">speedboats</a> attack their <a href=\"https://en.wikipedia.org/wiki/Fishing_trawler\">trawler</a> on the <a href=\"https://en.wikipedia.org/wiki/Padma_River\">Padma River</a> in <a href=\"https://en.wikipedia.org/wiki/Harirampur_Upazila\">Harirampur Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Manikganj_District\">Manikganj District</a>.",
      "id": "2026-12-26-c45d1f60d388",
      "page": {
@@ -44,7 +472,7 @@
      ]
     },
     {
-     "category": null,
+     "category": "Armed conflicts and attacks",
      "html": "At least four <a href=\"https://en.wikipedia.org/wiki/Border_Guard_Bangladesh\">Border Guard Bangladesh</a> personnel and an <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Ansar\">Ansar</a> member are injured, and three BGB vehicles are <a href=\"https://en.wikipedia.org/wiki/Arson\">burned</a>, during clashes with <a href=\"https://en.wikipedia.org/wiki/Awami_League\">Awami League</a> supporters enforcing a blockade in <a href=\"https://en.wikipedia.org/wiki/Bhanga_Upazila\">Bhanga Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Faridpur_District\">Faridpur District</a>.",
      "id": "2026-12-26-f063a66730ad",
      "page": {
@@ -70,6 +498,34 @@
        "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
       }
      ]
+    },
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Around 15,000 <a href=\"https://en.wikipedia.org/wiki/Awami_League\">Awami League</a> supporters stage <a href=\"https://en.wikipedia.org/wiki/Demonstration_(protest)\">rallies</a> and <a href=\"https://en.wikipedia.org/wiki/Blockade\">block</a> major <a href=\"https://en.wikipedia.org/wiki/Highways_in_Bangladesh\">highways</a> across <a href=\"https://en.wikipedia.org/wiki/Khulna_Division\">southwestern</a> and <a href=\"https://en.wikipedia.org/wiki/Barisal_Division\">south-central</a> <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a> ahead of ousted <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Bangladesh\">Prime Minister</a> <a href=\"https://en.wikipedia.org/wiki/Sheikh_Hasina\">Sheikh Hasina</a>'s planned return from <a href=\"https://en.wikipedia.org/wiki/Exile\">exile</a> in <a href=\"https://en.wikipedia.org/wiki/India\">India</a>, as <a href=\"https://en.wikipedia.org/wiki/Law_enforcement_in_Bangladesh\">security forces</a> deploy near the <a href=\"https://en.wikipedia.org/wiki/Benapole_Border_Crossing\">Benapole–Petrapole border crossing</a>.",
+     "id": "2026-12-26-46092cb49071",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_26&action=history",
+      "title": "Portal:Current events/2026 December 26",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Bangladesh political violence",
+       "links": [
+        {
+         "label": "2026 Bangladesh political violence",
+         "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
+      }
+     ]
     }
    ],
    "id": "2026-12-26-f063a66730ad",
@@ -80,7 +536,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-26T13:23:00Z",
-   "title": "2026 Bangladesh political violence: Seven Bangladesh Nationalist Party members are injured when masked assailants on speedboats attack their trawler on the Padma River in Harirampur Upazila, Manikganj District. / At least four Border Guard Bangladesh personnel and an Ansar member are injured, and three BGB vehicles are burned, during clashes with Awami League supporters enforcing a blockade in Bhanga Upazila…"
+   "title": "2026 Bangladesh political violence: Seven Bangladesh Nationalist Party members are injured when masked assailants on speedboats attack their trawler on the Padma River in Harirampur Upazila, Manikganj District. / At least four Border Guard Bangladesh personnel and an Ansar member are injured, and three BGB vehicles are burned, during clashes with Awami League supporters enforcing a blockade in Bhanga Upazila… / Around 15,000 Awami League supporters stage rallies and block major highways across southwestern and south-central Bangladesh ahead of ousted Prime Minister Sheikh Hasina's planned return from exile…"
   },
   {
    "article": {
@@ -95,7 +551,7 @@
    "headlines": [
     {
      "category": "Politics and elections",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Pakistan\">Pakistani</a> security personnel closes an <a href=\"https://en.wikipedia.org/wiki/Al_Jazeera\">Al Jazeera</a> office in <a href=\"https://en.wikipedia.org/wiki/Islamabad\">Islamabad</a> following the <a href=\"https://en.wikipedia.org/wiki/Government_of_Pakistan\">government's</a> order two days prior to ban its operations in the country amid a dispute over its coverage of <a href=\"https://en.wikipedia.org/wiki/2026_Reko_Diq_mine_attack\">an attack by militants</a> on a <a href=\"https://en.wikipedia.org/wiki/Reko_Diq_Mine\">mining project</a> in <a href=\"https://en.wikipedia.org/wiki/Balochistan,_Pakistan\">Balochistan</a>.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Pakistan\">Pakistani</a> <a href=\"https://en.wikipedia.org/wiki/Pakistan_Armed_Forces\">security personnel</a> closes an <a href=\"https://en.wikipedia.org/wiki/Al_Jazeera\">Al Jazeera</a> office in <a href=\"https://en.wikipedia.org/wiki/Islamabad\">Islamabad</a> following the <a href=\"https://en.wikipedia.org/wiki/Government_of_Pakistan\">government's</a> order two days prior to ban its operations in the country amid a dispute over its coverage of <a href=\"https://en.wikipedia.org/wiki/2026_Reko_Diq_mine_attack\">an attack by militants</a> on a <a href=\"https://en.wikipedia.org/wiki/Reko_Diq_Mine\">mining project</a> in <a href=\"https://en.wikipedia.org/wiki/Balochistan,_Pakistan\">Balochistan</a>.",
      "id": "2026-12-26-177b1204b144",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_26&action=history",
@@ -138,7 +594,7 @@
   },
   {
    "article": {
-    "extract": "Following the 10 December 2026 formation of Israel's thirty-eighth government led by Prime Minister Gadi Eisenkot, a series of far-right protests and violent riots have taken place in Israel against the new government. The protests have been encouraged by ousted prime minister and opposition leader Benjamin Netanyahu.",
+    "extract": "Following the 10 December 2026 formation of Israel's thirty-eighth government led by Prime Minister Gadi Eisenkot, a series of far-right protests and riots have taken place in Israel against the new government. The protests have been encouraged by ousted prime minister and opposition leader Benjamin Netanyahu.",
     "location": "Israel",
     "title": "Protests against the Eisenkot government",
     "url": "https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government"
@@ -181,7 +637,7 @@
    "headlines": [
     {
      "category": "Armed conflicts and attacks",
-     "html": "A <a href=\"https://en.wikipedia.org/wiki/Saudi-led_intervention_in_the_Yemeni_civil_war\">Saudi-led coalition</a> <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrike</a> hits a vessel unloading fuel at a port in the <a href=\"https://en.wikipedia.org/wiki/Houthi-controlled_territory_of_Yemen\">Houthi-controlled territory of Yemen</a>, killing two people and injuring 10.",
+     "html": "A <a href=\"https://en.wikipedia.org/wiki/Saudi-led_intervention_in_the_Yemeni_civil_war\">Saudi-led coalition</a> <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrike</a> hits a vessel unloading fuel at a port in the <a href=\"https://en.wikipedia.org/wiki/Houthi-controlled_territory_of_Yemen\">Houthi-controlled territory of Yemen</a>, killing two people and injuring ten others.",
      "id": "2026-12-25-5a350fbab99a",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_25&action=history",
@@ -247,7 +703,7 @@
     }
    ],
    "pub_date": "2026-12-25T23:01:47Z",
-   "title": "2026 Yemen offensives, Houthi–Saudi conflict: A Saudi-led coalition airstrike hits a vessel unloading fuel at a port in the Houthi-controlled territory of Yemen, killing two people and injuring 10."
+   "title": "2026 Yemen offensives, Houthi–Saudi conflict: A Saudi-led coalition airstrike hits a vessel unloading fuel at a port in the Houthi-controlled territory of Yemen, killing two people and injuring ten others."
   },
   {
    "article": {
@@ -379,6 +835,106 @@
    "more_articles": [],
    "pub_date": "2026-12-25T13:58:58Z",
    "title": "A residential building collapses in Asyut, Egypt, killing two people and wounding six more."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-25-b6ef91589e9b",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "Three people are killed in a restaurant fire in <a href=\"https://en.wikipedia.org/wiki/Sarajevo\">Sarajevo</a>, <a href=\"https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina\">Bosnia and Herzegovina</a>.",
+     "id": "2026-12-25-b6ef91589e9b",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_25&action=history",
+      "title": "Portal:Current events/2026 December 25",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+     },
+     "sources": [
+      {
+       "name": "Türkiye Today",
+       "url": "https://www.turkiyetoday.com/region/2-turkish-nationals-among-3-killed-in-sarajevo-restaurant-fire-3235239?s=1"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-25-b6ef91589e9b",
+   "image": {
+    "link": "https://www.turkiyetoday.com/region/2-turkish-nationals-among-3-killed-in-sarajevo-restaurant-fire-3235239?s=1",
+    "source": "Türkiye Today",
+    "url": "https://img.turkiyetoday.com/images/2026/12/25/2-turkish-nationals-among-3-killed-in-sarajevo-restaurant-fire-3235239_20261225152334.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-25T00:00:00Z",
+   "title": "Three people are killed in a restaurant fire in Sarajevo, Bosnia and Herzegovina."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-25-81722981072f",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "Ten people are injured in a residential house explosion in <a href=\"https://en.wikipedia.org/wiki/Bockau\">Bockau</a>, <a href=\"https://en.wikipedia.org/wiki/Saxony\">Saxony</a>, <a href=\"https://en.wikipedia.org/wiki/Germany\">Germany</a>.",
+     "id": "2026-12-25-81722981072f",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_25&action=history",
+      "title": "Portal:Current events/2026 December 25",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+     },
+     "sources": [
+      {
+       "name": "Merkur",
+       "url": "https://www.merkur.de/welt/explosionen-an-weihnachten-in-juelich-und-bockau-viele-verletzte-zr-94654128.html"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-25-81722981072f",
+   "more_articles": [],
+   "pub_date": "2026-12-25T00:00:00Z",
+   "title": "Ten people are injured in a residential house explosion in Bockau, Saxony, Germany."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-25-5ecdd88d78ce",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "Several people are injured in a large <a href=\"https://en.wikipedia.org/wiki/Fireworks\">fireworks</a> explosion in <a href=\"https://en.wikipedia.org/wiki/Quecholac\">Quecholac</a>, <a href=\"https://en.wikipedia.org/wiki/Puebla\">Puebla</a>, <a href=\"https://en.wikipedia.org/wiki/Mexico\">Mexico</a>.",
+     "id": "2026-12-25-5ecdd88d78ce",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_25&action=history",
+      "title": "Portal:Current events/2026 December 25",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+     },
+     "sources": [
+      {
+       "name": "CGTN",
+       "url": "https://news.cgtn.com/news/2026-12-26/news-1TbJaeOCAPC/p.html"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-25-5ecdd88d78ce",
+   "image": {
+    "link": "https://news.cgtn.com/news/2026-12-26/news-1TbJaeOCAPC/p.html",
+    "source": "CGTN",
+    "url": "https://news.cgtn.com/resource/default/img/breaking.png"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-25T00:00:00Z",
+   "title": "Several people are injured in a large fireworks explosion in Quecholac, Puebla, Mexico."
   },
   {
    "article": {
@@ -605,6 +1161,36 @@
    "categories": [
     "Disasters and accidents"
    ],
+   "group": "2026-12-25-16fb9b356629",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "Fifteen people are killed when an <a href=\"https://en.wikipedia.org/wiki/Air_ambulance\">air ambulance</a> helicopter of the <a href=\"https://en.wikipedia.org/wiki/South_Sudan_Air_Force\">South Sudan Air Force</a> crashes in <a href=\"https://en.wikipedia.org/wiki/Tonj_East_County\">Tonj East County</a>, <a href=\"https://en.wikipedia.org/wiki/Warrap_(state)\">Warrap State</a>, <a href=\"https://en.wikipedia.org/wiki/South_Sudan\">South Sudan</a>.",
+     "id": "2026-12-25-16fb9b356629",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_25&action=history",
+      "title": "Portal:Current events/2026 December 25",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+     },
+     "sources": [
+      {
+       "name": "ASN",
+       "url": "https://aviation-safety.net/wikibase/589119"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-25-16fb9b356629",
+   "more_articles": [],
+   "pub_date": "2026-12-25T00:00:00Z",
+   "title": "Fifteen people are killed when an air ambulance helicopter of the South Sudan Air Force crashes in Tonj East County, Warrap State, South Sudan."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
    "group": "2026-12-25-96fc29e7ac20",
    "headlines": [
     {
@@ -668,36 +1254,6 @@
    "more_articles": [],
    "pub_date": "2026-12-25T00:00:00Z",
    "title": "At least eight workers are killed and several others are feared trapped following an explosion at an illicit rat-hole coal mine in East Jaintia Hills district, Meghalaya, India."
-  },
-  {
-   "article": null,
-   "categories": [
-    "Disasters and accidents"
-   ],
-   "group": "2026-12-25-16fb9b356629",
-   "headlines": [
-    {
-     "category": "Disasters and accidents",
-     "html": "An <a href=\"https://en.wikipedia.org/wiki/Air_ambulance\">air ambulance</a> helicopter of the <a href=\"https://en.wikipedia.org/wiki/South_Sudan_Air_Force\">South Sudan Air Force</a> crashes near Romic, <a href=\"https://en.wikipedia.org/wiki/South_Sudan\">South Sudan</a>, killing 15 people.",
-     "id": "2026-12-25-16fb9b356629",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_25&action=history",
-      "title": "Portal:Current events/2026 December 25",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
-     },
-     "sources": [
-      {
-       "name": "ASN",
-       "url": "https://aviation-safety.net/wikibase/589119"
-      }
-     ],
-     "topics": []
-    }
-   ],
-   "id": "2026-12-25-16fb9b356629",
-   "more_articles": [],
-   "pub_date": "2026-12-25T00:00:00Z",
-   "title": "An air ambulance helicopter of the South Sudan Air Force crashes near Romic, South Sudan, killing 15 people."
   },
   {
    "article": null,
@@ -1524,7 +2080,7 @@
    "headlines": [
     {
      "category": "Business and economy",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Libya\">Libya</a> reopens <a href=\"https://en.wikipedia.org/wiki/Tripoli_International_Airport\">Tripoli International Airport</a> to <a href=\"https://en.wikipedia.org/wiki/Commercial_aviation\">commercial aviation</a>, 12 years after fighting during the country's <a href=\"https://en.wikipedia.org/wiki/Civil_war\">civil war</a> severely damaged the facility. <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Libya\">Prime Minister</a> <a href=\"https://en.wikipedia.org/wiki/Abdul_Hamid_Dbeibeh\">Abdul Hamid Dbeibeh</a> also announces construction of a second <a href=\"https://en.wikipedia.org/wiki/Airport_terminal\">airport terminal</a>.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Libya\">Libya</a> reopens <a href=\"https://en.wikipedia.org/wiki/Tripoli_International_Airport\">Tripoli International Airport</a> to <a href=\"https://en.wikipedia.org/wiki/Commercial_aviation\">commercial aviation</a> 12 years after fighting during the country's <a href=\"https://en.wikipedia.org/wiki/Civil_war\">civil war</a> severely damaged the facility. <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Libya\">Prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Abdul_Hamid_Dbeibeh\">Abdul Hamid Dbeibeh</a> also announces construction of a second <a href=\"https://en.wikipedia.org/wiki/Airport_terminal\">airport terminal</a>.",
      "id": "2026-12-24-8da27d9c15e6",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_24&action=history",
@@ -1559,7 +2115,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-24T00:00:00Z",
-   "title": "Libyan crisis: Libya reopens Tripoli International Airport to commercial aviation, 12 years after fighting during the country's civil war severely damaged the facility."
+   "title": "Libyan crisis: Libya reopens Tripoli International Airport to commercial aviation 12 years after fighting during the country's civil war severely damaged the facility."
   },
   {
    "article": {
@@ -2483,7 +3039,7 @@
   },
   {
    "article": {
-    "extract": "On 23 December 2026, a vehicle-ramming attack occurred in Singapore, along the stretch between the Moulmein area on the Central Expressway and the Mandai exit on the Bukit Timah Expressway. The perpetrator, 40-year-old Indian national Nalangkilli Nagarajan driving a private chartered bus, damaged 45 vehicles and injured 21 people before he was shot by the Special Operations Command of the Singapore Police Force (SPF) at around 9.10pm.",
+    "extract": "On 23 December 2026, a vehicle-ramming attack occurred in Singapore, along the stretch between the Moulmein area on the Central Expressway and the Mandai exit on the Bukit Timah Expressway. Driving a private chartered bus, the perpetrator, 40-year-old Indian national Nalangkilli Nagarajan, damaged 45 vehicles and injured 21 people before he was shot by the Special Operations Command of the Singapore Police Force (SPF) at around 9.10pm.",
     "location": "Central Expressway; Bukit Timah Expressway",
     "title": "2026 BKE-CTE bus attack",
     "url": "https://en.wikipedia.org/wiki/2026_BKE-CTE_bus_attack"
@@ -3259,7 +3815,7 @@
   },
   {
    "article": {
-    "extract": "Since November 2026, several Australian companies, healthcare providers, and government agencies have been affected by an ongoing series of cyberattacks and data breaches. More than 20 organisations reported unauthorised data access or service disruptions, affecting millions of residents.",
+    "extract": "Since November 2026, several companies, healthcare providers, and government agencies in Australia and New Zealand have been affected by an ongoing series of cyberattacks and data breaches. More than 20 organisations reported unauthorised data access or service disruptions, affecting millions of residents.",
     "location": "Australia",
     "title": "2026 Australian cyberattacks",
     "url": "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
@@ -3510,7 +4066,7 @@
    },
    "more_articles": [
     {
-     "extract": "Following the 10 December 2026 formation of Israel's thirty-eighth government led by Prime Minister Gadi Eisenkot, a series of far-right protests and violent riots have taken place in Israel against the new government. The protests have been encouraged by ousted prime minister and opposition leader Benjamin Netanyahu.",
+     "extract": "Following the 10 December 2026 formation of Israel's thirty-eighth government led by Prime Minister Gadi Eisenkot, a series of far-right protests and riots have taken place in Israel against the new government. The protests have been encouraged by ousted prime minister and opposition leader Benjamin Netanyahu.",
      "location": "Israel",
      "title": "Protests against the Eisenkot government",
      "url": "https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government"
@@ -4010,37 +4566,6 @@
   },
   {
    "article": {
-    "extract": "On December 13, 2026, around 7:30 PM, a massive explosion occurred at the Chinakuri No. 3 coal mine in Asansol, West Bengal, India.",
-    "location": "Kulti, West Bengal, India",
-    "title": "2026 Kulti coal mine disaster",
-    "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
-   },
-   "categories": [
-    "Topics in the news"
-   ],
-   "group": "topic-7bf7b320e7cd",
-   "headlines": [
-    {
-     "category": "Topics in the news",
-     "html": "<b><a href=\"https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster\">A coal mine explosion</a></b> in <a href=\"https://en.wikipedia.org/wiki/West_Bengal\">West Bengal</a>, India, leaves at least 50 people dead.",
-     "id": "topic-7bf7b320e7cd",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
-     },
-     "sources": [],
-     "topics": []
-    }
-   ],
-   "id": "topic-7bf7b320e7cd",
-   "kind": "topic",
-   "more_articles": [],
-   "pub_date": "2026-12-21T15:41:39Z",
-   "title": "A coal mine explosion in West Bengal, India, leaves at least 50 people dead."
-  },
-  {
-   "article": {
     "extract": "On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, part of suburban Belgrade, Serbia. The plant mainly recycled high-explosive material removed from old munitions.",
     "location": "Barič, Belgrade, Serbia; 44°39′25″N 20°15′43″E﻿ / ﻿44.65694°N 20.26194°E",
     "map": {
@@ -4076,6 +4601,37 @@
    "pub_date": "2026-12-21T15:41:39Z",
    "retired": true,
    "title": "Explosions at an explosives manufacturing plant in Barič, Serbia, kill at least 16 people and injure more than 1,700 others."
+  },
+  {
+   "article": {
+    "extract": "On December 13, 2026, around 7:30 PM, a massive explosion occurred at the Chinakuri No. 3 coal mine in Asansol, West Bengal, India.",
+    "location": "Kulti, West Bengal, India",
+    "title": "2026 Kulti coal mine disaster",
+    "url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-7bf7b320e7cd",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "<b><a href=\"https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster\">A coal mine explosion</a></b> in <a href=\"https://en.wikipedia.org/wiki/West_Bengal\">West Bengal</a>, India, leaves at least 50 people dead.",
+     "id": "topic-7bf7b320e7cd",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-7bf7b320e7cd",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-21T15:41:39Z",
+   "title": "A coal mine explosion in West Bengal, India, leaves at least 50 people dead."
   },
   {
    "article": {
@@ -56857,5 +57413,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-26T13:23:00Z"
+ "updated": "2026-12-26T21:59:15Z"
 }

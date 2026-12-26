@@ -1128,6 +1128,14 @@
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
+  "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b": {
+   "checked": "2026-12-26T21:59:15Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-26T21:59:15Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
   "https://apnews.com/article/nigeria-violence-armed-groups-attacks-plateau-a27bd454afce7a198d914b284e4707c0": {
    "checked": "2026-12-15T02:02:31Z",
    "preview": {
@@ -1508,17 +1516,17 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/south-africa-lightning-deaths-soccer-tournament-301551d5a367b71904a35561d833d2c3": {
-   "checked": "2026-12-25T13:58:58Z",
+   "checked": "2026-12-26T21:59:15Z",
    "error": "HTTP 403",
-   "fails": 1,
+   "fails": 2,
    "fallback_checked": "2026-12-25T13:58:58Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
   "https://apnews.com/article/south-africa-shooting-illegal-mining-police-5dd6d081df64953a8c7dd7f1cd19139e": {
-   "checked": "2026-12-25T13:58:58Z",
+   "checked": "2026-12-26T21:59:15Z",
    "error": "HTTP 403",
-   "fails": 1,
+   "fails": 2,
    "fallback_checked": "2026-12-25T13:58:58Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -2772,6 +2780,13 @@
     "image": "https://www.repstatic.it/content/localirep/img/rep-milano/2026/12/20/122616598-ae56b8f6-f56e-4998-99e8-86ac95848611.jpg",
     "site": "la Repubblica",
     "title": "Brescia: van crashes into stationary lorry on the A4: three dead and nine injured"
+   }
+  },
+  "https://news.cgtn.com/news/2026-12-26/news-1TbJaeOCAPC/p.html": {
+   "checked": "2026-12-26T21:59:15Z",
+   "preview": {
+    "image": "https://news.cgtn.com/resource/default/img/breaking.png",
+    "title": "Injuries reported following fireworks explosion in Palmarito Tochapan, Mexico"
    }
   },
   "https://news.sbs.co.kr/english/article.do?news_id=N1008816547": {
@@ -4166,6 +4181,16 @@
    "fallback_error": "iframely origin.http.404",
    "fallback_fails": 2
   },
+  "https://www.afp.com/en/paraguay-evacuates-town-7500-amid-floods-linked-el-nino": {
+   "checked": "2026-12-26T21:59:15Z",
+   "preview": {
+    "description": "Paraguay's government on Saturday announced the precautionary evacuation of a town of 7,500 people at risk of being cut off by the rising Paraguay River...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/c161ec900999bdd8e87fc6888cd049ba-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "Paraguay evacuates town of 7,500 amid floods linked to El Nino"
+   },
+   "via": "fallback"
+  },
   "https://www.afp.com/en/paraguay-senate-begins-president-impeachment-trial": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
@@ -5342,6 +5367,15 @@
     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e6e4b12fa-1798205003.jpg?resize=1920%2C1440",
     "site": "Al Jazeera",
     "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia"
+   }
+  },
+  "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return": {
+   "checked": "2026-12-26T21:59:15Z",
+   "preview": {
+    "description": "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2fcc583fb5-1798294616.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests"
    }
   },
   "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest": {
@@ -8453,6 +8487,11 @@
     "title": "Suman 20 muertos por enfrentamientos en Guasave"
    }
   },
+  "https://www.merkur.de/welt/explosionen-an-weihnachten-in-juelich-und-bockau-viele-verletzte-zr-94654128.html": {
+   "checked": "2026-12-26T21:59:15Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
+  },
   "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article318375923.html": {
    "checked": "2026-12-11T19:48:16Z",
    "preview": {
@@ -9184,9 +9223,9 @@
    "fails": 3
   },
   "https://www.reuters.com/business/healthcare-pharmaceuticals/kenya-declares-end-ebola-outbreak-after-42-day-countdown-2026-12-23/": {
-   "checked": "2026-12-25T13:58:58Z",
+   "checked": "2026-12-26T21:59:15Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/business/healthcare-pharmaceuticals/us-fda-orders-new-eye-risk-warnings-ozempic-zepbound-2026-11-09/": {
    "checked": "2026-11-22T10:14:34Z",
@@ -9604,9 +9643,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/asia-pacific/pakistani-airstrike-afghanistan-kills-12-taliban-government-says-2026-12-23/": {
-   "checked": "2026-12-25T13:58:58Z",
+   "checked": "2026-12-26T21:59:15Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/": {
    "checked": "2026-12-10T23:00:08Z",
@@ -9888,6 +9927,11 @@
    "error": "disallowed by robots.txt",
    "fails": 3
   },
+  "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/": {
+   "checked": "2026-12-26T21:59:15Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
+  },
   "https://www.reuters.com/world/middle-east/israeli-strike-kills-three-vehicle-distributing-aid-gaza-witnesses-say-2026-11-21/": {
    "checked": "2026-11-24T17:54:20Z",
    "error": "disallowed by robots.txt",
@@ -9922,6 +9966,11 @@
    "checked": "2026-12-06T15:46:45Z",
    "error": "disallowed by robots.txt",
    "fails": 3
+  },
+  "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/": {
+   "checked": "2026-12-26T21:59:15Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
   },
   "https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/": {
    "checked": "2026-12-05T15:44:43Z",
@@ -10027,6 +10076,11 @@
    "checked": "2026-11-22T10:14:34Z",
    "error": "disallowed by robots.txt",
    "fails": 3
+  },
+  "https://www.reuters.com/world/us/three-children-one-adult-killed-florida-mass-stabbing-2026-12-26/": {
+   "checked": "2026-12-26T21:59:15Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
   },
   "https://www.rferl.org/a/serbia-vote-election-parliament-vucic-student-corruption/33883844.html": {
    "checked": "2026-11-21T14:45:33Z",
@@ -11411,6 +11465,15 @@
     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence"
    }
   },
+  "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz": {
+   "checked": "2026-12-26T21:59:15Z",
+   "preview": {
+    "description": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city",
+    "image": "https://i.guim.co.uk/img/media/9891ce70e9f80f65074ded66062c735a7f2fd3b8/331_0_3308_2647/master/3308.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=64d1413eb16aa101d2fcb957a9b024ce",
+    "site": "the Guardian",
+    "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz"
+   }
+  },
   "https://www.theguardian.com/world/2026/nov/10/us-officials-russia-ukraine-war-abu-dhabi-talks": {
    "checked": "2026-11-19T19:44:35Z",
    "preview": {
@@ -11617,6 +11680,14 @@
     "title": "Arthur Dowers nominated to succeed Mike Eman as Aruba’s prime minister"
    }
   },
+  "https://www.thestandard.com.hk/world/article/352379/Avalanche-falling-boulder-kill-7-in-Indian-Kashmir-after-heavy-snowfall": {
+   "checked": "2026-12-26T21:59:15Z",
+   "preview": {
+    "description": "An avalanche killed at least three people in Indian Kashmir on Saturday (Dec 26), while a falling boulder struck a vehicle and killed four others, as heavy snowfall disrupted highway and airport operations in the region.",
+    "image": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/d82fe92d9a943477d959ba790069ea69/2026-12/st_3652166_hero.jpeg",
+    "title": "Avalanche, falling boulder kill 7 in Indian Kashmir after heavy snowfall"
+   }
+  },
   "https://www.timesnownews.com/world/europe/russias-shiveluch-volcano-erupts-sends-10-km-high-ash-column-into-the-sky-article-156612457": {
    "checked": "2026-12-05T01:03:21Z",
    "preview": {
@@ -11691,6 +11762,15 @@
     "image": "https://img.turkiyetoday.com/images/2026/12/7/coal-mine-explosion-in-northern-turkiye-injures-14-rescue-operations-underway-3234048_20261207203628.jpg",
     "site": "Türkiye Today",
     "title": "Coal mine explosion in northern Türkiye injures 14, rescue operations underway - Türkiye Today"
+   }
+  },
+  "https://www.turkiyetoday.com/region/2-turkish-nationals-among-3-killed-in-sarajevo-restaurant-fire-3235239?s=1": {
+   "checked": "2026-12-26T21:59:15Z",
+   "preview": {
+    "description": "Fire at Sarajevo's Bazeni restaurant kills three people, including two Turkish nationals",
+    "image": "https://img.turkiyetoday.com/images/2026/12/25/2-turkish-nationals-among-3-killed-in-sarajevo-restaurant-fire-3235239_20261225152334.jpg",
+    "site": "Türkiye Today",
+    "title": "2 Turkish nationals among 3 killed in Sarajevo restaurant fire - Türkiye Today"
    }
   },
   "https://www.turkiyetoday.com/region/irgc-claims-strike-on-us-early-warning-radar-in-bahrain-after-sirik-attack-3232293?s=1": {
@@ -11786,6 +11866,15 @@
     "title": "23 killed in Peru after mudslide sweeps away vehicles - UPI.com"
    },
    "via": "fallback"
+  },
+  "https://www.urdupoint.com/en/pakistan/sharda-bridge-collapse-neelum-river-2320896.html": {
+   "checked": "2026-12-26T21:59:15Z",
+   "preview": {
+    "description": "A newly built iron bridge collapsed into the Neelum River at Sharda as people cleared snow. Two young men were rescued and a search operation continued.",
+    "image": "https://photo-cdn.urdupoint.com/media-up/2026/_1/1200x675/sharda-bridge-collapse-1798309604.jpg",
+    "site": "UrduPoint",
+    "title": "Azad Kashmir: New Iron Bridge Collapses Into Neelum River in Sharda, Several Swept Away"
+   }
   },
   "https://www.vanguardngr.com/2026/11/military-rescues-125-kidnap-victims-neutralises-eight-terrorists/": {
    "checked": "2026-11-19T19:33:46Z",
