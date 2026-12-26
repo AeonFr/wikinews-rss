@@ -477,9 +477,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/china-explosion-chemical-plant-shanxi-dexin-yuncheng-d01b7036356b9b1ea9f406787e017bca": {
-   "checked": "2026-12-24T23:02:29Z",
+   "checked": "2026-12-26T13:23:00Z",
    "error": "HTTP 403",
-   "fails": 1,
+   "fails": 2,
    "fallback_checked": "2026-12-24T23:02:29Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -1783,6 +1783,14 @@
     "site": "Aristegui Noticias",
     "title": "| Aristegui Noticias"
    }
+  },
+  "https://aviation-safety.net/wikibase/589119": {
+   "checked": "2026-12-26T13:23:00Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-26T13:23:00Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://bangla.dhakatribune.com/bangladesh/115381/": {
    "checked": "2026-12-22T14:17:13Z",
@@ -3892,6 +3900,16 @@
    },
    "via": "fallback"
   },
+  "https://www.afp.com/en/el-nino-rains-push-paraguay-river-record-high-storm-deaths-mount": {
+   "checked": "2026-12-26T13:23:00Z",
+   "preview": {
+    "description": "The Paraguay River surged to a record high in Asuncion amid rains linked to the El Nino phenomenon, which have left at least 28 people dead across the...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/329e95000b26836ff14062713c97fd0a-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "El Nino rains push Paraguay River to record high as storm deaths mount"
+   },
+   "via": "fallback"
+  },
   "https://www.afp.com/en/five-die-kenya-after-eating-anthrax-infected-hippo-meat": {
    "checked": "2026-12-17T00:17:00Z",
    "preview": {
@@ -4469,6 +4487,15 @@
     "image": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-11/GettyImages-1569620642.jpg?h=1d34674f&itok=n3emcfbA",
     "site": "AL-MONITOR: The Middle Eastʼs leading independent news source since 2012",
     "title": "PIF, Aramco strikes hit heart of Saudi Arabia’s economic overhaul"
+   }
+  },
+  "https://www.al-monitor.com/originals/2026/12/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage": {
+   "checked": "2026-12-26T13:23:00Z",
+   "preview": {
+    "description": "ISLAMABAD, Dec 26 (Reuters) - Pakistan has shut down the operations of Qatari media outlet Al Jazeera in the country over its coverage of the December 4 attack on Barrick Mining's huge Reko Diq copper-gold mine project. The separatist Baloch Liberation Front claimed responsibility for the attack, in which three foreigners and five Pakistanis were killed.",
+    "image": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-26T112710Z_1_LYNXMPEMBP053_RTROPTP_3_PAKISTAN-SECURITY-MINE-WARNINGS.JPG?h=c9f93661&itok=b1PinQHv",
+    "site": "AL-MONITOR: The Middle Eastʼs leading independent news source since 2012",
+    "title": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage"
    }
   },
   "https://www.aljazeera.com/amp/news/2026/10/26/jordan-launches-air-strikes-in-syria-in-response-to-a-fatal-church-shooting": {
@@ -5281,6 +5308,24 @@
     "title": "Three killed, seven injured in car explosion in Syria’s Damascus"
    }
   },
+  "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port": {
+   "checked": "2026-12-26T13:23:00Z",
+   "preview": {
+    "description": "Houthi media report two dead in the Ras Isa attack as thousands of families flee fighting in southwestern Yemen.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T142840Z_1383231651_RC20FPAES29C_RTRMADP_3_IRAN-CRISIS-YEMEN-TAIZ-1798216165.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz"
+   }
+  },
+  "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile": {
+   "checked": "2026-12-26T13:23:00Z",
+   "preview": {
+    "description": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T112831Z_1875917162_RC2QDPAZCQN9_RTRMADP_3_UKRAINE-CRISIS-FINLAND-RUSSIA-1798205996.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Finland says it likely shot down an armed Russian cruise missile"
+   }
+  },
   "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue": {
    "checked": "2026-12-25T13:58:58Z",
    "preview": {
@@ -5288,6 +5333,15 @@
     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2e0b82-1798179714.jpg?resize=1920%2C1440",
     "site": "Al Jazeera",
     "title": "Peru landslide death toll climbs to 64 as rescue operations continue"
+   }
+  },
+  "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia": {
+   "checked": "2026-12-26T13:23:00Z",
+   "preview": {
+    "description": "Sudan's army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e6e4b12fa-1798205003.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia"
    }
   },
   "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest": {
@@ -6770,6 +6824,15 @@
     "image": "https://static.dw.com/image/79742817_6.jpg",
     "site": "dw.com",
     "title": "Kenya: Ebola outbreak over, says Health Ministry"
+   }
+  },
+  "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705": {
+   "checked": "2026-12-26T13:23:00Z",
+   "preview": {
+    "description": "The airport, once Libya's main aviation hub, had been closed since 2014 after it was destroyed during the armed conflict that followed the fall of longtime ruler Muammar Gaddafi.",
+    "image": "https://static.dw.com/image/61437112_6.jpg",
+    "site": "dw.com",
+    "title": "Tripoli International Airport reopens to commercial flights after closure since 2014 conflict"
    }
   },
   "https://www.dw.com/en/many-killed-after-migrant-boat-sinks-off-senegal/a-79890883": {
@@ -8693,6 +8756,15 @@
     "title": "Yemen’s Houthis attack LPG firm in Saudi port of Jeddah"
    }
   },
+  "https://www.newindianexpress.com/india/2026/Dec/25/meghalaya-illegal-coal-mine-blast": {
+   "checked": "2026-12-26T13:23:00Z",
+   "preview": {
+    "description": "At least eight workers from Assam have been reported killed and several others feared trapped after an explosion at an illegal rat-hole coal mine in Meghalaya’s",
+    "image": "https://cf-images.assettype.com/newindianexpress%2F2026-12-25%2F68oestmq%2FMeghalaya-coal-mine-blast.png?rect=0%2C0%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+    "site": "The New Indian Express",
+    "title": "At least eight killed in illegal rat-hole mine blast in Meghalaya, several feared trapped; SDRF deployed"
+   }
+  },
   "https://www.nigeriainfo.fm/news/homepageabuja/bandits-kill-12-family-members-in-zamfara-abduct-residents/": {
    "checked": "2026-11-19T19:44:35Z",
    "preview": {
@@ -8792,6 +8864,16 @@
     "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg",
     "site": "The New York Times",
     "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions"
+   },
+   "via": "fallback"
+  },
+  "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html": {
+   "checked": "2026-12-26T13:23:00Z",
+   "preview": {
+    "description": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
+    "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-pakistan-al-jazeera-gvhl/26int-pakistan-al-jazeera-gvhl-mediumSquareAt3X.jpg",
+    "site": "The New York Times",
+    "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau"
    },
    "via": "fallback"
   },
@@ -9061,6 +9143,11 @@
    "error": "disallowed by robots.txt",
    "fails": 3
   },
+  "https://www.reuters.com/business/environment/ecuador-landslides-triggered-by-heavy-rains-kill-17-2026-12-26/": {
+   "checked": "2026-12-26T13:23:00Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
+  },
   "https://www.reuters.com/business/environment/five-children-among-seven-dead-eastern-syria-floods-2026-10-30/": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "disallowed by robots.txt",
@@ -9266,6 +9353,11 @@
    "error": "disallowed by robots.txt",
    "fails": 1
   },
+  "https://www.reuters.com/world/africa/detained-former-ugandan-military-chief-opposition-leader-released-2026-12-25/": {
+   "checked": "2026-12-26T13:23:00Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
+  },
   "https://www.reuters.com/world/africa/eight-people-killed-kenyas-northeast-suspected-al-shabaab-attack-2026-11-10/": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "disallowed by robots.txt",
@@ -9400,6 +9492,11 @@
    "checked": "2026-11-23T18:24:10Z",
    "error": "disallowed by robots.txt",
    "fails": 3
+  },
+  "https://www.reuters.com/world/americas/least-13-killed-7-injured-brazil-retirement-home-fire-afp-reports-2026-12-26/": {
+   "checked": "2026-12-26T13:23:00Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
   },
   "https://www.reuters.com/world/americas/mexico-files-complaint-with-us-over-dea-tip-line-alleged-drug-traffickers-2026-11-27/": {
    "checked": "2026-11-30T19:26:35Z",
@@ -9536,6 +9633,11 @@
    "error": "disallowed by robots.txt",
    "fails": 3
   },
+  "https://www.reuters.com/world/asia-pacific/seoul-appeals-court-gives-2-years-4-months-jail-term-unification-church-leader-2026-12-24/": {
+   "checked": "2026-12-26T13:23:00Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
+  },
   "https://www.reuters.com/world/asia-pacific/sheikh-hasina-seeks-return-bangladesh-december-16-state-carrier-2026-11-24/": {
    "checked": "2026-11-28T01:29:16Z",
    "error": "disallowed by robots.txt",
@@ -9545,6 +9647,11 @@
    "checked": "2026-11-22T10:14:34Z",
    "error": "disallowed by robots.txt",
    "fails": 3
+  },
+  "https://www.reuters.com/world/asia-pacific/singapore-police-shoot-dead-bus-driver-after-21-injured-by-dangerous-driving-2026-12-24/": {
+   "checked": "2026-12-26T13:23:00Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
   },
   "https://www.reuters.com/world/asia-pacific/tajikistan-becomes-fourth-country-withdraw-icc-since-us-diplomatic-push-2026-11-23/": {
    "checked": "2026-11-26T17:01:50Z",
@@ -9870,6 +9977,11 @@
    "checked": "2026-12-16T02:27:13Z",
    "error": "disallowed by robots.txt",
    "fails": 3
+  },
+  "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/": {
+   "checked": "2026-12-26T13:23:00Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
   },
   "https://www.reuters.com/world/swedish-parliament-vote-centre-party-leader-prime-minister-despite-gridlock-2026-10-29/": {
    "checked": "2026-11-23T18:24:10Z",
@@ -10538,6 +10650,15 @@
     "title": "BNP MP Zilany's house set on fire in Gopalganj"
    }
   },
+  "https://www.tbsnews.net/bangladesh/crime/faridpur-violence-4-bgb-members-injured-attack-al-activists-bhanga-1643356": {
+   "checked": "2026-12-26T13:23:00Z",
+   "preview": {
+    "description": "Three BGB vehicles were damaged in the attack, while local sources said the Awami League activists had arrived in trucks and pickups from neighbouring upazilas as well.",
+    "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/26/958274926_1804064134226256_6803687075542189400_n.jpg",
+    "site": "The Business Standard",
+    "title": "Faridpur violence: 4 BGB members injured in attack by AL activists in Bhanga"
+   }
+  },
   "https://www.tbsnews.net/bangladesh/death-toll-rises-7-al-activists-law-enforcers-clash-gopalganj-madaripur-1637221": {
    "checked": "2026-12-20T12:32:39Z",
    "preview": {
@@ -10599,6 +10720,15 @@
     "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/28/kalkini_bnp_al.jpg",
     "site": "The Business Standard",
     "title": "At least 5 injured in clashes between banned AL, BNP activists in Madaripur as over 50 crude bombs exploded"
+   }
+  },
+  "https://www.tbsnews.net/bangladesh/oc-among-5-policemen-injured-attack-free-arrested-al-leader-habiganj-1642986": {
+   "checked": "2026-12-26T13:23:00Z",
+   "preview": {
+    "description": "Activists allegedly used loudspeaker announcements to gather people and free Abdul Wahid after police arrested him while trying to stop a group reportedly heading to Gopalganj.",
+    "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/25/clash.jpg",
+    "site": "The Business Standard",
+    "title": "OC among 5 policemen injured in attack to free arrested AL leader in Habiganj"
    }
   },
   "https://www.tbsnews.net/bangladesh/one-killed-25-injured-clash-between-rival-members-supporters-faridpur-1624496": {
@@ -10743,6 +10873,15 @@
     "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2024/09/05/alcohol_liquor.jpg",
     "site": "The Business Standard",
     "title": "37 die, 95 hospitalised after suspected illicit liquor consumption in India"
+   }
+  },
+  "https://www.tbsnews.net/world/south-asia/8-killed-meghalaya-coal-mine-explosion-several-feared-trapped-1643006": {
+   "checked": "2026-12-26T13:23:00Z",
+   "preview": {
+    "description": "Blast occurred at an illegal rat-hole mine in East Jaintia Hills",
+    "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/26/indian-coal-mine.jpg",
+    "site": "The Business Standard",
+    "title": "8 killed in Meghalaya coal mine explosion, several feared trapped"
    }
   },
   "https://www.telegraph.co.uk/world-news/2026/11/26/china-golf-courses-ccp-western-elites-xi-jinping-corruption/": {
@@ -10921,6 +11060,15 @@
     "title": "Petrol bomb hurled at Rizwana Hasan’s residence"
    }
   },
+  "https://www.thedailystar.net/news/crime-justice/news/seven-bnp-men-injured-attack-boat-padma-4369981": {
+   "checked": "2026-12-26T13:23:00Z",
+   "preview": {
+    "description": "Former upazila party chief taken to Dhaka in critical condition after ambush",
+    "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/images/2025/01/29/manikganj.jpg",
+    "site": "The Daily Star",
+    "title": "Seven BNP men injured in attack on boat in Padma"
+   }
+  },
   "https://www.thedailystar.net/news/crime-justice/news/two-houses-former-al-minister-rezaul-karim-set-fire-pirojpur-4327421": {
    "checked": "2026-11-19T19:33:46Z",
    "preview": {
@@ -11027,6 +11175,15 @@
     "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/Gazipur%20police%20vehicle%20fire.jpg",
     "site": "The Daily Star",
     "title": "Police vehicle torched as garment workers block Dhaka-Mymensingh highway"
+   }
+  },
+  "https://www.thedailystar.net/news/politics/news/awami-league-activists-clash-police-over-leaders-detention-habiganj-5-cops-injured-4369426": {
+   "checked": "2026-12-26T13:23:00Z",
+   "preview": {
+    "description": "Police say AL activists attempted to free the detained leader from custody",
+    "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-06/habiganj_map.jpg",
+    "site": "The Daily Star",
+    "title": "Awami League activists clash with police over leader’s detention in Habiganj; 5 cops injured"
    }
   },
   "https://www.thedailystar.net/news/politics/news/clashes-over-awami-league-processions-gopalganj-leave-least-30-injured-4331701": {
@@ -11243,6 +11400,15 @@
     "image": "https://i.guim.co.uk/img/media/21aee7a770d02a6ce06c2ce0e5f3cc68b71a10f0/0_0_4710_3768/master/4710.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=aedd7ccd83cbc2b923da655c4007eb48",
     "site": "the Guardian",
     "title": "Democrats win control of Senate as US voters reject Trump’s agenda"
+   }
+  },
+  "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military": {
+   "checked": "2026-12-26T13:23:00Z",
+   "preview": {
+    "description": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area",
+    "image": "https://i.guim.co.uk/img/media/83eebe0ed26c5f0d4cca21d7ed9ab0b3824326c2/864_0_4320_3456/master/4320.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8d05f8b631592184656c20d19a251a04",
+    "site": "the Guardian",
+    "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence"
    }
   },
   "https://www.theguardian.com/world/2026/nov/10/us-officials-russia-ukraine-war-abu-dhabi-talks": {
