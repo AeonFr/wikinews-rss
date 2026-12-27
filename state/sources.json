@@ -1153,14 +1153,6 @@
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
-  "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b": {
-   "checked": "2026-12-26T21:59:15Z",
-   "error": "HTTP 403",
-   "fails": 1,
-   "fallback_checked": "2026-12-26T21:59:15Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
-  },
   "https://apnews.com/article/nigeria-violence-armed-groups-attacks-plateau-a27bd454afce7a198d914b284e4707c0": {
    "checked": "2026-12-15T02:02:31Z",
    "preview": {
@@ -1541,17 +1533,17 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/south-africa-lightning-deaths-soccer-tournament-301551d5a367b71904a35561d833d2c3": {
-   "checked": "2026-12-26T21:59:15Z",
+   "checked": "2026-12-27T22:25:16Z",
    "error": "HTTP 403",
-   "fails": 2,
+   "fails": 3,
    "fallback_checked": "2026-12-25T13:58:58Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
   "https://apnews.com/article/south-africa-shooting-illegal-mining-police-5dd6d081df64953a8c7dd7f1cd19139e": {
-   "checked": "2026-12-26T21:59:15Z",
+   "checked": "2026-12-27T22:25:16Z",
    "error": "HTTP 403",
-   "fails": 2,
+   "fails": 3,
    "fallback_checked": "2026-12-25T13:58:58Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -6166,6 +6158,14 @@
     "title": "Italy fines Meta €805m over accessing users' photos"
    }
   },
+  "https://www.bbc.com/news/articles/cwp883p2qeg5o": {
+   "checked": "2026-12-27T22:25:16Z",
+   "preview": {
+    "description": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+    "image": "https://ichef.bbci.co.uk/news/1024/branded_news/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
+    "title": "At least 21 people killed in crowd crush in northern Nigeria"
+   }
+  },
   "https://www.bbc.com/news/articles/cwx2emg4xe72o": {
    "checked": "2026-11-19T19:33:46Z",
    "preview": {
@@ -7426,6 +7426,15 @@
     "title": "Pro-reunification opposition tops Northern Cyprus parliamentary election"
    }
   },
+  "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign": {
+   "checked": "2026-12-27T22:25:16Z",
+   "preview": {
+    "description": "Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. The race has…",
+    "image": "https://s.france24.com/media/display/ef5a9406-0126-11f2-9600-b345180e84f4/w:1280/p:16x9/6941b6a99daff854993b6d14ed9ec30e89a59a3e.jpg",
+    "site": "France 24",
+    "title": "Serbia votes for new president in wake of deadly arms factory blast"
+   }
+  },
   "https://www.france24.com/en/france/20261024-live-hundreds-of-protests-expected-in-france-amid-high-tensions-and-heavy-police-presence#post=U0UXw9tBzJKh9utyIIRy": {
    "checked": "2026-11-21T23:26:18Z",
    "preview": {
@@ -8292,6 +8301,15 @@
    },
    "via": "fallback"
   },
+  "https://www.jns.org/news/israel-news/israel-sets-april-15-date-for-hamas-disarmament-with-idf-prepared-to-act": {
+   "checked": "2026-12-27T22:25:16Z",
+   "preview": {
+    "description": "The army chief approved existing plans for the military to destroy Gaza’s ruling power.",
+    "image": "https://static.jns.org/dims4/default/8eb6201/2147483647/strip/true/crop/3000x1688+0+0/resize/1440x810!/format/webp/quality/90/?url=https%3A%2F%2Fk2-prod-jns-prod.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fuploads%2F2026%2F01%2FIzz-ad-Din-al-Qassam-Brigades-Armed-Wing-of-Hamas.jpg",
+    "site": "Israel & Jewish News - JNS",
+    "title": "Israel sets April 15 date for Hamas disarmament, with IDF prepared to act"
+   }
+  },
   "https://www.jornada.com.mx/noticia/2026/11/01/estados/atacan-centros-de-rehabilitacion-en-mazatlan-y-matan-a-3-personas": {
    "checked": "2026-12-12T13:16:48Z",
    "preview": {
@@ -8487,6 +8505,15 @@
     "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South"
    }
   },
+  "https://www.malaymail.com/news/world/2026/12/27/maldives-lifts-christmas-new-year-restrictions-after-us-warning-over-tourism/248651": {
+   "checked": "2026-12-27T22:25:16Z",
+   "preview": {
+    "description": "MALE (Maldives), Dec 27 — The Maldives has reversed a ban on Christmas and New Year celebrations following criticism from a US official. Tourism is a key source of revenue for...",
+    "image": "https://www.malaymail.com/malaymail/uploads/images/2026/12/27/381746.webp",
+    "site": "Malay Mail",
+    "title": "Maldives lifts Christmas, New Year restrictions after US warning over tourism"
+   }
+  },
   "https://www.manilatimes.net/2026/11/01/sports/yamaha-pulls-out-of-qatar-motogp-over-middle-east-situation/2458965": {
    "checked": "2026-11-21T00:02:07Z",
    "preview": {
@@ -8532,6 +8559,15 @@
     "title": "7 Filipinos sentenced to 15 years in Sabah"
    }
   },
+  "https://www.manilatimes.net/2026/12/27/world/political-coalition-agrees-to-stay-in-malaysian-government/2497880": {
+   "checked": "2026-12-27T22:25:16Z",
+   "preview": {
+    "description": "KUALA LUMPUR — An influential Malaysian political coalition said Sunday its ministers and deputy ministers will heed a royal order to remain in their posts, after vowing to quit the government.",
+    "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/27/1408163.jpg",
+    "site": "The Manila Times",
+    "title": "Political coalition agrees to stay in Malaysian government"
+   }
+  },
   "https://www.meganoticias.mx/cdmx/noticia/suman-20-muertos-por-enfrentamientos-en-guasave/791118": {
    "checked": "2026-11-22T23:39:34Z",
    "preview": {
@@ -8541,9 +8577,9 @@
    }
   },
   "https://www.merkur.de/welt/explosionen-an-weihnachten-in-juelich-und-bockau-viele-verletzte-zr-94654128.html": {
-   "checked": "2026-12-26T21:59:15Z",
+   "checked": "2026-12-27T22:25:16Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article318375923.html": {
    "checked": "2026-12-11T19:48:16Z",
@@ -8994,6 +9030,14 @@
     "title": "Historische Slagdijkstermolen bij Stiens volledig verwoest door felle brand"
    }
   },
+  "https://www.palestinechronicle.com/israel-assassinates-senior-hamas-leader-kills-two-more-palestinians-in-gaza/": {
+   "checked": "2026-12-27T22:25:16Z",
+   "error": "HTTP 429",
+   "fails": 1,
+   "fallback_checked": "2026-12-27T22:25:16Z",
+   "fallback_error": "iframely origin.http.429",
+   "fallback_fails": 1
+  },
   "https://www.philstar.com/nation/2026/11/06/2568219/5-killed-pangasinan-firecracker-factory-explosion/": {
    "checked": "2026-11-20T15:34:54Z",
    "preview": {
@@ -9075,6 +9119,15 @@
     "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/7/6/981522/769905e90fe89a01aca4c759e8458083.jpeg?w=1200&q=85&stamp=1797866764",
     "site": "Ukrainska Pravda",
     "title": "Russian strikes on Zaporizhzhia kill two, injure 18: accommodation building and university damaged – photos"
+   }
+  },
+  "https://www.premiumtimesng.com/news/headlines/935099-12-killed-during-stampede-as-ebonyi-residents-struggle-for-christmas-rice.html": {
+   "checked": "2026-12-27T22:25:16Z",
+   "preview": {
+    "description": "PREMIUM TIMES gathered that the incident occurred on Saturday at Nsurakpa, a village in Ezzangbo Community in Ojukwu Local Government Area of the South-east state.",
+    "image": "https://media.premiumtimesng.com/wp-content/files/2024/05/Map-of-Ebonyi-State.jpg",
+    "site": "Premium Times Nigeria",
+    "title": "12 killed during stampede as Ebonyi residents struggle for Christmas rice"
    }
   },
   "https://www.prensalibre.com/guatemala/justicia/ejercito-moviliza-hasta-600-soldados-tras-siete-asesinatos-en-zacapa-e-izabal-que-revelan-las-investigaciones-breaking/": {
@@ -9475,6 +9528,11 @@
    "error": "disallowed by robots.txt",
    "fails": 3
   },
+  "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/": {
+   "checked": "2026-12-27T22:25:16Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
+  },
   "https://www.reuters.com/world/africa/libyas-khalifa-haftar-cements-family-rule-east-with-handover-son-2026-12-21/": {
    "checked": "2026-12-24T14:01:52Z",
    "error": "disallowed by robots.txt",
@@ -9569,6 +9627,11 @@
    "checked": "2026-11-24T17:54:20Z",
    "error": "disallowed by robots.txt",
    "fails": 3
+  },
+  "https://www.reuters.com/world/americas/haiti-omits-former-president-candidate-list-2027-presidential-election-2026-12-27/": {
+   "checked": "2026-12-27T22:25:16Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
   },
   "https://www.reuters.com/world/americas/honduras-bus-crash-kills-least-9-injures-28-more-2026-11-29/": {
    "checked": "2026-12-02T02:55:17Z",
@@ -9835,6 +9898,11 @@
    "error": "disallowed by robots.txt",
    "fails": 3
   },
+  "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/": {
+   "checked": "2026-12-27T22:25:16Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
+  },
   "https://www.reuters.com/world/europe/swedish-parliament-expected-approve-centre-rights-kristersson-new-prime-minister-2026-11-30/": {
    "checked": "2026-12-04T09:44:16Z",
    "error": "disallowed by robots.txt",
@@ -9986,9 +10054,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/": {
-   "checked": "2026-12-26T21:59:15Z",
+   "checked": "2026-12-27T22:25:16Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/middle-east/israeli-strike-kills-three-vehicle-distributing-aid-gaza-witnesses-say-2026-11-21/": {
    "checked": "2026-11-24T17:54:20Z",
@@ -10026,9 +10094,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/": {
-   "checked": "2026-12-26T21:59:15Z",
+   "checked": "2026-12-27T22:25:16Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/": {
    "checked": "2026-12-05T15:44:43Z",
@@ -10136,9 +10204,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/us/three-children-one-adult-killed-florida-mass-stabbing-2026-12-26/": {
-   "checked": "2026-12-26T21:59:15Z",
+   "checked": "2026-12-27T22:25:16Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.rferl.org/a/serbia-vote-election-parliament-vucic-student-corruption/33883844.html": {
    "checked": "2026-11-21T14:45:33Z",
@@ -10354,15 +10422,6 @@
     "image": "https://www.rte.ie/images/0023a70b-1600.jpg",
     "site": "RTE.ie",
     "title": "Multiple women accuse Walliams of sexual misconduct"
-   }
-  },
-  "https://www.rte.ie/news/2026/1227/1604089-serba-presidential-vote/": {
-   "checked": "2026-12-27T13:33:03Z",
-   "preview": {
-    "description": "Serbians go to the polls in a presidential election overshadowed by a deadly arms factory blast, with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party.",
-    "image": "https://www.rte.ie/images/00259325-1600.jpg",
-    "site": "RTE.ie",
-    "title": "Serbians go to the polls for presidential election"
    }
   },
   "https://www.rte.ie/news/courts/2026/1105/1598090-russell-brand-court/": {

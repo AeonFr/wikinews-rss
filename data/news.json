@@ -6,6 +6,125 @@
  "retention_days": 183,
  "stories": [
   {
+   "article": null,
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-27-581b05b0c879",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Maldives\">Maldivian</a> <a href=\"https://en.wikipedia.org/wiki/Government_of_the_Maldives\">government</a> reverses restrictions on <a href=\"https://en.wikipedia.org/wiki/Christmas\">Christmas</a> and <a href=\"https://en.wikipedia.org/wiki/New_Year\">New Year</a> celebrations at <a href=\"https://en.wikipedia.org/wiki/Tourism_in_the_Maldives\">tourist resorts</a> following US criticism.",
+     "id": "2026-12-27-581b05b0c879",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_27&action=history",
+      "title": "Portal:Current events/2026 December 27",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+     },
+     "sources": [
+      {
+       "name": "AFP via Malay Mail",
+       "url": "https://www.malaymail.com/news/world/2026/12/27/maldives-lifts-christmas-new-year-restrictions-after-us-warning-over-tourism/248651"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-27-581b05b0c879",
+   "image": {
+    "link": "https://www.malaymail.com/news/world/2026/12/27/maldives-lifts-christmas-new-year-restrictions-after-us-warning-over-tourism/248651",
+    "source": "AFP via Malay Mail",
+    "url": "https://www.malaymail.com/malaymail/uploads/images/2026/12/27/381746.webp"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-27T22:25:16Z",
+   "title": "The Maldivian government reverses restrictions on Christmas and New Year celebrations at tourist resorts following US criticism."
+  },
+  {
+   "article": {
+    "extract": "General elections are scheduled to be held in Haiti on 18 July 2027. The presidency, all seats in the Senate and the Chamber of Deputies, all seats in departmental assemblies, and municipal offices will be contested.",
+    "title": "2027 Haitian general election",
+    "url": "https://en.wikipedia.org/wiki/2027_Haitian_general_election"
+   },
+   "categories": [
+    "Politics and elections"
+   ],
+   "group": "2026-12-27-5b10cb39ae24",
+   "headlines": [
+    {
+     "category": "Politics and elections",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Haiti\">Haitian</a> <a href=\"https://en.wikipedia.org/wiki/Provisional_Electoral_Council\">electoral commission</a> approves 19 of 33 applicants for the 2027 <a href=\"https://en.wikipedia.org/wiki/President_of_Haiti\">presidential</a> election, excluding former presidents <a href=\"https://en.wikipedia.org/wiki/Michel_Martelly\">Michel Martelly</a> and <a href=\"https://en.wikipedia.org/wiki/Jocelerme_Privert\">Jocelerme Privert</a>, former <a href=\"https://en.wikipedia.org/wiki/First_Lady_of_Haiti\">first lady</a> <a href=\"https://en.wikipedia.org/wiki/Martine_Mo%C3%AFse\">Martine Moïse</a>, and former acting <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Haiti\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Claude_Joseph\">Claude Joseph</a> from its preliminary list.",
+     "id": "2026-12-27-5b10cb39ae24",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_27&action=history",
+      "title": "Portal:Current events/2026 December 27",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/americas/haiti-omits-former-president-candidate-list-2027-presidential-election-2026-12-27/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2027 Haitian general election",
+       "links": [
+        {
+         "label": "2027 Haitian general election",
+         "url": "https://en.wikipedia.org/wiki/2027_Haitian_general_election"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2027_Haitian_general_election"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-27-5b10cb39ae24",
+   "more_articles": [],
+   "pub_date": "2026-12-27T22:25:16Z",
+   "title": "2027 Haitian general election: The Haitian electoral commission approves 19 of 33 applicants for the 2027 presidential election, excluding former presidents Michel Martelly and Jocelerme Privert, former first lady Martine Moïse…"
+  },
+  {
+   "article": null,
+   "categories": [
+    "Politics and elections"
+   ],
+   "group": "2026-12-27-eebd158bae39",
+   "headlines": [
+    {
+     "category": "Politics and elections",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Barisan_Nasional\">Barisan Nasional</a> (BN) chairperson <a href=\"https://en.wikipedia.org/wiki/Ahmad_Zahid_Hamidi\">Ahmad Zahid Hamidi</a> announces that BN's ministers and deputy ministers will remain in <a href=\"https://en.wikipedia.org/wiki/Malaysia\">Malaysian</a> <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Malaysia\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Anwar_Ibrahim\">Anwar Ibrahim</a>'s <a href=\"https://en.wikipedia.org/wiki/Anwar_Ibrahim_cabinet\">cabinet</a> in compliance with <a href=\"https://en.wikipedia.org/wiki/King_of_Malaysia\">King</a> <a href=\"https://en.wikipedia.org/wiki/Ibrahim_Iskandar_of_Johor\">Ibrahim Iskandar</a>'s directive, following BN's December 21 withdrawal of support.",
+     "id": "2026-12-27-eebd158bae39",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_27&action=history",
+      "title": "Portal:Current events/2026 December 27",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+     },
+     "sources": [
+      {
+       "name": "AFP via The Manila Times",
+       "url": "https://www.manilatimes.net/2026/12/27/world/political-coalition-agrees-to-stay-in-malaysian-government/2497880"
+      },
+      {
+       "name": "Free Malaysia Today",
+       "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/after-meeting-king-zahid-says-he-ll-return-as-dpm"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-27-eebd158bae39",
+   "image": {
+    "link": "https://www.manilatimes.net/2026/12/27/world/political-coalition-agrees-to-stay-in-malaysian-government/2497880",
+    "source": "AFP via The Manila Times",
+    "url": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/27/1408163.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-27T22:25:16Z",
+   "title": "Barisan Nasional (BN) chairperson Ahmad Zahid Hamidi announces that BN's ministers and deputy ministers will remain in Malaysian prime minister Anwar Ibrahim's cabinet in compliance with King Ibrahim…"
+  },
+  {
    "article": {
     "extract": "The Chief Prosecutor vs. Sheikh Hasina & Others was a case before the International Crimes Tribunal-I, Bangladesh, charging former Prime Minister Sheikh Hasina, former Home Minister Asaduzzaman Khan Kamal, and former Inspector General of Bangladesh Police Chowdhury Abdullah Al-Mamun with crimes against humanity related to the government's violent suppression of protests in July and August 2024.",
     "title": "Trial of Sheikh Hasina",
@@ -57,7 +176,7 @@
   },
   {
    "article": {
-    "extract": "A presidential election is being held in Serbia on 27 December 2026 to elect the President of Serbia. The election is being held early because Aleksandar Vučić resigned on 27 September 2026, before the end of his second term.",
+    "extract": "A presidential election was held in Serbia on 27 December 2026 to elect the President of Serbia. Radomir Saičić, the Student List-affiliated candidate, won the elections according to counting by CRTA. The election was held early because Aleksandar Vučić resigned on 27 September 2026, before the end of his second term.",
     "title": "2026 Serbian presidential election",
     "url": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election"
    },
@@ -77,8 +196,12 @@
      },
      "sources": [
       {
-       "name": "AFP via RTÉ",
-       "url": "https://www.rte.ie/news/2026/1227/1604089-serba-presidential-vote/"
+       "name": "AFP via France 24",
+       "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/"
       }
      ],
      "topics": [
@@ -97,9 +220,9 @@
    ],
    "id": "2026-12-27-9d442256c096",
    "image": {
-    "link": "https://www.rte.ie/news/2026/1227/1604089-serba-presidential-vote/",
-    "source": "AFP via RTÉ",
-    "url": "https://www.rte.ie/images/00259325-1600.jpg"
+    "link": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
+    "source": "AFP via France 24",
+    "url": "https://s.france24.com/media/display/ef5a9406-0126-11f2-9600-b345180e84f4/w:1280/p:16x9/6941b6a99daff854993b6d14ed9ec30e89a59a3e.jpg"
    },
    "more_articles": [],
    "pub_date": "2026-12-27T13:33:03Z",
@@ -107,53 +230,103 @@
   },
   {
    "article": {
-    "extract": "The Anwar Ibrahim cabinet (also known as the Unity Government (Kerajaan Perpaduan) or MADANI Government) is the 23rd Cabinet of Malaysia and the current federal cabinet of Malaysia. It was formed on 3 December 2022, nine days after Anwar Ibrahim was appointed as the 10th Prime Minister of Malaysia.",
-    "title": "Anwar Ibrahim cabinet",
-    "url": "https://en.wikipedia.org/wiki/Anwar_Ibrahim_cabinet"
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
    },
    "categories": [
-    "Politics and elections"
+    "Armed conflicts and attacks"
    ],
-   "group": "2026-12-27-c96cd1396400",
+   "group": "2026-12-26-bdf0567777db",
    "headlines": [
     {
-     "category": "Politics and elections",
-     "html": "After a meeting with the <a href=\"https://en.wikipedia.org/wiki/King_of_Malaysia\">King of Malaysia</a>, <a href=\"https://en.wikipedia.org/wiki/Ibrahim_Iskandar_of_Johor\">Ibrahim Iskandar of Johor</a>, <a href=\"https://en.wikipedia.org/wiki/Barisan_Nasional\">Barisan Nasional</a> (BN) leader <a href=\"https://en.wikipedia.org/wiki/Ahmad_Zahid_Hamidi\">Ahmad Zahid Hamidi</a> announces that BN will comply with the King's order to reverse the resignations of BN ministers from the <a href=\"https://en.wikipedia.org/wiki/Cabinet_of_Malaysia\">Cabinet of Malaysia</a>. Additionally, Zahid claims the King announced that the <a href=\"https://en.wikipedia.org/wiki/Next_Malaysian_general_election\">next Malaysian general election</a> should be held no later than June 2027.",
-     "id": "2026-12-27-c96cd1396400",
+     "category": "Armed conflicts and attacks",
+     "html": "Debris from an intercepted <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthi</a> missile killed two women, an <a href=\"https://en.wikipedia.org/wiki/Egypt\">Egyptian</a> and a <a href=\"https://en.wikipedia.org/wiki/Syria\">Syrian</a>, and injures 24 other people in <a href=\"https://en.wikipedia.org/wiki/Riyadh\">Riyadh</a>, <a href=\"https://en.wikipedia.org/wiki/Saudi_Arabia\">Saudi Arabia</a>.",
+     "id": "2026-12-26-bdf0567777db",
      "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_27&action=history",
-      "title": "Portal:Current events/2026 December 27",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_26&action=history",
+      "title": "Portal:Current events/2026 December 26",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
      },
      "sources": [
       {
-       "name": "Free Malaysia Today",
-       "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/after-meeting-king-zahid-says-he-ll-return-as-dpm"
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
       }
      ],
      "topics": [
       {
-       "label": "Anwar Ibrahim cabinet",
+       "label": "Middle Eastern crisis",
        "links": [
         {
-         "label": "Anwar Ibrahim cabinet",
-         "url": "https://en.wikipedia.org/wiki/Anwar_Ibrahim_cabinet"
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
         }
        ],
-       "url": "https://en.wikipedia.org/wiki/Anwar_Ibrahim_cabinet"
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Yemeni civil war",
+       "links": [
+        {
+         "label": "Yemeni civil war",
+         "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+      },
+      {
+       "label": "2026 Yemen offensives",
+       "links": [
+        {
+         "label": "2026 Yemen offensives",
+         "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+      },
+      {
+       "label": "Houthi–Saudi conflict",
+       "links": [
+        {
+         "label": "Houthi–Saudi conflict",
+         "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
       }
      ]
     }
    ],
-   "id": "2026-12-27-c96cd1396400",
+   "id": "2026-12-26-bdf0567777db",
    "image": {
-    "link": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/after-meeting-king-zahid-says-he-ll-return-as-dpm",
-    "source": "Free Malaysia Today",
-    "url": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/cd2a1f9b-1124-4d07-8b81-5d948c98a349-Agong-sultan-ibrahim-ahmad-zahid-hamidi-fb-271226.jpg"
+    "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+    "source": "The Guardian",
+    "url": "https://i.guim.co.uk/img/media/9891ce70e9f80f65074ded66062c735a7f2fd3b8/331_0_3308_2647/master/3308.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=64d1413eb16aa101d2fcb957a9b024ce"
    },
-   "more_articles": [],
-   "pub_date": "2026-12-27T13:33:03Z",
-   "title": "Anwar Ibrahim cabinet: After a meeting with the King of Malaysia, Ibrahim Iskandar of Johor, Barisan Nasional (BN) leader Ahmad Zahid Hamidi announces that BN will comply with the King's order to reverse the resignations…"
+   "more_articles": [
+    {
+     "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
+     "location": "Yemen and Saudi Arabia",
+     "title": "Yemeni civil war (2014–present)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+    },
+    {
+     "extract": "On 3 September 2026, the Iran-backed Houthis (officially known as Ansar Allah) launched an offensive against the Saudi-backed Presidential Leadership Council (PLC), the internationally recognized government of Yemen, amid the ongoing Yemeni civil war. Clashes began in Taiz Governorate, prompting a PLC counter-offensive against the Houthis in the Al-Jawf and Al-Bayda governorates.",
+     "location": "Al-Bayda, Al-Hudaydah, Al-Jawf, Dhale, Marib, Taiz, and Lahej Governorates, Yemen",
+     "title": "2026 Yemen offensives",
+     "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+    },
+    {
+     "extract": "The Houthi–Saudi conflict is an ongoing armed conflict involving the Armed Forces of Saudi Arabia and Houthi forces in Yemen and along the Saudi–Yemeni border, including parts of Asir, Jazan, and Najran in Saudi Arabia and Saada, Al-Jawf, and Hajjah in Yemen. The conflict began following the Saudi-led intervention in Yemen in 2015.",
+     "location": "Yemen and Saudi Arabia",
+     "title": "Houthi–Saudi conflict",
+     "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+    }
+   ],
+   "pub_date": "2026-12-26T21:59:15Z",
+   "title": "Houthi–Saudi conflict: Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and injures 24 other people in Riyadh, Saudi Arabia."
   },
   {
    "article": {
@@ -204,75 +377,29 @@
        "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
       },
       {
-       "label": "2026 Yemen offensives, Houthi–Saudi conflict",
+       "label": "2026 Yemen offensives",
        "links": [
         {
          "label": "2026 Yemen offensives",
          "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
-        },
-        {
-         "label": "Houthi–Saudi conflict",
-         "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
         }
        ],
        "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
-      }
-     ]
-    },
-    {
-     "category": "Armed conflicts and attacks",
-     "html": "Debris from an intercepted <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthi</a> missile killed two women, an <a href=\"https://en.wikipedia.org/wiki/Egypt\">Egyptian</a> and a <a href=\"https://en.wikipedia.org/wiki/Syria\">Syrian</a>, and injures 24 other people in <a href=\"https://en.wikipedia.org/wiki/Riyadh\">Riyadh</a>, <a href=\"https://en.wikipedia.org/wiki/Saudi_Arabia\">Saudi Arabia</a>.",
-     "id": "2026-12-26-bdf0567777db",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_26&action=history",
-      "title": "Portal:Current events/2026 December 26",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
-     },
-     "sources": [
-      {
-       "name": "Reuters",
-       "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
-      }
-     ],
-     "topics": [
-      {
-       "label": "Middle Eastern crisis",
-       "links": [
-        {
-         "label": "Middle Eastern crisis",
-         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
       },
       {
-       "label": "Yemeni civil war",
+       "label": "Siege of Taiz",
        "links": [
         {
-         "label": "Yemeni civil war",
-         "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+         "label": "Siege of Taiz",
+         "url": "https://en.wikipedia.org/wiki/Siege_of_Taiz"
         }
        ],
-       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
-      },
-      {
-       "label": "2026 Yemen offensives, Houthi–Saudi conflict",
-       "links": [
-        {
-         "label": "2026 Yemen offensives",
-         "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
-        },
-        {
-         "label": "Houthi–Saudi conflict",
-         "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+       "url": "https://en.wikipedia.org/wiki/Siege_of_Taiz"
       }
      ]
     }
    ],
-   "id": "2026-12-26-bdf0567777db",
+   "id": "2026-12-26-f292558e9dc4",
    "image": {
     "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
     "source": "The Guardian",
@@ -292,14 +419,14 @@
      "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
     },
     {
-     "extract": "The Houthi–Saudi conflict is an ongoing armed conflict involving the Armed Forces of Saudi Arabia and Houthi forces in Yemen and along the Saudi–Yemeni border, including parts of Asir, Jazan, and Najran in Saudi Arabia and Saada, Al-Jawf, and Hajjah in Yemen. The conflict began following the Saudi-led intervention in Yemen in 2015.",
-     "location": "Yemen and Saudi Arabia",
-     "title": "Houthi–Saudi conflict",
-     "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+     "extract": "The Siege of Taiz is an ongoing military confrontation between opposing Yemeni forces in the city of Taiz for control of the city and surrounding area. The battle began one month after the start of the Yemeni Civil War.",
+     "location": "Taiz Governorate, Yemen13°35′N 44°01′E﻿ / ﻿13.58°N 44.02°E",
+     "title": "Siege of Taiz",
+     "url": "https://en.wikipedia.org/wiki/Siege_of_Taiz"
     }
    ],
    "pub_date": "2026-12-26T21:59:15Z",
-   "title": "2026 Yemen offensives, Houthi–Saudi conflict: Seven people are killed and 60 others are injured in a Houthi drone strike on a school in Taiz, Yemen. / Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and injures 24 other people in Riyadh, Saudi Arabia."
+   "title": "Siege of Taiz: Seven people are killed and 60 others are injured in a Houthi drone strike on a school in Taiz, Yemen."
   },
   {
    "article": {
@@ -315,7 +442,7 @@
    "headlines": [
     {
      "category": "Armed conflicts and attacks",
-     "html": "An <a href=\"https://en.wikipedia.org/wiki/Israeli_Air_Force\">Israeli Air Force</a> <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrike</a> just south of <a href=\"https://en.wikipedia.org/wiki/Beirut\">Beirut</a>, <a href=\"https://en.wikipedia.org/wiki/Lebanon\">Lebanon</a>, kills <a href=\"https://en.wikipedia.org/wiki/Mohammad_Ali_Sharf\">Mohammad Ali Sharf</a>, <a href=\"https://en.wikipedia.org/wiki/Hezbollah\">Hezbollah</a>'s chief of staff.",
+     "html": "An <a href=\"https://en.wikipedia.org/wiki/Israeli_Air_Force\">Israeli Air Force</a> airstrike just south of <a href=\"https://en.wikipedia.org/wiki/Beirut\">Beirut</a>, <a href=\"https://en.wikipedia.org/wiki/Lebanon\">Lebanon</a>, kills <a href=\"https://en.wikipedia.org/wiki/Mohammad_Ali_Sharf\">Mohammad Ali Sharf</a>, <a href=\"https://en.wikipedia.org/wiki/Hezbollah\">Hezbollah</a>'s chief of staff.",
      "id": "2026-12-26-8de1c4bd78bb",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_26&action=history",
@@ -397,7 +524,7 @@
      "sources": [
       {
        "name": "AP",
-       "url": "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b"
+       "url": "https://www.bbc.com/news/articles/cwp883p2qeg5o"
       }
      ],
      "topics": [
@@ -415,6 +542,11 @@
     }
    ],
    "id": "2026-12-26-5c08c9afe3d6",
+   "image": {
+    "link": "https://www.bbc.com/news/articles/cwp883p2qeg5o",
+    "source": "AP",
+    "url": "https://ichef.bbci.co.uk/news/1024/branded_news/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg"
+   },
    "more_articles": [],
    "pub_date": "2026-12-26T21:59:15Z",
    "title": "2026 Bauchi crowd crush: At least 21 people are killed and multiple others are injured in a crowd crush in Bauchi State, Nigeria, amid food distribution."
@@ -506,7 +638,7 @@
   },
   {
    "article": {
-    "extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in November 2026 between supporters of the banned Awami League (AL). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
+    "extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh from November to December 2026, between supporters of the banned Awami League (AL). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
     "location": "Bangladesh",
     "title": "2026 Bangladesh political violence",
     "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
@@ -518,7 +650,7 @@
    "headlines": [
     {
      "category": "Armed conflicts and attacks",
-     "html": "Seven <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party\">Bangladesh Nationalist Party</a> members are injured when masked assailants on <a href=\"https://en.wikipedia.org/wiki/Motorboat\">speedboats</a> attack their <a href=\"https://en.wikipedia.org/wiki/Fishing_trawler\">trawler</a> on the <a href=\"https://en.wikipedia.org/wiki/Padma_River\">Padma River</a> in <a href=\"https://en.wikipedia.org/wiki/Harirampur_Upazila\">Harirampur Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Manikganj_District\">Manikganj District</a>.",
+     "html": "Seven <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party\">Bangladesh Nationalist Party</a> members are injured when masked assailants on <a href=\"https://en.wikipedia.org/wiki/Motorboat\">speedboats</a> attack their <a href=\"https://en.wikipedia.org/wiki/Fishing_trawler\">trawler</a> on the <a href=\"https://en.wikipedia.org/wiki/Padma_River\">Padma River</a>.",
      "id": "2026-12-26-c45d1f60d388",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_26&action=history",
@@ -546,7 +678,7 @@
     },
     {
      "category": "Armed conflicts and attacks",
-     "html": "At least four <a href=\"https://en.wikipedia.org/wiki/Border_Guard_Bangladesh\">Border Guard Bangladesh</a> (BGB) personnel and an <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Ansar\">Ansar</a> member are injured, and three BGB vehicles are <a href=\"https://en.wikipedia.org/wiki/Arson\">burned</a>, during clashes with <a href=\"https://en.wikipedia.org/wiki/Awami_League\">Awami League</a> supporters enforcing a blockade in <a href=\"https://en.wikipedia.org/wiki/Bhanga_Upazila\">Bhanga Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Faridpur_District\">Faridpur District</a>.",
+     "html": "At least four <a href=\"https://en.wikipedia.org/wiki/Border_Guard_Bangladesh\">Border Guard Bangladesh</a> (BGB) personnel and an <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Ansar\">Ansar</a> member are injured, and three BGB vehicles are <a href=\"https://en.wikipedia.org/wiki/Arson\">burned</a>, during clashes with <a href=\"https://en.wikipedia.org/wiki/Awami_League\">Awami League</a> supporters enforcing a blockade in <a href=\"https://en.wikipedia.org/wiki/Faridpur_District\">Faridpur District</a>, <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a>.",
      "id": "2026-12-26-f063a66730ad",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_26&action=history",
@@ -609,7 +741,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-26T13:23:00Z",
-   "title": "2026 Bangladesh political violence: Seven Bangladesh Nationalist Party members are injured when masked assailants on speedboats attack their trawler on the Padma River in Harirampur Upazila, Manikganj District. / At least four Border Guard Bangladesh (BGB) personnel and an Ansar member are injured, and three BGB vehicles are burned, during clashes with Awami League supporters enforcing a blockade in Bhanga… / Around 15,000 Awami League supporters stage rallies and block major highways across southwestern and south-central Bangladesh ahead of ousted prime minister Sheikh Hasina's planned return from exile…"
+   "title": "2026 Bangladesh political violence: Seven Bangladesh Nationalist Party members are injured when masked assailants on speedboats attack their trawler on the Padma River. / At least four Border Guard Bangladesh (BGB) personnel and an Ansar member are injured, and three BGB vehicles are burned, during clashes with Awami League supporters enforcing a blockade in Faridpur… / Around 15,000 Awami League supporters stage rallies and block major highways across southwestern and south-central Bangladesh ahead of ousted prime minister Sheikh Hasina's planned return from exile…"
   },
   {
    "article": {
@@ -667,7 +799,7 @@
   },
   {
    "article": {
-    "extract": "Following the 10 December 2026 formation of Israel's thirty-eighth government led by Prime Minister Gadi Eisenkot, a series of far-right protests and riots have taken place in Israel against the new government. The protests have been encouraged by ousted prime minister and opposition leader Benjamin Netanyahu.",
+    "extract": "Following the 10 December 2026 formation of Israel's thirty-eighth government led by Prime Minister Gadi Eisenkot, a series of far-right protests and riots has taken place in Israel against the new government. The protests have been encouraged by ousted prime minister and opposition leader Benjamin Netanyahu.",
     "location": "Israel",
     "title": "Protests against the Eisenkot government",
     "url": "https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government"
@@ -695,6 +827,155 @@
    "more_articles": [],
    "pub_date": "2026-12-26T13:23:00Z",
    "title": "Following the formation of Israel's 38th government, far-right protests backed by Benjamin Netanyahu erupt in opposition to newly elected prime minister Gadi Eisenkot."
+  },
+  {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-26-bdf0567777db",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Shakib Baher al-Aweiwi, a senior <a href=\"https://en.wikipedia.org/wiki/Hamas\">Hamas</a> militant who served as a member of the group's leadership bureau in the occupied <a href=\"https://en.wikipedia.org/wiki/West_Bank\">West Bank</a> command, is <a href=\"https://en.wikipedia.org/wiki/Assassination\">assassinated</a> in an <a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrike</a> in <a href=\"https://en.wikipedia.org/wiki/Gaza_City\">Gaza City</a>.",
+     "id": "2026-12-26-dd5660926732",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_26&action=history",
+      "title": "Portal:Current events/2026 December 26",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     "sources": [
+      {
+       "name": "Palestine Chronicle",
+       "url": "https://www.palestinechronicle.com/israel-assassinates-senior-hamas-leader-kills-two-more-palestinians-in-gaza/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Gaza war",
+       "links": [
+        {
+         "label": "Gaza war",
+         "url": "https://en.wikipedia.org/wiki/Gaza_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Gaza_war"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-26-dd5660926732",
+   "image": {
+    "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+    "source": "The Guardian",
+    "url": "https://i.guim.co.uk/img/media/9891ce70e9f80f65074ded66062c735a7f2fd3b8/331_0_3308_2647/master/3308.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=64d1413eb16aa101d2fcb957a9b024ce"
+   },
+   "more_articles": [
+    {
+     "extract": "The Gaza war is an armed conflict in the Gaza Strip and Israel, fought as part of the unresolved Israeli–Palestinian and Gaza–Israel conflicts. The war began on 7 October 2023, when Palestinian militant group Hamas led an attack on Israel, in which 1,195 Israelis and foreign nationals were killed and 251 were taken hostage.",
+     "location": "Gaza Strip and Israel",
+     "title": "Gaza war",
+     "url": "https://en.wikipedia.org/wiki/Gaza_war"
+    }
+   ],
+   "pub_date": "2026-12-26T00:00:00Z",
+   "title": "Gaza war: Shakib Baher al-Aweiwi, a senior Hamas militant who served as a member of the group's leadership bureau in the occupied West Bank command, is assassinated in an Israeli airstrike in Gaza City."
+  },
+  {
+   "article": {
+    "extract": "On the evening of 26 December 2026, a crowd crush occurred at a stadium in Yaoundé, Cameroon, before a concert attended by thousands of fans of the French artist Tiakola. Twenty-one people were killed and 31 others were injured in the crush.",
+    "location": "Yaoundé, Cameroon",
+    "title": "2026 Yaoundé crowd crush",
+    "url": "https://en.wikipedia.org/wiki/2026_Yaound%C3%A9_crowd_crush"
+   },
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-26-76078278839b",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "At least 21 people are killed and 31 others are injured in a <a href=\"https://en.wikipedia.org/wiki/Crowd_collapses_and_crushes\">crowd crush</a> during a concert attended by thousands of fans of the rap artist <a href=\"https://en.wikipedia.org/wiki/Tiakola\">Tiakola</a> in <a href=\"https://en.wikipedia.org/wiki/Yaound%C3%A9\">Yaoundé</a>, <a href=\"https://en.wikipedia.org/wiki/Cameroon\">Cameroon</a>.",
+     "id": "2026-12-26-76078278839b",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_26&action=history",
+      "title": "Portal:Current events/2026 December 26",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Yaoundé crowd crush",
+       "links": [
+        {
+         "label": "2026 Yaoundé crowd crush",
+         "url": "https://en.wikipedia.org/wiki/2026_Yaound%C3%A9_crowd_crush"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Yaound%C3%A9_crowd_crush"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-26-76078278839b",
+   "more_articles": [],
+   "pub_date": "2026-12-26T00:00:00Z",
+   "title": "2026 Yaoundé crowd crush: At least 21 people are killed and 31 others are injured in a crowd crush during a concert attended by thousands of fans of the rap artist Tiakola in Yaoundé, Cameroon."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-26-5af27c058548",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "At least 12 people are killed and scores are injured in a crowd crush in <a href=\"https://en.wikipedia.org/wiki/Ebonyi_State\">Ebonyi State</a>, <a href=\"https://en.wikipedia.org/wiki/Nigeria\">Nigeria</a>.",
+     "id": "2026-12-26-5af27c058548",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_26&action=history",
+      "title": "Portal:Current events/2026 December 26",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     "sources": [
+      {
+       "name": "Premium Times",
+       "url": "https://www.premiumtimesng.com/news/headlines/935099-12-killed-during-stampede-as-ebonyi-residents-struggle-for-christmas-rice.html"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-26-5af27c058548",
+   "image": {
+    "link": "https://www.premiumtimesng.com/news/headlines/935099-12-killed-during-stampede-as-ebonyi-residents-struggle-for-christmas-rice.html",
+    "source": "Premium Times",
+    "url": "https://media.premiumtimesng.com/wp-content/files/2024/05/Map-of-Ebonyi-State.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-26T00:00:00Z",
+   "title": "At least 12 people are killed and scores are injured in a crowd crush in Ebonyi State, Nigeria."
   },
   {
    "article": {
@@ -787,7 +1068,7 @@
    "headlines": [
     {
      "category": "Armed conflicts and attacks",
-     "html": "The <a href=\"https://en.wikipedia.org/wiki/Dominican_Republic\">Dominican Republic</a> <a href=\"https://en.wikipedia.org/wiki/Government_of_the_Dominican_Republic\">government</a> seizes 70,000 <a href=\"https://en.wikipedia.org/wiki/Gallon\">gallons</a> of fuel from the <a href=\"https://en.wikipedia.org/wiki/Comoros_Islands\">Comoros Islands</a>-flagged <a href=\"https://en.wikipedia.org/wiki/Merchant_vessel\">merchant vessel</a> <i>Grace</i> docked in <a href=\"https://en.wikipedia.org/wiki/Bajos_de_Haina\">Bajos de Haina</a>, on the suspicion that it was bound for <a href=\"https://en.wikipedia.org/wiki/Cuba\">Cuba</a>.",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Dominican_Republic\">Dominican Republic</a> <a href=\"https://en.wikipedia.org/wiki/Government_of_the_Dominican_Republic\">government</a> seizes 70,000 <a href=\"https://en.wikipedia.org/wiki/Gallon\">gallons</a> of fuel from the <a href=\"https://en.wikipedia.org/wiki/Comoros\">Comoros Islands</a>-flagged <a href=\"https://en.wikipedia.org/wiki/Merchant_vessel\">merchant vessel</a> <i>Grace</i> docked in <a href=\"https://en.wikipedia.org/wiki/Bajos_de_Haina\">Bajos de Haina</a>, on the suspicion that it was bound for <a href=\"https://en.wikipedia.org/wiki/Cuba\">Cuba</a>.",
      "id": "2026-12-26-b3333990e133",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_26&action=history",
@@ -978,7 +1259,7 @@
    "headlines": [
     {
      "category": "Law and crime",
-     "html": "Three children and a woman are killed in a stabbing attack at an apartment in <a href=\"https://en.wikipedia.org/wiki/St._Petersburg,_Florida\">St. Petersburg</a>, <a href=\"https://en.wikipedia.org/wiki/Florida\">Florida</a>, <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a>.",
+     "html": "Three children and a woman are killed, and two more children are injured, in a <a href=\"https://en.wikipedia.org/wiki/Mass_stabbing\">mass stabbing</a> at an apartment in <a href=\"https://en.wikipedia.org/wiki/St._Petersburg,_Florida\">St. Petersburg</a>, <a href=\"https://en.wikipedia.org/wiki/Florida\">Florida</a>, <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a>. The perpetrator is arrested.",
      "id": "2026-12-26-d265fc12fae9",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_26&action=history",
@@ -1012,14 +1293,14 @@
    "id": "2026-12-26-d265fc12fae9",
    "more_articles": [],
    "pub_date": "2026-12-26T00:00:00Z",
-   "title": "2026 St. Petersburg, Florida, stabbing: Three children and a woman are killed in a stabbing attack at an apartment in St. Petersburg, Florida, United States."
+   "title": "2026 St. Petersburg, Florida, stabbing: Three children and a woman are killed, and two more children are injured, in a mass stabbing at an apartment in St. Petersburg, Florida, United States."
   },
   {
    "article": {
-    "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
-    "location": "Yemen and Saudi Arabia",
-    "title": "Yemeni civil war (2014–present)",
-    "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
    },
    "categories": [
     "Armed conflicts and attacks"
@@ -1046,6 +1327,16 @@
       }
      ],
      "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
       {
        "label": "Yemeni civil war",
        "links": [
@@ -1080,6 +1371,12 @@
     "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T142840Z_1383231651_RC20FPAES29C_RTRMADP_3_IRAN-CRISIS-YEMEN-TAIZ-1798216165.jpg?resize=1920%2C1440"
    },
    "more_articles": [
+    {
+     "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
+     "location": "Yemen and Saudi Arabia",
+     "title": "Yemeni civil war (2014–present)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+    },
     {
      "extract": "On 3 September 2026, the Iran-backed Houthis (officially known as Ansar Allah) launched an offensive against the Saudi-backed Presidential Leadership Council (PLC), the internationally recognized government of Yemen, amid the ongoing Yemeni civil war. Clashes began in Taiz Governorate, prompting a PLC counter-offensive against the Houthis in the Al-Jawf and Al-Bayda governorates.",
      "location": "Al-Bayda, Al-Hudaydah, Al-Jawf, Dhale, Marib, Taiz, and Lahej Governorates, Yemen",
@@ -1228,6 +1525,89 @@
    "title": "A residential building collapses in Asyut, Egypt, killing two people and wounding six more."
   },
   {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-25-5a350fbab99a",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Ministry_of_Defense_(Israel)\">Israeli Defense Minister</a> <a href=\"https://en.wikipedia.org/wiki/Avigdor_Lieberman\">Avigdor Lieberman</a> sets a April 15 deadline for <a href=\"https://en.wikipedia.org/wiki/Hamas\">Hamas</a> to disarm.",
+     "id": "2026-12-25-cb9164759660",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_25&action=history",
+      "title": "Portal:Current events/2026 December 25",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+     },
+     "sources": [
+      {
+       "name": "JNS",
+       "url": "https://www.jns.org/news/israel-news/israel-sets-april-15-date-for-hamas-disarmament-with-idf-prepared-to-act"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Gaza war",
+       "links": [
+        {
+         "label": "Gaza war",
+         "url": "https://en.wikipedia.org/wiki/Gaza_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Gaza_war"
+      },
+      {
+       "label": "Gaza peace plan",
+       "links": [
+        {
+         "label": "Gaza peace plan",
+         "url": "https://en.wikipedia.org/wiki/Gaza_peace_plan"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Gaza_peace_plan"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-25-cb9164759660",
+   "image": {
+    "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T142840Z_1383231651_RC20FPAES29C_RTRMADP_3_IRAN-CRISIS-YEMEN-TAIZ-1798216165.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [
+    {
+     "extract": "The Gaza war is an armed conflict in the Gaza Strip and Israel, fought as part of the unresolved Israeli–Palestinian and Gaza–Israel conflicts. The war began on 7 October 2023, when Palestinian militant group Hamas led an attack on Israel, in which 1,195 Israelis and foreign nationals were killed and 251 were taken hostage.",
+     "location": "Gaza Strip and Israel",
+     "title": "Gaza war",
+     "url": "https://en.wikipedia.org/wiki/Gaza_war"
+    },
+    {
+     "extract": "The Gaza peace plan, officially the Comprehensive Plan to End the Gaza Conflict, is a multilateral agreement between Israel and Hamas that aims to address the ongoing Gaza war, as well as the broader Middle Eastern crisis. Led by United States president Donald Trump, it was negotiated in consultation with many Arab and Muslim countries.",
+     "title": "Gaza peace plan",
+     "url": "https://en.wikipedia.org/wiki/Gaza_peace_plan"
+    }
+   ],
+   "pub_date": "2026-12-25T00:00:00Z",
+   "title": "Gaza peace plan: Israeli Defense Minister Avigdor Lieberman sets a April 15 deadline for Hamas to disarm."
+  },
+  {
    "article": null,
    "categories": [
     "Disasters and accidents"
@@ -1329,7 +1709,7 @@
   },
   {
    "article": {
-    "extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in November 2026 between supporters of the banned Awami League (AL). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
+    "extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh from November to December 2026, between supporters of the banned Awami League (AL). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
     "location": "Bangladesh",
     "title": "2026 Bangladesh political violence",
     "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
@@ -2555,7 +2935,7 @@
   },
   {
    "article": {
-    "extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in November 2026 between supporters of the banned Awami League (AL). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
+    "extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh from November to December 2026, between supporters of the banned Awami League (AL). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
     "location": "Bangladesh",
     "title": "2026 Bangladesh political violence",
     "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
@@ -3430,7 +3810,7 @@
   },
   {
    "article": {
-    "extract": "On 23 December 2026, a vehicle-ramming attack occurred in Singapore, along the stretch between the Moulmein area on the Central Expressway and the Mandai exit on the Bukit Timah Expressway. Driving a private chartered bus, the perpetrator, 40-year-old Indian national Nalangkilli Nagarajan, damaged 45 vehicles and injured 21 people before he was shot by the Special Operations Command of the Singapore Police Force (SPF) at around 9.10pm.",
+    "extract": "On 23 December 2026, a vehicle-ramming attack occurred in Singapore, along the stretch between the Moulmein area on the Central Expressway and the Mandai exit on the Bukit Timah Expressway. Driving a private chartered bus, the perpetrator, a 40-year-old Indian national, damaged 45 vehicles and injured 21 people before he was shot by the Special Operations Command of the Singapore Police Force (SPF) at around 9.10pm.",
     "location": "Central Expressway; Bukit Timah Expressway",
     "title": "2026 BKE-CTE bus attack",
     "url": "https://en.wikipedia.org/wiki/2026_BKE-CTE_bus_attack"
@@ -4457,7 +4837,7 @@
    },
    "more_articles": [
     {
-     "extract": "Following the 10 December 2026 formation of Israel's thirty-eighth government led by Prime Minister Gadi Eisenkot, a series of far-right protests and riots have taken place in Israel against the new government. The protests have been encouraged by ousted prime minister and opposition leader Benjamin Netanyahu.",
+     "extract": "Following the 10 December 2026 formation of Israel's thirty-eighth government led by Prime Minister Gadi Eisenkot, a series of far-right protests and riots has taken place in Israel against the new government. The protests have been encouraged by ousted prime minister and opposition leader Benjamin Netanyahu.",
      "location": "Israel",
      "title": "Protests against the Eisenkot government",
      "url": "https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government"
@@ -4602,7 +4982,7 @@
   },
   {
    "article": {
-    "extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh in November 2026 between supporters of the banned Awami League (AL). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
+    "extract": "A wave of protests, arson attacks, counterattacks and clashes began in Bangladesh from November to December 2026, between supporters of the banned Awami League (AL). The New York Times described the campaign as a small-scale insurgency aimed at destabilising the government of Tarique Rahman.",
     "location": "Bangladesh",
     "title": "2026 Bangladesh political violence",
     "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence"
@@ -4903,6 +5283,44 @@
   },
   {
    "article": {
+    "extract": "On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, part of suburban Belgrade, Serbia. The plant mainly recycled high-explosive material removed from old munitions.",
+    "location": "Barič, Belgrade, Serbia; 44°39′25″N 20°15′43″E﻿ / ﻿44.65694°N 20.26194°E",
+    "map": {
+     "height": 200,
+     "url": "https://maps.wikimedia.org/img/osm-intl,10,44.656944444444,20.261944444444,270x200.png?lang=en&domain=en.wikipedia.org&title=2026_Bari%C4%8D_explosions&groups=_347cc463ff3f685ea32359e11d19bf4ccf5c92be&parser=legacy",
+     "url2x": "https://maps.wikimedia.org/img/osm-intl,10,44.656944444444,20.261944444444,270x200@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Bari%C4%8D_explosions&groups=_347cc463ff3f685ea32359e11d19bf4ccf5c92be&parser=legacy",
+     "width": 270
+    },
+    "title": "2026 Barič explosions",
+    "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-e602f5052120",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "<b><a href=\"https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions\">Explosions at an explosives manufacturing plant</a></b> in <a href=\"https://en.wikipedia.org/wiki/Bari%C4%8D\">Barič</a>, Serbia, kill at least 16 people and injure more than 1,700 others.",
+     "id": "topic-e602f5052120",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-e602f5052120",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-21T15:41:39Z",
+   "retired": true,
+   "title": "Explosions at an explosives manufacturing plant in Barič, Serbia, kill at least 16 people and injure more than 1,700 others."
+  },
+  {
+   "article": {
     "extract": "On December 21, 2026, President Bongbong Marcos nominated Senate president pro tempore Tito Sotto for vice president of the Philippines, following Sara Duterte's removal from office after being convicted by the Senate in an impeachment trial on December 17. The confirmation votes in both chambers were held on December 23, alongside the scheduled ratification of the bicameral conference committee report on the proposed 2027 national budget.",
     "title": "2026 Philippine vice presidential confirmation",
     "url": "https://en.wikipedia.org/wiki/2026_Philippine_vice_presidential_confirmation"
@@ -4954,44 +5372,6 @@
    "more_articles": [],
    "pub_date": "2026-12-21T15:41:39Z",
    "title": "2026 Philippine vice presidential confirmation: Philippine president Bongbong Marcos nominates Senate president pro tempore Tito Sotto as vice president to replace Sara Duterte, who was removed from office after being convicted by impeachment over…"
-  },
-  {
-   "article": {
-    "extract": "On 12 December 2026, major explosions occurred at the Prva Iskra explosives manufacturing plant in Barič, part of suburban Belgrade, Serbia. The plant mainly recycled high-explosive material removed from old munitions.",
-    "location": "Barič, Belgrade, Serbia; 44°39′25″N 20°15′43″E﻿ / ﻿44.65694°N 20.26194°E",
-    "map": {
-     "height": 200,
-     "url": "https://maps.wikimedia.org/img/osm-intl,10,44.656944444444,20.261944444444,270x200.png?lang=en&domain=en.wikipedia.org&title=2026_Bari%C4%8D_explosions&groups=_347cc463ff3f685ea32359e11d19bf4ccf5c92be&parser=legacy",
-     "url2x": "https://maps.wikimedia.org/img/osm-intl,10,44.656944444444,20.261944444444,270x200@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Bari%C4%8D_explosions&groups=_347cc463ff3f685ea32359e11d19bf4ccf5c92be&parser=legacy",
-     "width": 270
-    },
-    "title": "2026 Barič explosions",
-    "url": "https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions"
-   },
-   "categories": [
-    "Topics in the news"
-   ],
-   "group": "topic-e602f5052120",
-   "headlines": [
-    {
-     "category": "Topics in the news",
-     "html": "<b><a href=\"https://en.wikipedia.org/wiki/2026_Bari%C4%8D_explosions\">Explosions at an explosives manufacturing plant</a></b> in <a href=\"https://en.wikipedia.org/wiki/Bari%C4%8D\">Barič</a>, Serbia, kill at least 16 people and injure more than 1,700 others.",
-     "id": "topic-e602f5052120",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
-     },
-     "sources": [],
-     "topics": []
-    }
-   ],
-   "id": "topic-e602f5052120",
-   "kind": "topic",
-   "more_articles": [],
-   "pub_date": "2026-12-21T15:41:39Z",
-   "retired": true,
-   "title": "Explosions at an explosives manufacturing plant in Barič, Serbia, kill at least 16 people and injure more than 1,700 others."
   },
   {
    "article": {
@@ -57804,5 +58184,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-27T13:33:03Z"
+ "updated": "2026-12-27T22:25:16Z"
 }
