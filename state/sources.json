@@ -59,6 +59,15 @@
    },
    "via": "fallback"
   },
+  "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448": {
+   "checked": "2026-12-27T13:33:03Z",
+   "preview": {
+    "description": "Russia launched ballistic missiles and 73 drones at Ukraine overnight, killing at least five people and injuring 20 others, Ukrainian authorities said.",
+    "image": "https://i.abcnewsfe.com/a/b1663d15-b5e4-4789-8a04-11d91a778791/crater-kyiv-gty-jt-261226_1798299682103_hpMain_16x9.jpg?w=1600",
+    "site": "ABC News",
+    "title": "Russian strikes kill at least 5, injure 20 in Ukraine after Christmas ceasefire expires"
+   }
+  },
   "https://aje.news/0x4p9q?update=5187000": {
    "checked": "2026-11-26T01:49:12Z",
    "preview": {
@@ -477,9 +486,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/china-explosion-chemical-plant-shanxi-dexin-yuncheng-d01b7036356b9b1ea9f406787e017bca": {
-   "checked": "2026-12-26T13:23:00Z",
+   "checked": "2026-12-27T13:33:03Z",
    "error": "HTTP 403",
-   "fails": 2,
+   "fails": 3,
    "fallback_checked": "2026-12-24T23:02:29Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -576,6 +585,14 @@
     "title": "Bus overturns on a highway in Croatia, killing at least 2 people and injuring scores"
    },
    "via": "apify"
+  },
+  "https://apnews.com/article/cuba-diesel-seize-dominican-republic-dc44950b2b0bf90b9931e6a265db58d4": {
+   "checked": "2026-12-27T13:33:03Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-27T13:33:03Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/david-walliams-uk-police-investigation-84a5d758f0b9a2b3e67d6a6fe01b5dca": {
    "checked": "2026-12-12T17:04:57Z",
@@ -700,6 +717,14 @@
    "error": "HTTP 403",
    "fails": 3,
    "fallback_checked": "2026-12-12T13:13:11Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
+  "https://apnews.com/article/florida-st-petersburg-stabbing-murder-family-4bed26151c7526eab594d798db4621fc": {
+   "checked": "2026-12-27T13:33:03Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-27T13:33:03Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
@@ -1793,9 +1818,9 @@
    }
   },
   "https://aviation-safety.net/wikibase/589119": {
-   "checked": "2026-12-26T13:23:00Z",
+   "checked": "2026-12-27T13:33:03Z",
    "error": "HTTP 403",
-   "fails": 1,
+   "fails": 2,
    "fallback_checked": "2026-12-26T13:23:00Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -3993,6 +4018,16 @@
    },
    "via": "fallback"
   },
+  "https://www.afp.com/en/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor": {
+   "checked": "2026-12-27T13:33:03Z",
+   "preview": {
+    "description": "Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the country's chief prosecutor warned Sunday, a...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/78c22178c48b830d1d32f4d728798729-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "Hasina will be 'arrested immediately' if she returns: Bangladesh chief prosecutor"
+   },
+   "via": "fallback"
+  },
   "https://www.afp.com/en/hong-kong-activist-joshua-wong-given-10-more-years-collusion": {
    "checked": "2026-11-22T23:39:34Z",
    "error": "HTTP 403",
@@ -4512,15 +4547,6 @@
     "image": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-11/GettyImages-1569620642.jpg?h=1d34674f&itok=n3emcfbA",
     "site": "AL-MONITOR: The Middle Eastʼs leading independent news source since 2012",
     "title": "PIF, Aramco strikes hit heart of Saudi Arabia’s economic overhaul"
-   }
-  },
-  "https://www.al-monitor.com/originals/2026/12/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage": {
-   "checked": "2026-12-26T13:23:00Z",
-   "preview": {
-    "description": "ISLAMABAD, Dec 26 (Reuters) - Pakistan has shut down the operations of Qatari media outlet Al Jazeera in the country over its coverage of the December 4 attack on Barrick Mining's huge Reko Diq copper-gold mine project. The separatist Baloch Liberation Front claimed responsibility for the attack, in which three foreigners and five Pakistanis were killed.",
-    "image": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-26T112710Z_1_LYNXMPEMBP053_RTROPTP_3_PAKISTAN-SECURITY-MINE-WARNINGS.JPG?h=c9f93661&itok=b1PinQHv",
-    "site": "AL-MONITOR: The Middle Eastʼs leading independent news source since 2012",
-    "title": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage"
    }
   },
   "https://www.aljazeera.com/amp/news/2026/10/26/jordan-launches-air-strikes-in-syria-in-response-to-a-fatal-church-shooting": {
@@ -5369,6 +5395,15 @@
     "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia"
    }
   },
+  "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo": {
+   "checked": "2026-12-27T13:33:03Z",
+   "preview": {
+    "description": "Fatality ratio tops 50 percent as WHO warns ongoing fighting in the east is hampering Ebola containment efforts.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2fa231-1798283825.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Ebola death toll surpasses 7,000 in DR Congo"
+   }
+  },
   "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return": {
    "checked": "2026-12-26T21:59:15Z",
    "preview": {
@@ -5376,6 +5411,15 @@
     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2fcc583fb5-1798294616.jpg?resize=1920%2C1440",
     "site": "Al Jazeera",
     "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests"
+   }
+  },
+  "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet": {
+   "checked": "2026-12-27T13:33:03Z",
+   "preview": {
+    "description": "Lebanon’s national carrier cancels 36 flights after Hezbollah supporters blocked roads to airport.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26360449710119-1798342514.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Hezbollah suspends longest sit-in after Beirut airport halts flights"
    }
   },
   "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest": {
@@ -8031,6 +8075,15 @@
     "title": "Mecca pact nations hold talks with Iran to prevent renewed Middle East war"
    }
   },
+  "https://www.freemalaysiatoday.com/category/nation/2026/12/27/after-meeting-king-zahid-says-he-ll-return-as-dpm": {
+   "checked": "2026-12-27T13:33:03Z",
+   "preview": {
+    "description": "The BN chairman also says Sultan Ibrahim wants the next general election to be held by June at the latest.",
+    "image": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/v3/2026/12/cd2a1f9b-1124-4d07-8b81-5d948c98a349-Agong-sultan-ibrahim-ahmad-zahid-hamidi-fb-271226.jpg",
+    "site": "Free Malaysia Today | FMT",
+    "title": "After meeting Agong, Zahid says he’ll return as DPM"
+   }
+  },
   "https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370?syn-25a6b1a6=1": {
    "checked": "2026-12-11T19:57:21Z",
    "preview": {
@@ -8744,9 +8797,9 @@
    "fallback_fails": 2
   },
   "https://www.newagebd.net/post/law-order/328395/17-cops-among-over-100-hurt-as-al-police-bnp-clash-in-barguna": {
-   "checked": "2026-12-25T23:01:47Z",
+   "checked": "2026-12-27T13:33:03Z",
    "error": "HTTP 403",
-   "fails": 1,
+   "fails": 2,
    "fallback_checked": "2026-12-25T23:01:47Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -9183,9 +9236,9 @@
    "fails": 3
   },
   "https://www.reuters.com/business/environment/ecuador-landslides-triggered-by-heavy-rains-kill-17-2026-12-26/": {
-   "checked": "2026-12-26T13:23:00Z",
+   "checked": "2026-12-27T13:33:03Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/business/environment/five-children-among-seven-dead-eastern-syria-floods-2026-10-30/": {
    "checked": "2026-11-23T18:24:10Z",
@@ -9388,14 +9441,14 @@
    "fails": 3
   },
   "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/": {
-   "checked": "2026-12-25T23:01:47Z",
+   "checked": "2026-12-27T13:33:03Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/africa/detained-former-ugandan-military-chief-opposition-leader-released-2026-12-25/": {
-   "checked": "2026-12-26T13:23:00Z",
+   "checked": "2026-12-27T13:33:03Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/africa/eight-people-killed-kenyas-northeast-suspected-al-shabaab-attack-2026-11-10/": {
    "checked": "2026-11-22T10:14:34Z",
@@ -9443,9 +9496,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/africa/sudans-military-says-rsf-crossed-border-ethiopia-fighting-continues-2026-12-25/": {
-   "checked": "2026-12-25T23:01:47Z",
+   "checked": "2026-12-27T13:33:03Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/africa/suspected-militants-kill-least-30-nigerias-niger-state-residents-say-2026-11-25/": {
    "checked": "2026-11-30T00:25:36Z",
@@ -9533,9 +9586,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/americas/least-13-killed-7-injured-brazil-retirement-home-fire-afp-reports-2026-12-26/": {
-   "checked": "2026-12-26T13:23:00Z",
+   "checked": "2026-12-27T13:33:03Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/americas/mexico-files-complaint-with-us-over-dea-tip-line-alleged-drug-traffickers-2026-11-27/": {
    "checked": "2026-11-30T19:26:35Z",
@@ -9673,9 +9726,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/asia-pacific/seoul-appeals-court-gives-2-years-4-months-jail-term-unification-church-leader-2026-12-24/": {
-   "checked": "2026-12-26T13:23:00Z",
+   "checked": "2026-12-27T13:33:03Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/asia-pacific/sheikh-hasina-seeks-return-bangladesh-december-16-state-carrier-2026-11-24/": {
    "checked": "2026-11-28T01:29:16Z",
@@ -9688,9 +9741,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/asia-pacific/singapore-police-shoot-dead-bus-driver-after-21-injured-by-dangerous-driving-2026-12-24/": {
-   "checked": "2026-12-26T13:23:00Z",
+   "checked": "2026-12-27T13:33:03Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/asia-pacific/tajikistan-becomes-fourth-country-withdraw-icc-since-us-diplomatic-push-2026-11-23/": {
    "checked": "2026-11-26T17:01:50Z",
@@ -9907,6 +9960,11 @@
    "error": "disallowed by robots.txt",
    "fails": 3
   },
+  "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/": {
+   "checked": "2026-12-27T13:33:03Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
+  },
   "https://www.reuters.com/world/middle-east/iran-attacks-shipping-navigation-systems-omans-didamar-island-sources-say-2026-11-11/": {
    "checked": "2026-11-22T10:14:34Z",
    "error": "disallowed by robots.txt",
@@ -10028,9 +10086,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/": {
-   "checked": "2026-12-26T13:23:00Z",
+   "checked": "2026-12-27T13:33:03Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/swedish-parliament-vote-centre-party-leader-prime-minister-despite-gridlock-2026-10-29/": {
    "checked": "2026-11-23T18:24:10Z",
@@ -10296,6 +10354,15 @@
     "image": "https://www.rte.ie/images/0023a70b-1600.jpg",
     "site": "RTE.ie",
     "title": "Multiple women accuse Walliams of sexual misconduct"
+   }
+  },
+  "https://www.rte.ie/news/2026/1227/1604089-serba-presidential-vote/": {
+   "checked": "2026-12-27T13:33:03Z",
+   "preview": {
+    "description": "Serbians go to the polls in a presidential election overshadowed by a deadly arms factory blast, with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party.",
+    "image": "https://www.rte.ie/images/00259325-1600.jpg",
+    "site": "RTE.ie",
+    "title": "Serbians go to the polls for presidential election"
    }
   },
   "https://www.rte.ie/news/courts/2026/1105/1598090-russell-brand-court/": {
@@ -11474,6 +11541,15 @@
     "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz"
    }
   },
+  "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage": {
+   "checked": "2026-12-27T13:33:03Z",
+   "preview": {
+    "description": "Islamabad bureau closure comes after government anger over broadcaster’s reporting of separatist attack on mining project that killed eight",
+    "image": "https://i.guim.co.uk/img/media/2f5e81fa11dcca25d74843fe33dc58f1768158b3/332_0_1666_1333/master/1666.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7237d145f1f648cc39dfb4162e099923",
+    "site": "the Guardian",
+    "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’"
+   }
+  },
   "https://www.theguardian.com/world/2026/nov/10/us-officials-russia-ukraine-war-abu-dhabi-talks": {
    "checked": "2026-11-19T19:44:35Z",
    "preview": {
@@ -11618,6 +11694,15 @@
     "title": "Three CRPF jawans injured in terror attack in Kashmir’s Kulgam"
    }
   },
+  "https://www.thehindu.com/news/national/ladakh/several-people-dead-and-many-rescued-following-avalanche-in-ladakh/article71858625.ece": {
+   "checked": "2026-12-27T13:33:03Z",
+   "preview": {
+    "description": "Two dead, 19 rescued after a Ladakh avalanche near Minamarg, with rescue hampered by heavy snow and network issues.",
+    "image": "https://th-i.thgim.com/public/incoming/el3n5t/article71858934.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-26%20at%204.08.32%20PM.jpeg",
+    "site": "The Hindu",
+    "title": "Eight killed in avalanches, rockfall in Kashmir, Ladakh"
+   }
+  },
   "https://www.thejakartapost.com/world/2026/12/21/barisan-nasional-coalition-withdraws-support-for-pm-anwar-ministers-to-resign": {
    "checked": "2026-12-22T14:17:13Z",
    "preview": {
@@ -11723,6 +11808,16 @@
     "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/F261214CG829-e1797293097342.jpg",
     "site": "The Times of Israel",
     "title": "28 injured in blaze at Jerusalem high-rise that hadn’t passed fire inspection in a decade; 82 rescued"
+   },
+   "via": "fallback"
+  },
+  "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/": {
+   "checked": "2026-12-27T13:33:03Z",
+   "preview": {
+    "description": "Bilal Abu Issa, second in command of Iran-backed terror group, targeted in hideout apartment just south of Lebanese capital; US updated ahead of airstrike, official says",
+    "image": "https://static-cdn.toi-media.com/www/uploads/2026/12/photo_2026-12-27_08-12-53-e1798352102168.jpg",
+    "site": "The Times of Israel",
+    "title": "IDF kills Hezbollah’s latest military chief in first Beirut-area strike since June"
    },
    "via": "fallback"
   },
