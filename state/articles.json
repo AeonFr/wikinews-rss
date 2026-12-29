@@ -53,6 +53,9 @@
    "checked": "2026-12-20T21:44:14Z",
    "location": "South Korea"
   },
+  "https://en.wikipedia.org/wiki/2024_Thai_Senate_election_scandal": {
+   "checked": "2026-12-29T15:10:44Z"
+  },
   "https://en.wikipedia.org/wiki/2025%E2%80%932026_Indonesian_protests": {
    "checked": "2026-12-11T19:42:43Z",
    "location": "Indonesia with solidarity protests in the United States, Australia, Malaysia, Germany, and the Netherlands"
@@ -430,6 +433,10 @@
   "https://en.wikipedia.org/wiki/2026_LPGA_Tour": {
    "checked": "2026-12-12T13:59:34Z"
   },
+  "https://en.wikipedia.org/wiki/2026_Lapai-Lambata_truck_crash": {
+   "checked": "2026-12-29T15:10:44Z",
+   "location": "Lapai-Lambata road, Niger State"
+  },
   "https://en.wikipedia.org/wiki/2026_Lebanese_protests": {
    "checked": "2026-12-27T13:33:03Z",
    "location": "Beirut, Nabatieh, Baalbek, Dahieh and Tyre, Lebanon"
@@ -755,6 +762,15 @@
   "https://en.wikipedia.org/wiki/2026_World_Series": {
    "checked": "2026-12-12T13:23:34Z"
   },
+  "https://en.wikipedia.org/wiki/2026_XEJet_Embraer_ERJ-145_crash": {
+   "checked": "2026-12-29T15:10:44Z",
+   "map": {
+    "height": 200,
+    "url": "https://maps.wikimedia.org/img/osm-intl,7,5.4593055555556,7.19925,270x200.png?lang=en&domain=en.wikipedia.org&title=2026_XEJet_Embraer_ERJ-145_crash&groups=_c1edac92fe77a6b05e202ef5fc74848d63482317&parser=legacy",
+    "url2x": "https://maps.wikimedia.org/img/osm-intl,7,5.4593055555556,7.19925,270x200@2x.png?lang=en&domain=en.wikipedia.org&title=2026_XEJet_Embraer_ERJ-145_crash&groups=_c1edac92fe77a6b05e202ef5fc74848d63482317&parser=legacy",
+    "width": 270
+   }
+  },
   "https://en.wikipedia.org/wiki/2026_Yaound%C3%A9_crowd_crush": {
    "checked": "2026-12-27T22:25:16Z",
    "location": "Yaoundé, Cameroon"
@@ -806,7 +822,7 @@
    "checked": "2026-12-24T14:01:52Z"
   },
   "https://en.wikipedia.org/wiki/2027_Salvadoran_presidential_election": {
-   "checked": "2026-12-08T18:41:59Z"
+   "checked": "2026-12-29T15:10:44Z"
   },
   "https://en.wikipedia.org/wiki/2027_South_Sudanese_general_election": {
    "checked": "2026-12-09T21:16:34Z"
@@ -1154,7 +1170,7 @@
    "checked": "2026-12-17T13:22:07Z"
   },
   "https://en.wikipedia.org/wiki/Economy_of_Senegal": {
-   "checked": "2026-12-08T18:41:59Z"
+   "checked": "2026-12-29T15:10:44Z"
   },
   "https://en.wikipedia.org/wiki/Electoral_reform": {
    "checked": "2026-12-18T12:57:22Z"
@@ -1288,7 +1304,7 @@
    "location": "Israel, Lebanon and Syria"
   },
   "https://en.wikipedia.org/wiki/Honduras%E2%80%93United_States_relations": {
-   "checked": "2026-12-08T18:41:59Z"
+   "checked": "2026-12-29T15:10:44Z"
   },
   "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict": {
    "checked": "2026-12-22T14:17:13Z",
@@ -1634,7 +1650,7 @@
    "location": "Private collection"
   },
   "https://en.wikipedia.org/wiki/Pakistan%E2%80%93Qatar_relations": {
-   "checked": "2026-12-08T18:41:59Z"
+   "checked": "2026-12-29T15:10:44Z"
   },
   "https://en.wikipedia.org/wiki/Pakistan_in_the_2026_Iran_war": {
    "checked": "2026-12-12T13:59:34Z"
@@ -1849,7 +1865,7 @@
    "checked": "2026-12-12T14:29:27Z"
   },
   "https://en.wikipedia.org/wiki/Timeline_of_the_Gaza_Strip_healthcare_collapse": {
-   "checked": "2026-12-08T18:41:59Z"
+   "checked": "2026-12-29T15:10:44Z"
   },
   "https://en.wikipedia.org/wiki/Trafficking_of_Chinese_nationals_to_scam_centers_abroad": {
    "checked": "2026-12-12T13:16:48Z"
