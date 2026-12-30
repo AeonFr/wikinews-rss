@@ -1739,6 +1739,14 @@
    },
    "via": "apify"
   },
+  "https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a": {
+   "checked": "2026-12-30T23:43:40Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-30T23:43:40Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
   "https://apnews.com/article/turkey-antalya-tornado-workers-killed-65ab84be64dc686752d231fb0b778dac": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
@@ -2181,6 +2189,14 @@
     "description": "A court in the Netherlands has ordered the US tech giant Meta to immediately stop selling its smart glasses, ruling that the devices can be used to record others without their knowledge or consent and infringe on their privacy.",
     "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2282560044.jpg?c=16x9&q=w_800,c_fill",
     "title": "Dutch court orders Meta to stop selling smart glasses over privacy infringement | CNN"
+   }
+  },
+  "https://edition.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk": {
+   "checked": "2026-12-30T23:43:40Z",
+   "preview": {
+    "description": "Russia and Ukraine have traded deadly strikes in the hours before a US-brokered two-day ceasefire went into effect to mark the new year.",
+    "image": "https://media.cnn.com/api/v1/images/stellar/videothumbnails/51716131-34607249-generated-thumbnail.jpg?c=16x9&q=w_800,c_fill",
+    "title": "New Year ceasefire takes effect hours after deadly Russia-Ukraine strikes | CNN"
    }
   },
   "https://edmontonjournal.com/sports/football/cfl/edmonton-elks/edmonton-elks-grey-cup-montreal-alouettes": {
@@ -2644,6 +2660,14 @@
     "title": "1 killed, another trapped in coal mine collapse in N. Türkiye: media"
    }
   },
+  "https://english.news.cn/20261230/beae348a9a42412a80f6a64d29bdedd6/c.html": {
+   "checked": "2026-12-30T23:43:40Z",
+   "preview": {
+    "description": "Urgent: Russia, Ukraine carry out prisoner swap-",
+    "title": "Urgent: Russia, Ukraine carry out prisoner swap"
+   },
+   "via": "fallback"
+  },
   "https://english.news.cn/africa/20261113/75a689cf03b845409fd909fec59f84ba/c.html": {
    "checked": "2026-11-19T19:33:46Z",
    "preview": {
@@ -2928,6 +2952,15 @@
    "preview": {
     "image": "https://news.cgtn.com/resource/default/img/breaking.png",
     "title": "Injuries reported following fireworks explosion in Palmarito Tochapan, Mexico"
+   }
+  },
+  "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally/": {
+   "checked": "2026-12-30T23:43:40Z",
+   "preview": {
+    "description": "The European Union’s antideforestation law went into effect for large and medium-sized companies on Dec. 30. The law was delayed for two consecutive years and has been watered down from its original version, including a delay for small companies until June 2027. However, experts say the law’s positive effects can already be seen. The European […]",
+    "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30041004/September-2023_Formosa-do-Rio-Preto-Bahia-Brazil_Rounding-up-cattle_OKExternal.jpg",
+    "site": "Conservation news",
+    "title": "EU antideforestation law goes into effect — finally"
    }
   },
   "https://news.sbs.co.kr/english/article.do?news_id=N1008816547": {
@@ -4378,6 +4411,16 @@
    },
    "via": "fallback"
   },
+  "https://www.afp.com/en/new-eu-deforestation-law-sparks-concern-among-small-farmers": {
+   "checked": "2026-12-30T23:43:40Z",
+   "preview": {
+    "description": "The European Union's new anti-deforestation law comes into force on December 30, stirring dread from Brazilian coffee plantations to Indonesian palm groves, while major corporations say they are...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/b1d6ad54f8a6e32be8ba2b826db59f1c-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "New EU deforestation law sparks concern among small farmers"
+   },
+   "via": "fallback"
+  },
   "https://www.afp.com/en/new-york-times-acquires-letterboxd-330-million": {
    "checked": "2026-12-11T19:48:16Z",
    "preview": {
@@ -4385,6 +4428,16 @@
     "image": "https://www.afp.com/sites/default/files/afp-stories/e996e39537575543cd64b6bc70699ccc-0-hi.jpg",
     "site": "AFP.com",
     "title": "New York Times acquires Letterboxd for $330 million"
+   },
+   "via": "fallback"
+  },
+  "https://www.afp.com/en/north-korea-stole-record-7-billion-cryptocurrency-2026-seoul": {
+   "checked": "2026-12-30T23:43:40Z",
+   "preview": {
+    "description": "North Korea stole a record $7 billion in cryptocurrency in 2026 by hacking overseas virtual asset firms as it sought foreign currency while under international...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/60447b20edbd00d94649a2791f6fd469-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul"
    },
    "via": "fallback"
   },
@@ -5776,6 +5829,15 @@
     "title": "Hasina says ‘not allowed’ to enter Bangladesh, to ‘try again next month’"
    }
   },
+  "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages": {
+   "checked": "2026-12-30T23:43:40Z",
+   "preview": {
+    "description": "Local authorities blame Houthis for more than 50 injured in strike on Umm al-Qura neighbourhood of Taiz.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b355bdd-1798659037.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Houthis bomb Saudi Arabia’s Jazan, dozens wounded in attack on Yemen’s Taiz"
+   }
+  },
   "https://www.aljazeera.com/sports/2026/11/14/jesus-de-miguel-death-goalkeeper-owono-12-match-ban-collision-tenerife-andorra": {
    "checked": "2026-11-19T19:44:35Z",
    "preview": {
@@ -5826,6 +5888,15 @@
     "site": "AOL.com",
     "title": "France falls into recession - AOL"
    }
+  },
+  "https://www.arabnews.com/middle-east/houthi-missile-kills-civilians-in-taiz-as-yemeni-forces-press-offensive-3018278": {
+   "checked": "2026-12-30T23:43:40Z",
+   "preview": {
+    "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798645804065-bc344632b08281cf.jpeg",
+    "site": "arabnews",
+    "title": "Houthi missile kills civilians in Taiz as Yemeni forces press offensive"
+   },
+   "via": "fallback"
   },
   "https://www.arabnews.com/middle-east/iran-says-supertanker-with-2-million-barrels-of-oil-sank-in-gulf-3012053": {
    "checked": "2026-11-19T19:33:46Z",
@@ -6599,6 +6670,16 @@
     "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iNVCtENHqVec/v0/1200x675.jpg",
     "site": "Bloomberg",
     "title": "Mexico Detains Four Mayors in Sheinbaum’s Anti-Corruption Campaign"
+   },
+   "via": "fallback"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-29/turkey-s-karpowership-deploys-first-power-barge-in-venezuela": {
+   "checked": "2026-12-30T23:43:40Z",
+   "preview": {
+    "description": "Turkish energy fleet owner Karpowership has sent its first power barge to Venezuela as the South American nation attempts to address persistent blackouts in its oil cradle.",
+    "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ik2cQKhvRNsw/v2/1200x800.jpg",
+    "site": "Bloomberg",
+    "title": "Turkey’s Karpowership Deploys First Power Barge in Venezuela"
    },
    "via": "fallback"
   },
@@ -9103,6 +9184,16 @@
    },
    "via": "fallback"
   },
+  "https://www.middleeastmonitor.com/20261230-saudi-led-coalition-intercepts-2-houthi-drones-2-cruise-missiles-targeting-saudi-arabia/": {
+   "checked": "2026-12-30T23:43:40Z",
+   "preview": {
+    "description": "The Saudi-led coalition said on Wednesday that its air defenses intercepted and destroyed two drones and two cruise missiles launched by Yemen’s Houthi group…",
+    "image": "https://www.middleeastmonitor.com/wp-content/uploads/2021/04/GettyImages-1231877358.jpg",
+    "site": "Middle East Monitor",
+    "title": "Saudi-led coalition intercepts 2 Houthi drones, 2 cruise missiles targeting Saudi Arabia"
+   },
+   "via": "fallback"
+  },
   "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026": {
    "checked": "2026-12-03T07:43:13Z",
    "preview": {
@@ -10092,9 +10183,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/africa/truck-crash-kills-least-41-nigeria-2026-12-29/": {
-   "checked": "2026-12-29T15:10:44Z",
+   "checked": "2026-12-30T23:43:40Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/africa/us-imposes-sanctions-rwandas-ministry-defense-2026-10-28/": {
    "checked": "2026-11-23T18:24:10Z",
@@ -10916,6 +11007,15 @@
     "image": "https://s.rfi.fr/media/display/904f05b8-c171-11f1-aec3-73f176a2394c/w:1280/p:16x9/1634af79e8d97b4b0455cf7ff7b740f4dc6d7691.jpg",
     "site": "RFI",
     "title": "Iran pair guilty of spying on London-based journalists 'for Tehran'"
+   }
+  },
+  "https://www.rfi.fr/en/middle-east/20261230-greece-bans-ministers-from-testifying-in-israeli-made-spyware-trial": {
+   "checked": "2026-12-30T23:43:40Z",
+   "preview": {
+    "description": "Greece on Wednesday banned cabinet officials from testifying in a landmark trial over Israeli-made spyware that has embarrassed the conservative government ahead of next year's election.",
+    "image": "https://s.rfi.fr/media/display/9c77d808-0454-11f2-9080-b345180e84f4/w:1280/p:16x9/72adcd19212516975ac49242226d8b972df60478.jpg",
+    "site": "RFI",
+    "title": "Greece bans ministers from testifying in Israeli-made spyware trial"
    }
   },
   "https://www.rfi.fr/en/sports/20261115-australia-crush-new-zealand-34-10-to-win-women-s-rugby-league-world-cup": {
@@ -12545,6 +12645,15 @@
     "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTI0MmEzZjMwLTAyN2UtMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
     "site": "The Tribune",
     "title": "Plot to assassinate Sheikh Hasina busted; 3 held in West Bengal - The Tribune"
+   }
+  },
+  "https://www.turkishminute.com/2026/12/30/turkish-energy-company-sends-first-floating-power-plant-to-venezuela/": {
+   "checked": "2026-12-30T23:43:40Z",
+   "preview": {
+    "description": "The first of two floating power plants from the Turkish Karpowership energy company arrived in western Venezuela on Tuesday to help ease daily blackouts, the Venezuelan government announced. The Filiz Sultan, an 80-megawatt barge, entered Lake Maracaibo in the state of Zulia two days after it left the Caribbean island of Curaçao. The barge will start […]",
+    "image": "https://www.turkishminute.com/wp-content/uploads/2026/12/Karpowership_Onur_Sultan-scaled.jpg",
+    "site": "Turkish Minute",
+    "title": "Turkish energy company sends first floating power plant to Venezuela - Turkish Minute"
    }
   },
   "https://www.turkiyetoday.com/nation/coal-mine-explosion-in-northern-turkiye-injures-14-rescue-operations-underway-3234048": {

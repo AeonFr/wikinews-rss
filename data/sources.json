@@ -805,6 +805,11 @@
    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2282560044.jpg?c=16x9&q=w_800,c_fill",
    "title": "Dutch court orders Meta to stop selling smart glasses over privacy infringement | CNN"
   },
+  "https://edition.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk": {
+   "description": "Russia and Ukraine have traded deadly strikes in the hours before a US-brokered two-day ceasefire went into effect to mark the new year.",
+   "image": "https://media.cnn.com/api/v1/images/stellar/videothumbnails/51716131-34607249-generated-thumbnail.jpg?c=16x9&q=w_800,c_fill",
+   "title": "New Year ceasefire takes effect hours after deadly Russia-Ukraine strikes | CNN"
+  },
   "https://edmontonjournal.com/sports/football/cfl/edmonton-elks/edmonton-elks-grey-cup-montreal-alouettes": {
    "description": "The Edmonton Elks pulled themselves up from the very bottom to win the team's 15th Grey Cup on Sunday against the Montreal Alouettes",
    "image": "https://smartcdn.gprod.postmedia.digital/edmontonjournal/wp-content/uploads/2026/11/grey_cup_celebration039.ca_306340259.jpg",
@@ -1080,6 +1085,10 @@
    "description": "1 killed, another trapped in coal mine collapse in N. Türkiye: media-",
    "title": "1 killed, another trapped in coal mine collapse in N. Türkiye: media"
   },
+  "https://english.news.cn/20261230/beae348a9a42412a80f6a64d29bdedd6/c.html": {
+   "description": "Urgent: Russia, Ukraine carry out prisoner swap-",
+   "title": "Urgent: Russia, Ukraine carry out prisoner swap"
+  },
   "https://english.news.cn/africa/20261113/75a689cf03b845409fd909fec59f84ba/c.html": {
    "description": "At least 6 killed as building under construction collapses in Nairobi-",
    "title": "At least 6 killed as building under construction collapses in Nairobi"
@@ -1243,6 +1252,12 @@
   "https://news.cgtn.com/news/2026-12-26/news-1TbJaeOCAPC/p.html": {
    "image": "https://news.cgtn.com/resource/default/img/breaking.png",
    "title": "Injuries reported following fireworks explosion in Palmarito Tochapan, Mexico"
+  },
+  "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally/": {
+   "description": "The European Union’s antideforestation law went into effect for large and medium-sized companies on Dec. 30. The law was delayed for two consecutive years and has been watered down from its original version, including a delay for small companies until June 2027. However, experts say the law’s positive effects can already be seen. The European […]",
+   "image": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/30041004/September-2023_Formosa-do-Rio-Preto-Bahia-Brazil_Rounding-up-cattle_OKExternal.jpg",
+   "site": "Conservation news",
+   "title": "EU antideforestation law goes into effect — finally"
   },
   "https://news.sbs.co.kr/english/article.do?news_id=N1008816547": {
    "description": "According to CNN Brazil, following his defeat in the election, Senator Bolsonaro received a subpoena from the Federal Police on the 26th ordering him to surrender his ordinary, diplomatic, and any foreign passports within 24 hours.",
@@ -2074,11 +2089,23 @@
    "site": "AFP.com",
    "title": "New Brazil jaguar reserve secures key wildlife corridor with Bolivia"
   },
+  "https://www.afp.com/en/new-eu-deforestation-law-sparks-concern-among-small-farmers": {
+   "description": "The European Union's new anti-deforestation law comes into force on December 30, stirring dread from Brazilian coffee plantations to Indonesian palm groves, while major corporations say they are...",
+   "image": "https://www.afp.com/sites/default/files/afp-stories/b1d6ad54f8a6e32be8ba2b826db59f1c-0-hi.jpg",
+   "site": "AFP.com",
+   "title": "New EU deforestation law sparks concern among small farmers"
+  },
   "https://www.afp.com/en/new-york-times-acquires-letterboxd-330-million": {
    "description": "The New York Times has acquired New Zealand-headquartered website Letterboxd for $330 million, snapping up the hugely popular social media platform used by film...",
    "image": "https://www.afp.com/sites/default/files/afp-stories/e996e39537575543cd64b6bc70699ccc-0-hi.jpg",
    "site": "AFP.com",
    "title": "New York Times acquires Letterboxd for $330 million"
+  },
+  "https://www.afp.com/en/north-korea-stole-record-7-billion-cryptocurrency-2026-seoul": {
+   "description": "North Korea stole a record $7 billion in cryptocurrency in 2026 by hacking overseas virtual asset firms as it sought foreign currency while under international...",
+   "image": "https://www.afp.com/sites/default/files/afp-stories/60447b20edbd00d94649a2791f6fd469-0-hi.jpg",
+   "site": "AFP.com",
+   "title": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul"
   },
   "https://www.afp.com/en/nvidia-ceo-jensen-huang-resigns": {
    "description": "Jensen Huang, the leather-jacketed architect of the artificial intelligence boom, resigned as chief executive of Nvidia on Thursday after revelations of two extramarital affairs, including one with a...",
@@ -2943,6 +2970,12 @@
    "site": "Al Jazeera",
    "title": "Hasina says ‘not allowed’ to enter Bangladesh, to ‘try again next month’"
   },
+  "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages": {
+   "description": "Local authorities blame Houthis for more than 50 injured in strike on Umm al-Qura neighbourhood of Taiz.",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b355bdd-1798659037.jpg?resize=1920%2C1440",
+   "site": "Al Jazeera",
+   "title": "Houthis bomb Saudi Arabia’s Jazan, dozens wounded in attack on Yemen’s Taiz"
+  },
   "https://www.aljazeera.com/sports/2026/11/14/jesus-de-miguel-death-goalkeeper-owono-12-match-ban-collision-tenerife-andorra": {
    "description": "Owono and De Miguel ⁠collided during a Spanish second-tier match between FC Andorra and ​Tenerife on November 2.",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261113__D7F93G3__v1__HighRes__FilesFblEspAndorraTenerifeAccident-1794634335.jpg?resize=1920%2C1440",
@@ -2975,6 +3008,11 @@
    "image": "https://hermes.media.static.aol.com/media/2026/11/27/9c484a73-77f9-34f8-901b-40e3808945e0/66de5015-e112-4070-916b-295267c5545c.jpeg",
    "site": "AOL.com",
    "title": "France falls into recession - AOL"
+  },
+  "https://www.arabnews.com/middle-east/houthi-missile-kills-civilians-in-taiz-as-yemeni-forces-press-offensive-3018278": {
+   "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1798645804065-bc344632b08281cf.jpeg",
+   "site": "arabnews",
+   "title": "Houthi missile kills civilians in Taiz as Yemeni forces press offensive"
   },
   "https://www.arabnews.com/middle-east/iran-says-supertanker-with-2-million-barrels-of-oil-sank-in-gulf-3012053": {
    "description": "Two tankers caught fire in the Strait of Hormuz after apparently hitting naval mines, according to Iran’s Revolutionary Guards Navy. The report has not been independently verified by Reuters.",
@@ -3461,6 +3499,12 @@
    "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iNVCtENHqVec/v0/1200x675.jpg",
    "site": "Bloomberg",
    "title": "Mexico Detains Four Mayors in Sheinbaum’s Anti-Corruption Campaign"
+  },
+  "https://www.bloomberg.com/news/articles/2026-12-29/turkey-s-karpowership-deploys-first-power-barge-in-venezuela": {
+   "description": "Turkish energy fleet owner Karpowership has sent its first power barge to Venezuela as the South American nation attempts to address persistent blackouts in its oil cradle.",
+   "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ik2cQKhvRNsw/v2/1200x800.jpg",
+   "site": "Bloomberg",
+   "title": "Turkey’s Karpowership Deploys First Power Barge in Venezuela"
   },
   "https://www.bssnews.net/district/445828": {
    "description": "DHAKA, Nov 14, 2026 (BSS) - Border Guard Bangladesh (BGB) has recovered 48 high-power explosive gel items, 100 non-electric detonators",
@@ -5070,6 +5114,12 @@
    "site": "Middle East Monitor",
    "title": "Gold Mine Collapse Kills 43, Injures 47 in Eastern Sudan"
   },
+  "https://www.middleeastmonitor.com/20261230-saudi-led-coalition-intercepts-2-houthi-drones-2-cruise-missiles-targeting-saudi-arabia/": {
+   "description": "The Saudi-led coalition said on Wednesday that its air defenses intercepted and destroyed two drones and two cruise missiles launched by Yemen’s Houthi group…",
+   "image": "https://www.middleeastmonitor.com/wp-content/uploads/2021/04/GettyImages-1231877358.jpg",
+   "site": "Middle East Monitor",
+   "title": "Saudi-led coalition intercepts 2 Houthi drones, 2 cruise missiles targeting Saudi Arabia"
+  },
   "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026": {
    "description": "SCOTTSDALE – Meetings between Major League Baseball and the MLB Players Association wrapped on Tuesday without a new Collective Bargaining Agreement, and with no further meetings planned, the league implemented a lockout of its players at 12:01 a.m. ET Wednesday. Commissioner Rob Manfred announced the league’s plans on Tuesday evening",
    "image": "https://img.mlbstatic.com/mlb-images/image/upload/t_2x1/t_w1536/mlb/ttakzplmjc0b4kypxbmx.jpg",
@@ -5562,6 +5612,12 @@
    "image": "https://s.rfi.fr/media/display/904f05b8-c171-11f1-aec3-73f176a2394c/w:1280/p:16x9/1634af79e8d97b4b0455cf7ff7b740f4dc6d7691.jpg",
    "site": "RFI",
    "title": "Iran pair guilty of spying on London-based journalists 'for Tehran'"
+  },
+  "https://www.rfi.fr/en/middle-east/20261230-greece-bans-ministers-from-testifying-in-israeli-made-spyware-trial": {
+   "description": "Greece on Wednesday banned cabinet officials from testifying in a landmark trial over Israeli-made spyware that has embarrassed the conservative government ahead of next year's election.",
+   "image": "https://s.rfi.fr/media/display/9c77d808-0454-11f2-9080-b345180e84f4/w:1280/p:16x9/72adcd19212516975ac49242226d8b972df60478.jpg",
+   "site": "RFI",
+   "title": "Greece bans ministers from testifying in Israeli-made spyware trial"
   },
   "https://www.rfi.fr/en/sports/20261115-australia-crush-new-zealand-34-10-to-win-women-s-rugby-league-world-cup": {
    "description": "Winger Jaime Chapman collected a hat-trick as Australia crushed New Zealand 34-10 on Sunday with an emphatic first-half performance to clinch their fourth consecutive women's Rugby League World Cup.",
@@ -6627,6 +6683,12 @@
    "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTI0MmEzZjMwLTAyN2UtMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
    "site": "The Tribune",
    "title": "Plot to assassinate Sheikh Hasina busted; 3 held in West Bengal - The Tribune"
+  },
+  "https://www.turkishminute.com/2026/12/30/turkish-energy-company-sends-first-floating-power-plant-to-venezuela/": {
+   "description": "The first of two floating power plants from the Turkish Karpowership energy company arrived in western Venezuela on Tuesday to help ease daily blackouts, the Venezuelan government announced. The Filiz Sultan, an 80-megawatt barge, entered Lake Maracaibo in the state of Zulia two days after it left the Caribbean island of Curaçao. The barge will start […]",
+   "image": "https://www.turkishminute.com/wp-content/uploads/2026/12/Karpowership_Onur_Sultan-scaled.jpg",
+   "site": "Turkish Minute",
+   "title": "Turkish energy company sends first floating power plant to Venezuela - Turkish Minute"
   },
   "https://www.turkiyetoday.com/nation/coal-mine-explosion-in-northern-turkiye-injures-14-rescue-operations-underway-3234048": {
    "description": "At least 14 miners are rescued after an explosion at a private coal mine in Bartin's Amasra district as emergency crews search for trapped workers",

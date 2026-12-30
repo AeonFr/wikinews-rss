@@ -34,6 +34,9 @@
     "width": 250
    }
   },
+  "https://en.wikipedia.org/wiki/2022_Greek_surveillance_scandal": {
+   "checked": "2026-12-30T23:43:40Z"
+  },
   "https://en.wikipedia.org/wiki/2023_Indian_wrestlers%27_protest": {
    "checked": "2026-12-11T19:42:43Z",
    "location": "Jantar Mantar, New Delhi, India"
@@ -105,6 +108,9 @@
   },
   "https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Nations_League": {
    "checked": "2026-12-09T21:16:34Z"
+  },
+  "https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Nations_Secretary-General_selection": {
+   "checked": "2026-12-30T23:43:40Z"
   },
   "https://en.wikipedia.org/wiki/2026_ASEAN_Summits": {
    "checked": "2026-12-08T19:56:14Z"
@@ -1509,6 +1515,10 @@
    "checked": "2026-12-29T01:58:37Z",
    "location": "Kordofan states (North, South, and West)"
   },
+  "https://en.wikipedia.org/wiki/Kryvyi_Rih_strikes_(2022%E2%80%93present)": {
+   "checked": "2026-12-30T23:43:40Z",
+   "location": "Kryvyi Rih"
+  },
   "https://en.wikipedia.org/wiki/Kurdish%E2%80%93Turkish_conflict": {
    "checked": "2026-12-12T17:04:57Z",
    "location": "Turkey (Turkish Kurdistan), Iraq (Iraqi Kurdistan), Syria (Rojava; Syrian Kurdistan)"
@@ -1580,7 +1590,7 @@
    "checked": "2026-12-12T22:24:52Z"
   },
   "https://en.wikipedia.org/wiki/Measles_resurgence_in_the_Americas": {
-   "checked": "2026-12-08T18:41:59Z"
+   "checked": "2026-12-30T23:43:40Z"
   },
   "https://en.wikipedia.org/wiki/Measles_resurgence_in_the_United_States": {
    "checked": "2026-12-11T19:57:21Z"
@@ -1646,6 +1656,10 @@
   },
   "https://en.wikipedia.org/wiki/Novaya_Gazeta": {
    "checked": "2026-12-12T14:23:48Z"
+  },
+  "https://en.wikipedia.org/wiki/Odesa_strikes_(2022%E2%80%93present)": {
+   "checked": "2026-12-30T23:43:40Z",
+   "location": "Odesa, Odesa Oblast, Ukraine"
   },
   "https://en.wikipedia.org/wiki/Online_age_verification_laws_by_country": {
    "checked": "2026-12-12T14:06:19Z"
@@ -1755,6 +1769,10 @@
   },
   "https://en.wikipedia.org/wiki/Russian_sabotage_operations_in_Europe": {
    "checked": "2026-12-24T23:02:29Z"
+  },
+  "https://en.wikipedia.org/wiki/Russian_strikes_against_Ukrainian_infrastructure": {
+   "checked": "2026-12-30T23:43:40Z",
+   "location": "Ukraine (spillover into Moldova, Poland and Belarus)"
   },
   "https://en.wikipedia.org/wiki/Russo-Ukrainian_war": {
    "checked": "2026-12-26T21:59:15Z",
@@ -1882,6 +1900,9 @@
   "https://en.wikipedia.org/wiki/Trial_of_Sheikh_Hasina": {
    "checked": "2026-12-27T13:33:03Z"
   },
+  "https://en.wikipedia.org/wiki/Turkey%E2%80%93Venezuela_relations": {
+   "checked": "2026-12-30T23:43:40Z"
+  },
   "https://en.wikipedia.org/wiki/UNRWA_and_Israel": {
    "checked": "2026-12-12T22:24:52Z"
   },
@@ -1951,6 +1972,9 @@
   "https://en.wikipedia.org/wiki/Zaporizhzhia_strikes_(2022%E2%80%93present)": {
    "checked": "2026-12-12T14:40:00Z",
    "location": "Zaporizhzhia, Zaporizhzhia Oblast, Ukraine"
+  },
+  "https://en.wikipedia.org/wiki/Zulia_energy_collapse": {
+   "checked": "2026-12-30T23:43:40Z"
   }
  }
 }
