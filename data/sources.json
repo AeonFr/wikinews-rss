@@ -1076,6 +1076,10 @@
    "description": "Update: Floods in DR Congo's capital leave 115 dead, 12 missing: local media-",
    "title": "Update: Floods in DR Congo's capital leave 115 dead, 12 missing: local media"
   },
+  "https://english.news.cn/20261230/9a9c2b5eea1b461a8deb017e27ec7892/c.html": {
+   "description": "1 killed, another trapped in coal mine collapse in N. Türkiye: media-",
+   "title": "1 killed, another trapped in coal mine collapse in N. Türkiye: media"
+  },
   "https://english.news.cn/africa/20261113/75a689cf03b845409fd909fec59f84ba/c.html": {
    "description": "At least 6 killed as building under construction collapses in Nairobi-",
    "title": "At least 6 killed as building under construction collapses in Nairobi"
@@ -1359,6 +1363,12 @@
    "site": "Punch Newspapers",
    "title": "Bandits kill three, abduct residents in Sokoto"
   },
+  "https://punchng.com/breaking-sole-survivor-of-owerri-plane-crash-dies-says-keyamo/": {
+   "description": "First Officer Benita Ndoms, sole survivor of the XEJet crash in Owerri, has died, Aviation Minister Festus Keyamo said, bringing the death toll to five.",
+   "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/30112449/Screenshot-2026-12-29-192445_1798568816_1798626289.webp",
+   "site": "Punch Newspapers",
+   "title": "Sole survivor of Owerri plane crash dies, says Keyamo"
+  },
   "https://punchng.com/gunmen-kill-four-rustle-cattle-in-kogi-community/": {
    "description": "Suspected bandits killed four people and rustled cattle in Tsanawa, Lokoja LGA, Kogi State, the Kupa Development Association said. Police are yet to react.",
    "image": "https://punchng.com/wp-content/uploads/2026/07/images-4_1783180570.webp",
@@ -1497,6 +1507,12 @@
    "image": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP25162601405485.jpg?strip=1",
    "site": "The Hill",
    "title": "Hegseth hands Colombia C-130 military transport aircraft"
+  },
+  "https://theprint.in/india/six-cricketers-killed-in-lorry-car-collision-in-andhra-cm-naidu-condoles/3137968/": {
+   "description": "Stay updated with ThePrint: Preferred Source Google Discover Kurnool (Andhra Pradesh)/Ballari (K’taka), Dec 28 (PTI) Six cricket players were killed and 10 others were injured after a lorry collided with their vehicle in Andhra Pradesh’s Kurnool district, police said on Monday. The crash took place around 3 am on the Ballari-Kurnool National Highway, they said. […]",
+   "image": "https://staticprintenglish.theprint.in/wp-content/uploads/2023/06/theprint_default_image_new.jpg",
+   "site": "ThePrint",
+   "title": "Six cricketers killed in lorry-car collision in Andhra, CM Naidu condoles"
   },
   "https://therecord.media/suspected-kazakhstan-phishing-central-asia-espionage": {
    "description": "A roughly 2-year-old cyber-espionage campaign against Central Asian states appears to originate in Kazakhstan, researchers said.",
@@ -2142,6 +2158,12 @@
    "site": "AFP.com",
    "title": "Samsung to buy Modexus Solutions for $14.5 bln in AI data centre push"
   },
+  "https://www.afp.com/en/santos-goalkeeper-diogenes-and-baby-son-among-four-killed-speedboat-accident": {
+   "description": "Santos goalkeeper Diogenes has died in a boating accident in Brazil which killed four people including his infant son, the...",
+   "image": "https://www.afp.com/sites/default/files/afp-stories/201ae5902d914d966cb6584097d5aa16-0-hi.jpg",
+   "site": "AFP.com",
+   "title": "Santos goalkeeper Diogenes and baby son among four killed in speedboat accident"
+  },
   "https://www.afp.com/en/senate-votes-oust-philippine-vp-duterte-office": {
    "description": "The Philippine Senate voted Thursday to oust Vice President Sara Duterte and permanently bar her from public office, dealing a fatal blow...",
    "image": "https://www.afp.com/sites/default/files/afp-stories/c8d59e5b76ce315a7127d5476acc3bc2-0-hi.jpg",
@@ -2266,6 +2288,12 @@
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b05e778013d-1795549048.jpg?resize=1920%2C1440",
    "site": "Al Jazeera",
    "title": "Hostage situation reported in Colombia as armed men flee into supermarket"
+  },
+  "https://www.aljazeera.com/amp/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports": {
+   "description": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b346080d4bd-1798594688.jpg?resize=1920%2C1440",
+   "site": "Al Jazeera",
+   "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports"
   },
   "https://www.aljazeera.com/amp/video/newsfeed/2026/11/1/bangladesh-workers-clash-with-police-in-protests-over-low-pay": {
    "description": "Dozens of garment workers in Bangladesh clashed with police in the capital Dhaka.",
@@ -3722,6 +3750,12 @@
    "site": "Dawn",
    "title": "Israeli forces arrest dozens in raid at West Bank refugee camp, dismantle settler outpost"
   },
+  "https://www.dawn.com/news/2054749/death-toll-from-sheikhupura-roof-collapse-rises-to-6": {
+   "description": "Rescue operation concludes; official says an oil tank fell, causing the roof of the building to cave in.",
+   "image": "https://i.dawn.com/large/2026/12/30121823072167a.webp",
+   "site": "Dawn",
+   "title": "Death toll from Sheikhupura roof collapse rises to 6"
+  },
   "https://www.democrata.es/en/international/ten-dead-and-two-children-injured-in-a-crash-of-an-suv-in-southern-india/": {
    "description": "Three families were returning from a pilgrimage to Tirupati when their SUV crashed in Karnataka; Narendra Modi has announced aid for the victims.",
    "image": "https://www.democrata.es/uploads/s1/37/57/35/6/fotonoticia-20261227090834-1920_23_1200x630.jpeg",
@@ -4104,6 +4138,12 @@
    "image": "https://images.euronews.com/articles/stories/10/04/99/05/1200x675_cmsv2_485c8452-563c-5ef3-9635-cb2511baeca5-10049905.jpg",
    "site": "euronews",
    "title": "Sudan warns Ethiopia over alleged cross-border attacks"
+  },
+  "https://www.euronews.com/2026/12/30/german-building-collapse-death-toll-rises-to-eight-police-in-leverkusen-say": {
+   "description": "Search and rescue efforts were complicated by the discovery of asbestos amid the rubble, forcing rescuers to wear protective masks. #EuropeNews",
+   "image": "https://images.euronews.com/articles/stories/10/05/23/45/1200x675_cmsv2_31e0e110-72d6-5902-a7f2-cc8aef622419-10052345.jpg",
+   "site": "euronews",
+   "title": "German building collapse death toll rises to eight, officials say"
   },
   "https://www.excelsior.com.mx/nacional/abaten-lider-cartel-nuevo-imperio-eu-acuso-proteger-capo-exatleta": {
    "description": "Edgar Aarón Vázquez, alias El General, murió en un operativo para capturarlo; era señalado como autor intelectual del asesinato del agente de la SSPC Milton Morales",
@@ -4981,6 +5021,12 @@
    "description": "El saldo hasta ahora incluye 16 civiles y cuatro elementos del Ejército MexicanoGuasave, Sinaloa.- Los enfrentamientos registrados en Guasave durante ...",
    "image": "https://www.meganoticias.mx/uploads/noticias/suman-20-muertos-por-enfrentamientos-en-guasave-791114.jpg",
    "title": "Suman 20 muertos por enfrentamientos en Guasave"
+  },
+  "https://www.miamiherald.com/news/business/article318773303.html": {
+   "description": "Dec 29 (Reuters) - The Federal Aviation Administration on Tuesday scaled back its ban on US airlines flying over Cuba, allowing flights to resume in all but the east of the country following US military strikes a day earlier.",
+   "image": "https://www.mcclatchy-wires.com/public/incoming/in4ymw/picture318773278/alternates/LANDSCAPE_1200/961f88a9-d317-4b02-856f-76cc3db490e2",
+   "site": "Miami Herald",
+   "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes"
   },
   "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article318375923.html": {
    "description": "Salvadoran troops worked alongside Haitian forces to score the breakthrough in Carrefour, a city that had fallen completely under gang control.",

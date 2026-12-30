@@ -6,11 +6,111 @@
  "retention_days": 183,
  "stories": [
   {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-30-ae0237207f23",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "Six people are killed and 14 others are injured after a roof of a building housing factory workers collapsed in <a href=\"https://en.wikipedia.org/wiki/Sheikhupura\">Sheikhupura</a>, <a href=\"https://en.wikipedia.org/wiki/Pakistan\">Pakistan</a>.",
+     "id": "2026-12-30-ae0237207f23",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_30&action=history",
+      "title": "Portal:Current events/2026 December 30",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+     },
+     "sources": [
+      {
+       "name": "Dawn",
+       "url": "https://www.dawn.com/news/2054749/death-toll-from-sheikhupura-roof-collapse-rises-to-6"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-30-ae0237207f23",
+   "image": {
+    "link": "https://www.dawn.com/news/2054749/death-toll-from-sheikhupura-roof-collapse-rises-to-6",
+    "source": "Dawn",
+    "url": "https://i.dawn.com/large/2026/12/30121823072167a.webp"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-30T14:29:39Z",
+   "title": "Six people are killed and 14 others are injured after a roof of a building housing factory workers collapsed in Sheikhupura, Pakistan."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-30-af51a8110c9e",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "One person is killed and another is trapped after an <a href=\"https://en.wikipedia.org/wiki/Illegal_mining\">unlicensed</a> <a href=\"https://en.wikipedia.org/wiki/Coal_in_Turkey\">coal mine</a> collapses in <a href=\"https://en.wikipedia.org/wiki/Zonguldak\">Zonguldak</a>, <a href=\"https://en.wikipedia.org/wiki/Turkey\">Turkey</a>.",
+     "id": "2026-12-30-af51a8110c9e",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_30&action=history",
+      "title": "Portal:Current events/2026 December 30",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+     },
+     "sources": [
+      {
+       "name": "Xinhua",
+       "url": "https://english.news.cn/20261230/9a9c2b5eea1b461a8deb017e27ec7892/c.html"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-30-af51a8110c9e",
+   "more_articles": [],
+   "pub_date": "2026-12-30T14:29:39Z",
+   "title": "One person is killed and another is trapped after an unlicensed coal mine collapses in Zonguldak, Turkey."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-30-ddcec9966024",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "The bodies of the last people reported missing after a four-story building collapsed two days ago in <a href=\"https://en.wikipedia.org/wiki/Leverkusen\">Leverkusen</a>, <a href=\"https://en.wikipedia.org/wiki/North_Rhine-Westphalia\">North Rhine-Westphalia</a>, <a href=\"https://en.wikipedia.org/wiki/Germany\">Germany</a>, are found under debris, bringing the final death toll to eight. A resident is suspected of causing an explosion before the collapse.",
+     "id": "2026-12-30-ddcec9966024",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_30&action=history",
+      "title": "Portal:Current events/2026 December 30",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+     },
+     "sources": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/30/german-building-collapse-death-toll-rises-to-eight-police-in-leverkusen-say"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-30-ddcec9966024",
+   "image": {
+    "link": "https://www.euronews.com/2026/12/30/german-building-collapse-death-toll-rises-to-eight-police-in-leverkusen-say",
+    "source": "Euronews",
+    "url": "https://images.euronews.com/articles/stories/10/05/23/45/1200x675_cmsv2_31e0e110-72d6-5902-a7f2-cc8aef622419-10052345.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-30T14:29:39Z",
+   "title": "The bodies of the last people reported missing after a four-story building collapsed two days ago in Leverkusen, North Rhine-Westphalia, Germany, are found under debris, bringing the final death toll…"
+  },
+  {
    "article": {
-    "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
-    "location": "Yemen and Saudi Arabia",
-    "title": "Yemeni civil war (2014–present)",
-    "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
    },
    "categories": [
     "Armed conflicts and attacks"
@@ -19,7 +119,7 @@
    "headlines": [
     {
      "category": "Armed conflicts and attacks",
-     "html": "The <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthis</a> update the death toll from the <a href=\"https://en.wikipedia.org/wiki/Saudi_Arabia\">Saudi Arabian</a> <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrike</a> on <a href=\"https://en.wikipedia.org/wiki/Mocha,_Yemen\">Mocha, Yemen</a>, to 37 people killed.",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthis</a> update the death toll from the <a href=\"https://en.wikipedia.org/wiki/Saudi_Arabia\">Saudi Arabian</a> <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrike</a> on <a href=\"https://en.wikipedia.org/wiki/Mocha,_Yemen\">Mocha</a>, <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a>, to 37 people killed.",
      "id": "2026-12-29-ef50213ef07a",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_29&action=history",
@@ -28,16 +128,30 @@
      },
      "sources": [
       {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/amp/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+      },
+      {
        "name": "Reuters",
        "url": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/"
       }
      ],
      "topics": [
       {
-       "label": "Yemeni civil war",
+       "label": "Middle Eastern crisis",
        "links": [
         {
-         "label": "Yemeni civil war",
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "Yemeni Civil War",
+       "links": [
+        {
+         "label": "Yemeni Civil War",
          "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
         }
        ],
@@ -57,7 +171,18 @@
     }
    ],
    "id": "2026-12-29-ef50213ef07a",
+   "image": {
+    "link": "https://www.aljazeera.com/amp/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b346080d4bd-1798594688.jpg?resize=1920%2C1440"
+   },
    "more_articles": [
+    {
+     "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
+     "location": "Yemen and Saudi Arabia",
+     "title": "Yemeni civil war (2014–present)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+    },
     {
      "extract": "The Houthi–Saudi conflict is an ongoing armed conflict involving the Armed Forces of Saudi Arabia and Houthi forces in Yemen and along the Saudi–Yemeni border, including parts of Asir, Jazan, and Najran in Saudi Arabia and Saada, Al-Jawf, and Hajjah in Yemen. The conflict began following the Saudi-led intervention in Yemen in 2015.",
      "location": "Yemen and Saudi Arabia",
@@ -196,7 +321,7 @@
    "headlines": [
     {
      "category": "Disasters and accidents",
-     "html": "The <a href=\"https://en.wikipedia.org/wiki/Government_of_Tamil_Nadu\">government</a> of <a href=\"https://en.wikipedia.org/wiki/Tamil_Nadu\">Tamil Nadu</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>, which has a population of 77.6 million people, declares a <a href=\"https://en.wikipedia.org/wiki/State_of_emergency\">state of emergency</a> across <a href=\"https://en.wikipedia.org/wiki/List_of_districts_of_Tamil_Nadu\">all 38 districts</a> due to widespread <a href=\"https://en.wikipedia.org/wiki/Drought\">drought</a>, and allocates <a href=\"https://en.wikipedia.org/wiki/Indian_rupee\">Rs</a> 6,000 <a href=\"https://en.wikipedia.org/wiki/Crore\">crore</a> (<a href=\"https://en.wikipedia.org/wiki/United_States_dollar\">US$</a>640.7 million) for relief efforts.",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Government_of_Tamil_Nadu\">government</a> of <a href=\"https://en.wikipedia.org/wiki/Tamil_Nadu\">Tamil Nadu</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a> declares a <a href=\"https://en.wikipedia.org/wiki/State_of_emergency\">state of emergency</a> across <a href=\"https://en.wikipedia.org/wiki/List_of_districts_of_Tamil_Nadu\">all 38 districts</a> due to widespread <a href=\"https://en.wikipedia.org/wiki/Drought\">drought</a>, and allocates <a href=\"https://en.wikipedia.org/wiki/Indian_rupee\">Rs</a> 6,000 <a href=\"https://en.wikipedia.org/wiki/Crore\">crore</a> (<a href=\"https://en.wikipedia.org/wiki/United_States_dollar\">US$</a>640.7 million) for relief efforts.",
      "id": "2026-12-29-b269a0c525e9",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_29&action=history",
@@ -259,7 +384,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-29T23:44:55Z",
-   "title": "2026–2027 El Niño event: The government of Tamil Nadu, India, which has a population of 77.6 million people, declares a state of emergency across all 38 districts due to widespread drought, and allocates Rs 6,000 crore… / At least 23 people are killed when a record-breaking 75-hour continuous snowfall causes multiple snow avalanches and a rockslide in Jammu and Kashmir, India."
+   "title": "2026–2027 El Niño event: The government of Tamil Nadu, India declares a state of emergency across all 38 districts due to widespread drought, and allocates Rs 6,000 crore (US$640.7 million) for relief efforts. / At least 23 people are killed when a record-breaking 75-hour continuous snowfall causes multiple snow avalanches and a rockslide in Jammu and Kashmir, India."
   },
   {
    "article": null,
@@ -352,7 +477,7 @@
   },
   {
    "article": {
-    "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one year-long fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
+    "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one-year fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
     "location": "Havana Harbor, Havana, Cuba",
     "title": "2026 United States attack on Cuba",
     "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
@@ -449,7 +574,7 @@
    "headlines": [
     {
      "category": "Politics and elections",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Iraq\">Iraqi</a> <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Iraq\">Prime Minister</a> <a href=\"https://en.wikipedia.org/wiki/Ali_al-Zaidi\">Ali al-Zaidi</a> orders formations of the militia <a href=\"https://en.wikipedia.org/wiki/Harakat_Hezbollah_al-Nujaba\">Harakat Hezbollah al-Nujaba</a> to be detached and placed under the command of the <a href=\"https://en.wikipedia.org/wiki/Popular_Mobilization_Forces\">Popular Mobilization Forces</a>, as part of a campaign against <a href=\"https://en.wikipedia.org/wiki/Iran\">Iranian</a>-backed factions.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Iraq\">Iraqi</a> <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Iraq\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Ali_al-Zaidi\">Ali al-Zaidi</a> orders formations of the militia <a href=\"https://en.wikipedia.org/wiki/Harakat_Hezbollah_al-Nujaba\">Harakat Hezbollah al-Nujaba</a> to be detached and placed under the command of the <a href=\"https://en.wikipedia.org/wiki/Popular_Mobilization_Forces\">Popular Mobilization Forces</a>, as part of a campaign against Iranian-backed factions.",
      "id": "2026-12-29-da9912308f8b",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_29&action=history",
@@ -473,7 +598,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-29T23:44:55Z",
-   "title": "Iraqi Prime Minister Ali al-Zaidi orders formations of the militia Harakat Hezbollah al-Nujaba to be detached and placed under the command of the Popular Mobilization Forces, as part of a campaign…"
+   "title": "Iraqi prime minister Ali al-Zaidi orders formations of the militia Harakat Hezbollah al-Nujaba to be detached and placed under the command of the Popular Mobilization Forces, as part of a campaign…"
   },
   {
    "article": null,
@@ -512,7 +637,7 @@
   },
   {
    "article": {
-    "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one year-long fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
+    "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one-year fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
     "location": "Havana Harbor, Havana, Cuba",
     "title": "2026 United States attack on Cuba",
     "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
@@ -570,6 +695,387 @@
    "more_articles": [],
    "pub_date": "2026-12-29T01:58:37Z",
    "title": "Catherine Pollard of Guyana is appointed as caretaker secretary-general of the United Nations following a stalemate in the Security Council."
+  },
+  {
+   "article": {
+    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+    "location": "Middle East",
+    "title": "Middle Eastern crisis (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-29-ef50213ef07a",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Iran\">Iran</a> warns the <a href=\"https://en.wikipedia.org/wiki/South_Korea\">South Korean</a> <a href=\"https://en.wikipedia.org/wiki/Republic_of_Korea_Navy\">navy</a> that it will be held responsible for the consequences of expanding its naval operations closer to the <a href=\"https://en.wikipedia.org/wiki/Strait_of_Hormuz\">Strait of Hormuz</a>, after the <a href=\"https://en.wikipedia.org/wiki/National_Assembly_(South_Korea)\">Korean parliament</a> approved the move following months of pressure from the <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a>.",
+     "id": "2026-12-29-c99f1bf69aac",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_29&action=history",
+      "title": "Portal:Current events/2026 December 29",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/asia-pacific/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-2026-12-29/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Middle Eastern crisis",
+       "links": [
+        {
+         "label": "Middle Eastern crisis",
+         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+      },
+      {
+       "label": "2026 Iran war",
+       "links": [
+        {
+         "label": "2026 Iran war",
+         "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+      },
+      {
+       "label": "2026 Strait of Hormuz crisis, Iran–South Korea relations",
+       "links": [
+        {
+         "label": "2026 Strait of Hormuz crisis",
+         "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+        },
+        {
+         "label": "Iran–South Korea relations",
+         "url": "https://en.wikipedia.org/wiki/Iran%E2%80%93South_Korea_relations"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-29-c99f1bf69aac",
+   "image": {
+    "link": "https://www.aljazeera.com/amp/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b346080d4bd-1798594688.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [
+    {
+     "extract": "Since 28 February 2026, the United States and Israel have been at war with Iran and its regional allies. The war was preceded by the Twelve-Day War in June 2025 and sporadic fighting during the Middle Eastern crisis sparked by the Gaza war, which began in 2023.",
+     "location": "West Asia",
+     "map": {
+      "height": 295,
+      "url": "https://maps.wikimedia.org/img/osm-intl,3,30,47,295x295.png?lang=en&domain=en.wikipedia.org&title=2026_Iran_war&groups=_44adc35176c326053c7025a4520ec1d824a75f51&parser=legacy",
+      "url2x": "https://maps.wikimedia.org/img/osm-intl,3,30,47,295x295@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Iran_war&groups=_44adc35176c326053c7025a4520ec1d824a75f51&parser=legacy",
+      "width": 295
+     },
+     "title": "2026 Iran war",
+     "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+    },
+    {
+     "extract": "Shipping traffic through the Strait of Hormuz, a major maritime choke point for world energy trade, has been largely blocked by Iran since 28 February 2026, when the United States and Israel launched an air war against Iran. In retaliation, the Iranian Revolutionary Guard Corps (IRGC) issued warnings forbidding passage through the strait, boarded and attacked merchant ships, and laid sea mines in the strait.",
+     "location": "Strait of Hormuz, Persian Gulf, and Gulf of Oman",
+     "map": {
+      "height": 200,
+      "url": "https://maps.wikimedia.org/img/osm-intl,4,a,a,270x200.png?lang=en&domain=en.wikipedia.org&title=2026_Strait_of_Hormuz_crisis&groups=_4b3558fae93e7b8a782016e784d3e4476ba348e3&parser=legacy",
+      "url2x": "https://maps.wikimedia.org/img/osm-intl,4,a,a,270x200@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Strait_of_Hormuz_crisis&groups=_4b3558fae93e7b8a782016e784d3e4476ba348e3&parser=legacy",
+      "width": 270
+     },
+     "title": "2026 Strait of Hormuz crisis",
+     "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+    },
+    {
+     "extract": "Iran and South Korea have had diplomatic relations since 1962. Throughout history, the two countries have maintained a normal relationship despite South Korea's close relationship with the United States, and Iran's close relationship with North Korea (making Iran one of the few countries in the world which maintains good relations with both North Korea and South Korea).",
+     "title": "Iran–South Korea relations",
+     "url": "https://en.wikipedia.org/wiki/Iran%E2%80%93South_Korea_relations"
+    }
+   ],
+   "pub_date": "2026-12-29T00:00:00Z",
+   "title": "2026 Strait of Hormuz crisis, Iran–South Korea relations: Iran warns the South Korean navy that it will be held responsible for the consequences of expanding its naval operations closer to the Strait of Hormuz, after the Korean parliament approved the move…"
+  },
+  {
+   "article": {
+    "extract": "Operation Southern Spear is a United States military and surveillance campaign launched in 2025 by the administration of US president Donald Trump with the declared aims of \"detecting, disrupting, and degrading transnational criminal and illicit maritime networks\". Some analysts say the operation is a hybridization of the war on terror and the war on drugs.",
+    "location": "Caribbean Sea, Pacific Ocean, Venezuela, Ecuador",
+    "title": "Operation Southern Spear",
+    "url": "https://en.wikipedia.org/wiki/Operation_Southern_Spear"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-29-d31a471fd69e",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "The U.S. <a href=\"https://en.wikipedia.org/wiki/Federal_Aviation_Administration\">Federal Aviation Administration</a> scales back its ban on airlines traveling to and from <a href=\"https://en.wikipedia.org/wiki/Cuba\">Cuba</a> following U.S. strikes a day earlier.",
+     "id": "2026-12-29-d31a471fd69e",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_29&action=history",
+      "title": "Portal:Current events/2026 December 29",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+     },
+     "sources": [
+      {
+       "name": "Miami Herald",
+       "url": "https://www.miamiherald.com/news/business/article318773303.html"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Operation Southern Spear",
+       "links": [
+        {
+         "label": "Operation Southern Spear",
+         "url": "https://en.wikipedia.org/wiki/Operation_Southern_Spear"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Operation_Southern_Spear"
+      },
+      {
+       "label": "2026 United States fuel blockade on Cuba",
+       "links": [
+        {
+         "label": "2026 United States fuel blockade on Cuba",
+         "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"
+      },
+      {
+       "label": "2026 United States attack on Cuba",
+       "links": [
+        {
+         "label": "2026 United States attack on Cuba",
+         "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-29-d31a471fd69e",
+   "image": {
+    "link": "https://www.miamiherald.com/news/business/article318773303.html",
+    "source": "Miami Herald",
+    "url": "https://www.mcclatchy-wires.com/public/incoming/in4ymw/picture318773278/alternates/LANDSCAPE_1200/961f88a9-d317-4b02-856f-76cc3db490e2"
+   },
+   "more_articles": [
+    {
+     "extract": "Since January 2026, the United States has been imposing a fuel blockade on Cuba, causing an ongoing fuel shortage resulting in an economic and humanitarian crisis in the latter. As an island, Cuba heavily depends on importing petroleum to meet its energy needs, particularly from Venezuela and Mexico.",
+     "location": "Cuba",
+     "title": "2026 United States fuel blockade on Cuba",
+     "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"
+    },
+    {
+     "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one-year fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
+     "location": "Havana Harbor, Havana, Cuba",
+     "title": "2026 United States attack on Cuba",
+     "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+    }
+   ],
+   "pub_date": "2026-12-29T00:00:00Z",
+   "title": "2026 United States attack on Cuba: The U.S. Federal Aviation Administration scales back its ban on airlines traveling to and from Cuba following U.S. strikes a day earlier."
+  },
+  {
+   "article": {
+    "extract": "The Boko Haram insurgency began in July 2009, when the militant Islamist and jihadist rebel group Boko Haram started an armed rebellion against the government of Nigeria. Boko Haram targets both Muslims and Christians.",
+    "location": "Northern Nigeria; Northern Cameroon (from 2012); Northern Mali (2012-2013); Southeast Niger (from 2015); Western Chad (from 2015); Northern Benin (from 2022)",
+    "title": "Boko Haram insurgency",
+    "url": "https://en.wikipedia.org/wiki/Boko_Haram_insurgency"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-29-6eb1612d43c9",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Cameroon\">Cameroonian</a> <a href=\"https://en.wikipedia.org/wiki/Ministry_of_Defense_(Cameroon)\">defense ministry</a> reports that twelve <a href=\"https://en.wikipedia.org/wiki/Cameroon_Armed_Forces\">soldiers</a> were killed over the weekend in an ambush by <a href=\"https://en.wikipedia.org/wiki/Boko_Haram\">Islamist militants</a> near <a href=\"https://en.wikipedia.org/wiki/Lake_Chad\">Lake Chad</a>.",
+     "id": "2026-12-29-6eb1612d43c9",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_29&action=history",
+      "title": "Portal:Current events/2026 December 29",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/cameroon-attack-militants-deaths-lake-chad-afe0bb42265de002235423e21a7663e7"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Boko Haram insurgency",
+       "links": [
+        {
+         "label": "Boko Haram insurgency",
+         "url": "https://en.wikipedia.org/wiki/Boko_Haram_insurgency"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Boko_Haram_insurgency"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-29-6eb1612d43c9",
+   "more_articles": [],
+   "pub_date": "2026-12-29T00:00:00Z",
+   "title": "Boko Haram insurgency: The Cameroonian defense ministry reports that twelve soldiers were killed over the weekend in an ambush by Islamist militants near Lake Chad."
+  },
+  {
+   "article": {
+    "extract": "The 2026–2027 El Niño is an ongoing El Niño event, with its onset declared on 2 June 2026 by the World Meteorological Organization (WMO). It is the strongest El Niño on record, with it being classified as a \"very strong El Niño\", also known as a Super El Niño.",
+    "title": "2026–2027 El Niño event",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event"
+   },
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-29-5e5a36ce15a7",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "At least three people are killed by fallen trees caused by a winter storm in <a href=\"https://en.wikipedia.org/wiki/Rockbridge_County,_Virginia\">Rockbridge County</a>, <a href=\"https://en.wikipedia.org/wiki/Virginia\">Virginia</a>, and <a href=\"https://en.wikipedia.org/wiki/Clarkstown,_New_York\">Clarkstown</a>, <a href=\"https://en.wikipedia.org/wiki/New_York_(state)\">New York</a>, <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a>.",
+     "id": "2026-12-29-68c1ce3cd7d7",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_29&action=history",
+      "title": "Portal:Current events/2026 December 29",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/severe-weather-rain-snow-3c6b66334a3cbdc896a82e4e8771250b"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026–2027 El Niño event",
+       "links": [
+        {
+         "label": "2026–2027 El Niño event",
+         "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event"
+      },
+      {
+       "label": "2026–27 North American winter",
+       "links": [
+        {
+         "label": "2026–27 North American winter",
+         "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_North_American_winter"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_North_American_winter"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-29-68c1ce3cd7d7",
+   "image": {
+    "link": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-drought-all-38-districts-rs-6000-crore-relief-ptag-3070606-2026-12-29",
+    "source": "India Today",
+    "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/tamil-nadu-drought-290401315-16x9_0.jpg?VersionId=d4QVFcywt_Vi.hLsj9GOMCHZr_duzV6w"
+   },
+   "more_articles": [
+    {
+     "extract": "The 2026–27 North American winter is the winter that is occurring during late 2026 to early 2027 in North America. The winter season began early with a rare September nor'easter that affected the United States East Coast.",
+     "title": "2026–27 North American winter",
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_North_American_winter"
+    }
+   ],
+   "pub_date": "2026-12-29T00:00:00Z",
+   "title": "2026–27 North American winter: At least three people are killed by fallen trees caused by a winter storm in Rockbridge County, Virginia, and Clarkstown, New York, United States."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-29-387c33320435",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Football_in_Brazil\">Brazilian football</a> player <a href=\"https://en.wikipedia.org/wiki/Di%C3%B3genes_(footballer,_born_2001)\">Diógenes</a>, his 11-month-old son, his mother, and the child's nanny are killed in a speedboat accident off <a href=\"https://en.wikipedia.org/wiki/Arma%C3%A7%C3%A3o_dos_B%C3%BAzios\">Armação dos Búzios</a>, <a href=\"https://en.wikipedia.org/wiki/Rio_de_Janeiro_(state)\">Rio de Janeiro</a>. Rescuers recover 25 survivors, most with minor injuries.",
+     "id": "2026-12-29-387c33320435",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_29&action=history",
+      "title": "Portal:Current events/2026 December 29",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+     },
+     "sources": [
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/santos-goalkeeper-diogenes-and-baby-son-among-four-killed-speedboat-accident"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-29-387c33320435",
+   "image": {
+    "link": "https://www.afp.com/en/santos-goalkeeper-diogenes-and-baby-son-among-four-killed-speedboat-accident",
+    "source": "AFP",
+    "url": "https://www.afp.com/sites/default/files/afp-stories/201ae5902d914d966cb6584097d5aa16-0-hi.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-29T00:00:00Z",
+   "title": "Brazilian football player Diógenes, his 11-month-old son, his mother, and the child's nanny are killed in a speedboat accident off Armação dos Búzios, Rio de Janeiro."
+  },
+  {
+   "article": {
+    "extract": "The international adoption of South Korean children started around 1953 as a measure to take care of the large number of multiracial children that became orphaned during and after the Korean War. It quickly evolved to include orphaned Korean children.",
+    "title": "International adoption of South Korean children",
+    "url": "https://en.wikipedia.org/wiki/International_adoption_of_South_Korean_children"
+   },
+   "categories": [
+    "Politics and elections"
+   ],
+   "group": "2026-12-29-7eb2d88f892c",
+   "headlines": [
+    {
+     "category": "Politics and elections",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/South_Korea\">South Korean</a> <a href=\"https://en.wikipedia.org/wiki/Ministry_of_Health_and_Welfare_(South_Korea)\">health and welfare ministry</a> projects that the country will end 2026 without approving any <a href=\"https://en.wikipedia.org/wiki/International_adoption\">foreign adoption</a> of South Korean children to nonrelatives, marking the first time in seven decades that the practice has halted, following the <a href=\"https://en.wikipedia.org/wiki/Government_of_South_Korea\">government</a>'s takeover of <a href=\"https://en.wikipedia.org/wiki/Adoption_in_South_Korea\">adoption services</a> from private agencies in July 2025 and its ratification of the <a href=\"https://en.wikipedia.org/wiki/Hague_Adoption_Convention\">Hague Adoption Convention</a>.",
+     "id": "2026-12-29-7eb2d88f892c",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_29&action=history",
+      "title": "Portal:Current events/2026 December 29",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/south-korea-zero-foreign-adoptions-2026-6ea4ff36fab4b5eb8ced24c257332156"
+      }
+     ],
+     "topics": [
+      {
+       "label": "International adoption of South Korean children",
+       "links": [
+        {
+         "label": "International adoption of South Korean children",
+         "url": "https://en.wikipedia.org/wiki/International_adoption_of_South_Korean_children"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/International_adoption_of_South_Korean_children"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-29-7eb2d88f892c",
+   "more_articles": [],
+   "pub_date": "2026-12-29T00:00:00Z",
+   "title": "International adoption of South Korean children: The South Korean health and welfare ministry projects that the country will end 2026 without approving any foreign adoption of South Korean children to nonrelatives, marking the first time in seven…"
   },
   {
    "article": {
@@ -791,7 +1297,7 @@
   },
   {
    "article": {
-    "extract": "On December 28, 2026, a XEJet Embraer ERJ-145, operating a repositioning flight in Nigeria from Nnamdi Azikiwe International Airport, Abuja, to Sam Mbakwe International Cargo Airport, Owerri, crashed in Afiogu, near Owerri, Nigeria, while approaching its destination. Five people were on board; four were confirmed dead, and one was admitted to the hospital.",
+    "extract": "On 28 December 2026, a XEJet Embraer ERJ-145, operating a repositioning flight in Nigeria from Nnamdi Azikiwe International Airport, Abuja, to Sam Mbakwe International Cargo Airport, Owerri, crashed in Afiogu, near Owerri, Nigeria, while approaching its destination. Five people were on board; four were confirmed dead on the scene, and one was admitted to a hospital where she succumbed to her injuries the following day.The crash is the first fatal accident involving the passenger jets of the Embraer ERJ family, and the first airliner crash in Nigeria in 13 years.",
     "map": {
      "height": 200,
      "url": "https://maps.wikimedia.org/img/osm-intl,7,5.4593055555556,7.19925,270x200.png?lang=en&domain=en.wikipedia.org&title=2026_XEJet_Embraer_ERJ-145_crash&groups=_c1edac92fe77a6b05e202ef5fc74848d63482317&parser=legacy",
@@ -808,7 +1314,7 @@
    "headlines": [
     {
      "category": "Disasters and accidents",
-     "html": "Four occupants are killed and the remaining survivor is injured after a <a href=\"https://en.wikipedia.org/wiki/Embraer_145\">Embraer 145</a> crashes near the <a href=\"https://en.wikipedia.org/wiki/Sam_Mbakwe_Airport\">Sam Mbakwe Airport</a>, <a href=\"https://en.wikipedia.org/wiki/Owerri\">Owerri</a>, Nigeria.",
+     "html": "Five people are killed after a <a href=\"https://en.wikipedia.org/wiki/Embraer_145\">Embraer 145</a> crashes near the <a href=\"https://en.wikipedia.org/wiki/Sam_Mbakwe_Airport\">Sam Mbakwe Airport</a>, <a href=\"https://en.wikipedia.org/wiki/Owerri\">Owerri</a>, Nigeria.",
      "id": "2026-12-28-a53236a82b53",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_28&action=history",
@@ -819,6 +1325,10 @@
       {
        "name": "The Punch",
        "url": "https://punchng.com/just-in-owerri-aircraft-crash-death-toll-rises-to-four-one-survives/"
+      },
+      {
+       "name": "The Punch",
+       "url": "https://punchng.com/breaking-sole-survivor-of-owerri-plane-crash-dies-says-keyamo/"
       }
      ],
      "topics": [
@@ -843,7 +1353,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-28T00:00:00Z",
-   "title": "2026 XEJet Embraer ERJ-145 crash: Four occupants are killed and the remaining survivor is injured after a Embraer 145 crashes near the Sam Mbakwe Airport, Owerri, Nigeria."
+   "title": "2026 XEJet Embraer ERJ-145 crash: Five people are killed after a Embraer 145 crashes near the Sam Mbakwe Airport, Owerri, Nigeria."
   },
   {
    "article": null,
@@ -1299,7 +1809,7 @@
    "headlines": [
     {
      "category": "Armed conflicts and attacks",
-     "html": "The <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip\">Gazan</a> <a href=\"https://en.wikipedia.org/wiki/Gaza_Health_Ministry\">health ministry</a> reports that the total death toll of people killed in <a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> <a href=\"https://en.wikipedia.org/wiki/Israel_Defense_Forces\">military</a> operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from <a href=\"https://en.wikipedia.org/wiki/Gaza_humanitarian_crisis\">cold</a>, <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip_famine\">malnutrition</a>, disease, severe weather, or building collapses.",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Gaza_Health_Ministry\">Gaza Health Ministry</a> reports that the total death toll of people killed in <a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> <a href=\"https://en.wikipedia.org/wiki/Israel_Defense_Forces\">military</a> operations in the <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip\">Gaza Strip</a> since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from <a href=\"https://en.wikipedia.org/wiki/Gaza_humanitarian_crisis\">cold</a>, <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip_famine\">malnutrition</a>, disease, severe weather, or building collapses.",
      "id": "2026-12-28-f4ecaaf8e1b3",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_28&action=history",
@@ -1351,7 +1861,7 @@
     }
    ],
    "pub_date": "2026-12-28T00:00:00Z",
-   "title": "Gaza war: The Gazan health ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people."
+   "title": "Gaza war: The Gaza Health Ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people."
   },
   {
    "article": {
@@ -1572,7 +2082,7 @@
      "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"
     },
     {
-     "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one year-long fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
+     "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one-year fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
      "location": "Havana Harbor, Havana, Cuba",
      "title": "2026 United States attack on Cuba",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
@@ -1817,6 +2327,11 @@
     }
    ],
    "id": "2026-12-28-2ec1bc9d392c",
+   "image": {
+    "link": "https://theprint.in/india/six-cricketers-killed-in-lorry-car-collision-in-andhra-cm-naidu-condoles/3137968/",
+    "source": "ThePrint",
+    "url": "https://staticprintenglish.theprint.in/wp-content/uploads/2023/06/theprint_default_image_new.jpg"
+   },
    "more_articles": [],
    "pub_date": "2026-12-28T00:00:00Z",
    "title": "Six people are killed and ten others are injured when a vehicle carrying cricket players collides with a truck in Kurnool district, Andhra Pradesh, India."
@@ -3543,7 +4058,7 @@
   },
   {
    "article": {
-    "extract": "Far-right protests and riots have taken place in Israel against the thirty-eighth government of Israel, a minority government which was formed on 10 December 2026 by Prime Minister Gadi Eisenkot after an inconclusive election. The protests have been encouraged by defeated prime minister and opposition leader Benjamin Netanyahu.",
+    "extract": "Far-right protests and riots have taken place in Israel against the thirty-eighth government of Israel, a minority government which was formed on 10 December 2026 by Prime Minister Gadi Eisenkot after an inconclusive election. The protests began on 12 December 2026, and have been encouraged by defeated prime minister and opposition leader Benjamin Netanyahu.",
     "location": "Israel",
     "title": "Protests against the Eisenkot government",
     "url": "https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government"
@@ -3574,7 +4089,7 @@
   },
   {
    "article": {
-    "extract": "Far-right protests and riots have taken place in Israel against the thirty-eighth government of Israel, a minority government which was formed on 10 December 2026 by Prime Minister Gadi Eisenkot after an inconclusive election. The protests have been encouraged by defeated prime minister and opposition leader Benjamin Netanyahu.",
+    "extract": "Far-right protests and riots have taken place in Israel against the thirty-eighth government of Israel, a minority government which was formed on 10 December 2026 by Prime Minister Gadi Eisenkot after an inconclusive election. The protests began on 12 December 2026, and have been encouraged by defeated prime minister and opposition leader Benjamin Netanyahu.",
     "location": "Israel",
     "title": "Protests against the Eisenkot government",
     "url": "https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government"
@@ -3693,7 +4208,7 @@
   },
   {
    "article": {
-    "extract": "On 26 December 2026, a crowd crush occurred at the entrance to the Ngoa-Ekelle Military Stadium in Yaoundé, Cameroon, during the opening acts for a concert by French rapper Tiakola. Tiakola did not take the stage.",
+    "extract": "On 26 December 2026, a crowd crush occurred at the entrance to the Ngoa-Ekélé Military Stadium in the Ngoa-Ekélé district of Yaoundé, Cameroon, during the opening acts for a concert by French rapper Tiakola. Tiakola did not take the stage.",
     "location": "Yaoundé, Cameroon",
     "title": "2026 Yaoundé crowd crush",
     "url": "https://en.wikipedia.org/wiki/2026_Yaound%C3%A9_crowd_crush"
@@ -5293,10 +5808,10 @@
        "links": [
         {
          "label": "Aftermath of the Syrian civil war",
-         "url": "https://en.wikipedia.org/wiki/Aftermath_of_the_Syrian_civil_war"
+         "url": "https://en.wikipedia.org/wiki/Factional_violence_in_Syria_(2024%E2%80%93present)"
         }
        ],
-       "url": "https://en.wikipedia.org/wiki/Aftermath_of_the_Syrian_civil_war"
+       "url": "https://en.wikipedia.org/wiki/Factional_violence_in_Syria_(2024%E2%80%93present)"
       }
      ]
     }
@@ -6512,6 +7027,36 @@
   },
   {
    "article": {
+    "extract": "Clinton Eastwood Jr. (May 31, 1930 – December 22, 2026) was an American actor and filmmaker.",
+    "title": "Clint Eastwood",
+    "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-edf2f9a0c519",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "American actor and filmmaker <b><a href=\"https://en.wikipedia.org/wiki/Clint_Eastwood\">Clint Eastwood</a></b> dies at the age of 96.",
+     "id": "topic-edf2f9a0c519",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-edf2f9a0c519",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-23T13:58:54Z",
+   "title": "American actor and filmmaker Clint Eastwood dies at the age of 96."
+  },
+  {
+   "article": {
     "extract": "On December 21, 2026, President Bongbong Marcos nominated Senate president pro tempore Tito Sotto for vice president of the Philippines, following Sara Duterte's removal from office after being convicted by the Senate in an impeachment trial on December 17. The confirmation votes in both chambers were held on December 23, alongside the scheduled ratification of the bicameral conference committee report on the proposed 2027 national budget.",
     "title": "2026 Philippine vice presidential confirmation",
     "url": "https://en.wikipedia.org/wiki/2026_Philippine_vice_presidential_confirmation"
@@ -6554,36 +7099,6 @@
    "more_articles": [],
    "pub_date": "2026-12-23T13:58:54Z",
    "title": "2026 Philippine vice presidential confirmation: The Philippine Congress confirms senator Tito Sotto as vice president, succeeding Sara Duterte who was convicted by impeachment and removed from office."
-  },
-  {
-   "article": {
-    "extract": "Clinton Eastwood Jr. (May 31, 1930 – December 22, 2026) was an American actor and filmmaker.",
-    "title": "Clint Eastwood",
-    "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
-   },
-   "categories": [
-    "Topics in the news"
-   ],
-   "group": "topic-edf2f9a0c519",
-   "headlines": [
-    {
-     "category": "Topics in the news",
-     "html": "American actor and filmmaker <b><a href=\"https://en.wikipedia.org/wiki/Clint_Eastwood\">Clint Eastwood</a></b> dies at the age of 96.",
-     "id": "topic-edf2f9a0c519",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
-     },
-     "sources": [],
-     "topics": []
-    }
-   ],
-   "id": "topic-edf2f9a0c519",
-   "kind": "topic",
-   "more_articles": [],
-   "pub_date": "2026-12-23T13:58:54Z",
-   "title": "American actor and filmmaker Clint Eastwood dies at the age of 96."
   },
   {
    "article": {
@@ -61033,5 +61548,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-29T23:44:55Z"
+ "updated": "2026-12-30T14:29:39Z"
 }

@@ -483,6 +483,14 @@
    },
    "via": "apify"
   },
+  "https://apnews.com/article/cameroon-attack-militants-deaths-lake-chad-afe0bb42265de002235423e21a7663e7": {
+   "checked": "2026-12-30T14:29:39Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-30T14:29:39Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
   "https://apnews.com/article/cape-verde-presidential-election-rosa-neves-b066358194132f21ea91bcbd6699d5e0": {
    "apify_checked": "2026-12-12T14:40:00Z",
    "apify_error": "apify no item (SUCCEEDED)",
@@ -953,9 +961,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/japan-execution-uematsu-65c75528a514399b8cda1f1f2468a556": {
-   "checked": "2026-12-29T01:58:37Z",
+   "checked": "2026-12-30T14:29:39Z",
    "error": "HTTP 403",
-   "fails": 1,
+   "fails": 2,
    "fallback_checked": "2026-12-29T01:58:37Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -1542,6 +1550,14 @@
    },
    "via": "apify"
   },
+  "https://apnews.com/article/severe-weather-rain-snow-3c6b66334a3cbdc896a82e4e8771250b": {
+   "checked": "2026-12-30T14:29:39Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-30T14:29:39Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
   "https://apnews.com/article/somalia-baidoa-clashes-south-west-state-3f9ac1de3b8a7dc8ef6d35a648807776": {
    "checked": "2026-12-15T02:02:31Z",
    "preview": {
@@ -1609,6 +1625,14 @@
     "title": "Court upholds 5-year prison sentence for former South Korean first lady over luxury gifts"
    },
    "via": "apify"
+  },
+  "https://apnews.com/article/south-korea-zero-foreign-adoptions-2026-6ea4ff36fab4b5eb8ced24c257332156": {
+   "checked": "2026-12-30T14:29:39Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-30T14:29:39Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
   },
   "https://apnews.com/article/spain-bus-crash-injured-barcelona-catalonia-c731feec49bd7feb77ab44c57ba2e57b": {
    "checked": "2026-11-23T18:24:10Z",
@@ -2613,6 +2637,13 @@
     "title": "Update: Floods in DR Congo's capital leave 115 dead, 12 missing: local media"
    }
   },
+  "https://english.news.cn/20261230/9a9c2b5eea1b461a8deb017e27ec7892/c.html": {
+   "checked": "2026-12-30T14:29:39Z",
+   "preview": {
+    "description": "1 killed, another trapped in coal mine collapse in N. Türkiye: media-",
+    "title": "1 killed, another trapped in coal mine collapse in N. Türkiye: media"
+   }
+  },
   "https://english.news.cn/africa/20261113/75a689cf03b845409fd909fec59f84ba/c.html": {
    "checked": "2026-11-19T19:33:46Z",
    "preview": {
@@ -3089,6 +3120,15 @@
     "title": "Bandits kill three, abduct residents in Sokoto"
    }
   },
+  "https://punchng.com/breaking-sole-survivor-of-owerri-plane-crash-dies-says-keyamo/": {
+   "checked": "2026-12-30T14:29:39Z",
+   "preview": {
+    "description": "First Officer Benita Ndoms, sole survivor of the XEJet crash in Owerri, has died, Aviation Minister Festus Keyamo said, bringing the death toll to five.",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/30112449/Screenshot-2026-12-29-192445_1798568816_1798626289.webp",
+    "site": "Punch Newspapers",
+    "title": "Sole survivor of Owerri plane crash dies, says Keyamo"
+   }
+  },
   "https://punchng.com/gunmen-kill-four-rustle-cattle-in-kogi-community/": {
    "checked": "2026-12-22T23:15:02Z",
    "preview": {
@@ -3310,20 +3350,22 @@
    "via": "fallback"
   },
   "https://theprint.in/india/six-cricketers-killed-in-lorry-car-collision-in-andhra-cm-naidu-condoles/3137968/": {
-   "checked": "2026-12-29T01:58:37Z",
-   "error": "no title",
-   "fails": 1,
-   "fallback_checked": "2026-12-29T01:58:37Z",
-   "fallback_error": "iframely TimeoutError",
-   "fallback_fails": 1
+   "checked": "2026-12-30T14:29:39Z",
+   "preview": {
+    "description": "Stay updated with ThePrint: Preferred Source Google Discover Kurnool (Andhra Pradesh)/Ballari (K’taka), Dec 28 (PTI) Six cricket players were killed and 10 others were injured after a lorry collided with their vehicle in Andhra Pradesh’s Kurnool district, police said on Monday. The crash took place around 3 am on the Ballari-Kurnool National Highway, they said. […]",
+    "image": "https://staticprintenglish.theprint.in/wp-content/uploads/2023/06/theprint_default_image_new.jpg",
+    "site": "ThePrint",
+    "title": "Six cricketers killed in lorry-car collision in Andhra, CM Naidu condoles"
+   },
+   "via": "fallback"
   },
   "https://theprint.in/india/two-killed-five-injured-as-suv-carrying-tourists-falls-into-gorge-near-mussoorie/3137982/": {
-   "checked": "2026-12-29T01:58:37Z",
+   "checked": "2026-12-30T14:29:39Z",
    "error": "no title",
-   "fails": 1,
-   "fallback_checked": "2026-12-29T01:58:37Z",
-   "fallback_error": "iframely TimeoutError",
-   "fallback_fails": 1
+   "fails": 2,
+   "fallback_checked": "2026-12-30T14:29:39Z",
+   "fallback_error": "iframely no title",
+   "fallback_fails": 2
   },
   "https://therecord.media/suspected-kazakhstan-phishing-central-asia-espionage": {
    "checked": "2026-11-19T19:44:35Z",
@@ -4500,6 +4542,16 @@
    },
    "via": "fallback"
   },
+  "https://www.afp.com/en/santos-goalkeeper-diogenes-and-baby-son-among-four-killed-speedboat-accident": {
+   "checked": "2026-12-30T14:29:39Z",
+   "preview": {
+    "description": "Santos goalkeeper Diogenes has died in a boating accident in Brazil which killed four people including his infant son, the...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/201ae5902d914d966cb6584097d5aa16-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "Santos goalkeeper Diogenes and baby son among four killed in speedboat accident"
+   },
+   "via": "fallback"
+  },
   "https://www.afp.com/en/scam-centres-relocated-cambodia-operate-madagascar": {
    "checked": "2026-11-23T18:24:10Z",
    "error": "HTTP 403",
@@ -4741,6 +4793,15 @@
     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b05e778013d-1795549048.jpg?resize=1920%2C1440",
     "site": "Al Jazeera",
     "title": "Hostage situation reported in Colombia as armed men flee into supermarket"
+   }
+  },
+  "https://www.aljazeera.com/amp/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports": {
+   "checked": "2026-12-30T14:29:39Z",
+   "preview": {
+    "description": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b346080d4bd-1798594688.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports"
    }
   },
   "https://www.aljazeera.com/amp/video/newsfeed/2026/11/1/bangladesh-workers-clash-with-police-in-protests-over-low-pay": {
@@ -6991,6 +7052,15 @@
     "title": "Israeli forces arrest dozens in raid at West Bank refugee camp, dismantle settler outpost"
    }
   },
+  "https://www.dawn.com/news/2054749/death-toll-from-sheikhupura-roof-collapse-rises-to-6": {
+   "checked": "2026-12-30T14:29:39Z",
+   "preview": {
+    "description": "Rescue operation concludes; official says an oil tank fell, causing the roof of the building to cave in.",
+    "image": "https://i.dawn.com/large/2026/12/30121823072167a.webp",
+    "site": "Dawn",
+    "title": "Death toll from Sheikhupura roof collapse rises to 6"
+   }
+  },
   "https://www.democrata.es/en/international/ten-dead-and-two-children-injured-in-a-crash-of-an-suv-in-southern-india/": {
    "checked": "2026-12-29T15:10:44Z",
    "preview": {
@@ -7593,6 +7663,15 @@
     "image": "https://images.euronews.com/articles/stories/10/04/99/05/1200x675_cmsv2_485c8452-563c-5ef3-9635-cb2511baeca5-10049905.jpg",
     "site": "euronews",
     "title": "Sudan warns Ethiopia over alleged cross-border attacks"
+   }
+  },
+  "https://www.euronews.com/2026/12/30/german-building-collapse-death-toll-rises-to-eight-police-in-leverkusen-say": {
+   "checked": "2026-12-30T14:29:39Z",
+   "preview": {
+    "description": "Search and rescue efforts were complicated by the discovery of asbestos amid the rubble, forcing rescuers to wear protective masks. #EuropeNews",
+    "image": "https://images.euronews.com/articles/stories/10/05/23/45/1200x675_cmsv2_31e0e110-72d6-5902-a7f2-cc8aef622419-10052345.jpg",
+    "site": "euronews",
+    "title": "German building collapse death toll rises to eight, officials say"
    }
   },
   "https://www.excelsior.com.mx/nacional/abaten-lider-cartel-nuevo-imperio-eu-acuso-proteger-capo-exatleta": {
@@ -8945,6 +9024,16 @@
    "error": "disallowed by robots.txt",
    "fails": 3
   },
+  "https://www.miamiherald.com/news/business/article318773303.html": {
+   "checked": "2026-12-30T14:29:39Z",
+   "preview": {
+    "description": "Dec 29 (Reuters) - The Federal Aviation Administration on Tuesday scaled back its ban on US airlines flying over Cuba, allowing flights to resume in all but the east of the country following US military strikes a day earlier.",
+    "image": "https://www.mcclatchy-wires.com/public/incoming/in4ymw/picture318773278/alternates/LANDSCAPE_1200/961f88a9-d317-4b02-856f-76cc3db490e2",
+    "site": "Miami Herald",
+    "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes"
+   },
+   "via": "fallback"
+  },
   "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article318375923.html": {
    "checked": "2026-12-11T19:48:16Z",
    "preview": {
@@ -9456,9 +9545,9 @@
    }
   },
   "https://www.palestinechronicle.com/israel-assassinates-senior-hamas-leader-kills-two-more-palestinians-in-gaza/": {
-   "checked": "2026-12-29T01:58:37Z",
+   "checked": "2026-12-30T14:29:39Z",
    "error": "HTTP 429",
-   "fails": 2,
+   "fails": 3,
    "fallback_checked": "2026-12-29T01:58:37Z",
    "fallback_error": "iframely origin.http.429",
    "fallback_fails": 2
@@ -9963,9 +10052,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/": {
-   "checked": "2026-12-29T01:58:37Z",
+   "checked": "2026-12-30T14:29:39Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/africa/libyas-khalifa-haftar-cements-family-rule-east-with-handover-son-2026-12-21/": {
    "checked": "2026-12-24T14:01:52Z",
@@ -10068,9 +10157,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/americas/haiti-omits-former-president-candidate-list-2027-presidential-election-2026-12-27/": {
-   "checked": "2026-12-29T01:58:37Z",
+   "checked": "2026-12-30T14:29:39Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/americas/honduras-bus-crash-kills-least-9-injures-28-more-2026-11-29/": {
    "checked": "2026-12-02T02:55:17Z",
@@ -10247,6 +10336,11 @@
    "error": "disallowed by robots.txt",
    "fails": 3
   },
+  "https://www.reuters.com/world/asia-pacific/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-2026-12-29/": {
+   "checked": "2026-12-30T14:29:39Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
+  },
   "https://www.reuters.com/world/asia-pacific/tajikistan-becomes-fourth-country-withdraw-icc-since-us-diplomatic-push-2026-11-23/": {
    "checked": "2026-11-26T17:01:50Z",
    "error": "disallowed by robots.txt",
@@ -10338,9 +10432,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/": {
-   "checked": "2026-12-29T01:58:37Z",
+   "checked": "2026-12-30T14:29:39Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/europe/swedish-parliament-expected-approve-centre-rights-kristersson-new-prime-minister-2026-11-30/": {
    "checked": "2026-12-04T09:44:16Z",
@@ -10478,9 +10572,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/": {
-   "checked": "2026-12-29T01:58:37Z",
+   "checked": "2026-12-30T14:29:39Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/middle-east/iran-attacks-shipping-navigation-systems-omans-didamar-island-sources-say-2026-11-11/": {
    "checked": "2026-11-22T10:14:34Z",
@@ -10653,9 +10747,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/us/six-people-wounded-shooting-sikh-place-worship-california-2026-12-28/": {
-   "checked": "2026-12-29T01:58:37Z",
+   "checked": "2026-12-30T14:29:39Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/us/three-children-one-adult-killed-florida-mass-stabbing-2026-12-26/": {
    "checked": "2026-12-29T01:58:37Z",
@@ -12641,9 +12735,9 @@
    }
   },
   "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/cuba-breaks-off-diplomatic-ties-with-the-u-s--4nosE0VapDmhQ2HPNVI9": {
-   "checked": "2026-12-29T01:58:37Z",
+   "checked": "2026-12-30T14:29:39Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.yahoo.com/news/world/articles/brazil-votes-tight-run-off-070332944.html": {
    "checked": "2026-11-21T14:45:33Z",

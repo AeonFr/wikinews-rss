@@ -815,7 +815,16 @@
    "first_seen": "2026-12-29T23:44:55Z",
    "members": [
     "wikipedia:en:2026-12-29:5e5a36ce15a7",
-    "wikipedia:en:2026-12-29:b269a0c525e9"
+    "wikipedia:en:2026-12-29:b269a0c525e9",
+    "wikipedia:en:2026-12-29:68c1ce3cd7d7"
+   ],
+   "pub_date": "2026-12-29T23:44:55Z"
+  },
+  "wikipedia:en:2026-12-29:ef50213ef07a": {
+   "first_seen": "2026-12-29T23:44:55Z",
+   "members": [
+    "wikipedia:en:2026-12-29:ef50213ef07a",
+    "wikipedia:en:2026-12-29:c99f1bf69aac"
    ],
    "pub_date": "2026-12-29T23:44:55Z"
   }
@@ -54541,7 +54550,7 @@
    "html": "The toll from significant flooding in recent days across <a href=\"https://en.wikipedia.org/wiki/Kinshasa\">Kinshasa</a>, <a href=\"https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo\">Democratic Republic of the Congo</a>, rises to 115 people killed and 12 others are missing.",
    "link": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods",
    "main_title": "2026 Kinshasa floods",
-   "order": 103,
+   "order": 112,
    "page": "Portal:Current events/2026 December 24",
    "page_date": "2026-12-24",
    "pageid": 85126511,
@@ -54590,7 +54599,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Islamic_Revolutionary_Guard_Corps_Navy\">Islamic Revolutionary Guard Corps Navy</a> says it destroyed a <a href=\"https://en.wikipedia.org/wiki/United_States_Navy\">United States Navy</a> <a href=\"https://en.wikipedia.org/wiki/Unmanned_surface_vehicle#Military_applications\">autonomous unmanned surface vessel</a> in the <a href=\"https://en.wikipedia.org/wiki/Strait_of_Hormuz\">Strait of Hormuz</a>.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 94,
+   "order": 103,
    "page": "Portal:Current events/2026 December 24",
    "page_date": "2026-12-24",
    "pageid": 75895273,
@@ -54671,7 +54680,7 @@
    "html": "Five people are killed after <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrikes</a> against two vehicles targeting <a href=\"https://en.wikipedia.org/wiki/Kata%27ib_Hezbollah\">Kata'ib Hezbollah</a> militants in <a href=\"https://en.wikipedia.org/wiki/Jurf_al-Sakhar\">Jurf al-Sakhar</a>, <a href=\"https://en.wikipedia.org/wiki/Iraq\">Iraq</a>.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 96,
+   "order": 105,
    "page": "Portal:Current events/2026 December 24",
    "page_date": "2026-12-24",
    "pageid": 75895273,
@@ -54750,7 +54759,7 @@
    "html": "An unknown <a href=\"https://en.wikipedia.org/wiki/Suicide_attack\">suicide bomber</a> blows himself up at a funeral in Qambar Khel, <a href=\"https://en.wikipedia.org/wiki/Khyber_Pakhtunkhwa\">Khyber Pakhtunkhwa</a>, <a href=\"https://en.wikipedia.org/wiki/Pakistan\">Pakistan</a>, killing 27 people and injuring several others.",
    "link": "https://en.wikipedia.org/wiki/Insurgency_in_Khyber_Pakhtunkhwa",
    "main_title": "Insurgency in Khyber Pakhtunkhwa",
-   "order": 98,
+   "order": 107,
    "page": "Portal:Current events/2026 December 24",
    "page_date": "2026-12-24",
    "pageid": 12336420,
@@ -54799,7 +54808,7 @@
    "article_extract": "Disputes and clashes in Syria have continued following the fall of the Assad regime in December 2024, which many sources consider the end of the Syrian civil war. Numerous actors are involved, including clashes between the newly-formed Syrian caretaker government and later the Syrian transitional government led by the former emir of Hay'at Tahrir al-Sham (HTS) and incumbent president Ahmed al-Sharaa, Assad loyalists, Alawite groups, and Druze insurgents; clashes between elements of the Turkish-backed Syrian National Army (SNA) and the government on one side, and formerly the Kurdish-led Syrian Democratic Forces (SDF) on the other; as well as an Israeli invasion and occupation of the demilitarized buffer zone in southwestern Syria.",
    "article_title": "Factional violence in Syria (2024–present)",
    "articles": [
-    "Aftermath of the Syrian civil war",
+    "Factional violence in Syria (2024–present)",
     "Car bomb",
     "Mezzeh",
     "Damascus",
@@ -54813,8 +54822,8 @@
    "guid": "wikipedia:en:2026-12-24:2ffe98aad9dc",
    "html": "Three people are killed and seven others are injured in a <a href=\"https://en.wikipedia.org/wiki/Car_bomb\">car bombing</a> in <a href=\"https://en.wikipedia.org/wiki/Mezzeh\">Mezzeh</a>, <a href=\"https://en.wikipedia.org/wiki/Damascus\">Damascus</a>, <a href=\"https://en.wikipedia.org/wiki/Syria\">Syria</a>.",
    "link": "https://en.wikipedia.org/wiki/Factional_violence_in_Syria_(2024%E2%80%93present)",
-   "main_title": "Aftermath of the Syrian civil war",
-   "order": 100,
+   "main_title": "Factional violence in Syria (2024–present)",
+   "order": 109,
    "page": "Portal:Current events/2026 December 24",
    "page_date": "2026-12-24",
    "pageid": 81373641,
@@ -54835,10 +54844,10 @@
      "links": [
       {
        "text": "Aftermath of the Syrian civil war",
-       "title": "Aftermath of the Syrian civil war"
+       "title": "Factional violence in Syria (2024–present)"
       }
      ],
-     "title": "Aftermath of the Syrian civil war"
+     "title": "Factional violence in Syria (2024–present)"
     }
    ]
   },
@@ -54867,7 +54876,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthis</a> attempt to storm <a href=\"https://en.wikipedia.org/wiki/Taiz\">Taiz</a> after capturing the highest point near the city, resulting in the deaths of at least 25 <a href=\"https://en.wikipedia.org/wiki/Yemeni_Armed_Forces\">troops</a> of <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a>'s <a href=\"https://en.wikipedia.org/wiki/Presidential_Leadership_Council\">internationally-recognized government</a> and 92 Houthi fighters, the latter mostly from <a href=\"https://en.wikipedia.org/wiki/Saudi-led_intervention_in_the_Yemeni_civil_war\">Saudi-led coalition</a> <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrikes</a>.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 97,
+   "order": 106,
    "page": "Portal:Current events/2026 December 24",
    "page_date": "2026-12-24",
    "pageid": 75895273,
@@ -54958,7 +54967,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Tokyo_District_Court\">Tokyo District Court</a> in <a href=\"https://en.wikipedia.org/wiki/Japan\">Japan</a> sentences a former <a href=\"https://en.wikipedia.org/wiki/Japan_Ground_Self-Defense_Force\">army</a> officer to 18 months in <a href=\"https://en.wikipedia.org/wiki/Penal_system_of_Japan\">prison</a>, suspended for four years, for unlawfully entering the <a href=\"https://en.wikipedia.org/wiki/China\">Chinese</a> <a href=\"https://en.wikipedia.org/wiki/Embassy_of_China,_Tokyo\">embassy</a> in <a href=\"https://en.wikipedia.org/wiki/Tokyo\">Tokyo</a> and threatening its diplomats.",
    "link": "https://en.wikipedia.org/wiki/2026_intrusion_at_the_Embassy_of_China,_Tokyo",
    "main_title": "2026 intrusion at the Embassy of China, Tokyo",
-   "order": 105,
+   "order": 114,
    "page": "Portal:Current events/2026 December 24",
    "page_date": "2026-12-24",
    "pageid": 82966514,
@@ -55001,7 +55010,7 @@
    "html": "Nine <a href=\"https://en.wikipedia.org/wiki/Illegal_mining\">illegal miners</a> are found shot and killed in <a href=\"https://en.wikipedia.org/wiki/Johannesburg\">Johannesburg</a>, <a href=\"https://en.wikipedia.org/wiki/South_Africa\">South Africa</a>, with reports of a <a href=\"https://en.wikipedia.org/wiki/Shootout\">shootout</a> with police.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24",
    "main_title": null,
-   "order": 108,
+   "order": 117,
    "page": "Portal:Current events/2026 December 24",
    "page_date": "2026-12-24",
    "pos": 14,
@@ -55034,7 +55043,7 @@
    "html": "A <a href=\"https://en.wikipedia.org/wiki/Tanker_(ship)\">tanker</a> is attacked while transiting the Strait of Hormuz.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 95,
+   "order": 104,
    "page": "Portal:Current events/2026 December 24",
    "page_date": "2026-12-24",
    "pageid": 75895273,
@@ -55118,7 +55127,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Seoul_High_Court\">Seoul High Court</a> in <a href=\"https://en.wikipedia.org/wiki/South_Korea\">South Korea</a> increases <a href=\"https://en.wikipedia.org/wiki/Unification_Church\">Unification Church</a> leader <a href=\"https://en.wikipedia.org/wiki/Hak_Ja_Han\">Hak Ja Han</a>'s prison sentence from two years to 28 months for <a href=\"https://en.wikipedia.org/wiki/Bribery\">bribery</a>, <a href=\"https://en.wikipedia.org/wiki/Embezzlement\">embezzlement</a>, and illegal <a href=\"https://en.wikipedia.org/wiki/Political_party_funding\">political contributions</a> involving former <a href=\"https://en.wikipedia.org/wiki/President_of_South_Korea\">president</a> <a href=\"https://en.wikipedia.org/wiki/Yoon_Suk_Yeol\">Yoon Suk Yeol</a>'s administration.",
    "link": "https://en.wikipedia.org/wiki/Corruption_in_South_Korea",
    "main_title": "Corruption in South Korea",
-   "order": 107,
+   "order": 116,
    "page": "Portal:Current events/2026 December 24",
    "page_date": "2026-12-24",
    "pageid": 41861750,
@@ -55167,7 +55176,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/India\">Indian</a> <a href=\"https://en.wikipedia.org/wiki/Law_enforcement_in_India\">police</a> arrest two executives of the Innovative Mining Projects over the December 13 explosion at the Chinakuri <a href=\"https://en.wikipedia.org/wiki/Coal_in_India\">coal</a> <a href=\"https://en.wikipedia.org/wiki/Mining_in_India\">mine</a> in <a href=\"https://en.wikipedia.org/wiki/Kulti\">Kulti</a>, <a href=\"https://en.wikipedia.org/wiki/West_Bengal\">West Bengal</a>, which killed at least 42 workers, bringing total arrests to ten.",
    "link": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster",
    "main_title": "2026 Kulti coal mine disaster",
-   "order": 106,
+   "order": 115,
    "page": "Portal:Current events/2026 December 24",
    "page_date": "2026-12-24",
    "pageid": 85047101,
@@ -55210,7 +55219,7 @@
    "html": "The death toll from a <a href=\"https://en.wikipedia.org/wiki/Landslide\">landslide</a> two days ago in <a href=\"https://en.wikipedia.org/wiki/San_Gaban_District\">San Gaban District</a>, <a href=\"https://en.wikipedia.org/wiki/Department_of_Puno\">Puno</a>, <a href=\"https://en.wikipedia.org/wiki/Peru\">Peru</a>, increases to 64 people.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24",
    "main_title": null,
-   "order": 104,
+   "order": 113,
    "page": "Portal:Current events/2026 December 24",
    "page_date": "2026-12-24",
    "pos": 10,
@@ -55240,7 +55249,7 @@
    "html": "In <a href=\"https://en.wikipedia.org/wiki/Singapore\">Singapore</a>, the <a href=\"https://en.wikipedia.org/wiki/Personal_data\">personal data</a> of 1.1 million <a href=\"https://en.wikipedia.org/wiki/NHG_Health\">NHG Health</a> customers is accessed without authorisation, including their <a href=\"https://en.wikipedia.org/wiki/National_Registration_Identity_Card\">National Registration Identity Card</a> numbers.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24",
    "main_title": null,
-   "order": 111,
+   "order": 120,
    "page": "Portal:Current events/2026 December 24",
    "page_date": "2026-12-24",
    "pos": 17,
@@ -55277,7 +55286,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Libya\">Libya</a> reopens <a href=\"https://en.wikipedia.org/wiki/Tripoli_International_Airport\">Tripoli International Airport</a> to <a href=\"https://en.wikipedia.org/wiki/Commercial_aviation\">commercial aviation</a> 12 years after fighting during the country's <a href=\"https://en.wikipedia.org/wiki/Civil_war\">civil war</a> severely damaged the facility. <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Libya\">Prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Abdul_Hamid_Dbeibeh\">Abdul Hamid Dbeibeh</a> also announces construction of a second <a href=\"https://en.wikipedia.org/wiki/Airport_terminal\">airport terminal</a>.",
    "link": "https://en.wikipedia.org/wiki/Libyan_crisis",
    "main_title": "Libyan crisis",
-   "order": 102,
+   "order": 111,
    "page": "Portal:Current events/2026 December 24",
    "page_date": "2026-12-24",
    "pageid": 44791215,
@@ -55321,7 +55330,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Hong_Kong\">Hong Kong</a> <a href=\"https://en.wikipedia.org/wiki/Hong_Kong_Court_of_Final_Appeal\">Court of Final Appeal</a> grants eleven <a href=\"https://en.wikipedia.org/wiki/Pro-democracy_camp_(Hong_Kong)\">pro-democracy</a> activists permission to appeal their 2024 convictions for <a href=\"https://en.wikipedia.org/wiki/Inciting_subversion_of_state_power\">conspiracy to commit subversion</a> in connection with their involvement in an unofficial <a href=\"https://en.wikipedia.org/wiki/2020_Hong_Kong_pro-democracy_primaries\">primary election in 2020</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24",
    "main_title": null,
-   "order": 110,
+   "order": 119,
    "page": "Portal:Current events/2026 December 24",
    "page_date": "2026-12-24",
    "pos": 16,
@@ -55358,7 +55367,7 @@
    "html": "Over 100 people, including at least 17 <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Police\">police</a> officers, are injured during clashes between <a href=\"https://en.wikipedia.org/wiki/Awami_League\">Awami League</a> and <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party\">Bangladesh Nationalist Party</a> supporters, and police in <a href=\"https://en.wikipedia.org/wiki/Barguna_Sadar_Upazila\">Barguna</a>, <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a>, during which over 100 <a href=\"https://en.wikipedia.org/wiki/Improvised_explosive_device\">crude bombs</a> are detonated and a district BNP office is <a href=\"https://en.wikipedia.org/wiki/Arson\">set on fire</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence",
    "main_title": "2026 Bangladesh political violence",
-   "order": 99,
+   "order": 108,
    "page": "Portal:Current events/2026 December 24",
    "page_date": "2026-12-24",
    "pageid": 84882645,
@@ -55409,7 +55418,7 @@
    "html": "At least 56 <a href=\"https://en.wikipedia.org/wiki/Chad\">Chadian</a> <a href=\"https://en.wikipedia.org/wiki/Chadian_National_Army\">soldiers</a> are killed and 145 others are injured in an attack by <a href=\"https://en.wikipedia.org/wiki/Boko_Haram\">Boko Haram</a> in the <a href=\"https://en.wikipedia.org/wiki/Lake_Chad\">Lake Chad</a> region. The military also reports that more than 200 Boko Haram fighters died and 79 others sustained injuries during the fighting.",
    "link": "https://en.wikipedia.org/wiki/Boko_Haram_insurgency",
    "main_title": "Boko Haram insurgency",
-   "order": 101,
+   "order": 110,
    "page": "Portal:Current events/2026 December 24",
    "page_date": "2026-12-24",
    "pageid": 27868253,
@@ -55454,7 +55463,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Judiciary_of_the_Netherlands#District_Courts\">district court</a> in <a href=\"https://en.wikipedia.org/wiki/Amsterdam\">Amsterdam</a>, <a href=\"https://en.wikipedia.org/wiki/Netherlands\">Netherlands</a>, bans sales of <a href=\"https://en.wikipedia.org/wiki/Meta_smart_glasses\">Meta smart glasses</a> in the country over <a href=\"https://en.wikipedia.org/wiki/Privacy_concerns_with_Facebook\">privacy concerns</a> and prohibits the company from using recordings of Dutch residents to train <a href=\"https://en.wikipedia.org/wiki/Artificial_intelligence\">artificial intelligence</a> models.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24",
    "main_title": null,
-   "order": 109,
+   "order": 118,
    "page": "Portal:Current events/2026 December 24",
    "page_date": "2026-12-24",
    "pos": 15,
@@ -55488,7 +55497,7 @@
    "html": "At least eight <a href=\"https://en.wikipedia.org/wiki/Laborer\">workers</a> are killed and several others are feared trapped following an <a href=\"https://en.wikipedia.org/wiki/Explosion\">explosion</a> at an illicit <a href=\"https://en.wikipedia.org/wiki/Rat-hole_mining\">rat-hole</a> <a href=\"https://en.wikipedia.org/wiki/Coal\">coal</a> <a href=\"https://en.wikipedia.org/wiki/Coal_mining\">mine</a> in <a href=\"https://en.wikipedia.org/wiki/East_Jaintia_Hills_district\">East Jaintia Hills district</a>, <a href=\"https://en.wikipedia.org/wiki/Meghalaya\">Meghalaya</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25",
    "main_title": null,
-   "order": 87,
+   "order": 96,
    "page": "Portal:Current events/2026 December 25",
    "page_date": "2026-12-25",
    "pos": 12,
@@ -55523,7 +55532,7 @@
    "html": "Fifteen people are killed when an <a href=\"https://en.wikipedia.org/wiki/Air_ambulance\">air ambulance</a> helicopter of the <a href=\"https://en.wikipedia.org/wiki/South_Sudan_Air_Force\">South Sudan Air Force</a> crashes in <a href=\"https://en.wikipedia.org/wiki/Tonj_East_County\">Tonj East County</a>, <a href=\"https://en.wikipedia.org/wiki/Warrap_(state)\">Warrap State</a>, <a href=\"https://en.wikipedia.org/wiki/South_Sudan\">South Sudan</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25",
    "main_title": null,
-   "order": 85,
+   "order": 94,
    "page": "Portal:Current events/2026 December 25",
    "page_date": "2026-12-25",
    "pos": 10,
@@ -55557,7 +55566,7 @@
    "html": "A <a href=\"https://en.wikipedia.org/wiki/Paraguayan_Army\">Paraguayan Army</a> official reports that storms and floods associated with El Niño have killed at least 28 people <a href=\"https://en.wikipedia.org/wiki/Paraguay\">nationwide</a> since December 8, while the <a href=\"https://en.wikipedia.org/wiki/Paraguay_River\">Paraguay River</a> reaches a record level of 9.02 m (29.6 ft) in <a href=\"https://en.wikipedia.org/wiki/Asunci%C3%B3n\">Asunción</a>.",
    "link": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event",
    "main_title": "2026–2027 El Niño event",
-   "order": 82,
+   "order": 91,
    "page": "Portal:Current events/2026 December 25",
    "page_date": "2026-12-25",
    "pageid": 83914690,
@@ -55605,7 +55614,7 @@
    "html": "At least five <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Police\">police</a> officers are injured during clashes with <a href=\"https://en.wikipedia.org/wiki/Awami_League\">Awami League</a> supporters attempting to free a detained party leader in <a href=\"https://en.wikipedia.org/wiki/Shayestaganj_Upazila\">Shayestaganj Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Habiganj_District\">Habiganj District</a>, <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence",
    "main_title": "2026 Bangladesh political violence",
-   "order": 78,
+   "order": 87,
    "page": "Portal:Current events/2026 December 25",
    "page_date": "2026-12-25",
    "pageid": 84882645,
@@ -55657,7 +55666,7 @@
    "html": "A <a href=\"https://en.wikipedia.org/wiki/State_of_emergency\">state of emergency</a> is declared in <a href=\"https://en.wikipedia.org/wiki/Christchurch\">Christchurch</a> and neighbouring <a href=\"https://en.wikipedia.org/wiki/Selwyn_District\">Selwyn District</a> in <a href=\"https://en.wikipedia.org/wiki/New_Zealand\">New Zealand</a> as a bushfire threatens <a href=\"https://en.wikipedia.org/wiki/West_Melton,_New_Zealand\">West Melton</a>, burning through 2,300 hectares and destroying homes.",
    "link": "https://en.wikipedia.org/wiki/2026_Canterbury_wildfires",
    "main_title": "2026 Canterbury wildfires",
-   "order": 84,
+   "order": 93,
    "page": "Portal:Current events/2026 December 25",
    "page_date": "2026-12-25",
    "pageid": 85129214,
@@ -55704,7 +55713,7 @@
    "html": "Eight people, including four <a href=\"https://en.wikipedia.org/wiki/Mozambique_Defence_Armed_Forces\">Mozambique Defence Armed Forces</a> soldiers, are killed in a shooting attack on the Namacande market in <a href=\"https://en.wikipedia.org/wiki/Muidumbe_District\">Muidumbe District</a>, <a href=\"https://en.wikipedia.org/wiki/Cabo_Delgado_Province\">Cabo Delgado Province</a>, <a href=\"https://en.wikipedia.org/wiki/Mozambique\">Mozambique</a>.",
    "link": "https://en.wikipedia.org/wiki/Insurgency_in_Cabo_Delgado",
    "main_title": "Insurgency in Cabo Delgado",
-   "order": 80,
+   "order": 89,
    "page": "Portal:Current events/2026 December 25",
    "page_date": "2026-12-25",
    "pageid": 56119804,
@@ -55754,7 +55763,7 @@
    "html": "A <a href=\"https://en.wikipedia.org/wiki/Saudi-led_intervention_in_the_Yemeni_civil_war\">Saudi-led coalition</a> <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrike</a> hits a vessel unloading fuel at a port in the <a href=\"https://en.wikipedia.org/wiki/Houthi-controlled_territory_of_Yemen\">Houthi-controlled territory</a> of <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a>, killing two people and injuring ten others.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 76,
+   "order": 85,
    "page": "Portal:Current events/2026 December 25",
    "page_date": "2026-12-25",
    "pageid": 75895273,
@@ -55842,7 +55851,7 @@
    "html": "Several people are injured in a large <a href=\"https://en.wikipedia.org/wiki/Fireworks\">fireworks</a> explosion in <a href=\"https://en.wikipedia.org/wiki/Quecholac\">Quecholac</a>, <a href=\"https://en.wikipedia.org/wiki/Puebla\">Puebla</a>, <a href=\"https://en.wikipedia.org/wiki/Mexico\">Mexico</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25",
    "main_title": null,
-   "order": 91,
+   "order": 100,
    "page": "Portal:Current events/2026 December 25",
    "page_date": "2026-12-25",
    "pos": 16,
@@ -55876,7 +55885,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Sudanese_Armed_Forces\">Sudanese Armed Forces</a> subdues a <a href=\"https://en.wikipedia.org/wiki/Ethiopia%E2%80%93Sudan_border\">cross-border</a> attack from <a href=\"https://en.wikipedia.org/wiki/Ethiopia\">Ethiopia</a> by the <a href=\"https://en.wikipedia.org/wiki/Rapid_Support_Forces\">Rapid Support Forces</a> and claims to have killed and wounded dozens of militants.",
    "link": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)",
    "main_title": "Sudanese civil war (2023–present)",
-   "order": 79,
+   "order": 88,
    "page": "Portal:Current events/2026 December 25",
    "page_date": "2026-12-25",
    "pageid": 73556699,
@@ -55924,7 +55933,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Uganda\">Ugandan</a> <a href=\"https://en.wikipedia.org/wiki/Uganda_People%27s_Defence_Force\">military</a> releases former commander and <a href=\"https://en.wikipedia.org/wiki/Alliance_for_National_Transformation\">Alliance for National Transformation</a> leader <a href=\"https://en.wikipedia.org/wiki/Mugisha_Muntu\">Mugisha Muntu</a> without charge following his December 15 arrest over alleged activities threatening <a href=\"https://en.wikipedia.org/wiki/National_security\">national security</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25",
    "main_title": null,
-   "order": 93,
+   "order": 102,
    "page": "Portal:Current events/2026 December 25",
    "page_date": "2026-12-25",
    "pos": 18,
@@ -55953,7 +55962,7 @@
    "html": "Ten people are injured in a residential house explosion in <a href=\"https://en.wikipedia.org/wiki/Bockau\">Bockau</a>, <a href=\"https://en.wikipedia.org/wiki/Saxony\">Saxony</a>, <a href=\"https://en.wikipedia.org/wiki/Germany\">Germany</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25",
    "main_title": null,
-   "order": 90,
+   "order": 99,
    "page": "Portal:Current events/2026 December 25",
    "page_date": "2026-12-25",
    "pos": 15,
@@ -55983,7 +55992,7 @@
    "html": "Fourteen people are killed and seven others are injured in a fire at a <a href=\"https://en.wikipedia.org/wiki/Retirement_home\">retirement home</a> in <a href=\"https://en.wikipedia.org/wiki/Porto_Belo\">Porto Belo</a>, <a href=\"https://en.wikipedia.org/wiki/Santa_Catarina_(state)\">Santa Catarina</a>, <a href=\"https://en.wikipedia.org/wiki/Brazil\">Brazil</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25",
    "main_title": null,
-   "order": 86,
+   "order": 95,
    "page": "Portal:Current events/2026 December 25",
    "page_date": "2026-12-25",
    "pos": 11,
@@ -56011,7 +56020,7 @@
    "html": "Two people are killed and six others are injured in a residential building collapse in <a href=\"https://en.wikipedia.org/wiki/Asyut\">Asyut</a>, <a href=\"https://en.wikipedia.org/wiki/Egypt\">Egypt</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25",
    "main_title": null,
-   "order": 88,
+   "order": 97,
    "page": "Portal:Current events/2026 December 25",
    "page_date": "2026-12-25",
    "pos": 13,
@@ -56045,7 +56054,7 @@
    "html": "Landslides caused by heavy rainfall associated with <a href=\"https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation\">El Niño</a> kill at least 17 people in <a href=\"https://en.wikipedia.org/wiki/Atacames\">Atacames</a> and <a href=\"https://en.wikipedia.org/wiki/Esmeraldas,_Ecuador\">Esmeraldas</a>, <a href=\"https://en.wikipedia.org/wiki/Ecuador\">Ecuador</a>.",
    "link": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event",
    "main_title": "2026–2027 El Niño event",
-   "order": 81,
+   "order": 90,
    "page": "Portal:Current events/2026 December 25",
    "page_date": "2026-12-25",
    "pageid": 83914690,
@@ -56092,7 +56101,7 @@
    "html": "Nineteen people are killed and 12 more injured in a <a href=\"https://en.wikipedia.org/wiki/Crowd_collapses_and_crushes\">crowd crush</a> in <a href=\"https://en.wikipedia.org/wiki/Calabar\">Calabar</a>, <a href=\"https://en.wikipedia.org/wiki/Cross_River_State\">Cross River State</a>, <a href=\"https://en.wikipedia.org/wiki/Nigeria\">Nigeria</a>, amid erroneous information circulated about a rice distribution.",
    "link": "https://en.wikipedia.org/wiki/2026_Calabar_crowd_crush",
    "main_title": "2026 Calabar crowd crush",
-   "order": 83,
+   "order": 92,
    "page": "Portal:Current events/2026 December 25",
    "page_date": "2026-12-25",
    "pageid": 85131751,
@@ -56133,7 +56142,7 @@
    "html": "Three people are killed in a restaurant fire in <a href=\"https://en.wikipedia.org/wiki/Sarajevo\">Sarajevo</a>, <a href=\"https://en.wikipedia.org/wiki/Bosnia_and_Herzegovina\">Bosnia and Herzegovina</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25",
    "main_title": null,
-   "order": 89,
+   "order": 98,
    "page": "Portal:Current events/2026 December 25",
    "page_date": "2026-12-25",
    "pos": 14,
@@ -56169,7 +56178,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> <a href=\"https://en.wikipedia.org/wiki/Ministry_of_Defense_(Israel)\">defense minister</a> <a href=\"https://en.wikipedia.org/wiki/Avigdor_Lieberman\">Avigdor Lieberman</a> sets an April 15, 2027, deadline for <a href=\"https://en.wikipedia.org/wiki/Hamas\">Hamas</a> to disarm.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 75,
+   "order": 84,
    "page": "Portal:Current events/2026 December 25",
    "page_date": "2026-12-25",
    "pageid": 75895273,
@@ -56253,7 +56262,7 @@
    "html": "A local <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party\">Bangladesh Nationalist Party</a> leader is killed and over 50 others, including <a href=\"https://en.wikipedia.org/wiki/Member_of_Parliament_(Bangladesh)\">MP</a> <a href=\"https://en.wikipedia.org/wiki/Sarwar_Alamgir\">Sarowar Alamgir</a>, an <a href=\"https://en.wikipedia.org/wiki/Upazila_Nirbahi_Officer\">Upazila Nirbahi Officer</a>, and seven <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Police\">police</a>, are injured in clashes over the reopening of a <a href=\"https://en.wikipedia.org/wiki/Mosque\">mosque</a> in <a href=\"https://en.wikipedia.org/wiki/Fatikchhari_Upazila\">Fatikchhari Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Chittagong_District\">Chattogram District</a>, leading authorities to impose <a href=\"https://en.wikipedia.org/wiki/Section_144\">Section 144</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence",
    "main_title": "2026 Bangladesh political violence",
-   "order": 77,
+   "order": 86,
    "page": "Portal:Current events/2026 December 25",
    "page_date": "2026-12-25",
    "pageid": 84882645,
@@ -56302,7 +56311,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/South_Korea\">South Korean</a> <a href=\"https://en.wikipedia.org/wiki/Korea_Customs_Service\">customs service</a> reports that a suspected <a href=\"https://en.wikipedia.org/wiki/Artificial_intelligence\">artificial intelligence</a>-assisted <a href=\"https://en.wikipedia.org/wiki/Cyberattack\">cyberattack</a> on its online <a href=\"https://en.wikipedia.org/wiki/Customs_declaration\">customs declaration</a> system may have exposed the <a href=\"https://en.wikipedia.org/wiki/Personal_data\">personal data</a> of approximately 860,000 travellers.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25",
    "main_title": null,
-   "order": 92,
+   "order": 101,
    "page": "Portal:Current events/2026 December 25",
    "page_date": "2026-12-25",
    "pos": 17,
@@ -56340,7 +56349,7 @@
    "html": "Over 30 flights are <a href=\"https://en.wikipedia.org/wiki/Flight_cancellation_and_delay\">canceled</a> at <a href=\"https://en.wikipedia.org/wiki/Beirut%E2%80%93Rafic_Hariri_International_Airport\">Beirut–Rafic Hariri International Airport</a> as <a href=\"https://en.wikipedia.org/wiki/Hezbollah\">Hezbollah</a> supporters stage their longest <a href=\"https://en.wikipedia.org/wiki/Sit-in\">sit-in</a> and block roads with <a href=\"https://en.wikipedia.org/wiki/Rubble\">rubble</a> from <a href=\"https://en.wikipedia.org/wiki/South_Beirut\">South Beirut</a> caused by <a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrikes</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_Lebanese_protests",
    "main_title": "2026 Lebanese protests",
-   "order": 65,
+   "order": 74,
    "page": "Portal:Current events/2026 December 26",
    "page_date": "2026-12-26",
    "pageid": 84994539,
@@ -56395,7 +56404,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Pakistan\">Pakistani</a> <a href=\"https://en.wikipedia.org/wiki/Pakistan_Armed_Forces\">security personnel</a> closes an <a href=\"https://en.wikipedia.org/wiki/Al_Jazeera\">Al Jazeera</a> office in <a href=\"https://en.wikipedia.org/wiki/Islamabad\">Islamabad</a> following the <a href=\"https://en.wikipedia.org/wiki/Government_of_Pakistan\">government</a>'s order two days prior to ban its operations in the country amid a dispute over its coverage of <a href=\"https://en.wikipedia.org/wiki/2026_Reko_Diq_mine_attack\">an attack by militants</a> on a <a href=\"https://en.wikipedia.org/wiki/Reko_Diq_Mine\">mining project</a> in <a href=\"https://en.wikipedia.org/wiki/Balochistan,_Pakistan\">Balochistan</a>.",
    "link": "https://en.wikipedia.org/wiki/Censorship_in_Pakistan",
    "main_title": "Censorship in Pakistan",
-   "order": 74,
+   "order": 83,
    "page": "Portal:Current events/2026 December 26",
    "page_date": "2026-12-26",
    "pageid": 4974644,
@@ -56448,7 +56457,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Paraguay\">Paraguayan</a> <a href=\"https://en.wikipedia.org/wiki/Government_of_Paraguay\">government</a> announces the voluntary evacuation of all 7,500 residents of <a href=\"https://en.wikipedia.org/wiki/Alberdi,_Paraguay\">Alberdi</a>, <a href=\"https://en.wikipedia.org/wiki/%C3%91eembuc%C3%BA_Department\">Ñeembucú Department</a>, as rising <a href=\"https://en.wikipedia.org/wiki/Paraguay_River\">Paraguay River</a> levels, caused by rainfall associated with <a href=\"https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation\">El Niño</a>, threaten to flood the town's only road connection.",
    "link": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event",
    "main_title": "2026–2027 El Niño event",
-   "order": 66,
+   "order": 75,
    "page": "Portal:Current events/2026 December 26",
    "page_date": "2026-12-26",
    "pageid": 83914690,
@@ -56501,7 +56510,7 @@
    "html": "Five people are killed and more than 20 others are injured from renewed <a href=\"https://en.wikipedia.org/wiki/Russian_Armed_Forces\">Russian</a> attacks across the <a href=\"https://en.wikipedia.org/wiki/Ukraine\">Ukrainian</a> cities of <a href=\"https://en.wikipedia.org/wiki/Kyiv\">Kyiv</a>, <a href=\"https://en.wikipedia.org/wiki/Sloviansk\">Sloviansk</a>, and <a href=\"https://en.wikipedia.org/wiki/Zaporizhzhia\">Zaporizhzhia</a>, following the expiration of a <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a>-<a href=\"https://en.wikipedia.org/wiki/United_States_and_the_Russo-Ukrainian_war\">mediated</a> <a href=\"https://en.wikipedia.org/wiki/2026%E2%80%932027_Christmas/New_Year_Russo-Ukrainian_ceasefires\">Christmas ceasefire</a>.",
    "link": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)",
    "main_title": "Russo-Ukrainian war (2022–present)",
-   "order": 59,
+   "order": 68,
    "page": "Portal:Current events/2026 December 26",
    "page_date": "2026-12-26",
    "pageid": 70149799,
@@ -56569,7 +56578,7 @@
    "html": "Seven people are killed in an <a href=\"https://en.wikipedia.org/wiki/Avalanche\">avalanche</a> and by a falling boulder in <a href=\"https://en.wikipedia.org/wiki/Jammu_and_Kashmir_(union_territory)\">Jammu and Kashmir</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26",
    "main_title": null,
-   "order": 71,
+   "order": 80,
    "page": "Portal:Current events/2026 December 26",
    "page_date": "2026-12-26",
    "pos": 16,
@@ -56616,7 +56625,7 @@
    "html": "Around 15,000 <a href=\"https://en.wikipedia.org/wiki/Awami_League\">Awami League</a> (BAL) supporters stage <a href=\"https://en.wikipedia.org/wiki/Demonstration_(protest)\">rallies</a> and <a href=\"https://en.wikipedia.org/wiki/Blockade\">block</a> major <a href=\"https://en.wikipedia.org/wiki/Highways_in_Bangladesh\">highways</a> across <a href=\"https://en.wikipedia.org/wiki/Khulna_Division\">Khulna</a> and <a href=\"https://en.wikipedia.org/wiki/Barisal_Division\">Barisal divisions</a> in <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a> ahead of ousted <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Bangladesh\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Sheikh_Hasina\">Sheikh Hasina</a>'s planned return from <a href=\"https://en.wikipedia.org/wiki/Exile\">exile</a> in <a href=\"https://en.wikipedia.org/wiki/India\">India</a>, as <a href=\"https://en.wikipedia.org/wiki/Law_enforcement_in_Bangladesh\">security forces</a> deploy near the <a href=\"https://en.wikipedia.org/wiki/Benapole_Border_Crossing\">Benapole–Petrapole border crossing</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence",
    "main_title": "2026 Bangladesh political violence",
-   "order": 60,
+   "order": 69,
    "page": "Portal:Current events/2026 December 26",
    "page_date": "2026-12-26",
    "pageid": 84882645,
@@ -56657,7 +56666,7 @@
    "html": "At least twelve people are killed and many others are injured in a crowd crush in <a href=\"https://en.wikipedia.org/wiki/Ebonyi_State\">Ebonyi State</a>, <a href=\"https://en.wikipedia.org/wiki/Nigeria\">Nigeria</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26",
    "main_title": null,
-   "order": 70,
+   "order": 79,
    "page": "Portal:Current events/2026 December 26",
    "page_date": "2026-12-26",
    "pos": 15,
@@ -56691,7 +56700,7 @@
    "html": "At least 21 people are killed and multiple others are injured in a <a href=\"https://en.wikipedia.org/wiki/Crowd_collapses_and_crushes\">crowd crush</a> in <a href=\"https://en.wikipedia.org/wiki/Bauchi_State\">Bauchi State</a>, <a href=\"https://en.wikipedia.org/wiki/Nigeria\">Nigeria</a>, amid <a href=\"https://en.wikipedia.org/wiki/Food_distribution\">food distribution</a>. It is the second such event in the country in two days.",
    "link": "https://en.wikipedia.org/wiki/2026_Bauchi_crowd_crush",
    "main_title": "2026 Bauchi crowd crush",
-   "order": 67,
+   "order": 76,
    "page": "Portal:Current events/2026 December 26",
    "page_date": "2026-12-26",
    "pageid": 85137029,
@@ -56720,7 +56729,7 @@
    ]
   },
   "wikipedia:en:2026-12-26:76078278839b": {
-   "article_extract": "On 26 December 2026, a crowd crush occurred at the entrance to the Ngoa-Ekelle Military Stadium in Yaoundé, Cameroon, during the opening acts for a concert by French rapper Tiakola. Tiakola did not take the stage.",
+   "article_extract": "On 26 December 2026, a crowd crush occurred at the entrance to the Ngoa-Ekélé Military Stadium in the Ngoa-Ekélé district of Yaoundé, Cameroon, during the opening acts for a concert by French rapper Tiakola. Tiakola did not take the stage.",
    "article_title": "2026 Yaoundé crowd crush",
    "articles": [
     "2026 Yaoundé crowd crush",
@@ -56738,7 +56747,7 @@
    "html": "At least 21 people are killed and 31 others are injured in a <a href=\"https://en.wikipedia.org/wiki/Crowd_collapses_and_crushes\">crowd crush</a> during a concert attended by thousands of fans of the rap artist <a href=\"https://en.wikipedia.org/wiki/Tiakola\">Tiakola</a> in <a href=\"https://en.wikipedia.org/wiki/Yaound%C3%A9\">Yaoundé</a>, <a href=\"https://en.wikipedia.org/wiki/Cameroon\">Cameroon</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_Yaound%C3%A9_crowd_crush",
    "main_title": "2026 Yaoundé crowd crush",
-   "order": 69,
+   "order": 78,
    "page": "Portal:Current events/2026 December 26",
    "page_date": "2026-12-26",
    "pageid": 85141663,
@@ -56784,7 +56793,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo\">Democratic Republic of the Congo</a>'s <a href=\"https://en.wikipedia.org/wiki/Ministry_of_Public_Health_(Democratic_Republic_of_the_Congo)\">health ministry</a> reports that the death toll from <a href=\"https://en.wikipedia.org/wiki/Ebola\">Ebola</a> has surpassed 7,000 people, with 7,021 deaths among the 13,946 confirmed cases.",
    "link": "https://en.wikipedia.org/wiki/2026_Ebola_epidemic",
    "main_title": "2026 Ebola epidemic",
-   "order": 68,
+   "order": 77,
    "page": "Portal:Current events/2026 December 26",
    "page_date": "2026-12-26",
    "pageid": 83191582,
@@ -56833,7 +56842,7 @@
    "html": "An <a href=\"https://en.wikipedia.org/wiki/Israeli_Air_Force\">Israeli Air Force</a> airstrike just south of <a href=\"https://en.wikipedia.org/wiki/Beirut\">Beirut</a>, <a href=\"https://en.wikipedia.org/wiki/Lebanon\">Lebanon</a>, kills <a href=\"https://en.wikipedia.org/wiki/Mohammad_Ali_Sharf\">Mohammad Ali Sharf</a>, <a href=\"https://en.wikipedia.org/wiki/Hezbollah\">Hezbollah</a>'s chief of staff.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 57,
+   "order": 66,
    "page": "Portal:Current events/2026 December 26",
    "page_date": "2026-12-26",
    "pageid": 75895273,
@@ -56883,7 +56892,7 @@
    ]
   },
   "wikipedia:en:2026-12-26:8fe042fa72af": {
-   "article_extract": "Far-right protests and riots have taken place in Israel against the thirty-eighth government of Israel, a minority government which was formed on 10 December 2026 by Prime Minister Gadi Eisenkot after an inconclusive election. The protests have been encouraged by defeated prime minister and opposition leader Benjamin Netanyahu.",
+   "article_extract": "Far-right protests and riots have taken place in Israel against the thirty-eighth government of Israel, a minority government which was formed on 10 December 2026 by Prime Minister Gadi Eisenkot after an inconclusive election. The protests began on 12 December 2026, and have been encouraged by defeated prime minister and opposition leader Benjamin Netanyahu.",
    "article_title": "Protests against the Eisenkot government",
    "articles": [
     "Protests against the Eisenkot government",
@@ -56909,7 +56918,7 @@
    "html": "At least 123 people are injured, including 37 <a href=\"https://en.wikipedia.org/wiki/Israel_Police\">police officers</a>, during <a href=\"https://en.wikipedia.org/wiki/Civil_disorder\">clashes</a> at <a href=\"https://en.wikipedia.org/wiki/Right-wing_politics\">right-wing</a> anti-government protests against <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Israel\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Gadi_Eisenkot\">Gadi Eisenkot</a>'s <a href=\"https://en.wikipedia.org/wiki/Thirty-eighth_government_of_Israel\">coalition</a> in <a href=\"https://en.wikipedia.org/wiki/Tel_Aviv\">Tel Aviv</a>, <a href=\"https://en.wikipedia.org/wiki/Israel\">Israel</a>, as demonstrators block the <a href=\"https://en.wikipedia.org/wiki/Ayalon_Highway\">Ayalon Highway</a> and <a href=\"https://en.wikipedia.org/wiki/Arson\">burn</a> a <a href=\"https://en.wikipedia.org/wiki/Israel_Border_Police\">Border Police</a> <a href=\"https://en.wikipedia.org/wiki/Police_car\">patrol car</a>.",
    "link": "https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government",
    "main_title": "Protests against the Eisenkot government",
-   "order": 64,
+   "order": 73,
    "page": "Portal:Current events/2026 December 26",
    "page_date": "2026-12-26",
    "pageid": 85089377,
@@ -56959,7 +56968,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Dominican_Republic\">Dominican Republic</a> <a href=\"https://en.wikipedia.org/wiki/Government_of_the_Dominican_Republic\">government</a> seizes 70,000 <a href=\"https://en.wikipedia.org/wiki/Gallon\">gallons</a> of fuel from the <a href=\"https://en.wikipedia.org/wiki/Comoros\">Comoros Islands</a>-flagged <a href=\"https://en.wikipedia.org/wiki/Merchant_vessel\">merchant vessel</a> <i>Grace</i> docked in <a href=\"https://en.wikipedia.org/wiki/Bajos_de_Haina\">Bajos de Haina</a>, on the suspicion that it was bound for <a href=\"https://en.wikipedia.org/wiki/Cuba\">Cuba</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba",
    "main_title": "2026 United States fuel blockade on Cuba",
-   "order": 63,
+   "order": 72,
    "page": "Portal:Current events/2026 December 26",
    "page_date": "2026-12-26",
    "pageid": 82348646,
@@ -57010,7 +57019,7 @@
    "html": "Debris from an intercepted <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthi</a> missile killed two women, an <a href=\"https://en.wikipedia.org/wiki/Egypt\">Egyptian</a> and a <a href=\"https://en.wikipedia.org/wiki/Syria\">Syrian</a>, and injures 24 other people in <a href=\"https://en.wikipedia.org/wiki/Riyadh\">Riyadh</a>, <a href=\"https://en.wikipedia.org/wiki/Saudi_Arabia\">Saudi Arabia</a>.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 55,
+   "order": 64,
    "page": "Portal:Current events/2026 December 26",
    "page_date": "2026-12-26",
    "pageid": 75895273,
@@ -57104,7 +57113,7 @@
    "html": "Seven <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party\">Bangladesh Nationalist Party</a> members are injured when masked assailants on <a href=\"https://en.wikipedia.org/wiki/Motorboat\">speedboats</a> attack their <a href=\"https://en.wikipedia.org/wiki/Fishing_trawler\">trawler</a> on the <a href=\"https://en.wikipedia.org/wiki/Padma_River\">Padma River</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence",
    "main_title": "2026 Bangladesh political violence",
-   "order": 62,
+   "order": 71,
    "page": "Portal:Current events/2026 December 26",
    "page_date": "2026-12-26",
    "pageid": 84882645,
@@ -57151,7 +57160,7 @@
    "html": "Three children and a woman are killed, and two more children are injured, in a <a href=\"https://en.wikipedia.org/wiki/Mass_stabbing\">mass stabbing</a> at an apartment in <a href=\"https://en.wikipedia.org/wiki/St._Petersburg,_Florida\">St. Petersburg</a>, <a href=\"https://en.wikipedia.org/wiki/Florida\">Florida</a>, <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a>. The perpetrator is arrested.",
    "link": "https://en.wikipedia.org/wiki/2026_St._Petersburg,_Florida,_stabbing",
    "main_title": "2026 St. Petersburg, Florida, stabbing",
-   "order": 73,
+   "order": 82,
    "page": "Portal:Current events/2026 December 26",
    "page_date": "2026-12-26",
    "pageid": 85137224,
@@ -57205,7 +57214,7 @@
    "html": "Shakib Baher al-Aweiwi, a senior <a href=\"https://en.wikipedia.org/wiki/Hamas\">Hamas</a> militant who served as a member of the group's leadership bureau in the occupied <a href=\"https://en.wikipedia.org/wiki/West_Bank\">West Bank</a> command, is <a href=\"https://en.wikipedia.org/wiki/Assassination\">assassinated</a> in an <a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrike</a> in <a href=\"https://en.wikipedia.org/wiki/Gaza_City\">Gaza City</a>.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 58,
+   "order": 67,
    "page": "Portal:Current events/2026 December 26",
    "page_date": "2026-12-26",
    "pageid": 75895273,
@@ -57269,7 +57278,7 @@
    "html": "At least four <a href=\"https://en.wikipedia.org/wiki/Border_Guard_Bangladesh\">Border Guard Bangladesh</a> (BGB) personnel and an <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Ansar\">Ansar</a> member are injured, and three BGB vehicles are <a href=\"https://en.wikipedia.org/wiki/Arson\">burned</a>, during clashes with BAL supporters enforcing a blockade in <a href=\"https://en.wikipedia.org/wiki/Faridpur_District\">Faridpur District</a>, Bangladesh.",
    "link": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence",
    "main_title": "2026 Bangladesh political violence",
-   "order": 61,
+   "order": 70,
    "page": "Portal:Current events/2026 December 26",
    "page_date": "2026-12-26",
    "pageid": 84882645,
@@ -57312,7 +57321,7 @@
    "html": "Two people are rescued and several others are reported missing when an iron bridge over the <a href=\"https://en.wikipedia.org/wiki/Neelum_River\">Neelum River</a> collapses in <a href=\"https://en.wikipedia.org/wiki/Neelum_District\">Neelum District</a>, <a href=\"https://en.wikipedia.org/wiki/Azad_Kashmir\">Azad Kashmir</a>, <a href=\"https://en.wikipedia.org/wiki/Pakistan\">Pakistan</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26",
    "main_title": null,
-   "order": 72,
+   "order": 81,
    "page": "Portal:Current events/2026 December 26",
    "page_date": "2026-12-26",
    "pos": 17,
@@ -57349,7 +57358,7 @@
    "html": "Seven people are killed and 60 others are injured in a <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthi</a> <a href=\"https://en.wikipedia.org/wiki/Drone_warfare\">drone strike</a> on a school in <a href=\"https://en.wikipedia.org/wiki/Taiz\">Taiz</a>, <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a>.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 56,
+   "order": 65,
    "page": "Portal:Current events/2026 December 26",
    "page_date": "2026-12-26",
    "pageid": 75895273,
@@ -57437,7 +57446,7 @@
    "html": "Two people are killed and five others are injured when a SUV plunges into a ravine in <a href=\"https://en.wikipedia.org/wiki/Mussoorie\">Mussoorie</a>, <a href=\"https://en.wikipedia.org/wiki/Uttarakhand\">Uttarakhand</a>, India.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
    "main_title": null,
-   "order": 46,
+   "order": 55,
    "page": "Portal:Current events/2026 December 27",
    "page_date": "2026-12-27",
    "pos": 12,
@@ -57467,7 +57476,7 @@
    "html": "Ten people are killed and three others are injured in two separate <a href=\"https://en.wikipedia.org/wiki/Multiple-vehicle_collision\">multiple-vehicle collisions</a> on the <a href=\"https://en.wikipedia.org/wiki/A121_highway_(Nigeria)\">A121 highway</a> in <a href=\"https://en.wikipedia.org/wiki/Sagamu\">Sagamu</a>, <a href=\"https://en.wikipedia.org/wiki/Ogun_State\">Ogun State</a>, Nigeria.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
    "main_title": null,
-   "order": 44,
+   "order": 53,
    "page": "Portal:Current events/2026 December 27",
    "page_date": "2026-12-27",
    "pos": 10,
@@ -57502,7 +57511,7 @@
    "html": "Ten people are killed and two children are injured when a van crashes into a <a href=\"https://en.wikipedia.org/wiki/Median_strip\">median strip</a> on the <a href=\"https://en.wikipedia.org/wiki/National_Highway_275_(India)\">National Highway 275</a> in <a href=\"https://en.wikipedia.org/wiki/Bidadi\">Bidadi</a>, <a href=\"https://en.wikipedia.org/wiki/Karnataka\">Karnataka</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
    "main_title": null,
-   "order": 45,
+   "order": 54,
    "page": "Portal:Current events/2026 December 27",
    "page_date": "2026-12-27",
    "pos": 11,
@@ -57533,7 +57542,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Maldives\">Maldivian</a> <a href=\"https://en.wikipedia.org/wiki/Government_of_the_Maldives\">government</a> reverses restrictions on <a href=\"https://en.wikipedia.org/wiki/Christmas\">Christmas</a> and <a href=\"https://en.wikipedia.org/wiki/New_Year\">New Year</a> celebrations at <a href=\"https://en.wikipedia.org/wiki/Tourism_in_the_Maldives\">tourist resorts</a> following U.S. criticism.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
    "main_title": null,
-   "order": 49,
+   "order": 58,
    "page": "Portal:Current events/2026 December 27",
    "page_date": "2026-12-27",
    "pos": 15,
@@ -57572,7 +57581,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Haiti\">Haitian</a> <a href=\"https://en.wikipedia.org/wiki/Provisional_Electoral_Council\">electoral commission</a> approves 19 of 33 applicants for the 2027 <a href=\"https://en.wikipedia.org/wiki/President_of_Haiti\">presidential</a> election, excluding former presidents <a href=\"https://en.wikipedia.org/wiki/Michel_Martelly\">Michel Martelly</a> and <a href=\"https://en.wikipedia.org/wiki/Jocelerme_Privert\">Jocelerme Privert</a>, former <a href=\"https://en.wikipedia.org/wiki/First_Lady_of_Haiti\">first lady</a> <a href=\"https://en.wikipedia.org/wiki/Martine_Mo%C3%AFse\">Martine Moïse</a>, and former acting <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Haiti\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Claude_Joseph\">Claude Joseph</a> from its preliminary list.",
    "link": "https://en.wikipedia.org/wiki/2027_Haitian_general_election",
    "main_title": "2027 Haitian general election",
-   "order": 53,
+   "order": 62,
    "page": "Portal:Current events/2026 December 27",
    "page_date": "2026-12-27",
    "pageid": 59684636,
@@ -57616,7 +57625,7 @@
    "html": "Student List candidate Radomir Saičić wins the election in a <a href=\"https://en.wikipedia.org/wiki/Landslide_victory\">landslide victory</a> with at least 85% of the vote, followed by Dačić in second place with under 10% of the vote.",
    "link": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
    "main_title": "2026 Serbian presidential election",
-   "order": 52,
+   "order": 61,
    "page": "Portal:Current events/2026 December 27",
    "page_date": "2026-12-27",
    "pageid": 82928743,
@@ -57665,7 +57674,7 @@
    "html": "At least 12 <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Police\">police</a> personnel are injured and two <a href=\"https://en.wikipedia.org/wiki/Police_transport\">police vehicles</a> are vandalised when <a href=\"https://en.wikipedia.org/wiki/Awami_League\">Awami League</a> supporters attack officers in <a href=\"https://en.wikipedia.org/wiki/Bhanga_Upazila\">Bhanga Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Faridpur_District\">Faridpur District</a>, <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence",
    "main_title": "2026 Bangladesh political violence",
-   "order": 41,
+   "order": 50,
    "page": "Portal:Current events/2026 December 27",
    "page_date": "2026-12-27",
    "pageid": 84882645,
@@ -57707,7 +57716,7 @@
    "html": "The 5th <a href=\"https://en.wikipedia.org/wiki/Lancang%E2%80%93Mekong_Cooperation\">Lancang–Mekong Cooperation</a> Leaders' Meeting takes place in <a href=\"https://en.wikipedia.org/wiki/Guilin\">Guilin</a>, <a href=\"https://en.wikipedia.org/wiki/China\">China</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
    "main_title": null,
-   "order": 50,
+   "order": 59,
    "page": "Portal:Current events/2026 December 27",
    "page_date": "2026-12-27",
    "pos": 16,
@@ -57741,7 +57750,7 @@
    "html": "A local <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party\">Bangladesh Nationalist Party</a> leader is killed and two others are injured when over 200 armed BAL supporters attack a <a href=\"https://en.wikipedia.org/wiki/Sit-in\">sit-in</a> protest in <a href=\"https://en.wikipedia.org/wiki/Pangsha_Upazila\">Pangsha Upazila</a>, <a href=\"https://en.wikipedia.org/wiki/Rajbari_District\">Rajbari District</a>, Bangladesh.",
    "link": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence",
    "main_title": "2026 Bangladesh political violence",
-   "order": 40,
+   "order": 49,
    "page": "Portal:Current events/2026 December 27",
    "page_date": "2026-12-27",
    "pageid": 84882645,
@@ -57788,7 +57797,7 @@
    "html": "Israel launches airstrikes on <a href=\"https://en.wikipedia.org/wiki/Hezbollah\">Hezbollah</a> infrastructure in the <a href=\"https://en.wikipedia.org/wiki/Beqaa_Valley\">Beqaa Valley</a>, Lebanon, including a building in <a href=\"https://en.wikipedia.org/wiki/Al-Nabi_Shayth\">Al-Nabi Shayth</a>.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 37,
+   "order": 46,
    "page": "Portal:Current events/2026 December 27",
    "page_date": "2026-12-27",
    "pageid": 75895273,
@@ -57855,7 +57864,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Sudan\">Sudan</a> declares <a href=\"https://en.wikipedia.org/wiki/Ethiopia\">Ethiopia</a> as an aggressor state, stating that units of the <a href=\"https://en.wikipedia.org/wiki/Rapid_Support_Forces\">Rapid Support Forces</a> had conducted attacks at the <a href=\"https://en.wikipedia.org/wiki/Gallabat\">Gallabat</a>–<a href=\"https://en.wikipedia.org/wiki/Metemma\">Metemma</a> <a href=\"https://en.wikipedia.org/wiki/Ethiopia%E2%80%93Sudan_border\">border</a> from Ethiopian territory.",
    "link": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)",
    "main_title": "Sudanese civil war (2023–present)",
-   "order": 38,
+   "order": 47,
    "page": "Portal:Current events/2026 December 27",
    "page_date": "2026-12-27",
    "pageid": 73556699,
@@ -57931,7 +57940,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Serbia\">Serbians</a> vote to elect a <a href=\"https://en.wikipedia.org/wiki/President_of_Serbia\">president</a> between three candidates, <a href=\"https://en.wikipedia.org/wiki/Student_List\">Student List</a> candidate <a href=\"https://en.wikipedia.org/wiki/Radomir_Sai%C4%8Di%C4%87\">Radomir Saičić</a>, <a href=\"https://en.wikipedia.org/wiki/Socialist_Party_of_Serbia\">Socialist</a> leader <a href=\"https://en.wikipedia.org/wiki/Ivica_Da%C4%8Di%C4%87\">Ivica Dačić</a> and <a href=\"https://en.wikipedia.org/wiki/Strength_of_Serbia_Movement\">Strength of Serbia</a> leader <a href=\"https://en.wikipedia.org/wiki/Bogoljub_Kari%C4%87\">Bogoljub Karić</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
    "main_title": "2026 Serbian presidential election",
-   "order": 51,
+   "order": 60,
    "page": "Portal:Current events/2026 December 27",
    "page_date": "2026-12-27",
    "pageid": 82928743,
@@ -57983,7 +57992,7 @@
    "html": "One person is killed and five others are injured in a <a href=\"https://en.wikipedia.org/wiki/Mass_shootings_in_the_United_States\">mass shooting</a> at a <a href=\"https://en.wikipedia.org/wiki/Gurdwara\">gurdwara</a> in <a href=\"https://en.wikipedia.org/wiki/San_Joaquin_County,_California\">San Joaquin County</a>, <a href=\"https://en.wikipedia.org/wiki/California\">California</a>, <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a>, with the suspect being arrested.",
    "link": "https://en.wikipedia.org/wiki/2026_California_Sikh_temple_shooting",
    "main_title": "2026 California Sikh temple shooting",
-   "order": 47,
+   "order": 56,
    "page": "Portal:Current events/2026 December 27",
    "page_date": "2026-12-27",
    "pageid": 85145418,
@@ -58037,7 +58046,7 @@
    "html": "Bangladeshi <a href=\"https://en.wikipedia.org/wiki/Judiciary_of_Bangladesh\">chief prosecutor</a> Aminul Islam says authorities will arrest former <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Bangladesh\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Sheikh_Hasina\">Sheikh Hasina</a> if she returns from exile in <a href=\"https://en.wikipedia.org/wiki/India\">India</a>. Hasina received a <a href=\"https://en.wikipedia.org/wiki/Capital_punishment_in_Bangladesh\">death sentence</a> <a href=\"https://en.wikipedia.org/wiki/Trial_in_absentia\">in absentia</a> for <a href=\"https://en.wikipedia.org/wiki/Crimes_against_humanity\">crimes against humanity</a> in 2025.",
    "link": "https://en.wikipedia.org/wiki/Trial_of_Sheikh_Hasina",
    "main_title": "Trial of Sheikh Hasina",
-   "order": 48,
+   "order": 57,
    "page": "Portal:Current events/2026 December 27",
    "page_date": "2026-12-27",
    "pageid": 80408513,
@@ -58088,7 +58097,7 @@
    "html": "A <a href=\"https://en.wikipedia.org/wiki/Houthi\">Houthi</a> missile hits a <a href=\"https://en.wikipedia.org/wiki/Transformer\">transformer</a> at a <a href=\"https://en.wikipedia.org/wiki/Power_station\">power station</a> in <a href=\"https://en.wikipedia.org/wiki/Jeddah\">Jeddah</a>, <a href=\"https://en.wikipedia.org/wiki/Saudi_Arabia\">Saudi Arabia</a>.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 34,
+   "order": 43,
    "page": "Portal:Current events/2026 December 27",
    "page_date": "2026-12-27",
    "pageid": 75895273,
@@ -58181,7 +58190,7 @@
    "html": "Six people are killed and three are missing following a shipwreck during stormy weather off the coast of <a href=\"https://en.wikipedia.org/wiki/R%C3%ADo_Verde_Canton\">Río Verde Canton</a>, <a href=\"https://en.wikipedia.org/wiki/Esmeraldas_Province\">Esmeraldas Province</a>, <a href=\"https://en.wikipedia.org/wiki/Ecuador\">Ecuador</a>.",
    "link": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event",
    "main_title": "2026–2027 El Niño event",
-   "order": 43,
+   "order": 52,
    "page": "Portal:Current events/2026 December 27",
    "page_date": "2026-12-27",
    "pageid": 83914690,
@@ -58232,7 +58241,7 @@
    "html": "A <a href=\"https://en.wikipedia.org/wiki/Detective_Branch\">Detective Branch</a> <a href=\"https://en.wikipedia.org/wiki/Sub-inspector\">sub-inspector</a> is killed and five others, including four <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Police\">police</a> personnel, are critically injured when <a href=\"https://en.wikipedia.org/wiki/Awami_League\">Awami League</a> (BAL) activists open fire and detonate <a href=\"https://en.wikipedia.org/wiki/Improvised_explosive_device\">bombs</a> at a <a href=\"https://en.wikipedia.org/wiki/Police_patrol\">police patrol</a> in <a href=\"https://en.wikipedia.org/wiki/Jessore\">Jessore</a>, <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence",
    "main_title": "2026 Bangladesh political violence",
-   "order": 39,
+   "order": 48,
    "page": "Portal:Current events/2026 December 27",
    "page_date": "2026-12-27",
    "pageid": 84882645,
@@ -58280,7 +58289,7 @@
    "html": "A <a href=\"https://en.wikipedia.org/wiki/General_officer\">general</a> of the <a href=\"https://en.wikipedia.org/wiki/Yemeni_Armed_Forces\">Yemeni military</a> is killed in combat while leading troops to break the siege.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 36,
+   "order": 45,
    "page": "Portal:Current events/2026 December 27",
    "page_date": "2026-12-27",
    "pageid": 75895273,
@@ -58377,7 +58386,7 @@
    "html": "At least 18 people are killed near <a href=\"https://en.wikipedia.org/wiki/Taiz\">Taiz</a>, <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a>, by a <a href=\"https://en.wikipedia.org/wiki/Ballistic_missile\">ballistic missile</a>. The Houthis accuse Saudi Arabia of the attack, while Yemen's <a href=\"https://en.wikipedia.org/wiki/Presidential_Leadership_Council\">internationally-recognized government</a> accuses the Houthis.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 35,
+   "order": 44,
    "page": "Portal:Current events/2026 December 27",
    "page_date": "2026-12-27",
    "pageid": 75895273,
@@ -58475,7 +58484,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Barisan_Nasional\">Barisan Nasional</a> (BN) chairperson <a href=\"https://en.wikipedia.org/wiki/Ahmad_Zahid_Hamidi\">Ahmad Zahid Hamidi</a> announces that BN's ministers and deputy ministers will remain in <a href=\"https://en.wikipedia.org/wiki/Malaysia\">Malaysian</a> <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Malaysia\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Anwar_Ibrahim\">Anwar Ibrahim</a>'s <a href=\"https://en.wikipedia.org/wiki/Anwar_Ibrahim_cabinet\">cabinet</a> in compliance with <a href=\"https://en.wikipedia.org/wiki/King_of_Malaysia\">King</a> <a href=\"https://en.wikipedia.org/wiki/Ibrahim_Iskandar_of_Johor\">Ibrahim Iskandar</a>'s directive, following BN's December 21 withdrawal of support.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27",
    "main_title": null,
-   "order": 54,
+   "order": 63,
    "page": "Portal:Current events/2026 December 27",
    "page_date": "2026-12-27",
    "pos": 20,
@@ -58512,7 +58521,7 @@
    "html": "At least 21 people are killed, several are injured, and fifty women are abducted in a shooting and arson attack in <a href=\"https://en.wikipedia.org/wiki/Bukkuyum\">Bukkuyum</a>, <a href=\"https://en.wikipedia.org/wiki/Zamfara_State\">Zamfara State</a>, <a href=\"https://en.wikipedia.org/wiki/Nigeria\">Nigeria</a>.",
    "link": "https://en.wikipedia.org/wiki/Nigerian_bandit_conflict",
    "main_title": "Nigerian bandit conflict",
-   "order": 42,
+   "order": 51,
    "page": "Portal:Current events/2026 December 27",
    "page_date": "2026-12-27",
    "pageid": 68366617,
@@ -58560,7 +58569,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Saudi_Arabia\">Saudi Arabia</a> intercepts three drones over its airspace fired by the <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthis</a> from the <a href=\"https://en.wikipedia.org/wiki/Houthi-controlled_territory_of_Yemen\">Houthi-controlled territory of Yemen</a>.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 11,
+   "order": 20,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pageid": 75895273,
@@ -58641,7 +58650,7 @@
    "html": "At least three civilians are killed during fighting in <a href=\"https://en.wikipedia.org/wiki/Taiz\">Taiz</a>, <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a>, between the Houthis and Yemen's <a href=\"https://en.wikipedia.org/wiki/Presidential_Leadership_Council\">internationally-recognized government</a> backed by the <a href=\"https://en.wikipedia.org/wiki/Saudi-led_intervention_in_the_Yemeni_civil_war\">Saudi-led coalition</a>.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 13,
+   "order": 22,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pageid": 75895273,
@@ -58716,7 +58725,7 @@
    "html": "Six people are killed and ten others are injured when a vehicle carrying <a href=\"https://en.wikipedia.org/wiki/Cricket\">cricket</a> players collides with a truck in <a href=\"https://en.wikipedia.org/wiki/Kurnool_district\">Kurnool district</a>, <a href=\"https://en.wikipedia.org/wiki/Andhra_Pradesh\">Andhra Pradesh</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28",
    "main_title": null,
-   "order": 25,
+   "order": 34,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pos": 14,
@@ -58751,7 +58760,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/American_Airlines\">American Airlines</a> and <a href=\"https://en.wikipedia.org/wiki/Delta_Air_Lines\">Delta Air Lines</a> cancel flights to <a href=\"https://en.wikipedia.org/wiki/Cuba\">Cuba</a> following the U.S. strikes.",
    "link": "https://en.wikipedia.org/wiki/Operation_Southern_Spear",
    "main_title": "Operation Southern Spear",
-   "order": 17,
+   "order": 26,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pageid": 81593523,
@@ -58773,7 +58782,7 @@
      "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"
     },
     {
-     "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one year-long fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
+     "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one-year fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
      "title": "2026 United States attack on Cuba",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
     }
@@ -58832,7 +58841,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a> launches an attack on <a href=\"https://en.wikipedia.org/wiki/Havana_Harbor\">Havana Harbor</a> in <a href=\"https://en.wikipedia.org/wiki/Havana\">Havana</a>, <a href=\"https://en.wikipedia.org/wiki/Cuba\">Cuba</a>, triggering widespread international concern and condemnation. One person is injured in the strikes.",
    "link": "https://en.wikipedia.org/wiki/Operation_Southern_Spear",
    "main_title": "Operation Southern Spear",
-   "order": 15,
+   "order": 24,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pageid": 81593523,
@@ -58854,7 +58863,7 @@
      "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"
     },
     {
-     "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one year-long fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
+     "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one-year fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
      "title": "2026 United States attack on Cuba",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
     }
@@ -58911,7 +58920,7 @@
    "html": "Three people are killed in a Russian drone strike on a <a href=\"https://en.wikipedia.org/wiki/Bomb_shelter\">bomb shelter</a> in <a href=\"https://en.wikipedia.org/wiki/Shostka\">Shostka</a>, <a href=\"https://en.wikipedia.org/wiki/Sumy_Oblast\">Sumy Oblast</a>, Ukraine.",
    "link": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)",
    "main_title": "Russo-Ukrainian war (2022–present)",
-   "order": 20,
+   "order": 29,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pageid": 70149799,
@@ -58982,7 +58991,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/West_Bengal_Police\">West Bengal Police</a> arrest three men with two <a href=\"https://en.wikipedia.org/wiki/Pistol\">pistols</a> and 15 <a href=\"https://en.wikipedia.org/wiki/Cartridge_(firearms)\">rounds</a> of <a href=\"https://en.wikipedia.org/wiki/Ammunition\">ammunition</a> in <a href=\"https://en.wikipedia.org/wiki/Bongaon\">Bongaon</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>, after uncovering an alleged plot by a <a href=\"https://en.wikipedia.org/wiki/Benapole\">Benapole</a>-based BNP leader to <a href=\"https://en.wikipedia.org/wiki/Contract_killing\">pay</a> for the <a href=\"https://en.wikipedia.org/wiki/Assassination\">assassination</a> of Hasina ahead of her planned return through the <a href=\"https://en.wikipedia.org/wiki/Benapole_Border_Crossing\">border crossing</a>.",
    "link": "https://en.wikipedia.org/wiki/Trial_of_Sheikh_Hasina",
    "main_title": "Trial of Sheikh Hasina",
-   "order": 32,
+   "order": 41,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pageid": 80408513,
@@ -59047,7 +59056,7 @@
    "html": "At least seven people are killed and over 80 others are injured, mostly by gunfire, in clashes between <a href=\"https://en.wikipedia.org/wiki/Awami_League\">Awami League</a> supporters, <a href=\"https://en.wikipedia.org/wiki/Bangladesh_Nationalist_Party\">Bangladesh Nationalist Party</a> (BNP) supporters, and <a href=\"https://en.wikipedia.org/wiki/Law_enforcement_in_Bangladesh\">law enforcement</a> in <a href=\"https://en.wikipedia.org/wiki/Gopalganj_District,_Bangladesh\">Gopalganj</a> and <a href=\"https://en.wikipedia.org/wiki/Narail_District\">Narail</a>, <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">Bangladesh</a>, as they attempt to travel to the <a href=\"https://en.wikipedia.org/wiki/Benapole_Border_Crossing\">Benapole Border Crossing</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_Bangladesh_political_violence",
    "main_title": "2026 Bangladesh political violence",
-   "order": 21,
+   "order": 30,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pageid": 84882645,
@@ -59098,7 +59107,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Saddam_Haftar\">Saddam Haftar</a> is sworn in as the commander-in-chief of the <a href=\"https://en.wikipedia.org/wiki/Libyan_Arab_Armed_Forces\">Libyan Arab Armed Forces</a>, succeeding his father <a href=\"https://en.wikipedia.org/wiki/Khalifa_Haftar\">Khalifa Haftar</a> to become the de facto leader of the <a href=\"https://en.wikipedia.org/wiki/Government_of_National_Stability\">Government of National Stability</a>.",
    "link": "https://en.wikipedia.org/wiki/Libyan_crisis",
    "main_title": "Libyan crisis",
-   "order": 33,
+   "order": 42,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pageid": 44791215,
@@ -59152,7 +59161,7 @@
    "html": "Former <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Bangladesh\">Bangladeshi prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Sheikh_Hasina\">Sheikh Hasina</a> arrives at the <a href=\"https://en.wikipedia.org/wiki/Petrapole\">Petrapole</a> border crossing in <a href=\"https://en.wikipedia.org/wiki/West_Bengal\">West Bengal</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>, addresses the media for the first time since her <a href=\"https://en.wikipedia.org/wiki/Resignation_of_Sheikh_Hasina\">2024 ousting</a>, and is denied entry into Bangladesh after waiting at the <a href=\"https://en.wikipedia.org/wiki/Border_control\">immigration check post</a>, despite facing a <a href=\"https://en.wikipedia.org/wiki/Capital_punishment_in_Bangladesh\">death sentence</a> for her role in the <a href=\"https://en.wikipedia.org/wiki/July_massacre\">July massacre</a>, and announces she will return to <a href=\"https://en.wikipedia.org/wiki/New_Delhi\">New Delhi</a>.",
    "link": "https://en.wikipedia.org/wiki/Trial_of_Sheikh_Hasina",
    "main_title": "Trial of Sheikh Hasina",
-   "order": 31,
+   "order": 40,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pageid": 80408513,
@@ -59218,7 +59227,7 @@
    "html": "Cuba severs <a href=\"https://en.wikipedia.org/wiki/Cuba%E2%80%93United_States_relations\">diplomatic relations with the United States</a> in response to the attacks, and expels U.S. personnel and suspends <a href=\"https://en.wikipedia.org/wiki/Deportation_in_the_second_Trump_presidency\">deportation flights</a>.",
    "link": "https://en.wikipedia.org/wiki/Operation_Southern_Spear",
    "main_title": "Operation Southern Spear",
-   "order": 18,
+   "order": 27,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pageid": 81593523,
@@ -59240,7 +59249,7 @@
      "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"
     },
     {
-     "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one year-long fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
+     "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one-year fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
      "title": "2026 United States attack on Cuba",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
     }
@@ -59292,7 +59301,7 @@
    "html": "Two people are killed and ten others are missing following a residential building collapse in <a href=\"https://en.wikipedia.org/wiki/Leverkusen\">Leverkusen</a>, <a href=\"https://en.wikipedia.org/wiki/North_Rhine-Westphalia\">North Rhine-Westphalia</a>, <a href=\"https://en.wikipedia.org/wiki/Germany\">Germany</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28",
    "main_title": null,
-   "order": 28,
+   "order": 37,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pos": 17,
@@ -59308,7 +59317,7 @@
    "topics": []
   },
   "wikipedia:en:2026-12-28:a53236a82b53": {
-   "article_extract": "On December 28, 2026, a XEJet Embraer ERJ-145, operating a repositioning flight in Nigeria from Nnamdi Azikiwe International Airport, Abuja, to Sam Mbakwe International Cargo Airport, Owerri, crashed in Afiogu, near Owerri, Nigeria, while approaching its destination. Five people were on board; four were confirmed dead, and one was admitted to the hospital.",
+   "article_extract": "On 28 December 2026, a XEJet Embraer ERJ-145, operating a repositioning flight in Nigeria from Nnamdi Azikiwe International Airport, Abuja, to Sam Mbakwe International Cargo Airport, Owerri, crashed in Afiogu, near Owerri, Nigeria, while approaching its destination. Five people were on board; four were confirmed dead on the scene, and one was admitted to a hospital where she succumbed to her injuries the following day.The crash is the first fatal accident involving the passenger jets of the Embraer ERJ family, and the first airliner crash in Nigeria in 13 years.",
    "article_title": "2026 XEJet Embraer ERJ-145 crash",
    "articles": [
     "2026 XEJet Embraer ERJ-145 crash",
@@ -59322,10 +59331,10 @@
    "first_seen": "2026-12-29T15:10:44Z",
    "group_key": "pageid:85151430",
    "guid": "wikipedia:en:2026-12-28:a53236a82b53",
-   "html": "Four occupants are killed and the remaining survivor is injured after a <a href=\"https://en.wikipedia.org/wiki/Embraer_145\">Embraer 145</a> crashes near the <a href=\"https://en.wikipedia.org/wiki/Sam_Mbakwe_Airport\">Sam Mbakwe Airport</a>, <a href=\"https://en.wikipedia.org/wiki/Owerri\">Owerri</a>, Nigeria.",
+   "html": "Five people are killed after a <a href=\"https://en.wikipedia.org/wiki/Embraer_145\">Embraer 145</a> crashes near the <a href=\"https://en.wikipedia.org/wiki/Sam_Mbakwe_Airport\">Sam Mbakwe Airport</a>, <a href=\"https://en.wikipedia.org/wiki/Owerri\">Owerri</a>, Nigeria.",
    "link": "https://en.wikipedia.org/wiki/2026_XEJet_Embraer_ERJ-145_crash",
    "main_title": "2026 XEJet Embraer ERJ-145 crash",
-   "order": 24,
+   "order": 33,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pageid": 85151430,
@@ -59336,10 +59345,14 @@
     {
      "name": "The Punch",
      "url": "https://punchng.com/just-in-owerri-aircraft-crash-death-toll-rises-to-four-one-survives/"
+    },
+    {
+     "name": "The Punch",
+     "url": "https://punchng.com/breaking-sole-survivor-of-owerri-plane-crash-dies-says-keyamo/"
     }
    ],
-   "text": "Four occupants are killed and the remaining survivor is injured after a Embraer 145 crashes near the Sam Mbakwe Airport, Owerri, Nigeria.",
-   "title": "Four occupants are killed and the remaining survivor is injured after a Embraer 145 crashes near the Sam Mbakwe Airport, Owerri, Nigeria.",
+   "text": "Five people are killed after a Embraer 145 crashes near the Sam Mbakwe Airport, Owerri, Nigeria.",
+   "title": "Five people are killed after a Embraer 145 crashes near the Sam Mbakwe Airport, Owerri, Nigeria.",
    "topics": [
     {
      "label": "2026 XEJet Embraer ERJ-145 crash",
@@ -59366,7 +59379,7 @@
    "html": "Three people are killed and 34 others are injured in a head-on collision between two government buses in <a href=\"https://en.wikipedia.org/wiki/Sriperumbudur\">Sriperumbudur</a>, <a href=\"https://en.wikipedia.org/wiki/Tamil_Nadu\">Tamil Nadu</a>, India.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28",
    "main_title": null,
-   "order": 26,
+   "order": 35,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pos": 15,
@@ -59400,7 +59413,7 @@
    "html": "The U.S. <a href=\"https://en.wikipedia.org/wiki/Federal_Aviation_Administration\">Federal Aviation Administration</a> issues restrictions on U.S. aircraft operating in Cuban <a href=\"https://en.wikipedia.org/wiki/Airspace\">airspace</a> following the U.S. strikes.",
    "link": "https://en.wikipedia.org/wiki/Operation_Southern_Spear",
    "main_title": "Operation Southern Spear",
-   "order": 16,
+   "order": 25,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pageid": 81593523,
@@ -59422,7 +59435,7 @@
      "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"
     },
     {
-     "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one year-long fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
+     "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one-year fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
      "title": "2026 United States attack on Cuba",
      "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
     }
@@ -59486,7 +59499,7 @@
    "html": "Eight people are killed in <a href=\"https://en.wikipedia.org/wiki/Unmanned_Systems_Forces_of_Russia\">Russian</a> <a href=\"https://en.wikipedia.org/wiki/Drone_strikes\">drone strikes</a> in <a href=\"https://en.wikipedia.org/wiki/Kyiv\">Kyiv</a> and <a href=\"https://en.wikipedia.org/wiki/Barvinkove\">Barvinkove</a>, <a href=\"https://en.wikipedia.org/wiki/Kharkiv_Oblast\">Kharkiv Oblast</a>, <a href=\"https://en.wikipedia.org/wiki/Ukraine\">Ukraine</a>. <a href=\"https://en.wikipedia.org/wiki/DTEK\">DTEK</a> reports that the attacks caused <a href=\"https://en.wikipedia.org/wiki/Power_outages\">power outages</a> across <a href=\"https://en.wikipedia.org/wiki/Kyiv_Oblast\">Kyiv Oblast</a>.",
    "link": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)",
    "main_title": "Russo-Ukrainian war (2022–present)",
-   "order": 19,
+   "order": 28,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pageid": 70149799,
@@ -59557,7 +59570,7 @@
    "html": "Three people are killed and 22 others are injured when a bus overturns in <a href=\"https://en.wikipedia.org/wiki/El_Menia\">El Menia</a>, <a href=\"https://en.wikipedia.org/wiki/Algeria\">Algeria</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28",
    "main_title": null,
-   "order": 27,
+   "order": 36,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pos": 16,
@@ -59592,7 +59605,7 @@
    "html": "The Houthi-run <a href=\"https://en.wikipedia.org/wiki/Saba_News_Agency\">Saba News Agency</a> reports that 28 people were killed, twelve were wounded and several others are missing following a Saudi Arabian <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrike</a> in <a href=\"https://en.wikipedia.org/wiki/Mocha,_Yemen\">Mocha, Yemen</a>.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 12,
+   "order": 21,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pageid": 75895273,
@@ -59669,7 +59682,7 @@
    "html": "At least 41 people are killed and over 70 more are injured after a truck crashes along the Lapai–Lambata road in <a href=\"https://en.wikipedia.org/wiki/Niger_State\">Niger State</a>, <a href=\"https://en.wikipedia.org/wiki/Nigeria\">Nigeria</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_Lapai-Lambata_truck_crash",
    "main_title": "2026 Lapai-Lambata truck crash",
-   "order": 23,
+   "order": 32,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pageid": 85153425,
@@ -59718,7 +59731,7 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Supreme_Court_of_Thailand\">Supreme Court</a> of <a href=\"https://en.wikipedia.org/wiki/Thailand\">Thailand</a> suspends 25 <a href=\"https://en.wikipedia.org/wiki/Senate_of_Thailand\">senators</a> from their legislative duties pending a ruling on an <a href=\"https://en.wikipedia.org/wiki/Election_Commission_of_Thailand\">Election Commission</a> petition accusing 77 individuals of <a href=\"https://en.wikipedia.org/wiki/Electoral_fraud\">manipulating</a> the results of the <a href=\"https://en.wikipedia.org/wiki/2024_Thai_Senate_election\">2024 Senate election</a>.",
    "link": "https://en.wikipedia.org/wiki/2024_Thai_Senate_election_scandal",
    "main_title": "2024 Thai Senate election scandal",
-   "order": 29,
+   "order": 38,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pageid": 80241532,
@@ -59768,7 +59781,7 @@
    "html": "At least 23 civilians are killed and 33 others are injured in clashes between the <a href=\"https://en.wikipedia.org/wiki/Sudanese_Armed_Forces\">Sudanese Armed Forces</a> and <a href=\"https://en.wikipedia.org/wiki/Rapid_Support_Forces\">Rapid Support Forces</a> in and around <a href=\"https://en.wikipedia.org/wiki/Metemma\">Metemma</a>, <a href=\"https://en.wikipedia.org/wiki/Amhara_Region\">Amhara Region</a>, <a href=\"https://en.wikipedia.org/wiki/Ethiopia\">Ethiopia</a>. The <a href=\"https://en.wikipedia.org/wiki/Amhara_Fano_National_Movement\">Amhara Fano National Movement</a> claims an unverified casualty count of over 102 killed and 160 injured.",
    "link": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)",
    "main_title": "Sudanese civil war (2023–present)",
-   "order": 22,
+   "order": 31,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pageid": 73556699,
@@ -59813,10 +59826,10 @@
    "articles": [
     "Middle Eastern crisis (2023–present)",
     "Gaza war",
-    "Gaza Strip",
     "Gaza Health Ministry",
     "Israel",
     "Israel Defense Forces",
+    "Gaza Strip",
     "Gaza humanitarian crisis",
     "Gaza Strip famine"
    ],
@@ -59826,10 +59839,10 @@
    "first_seen": "2026-12-29T01:58:37Z",
    "group_key": "pageid:75895273",
    "guid": "wikipedia:en:2026-12-28:f4ecaaf8e1b3",
-   "html": "The <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip\">Gazan</a> <a href=\"https://en.wikipedia.org/wiki/Gaza_Health_Ministry\">health ministry</a> reports that the total death toll of people killed in <a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> <a href=\"https://en.wikipedia.org/wiki/Israel_Defense_Forces\">military</a> operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from <a href=\"https://en.wikipedia.org/wiki/Gaza_humanitarian_crisis\">cold</a>, <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip_famine\">malnutrition</a>, disease, severe weather, or building collapses.",
+   "html": "The <a href=\"https://en.wikipedia.org/wiki/Gaza_Health_Ministry\">Gaza Health Ministry</a> reports that the total death toll of people killed in <a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> <a href=\"https://en.wikipedia.org/wiki/Israel_Defense_Forces\">military</a> operations in the <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip\">Gaza Strip</a> since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from <a href=\"https://en.wikipedia.org/wiki/Gaza_humanitarian_crisis\">cold</a>, <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip_famine\">malnutrition</a>, disease, severe weather, or building collapses.",
    "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
    "main_title": "Middle Eastern crisis (2023–present)",
-   "order": 14,
+   "order": 23,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pageid": 75895273,
@@ -59842,8 +59855,8 @@
      "url": "https://www.gulf-times.com/article/741062/region/gaza-war-death-toll-reaches-75000-health-ministry"
     }
    ],
-   "text": "The Gazan health ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from cold, malnutrition, disease, severe weather, or building collapses.",
-   "title": "The Gazan health ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people.",
+   "text": "The Gaza Health Ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people. This number does not include those killed from cold, malnutrition, disease, severe weather, or building collapses.",
+   "title": "The Gaza Health Ministry reports that the total death toll of people killed in Israeli military operations in the Gaza Strip since the start of the war in 2023 has surpassed 75,000 people.",
    "topic_articles": [
     {
      "extract": "The Gaza war is an armed conflict in the Gaza Strip and Israel, fought as part of the unresolved Israeli–Palestinian and Gaza–Israel conflicts. The war began on 7 October 2023, when Palestinian militant group Hamas led an attack on Israel, in which 1,195 Israelis and foreign nationals were killed and 251 were taken hostage.",
@@ -59896,7 +59909,7 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/Japan\">Japan</a> executes <a href=\"https://en.wikipedia.org/wiki/Satoshi_Uematsu\">Satoshi Uematsu</a>, convicted of 19 counts of <a href=\"https://en.wikipedia.org/wiki/Murder_in_Japanese_law\">murder</a> in <a href=\"https://en.wikipedia.org/wiki/Sagamihara_stabbings\">a 2016 stabbing attack</a> on residents of an <a href=\"https://en.wikipedia.org/wiki/Assisted_living\">assisted living</a> facility in <a href=\"https://en.wikipedia.org/wiki/Sagamihara\">Sagamihara</a>, <a href=\"https://en.wikipedia.org/wiki/Kanagawa_Prefecture\">Kanagawa Prefecture</a>, and Shozo Nishiyama, convicted of murdering a woman during a robbery in 1992.",
    "link": "https://en.wikipedia.org/wiki/Capital_punishment_in_Japan",
    "main_title": "Capital punishment in Japan",
-   "order": 30,
+   "order": 39,
    "page": "Portal:Current events/2026 December 28",
    "page_date": "2026-12-28",
    "pageid": 4967816,
@@ -59943,10 +59956,10 @@
    "html": "A <a href=\"https://en.wikipedia.org/wiki/Kyrgyzstan\">Kyrgyz</a> <a href=\"https://en.wikipedia.org/wiki/Supreme_Council_(Kyrgyzstan)\">parliamentary</a> committee advances a bill to prohibit <a href=\"https://en.wikipedia.org/wiki/Surrogacy\">surrogacy</a> for foreign nationals and impose prison sentences of eight to 20 years for violations, following the discovery of 22 infants born through surrogacy at a residence in <a href=\"https://en.wikipedia.org/wiki/Bishkek\">Bishkek</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
    "main_title": null,
-   "order": 6,
+   "order": 14,
    "page": "Portal:Current events/2026 December 29",
    "page_date": "2026-12-29",
-   "pos": 6,
+   "pos": 11,
    "pub_date": "2026-12-29T23:44:55Z",
    "sources": [
     {
@@ -59974,10 +59987,10 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Philippines\">Philippine</a> <a href=\"https://en.wikipedia.org/wiki/Department_of_Labor_and_Employment_(Philippines)\">labor and employment department</a>, announcing its jurisdiction over a dispute involving <a href=\"https://en.wikipedia.org/wiki/AirAsia_Philippines\">AirAsia Philippines</a>, suspends the airline's planned <a href=\"https://en.wikipedia.org/wiki/Layoff\">layoff</a> of 235 employees on January 1, 2027, as well as a <a href=\"https://en.wikipedia.org/wiki/Labor_strike\">labor strike</a> by the pilots' union scheduled on December 31.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
    "main_title": null,
-   "order": 2,
+   "order": 8,
    "page": "Portal:Current events/2026 December 29",
    "page_date": "2026-12-29",
-   "pos": 2,
+   "pos": 5,
    "pub_date": "2026-12-29T23:44:55Z",
    "sources": [
     {
@@ -60016,10 +60029,10 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/10th_Jebtsundamba_Khutuktu\">10th Jebtsundamba Khutuktu</a> is formally enthroned as the reincarnation of the <a href=\"https://en.wikipedia.org/wiki/Jebtsundamba_Khutuktu\">Jebtsundamba Khutuktu</a> during a ceremony at <a href=\"https://en.wikipedia.org/wiki/Gandantegchinlen_Monastery\">Gandantegchinlen Monastery</a> in <a href=\"https://en.wikipedia.org/wiki/Ulaanbaatar\">Ulaanbaatar</a>, <a href=\"https://en.wikipedia.org/wiki/Mongolia\">Mongolia</a>. In response, the <a href=\"https://en.wikipedia.org/wiki/Government_of_China\">government</a> of <a href=\"https://en.wikipedia.org/wiki/China\">China</a> calls on the government of Mongolia to oppose the influence of the <a href=\"https://en.wikipedia.org/wiki/14th_Dalai_Lama\">14th Dalai Lama</a> in the country.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
    "main_title": null,
-   "order": 9,
+   "order": 18,
    "page": "Portal:Current events/2026 December 29",
    "page_date": "2026-12-29",
-   "pos": 9,
+   "pos": 15,
    "pub_date": "2026-12-29T23:44:55Z",
    "sources": [
     {
@@ -60035,8 +60048,38 @@
    "title": "The 10th Jebtsundamba Khutuktu is formally enthroned as the reincarnation of the Jebtsundamba Khutuktu during a ceremony at Gandantegchinlen Monastery in Ulaanbaatar, Mongolia.",
    "topics": []
   },
+  "wikipedia:en:2026-12-29:387c33320435": {
+   "articles": [
+    "Football in Brazil",
+    "Diógenes (footballer, born 2001)",
+    "Armação dos Búzios",
+    "Rio de Janeiro (state)"
+   ],
+   "category": "Disasters and accidents",
+   "date": "2026-12-29",
+   "date_source": "page_date",
+   "first_seen": "2026-12-30T14:29:39Z",
+   "guid": "wikipedia:en:2026-12-29:387c33320435",
+   "html": "<a href=\"https://en.wikipedia.org/wiki/Football_in_Brazil\">Brazilian football</a> player <a href=\"https://en.wikipedia.org/wiki/Di%C3%B3genes_(footballer,_born_2001)\">Diógenes</a>, his 11-month-old son, his mother, and the child's nanny are killed in a speedboat accident off <a href=\"https://en.wikipedia.org/wiki/Arma%C3%A7%C3%A3o_dos_B%C3%BAzios\">Armação dos Búzios</a>, <a href=\"https://en.wikipedia.org/wiki/Rio_de_Janeiro_(state)\">Rio de Janeiro</a>. Rescuers recover 25 survivors, most with minor injuries.",
+   "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
+   "main_title": null,
+   "order": 12,
+   "page": "Portal:Current events/2026 December 29",
+   "page_date": "2026-12-29",
+   "pos": 9,
+   "pub_date": "2026-12-29T00:00:00Z",
+   "sources": [
+    {
+     "name": "AFP",
+     "url": "https://www.afp.com/en/santos-goalkeeper-diogenes-and-baby-son-among-four-killed-speedboat-accident"
+    }
+   ],
+   "text": "Brazilian football player Diógenes, his 11-month-old son, his mother, and the child's nanny are killed in a speedboat accident off Armação dos Búzios, Rio de Janeiro. Rescuers recover 25 survivors, most with minor injuries.",
+   "title": "Brazilian football player Diógenes, his 11-month-old son, his mother, and the child's nanny are killed in a speedboat accident off Armação dos Búzios, Rio de Janeiro.",
+   "topics": []
+  },
   "wikipedia:en:2026-12-29:3d74f2ecf646": {
-   "article_extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one year-long fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
+   "article_extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one-year fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
    "article_title": "2026 United States attack on Cuba",
    "articles": [
     "2026 United States attack on Cuba",
@@ -60058,11 +60101,11 @@
    "html": "Hundreds of people gather outside the <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a> <a href=\"https://en.wikipedia.org/wiki/Cyprus%E2%80%93United_States_relations#Embassies\">embassy</a> in <a href=\"https://en.wikipedia.org/wiki/Nicosia\">Nicosia</a>, <a href=\"https://en.wikipedia.org/wiki/Cyprus\">Cyprus</a>, to protest against the <a href=\"https://en.wikipedia.org/wiki/United_States_Armed_Forces\">American military</a> strikes on <a href=\"https://en.wikipedia.org/wiki/Cuba\">Cuba</a>, condemning the intervention as a violation of the <a href=\"https://en.wikipedia.org/wiki/Charter_of_the_United_Nations\">United Nations Charter</a> and of Cuba's <a href=\"https://en.wikipedia.org/wiki/Sovereignty\">sovereignty</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
    "main_title": "2026 United States attack on Cuba",
-   "order": 8,
+   "order": 16,
    "page": "Portal:Current events/2026 December 29",
    "page_date": "2026-12-29",
    "pageid": 85146488,
-   "pos": 8,
+   "pos": 13,
    "pub_date": "2026-12-29T23:44:55Z",
    "qid": "Q143198398",
    "sources": [
@@ -60106,11 +60149,11 @@
    "html": "At least 23 people are killed when a record-breaking 75-hour <a href=\"https://en.wikipedia.org/wiki/Winter_storm\">continuous snowfall</a> causes multiple <a href=\"https://en.wikipedia.org/wiki/Avalanche\">snow avalanches</a> and a <a href=\"https://en.wikipedia.org/wiki/Rockslide\">rockslide</a> in <a href=\"https://en.wikipedia.org/wiki/Jammu_and_Kashmir_(union_territory)\">Jammu and Kashmir</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>.",
    "link": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event",
    "main_title": "2026–2027 El Niño event",
-   "order": 3,
+   "order": 10,
    "page": "Portal:Current events/2026 December 29",
    "page_date": "2026-12-29",
    "pageid": 83914690,
-   "pos": 3,
+   "pos": 7,
    "pub_date": "2026-12-29T23:44:55Z",
    "qid": "Q140160497",
    "sources": [
@@ -60131,6 +60174,120 @@
       }
      ],
      "title": "2026–2027 El Niño event"
+    }
+   ]
+  },
+  "wikipedia:en:2026-12-29:68c1ce3cd7d7": {
+   "article_extract": "The 2026–2027 El Niño is an ongoing El Niño event, with its onset declared on 2 June 2026 by the World Meteorological Organization (WMO). It is the strongest El Niño on record, with it being classified as a \"very strong El Niño\", also known as a Super El Niño.",
+   "article_title": "2026–2027 El Niño event",
+   "articles": [
+    "2026–2027 El Niño event",
+    "2026–27 North American winter",
+    "Rockbridge County, Virginia",
+    "Virginia",
+    "Clarkstown, New York",
+    "New York (state)",
+    "United States"
+   ],
+   "category": "Disasters and accidents",
+   "date": "2026-12-29",
+   "date_source": "page_date",
+   "first_seen": "2026-12-30T14:29:39Z",
+   "group_key": "pageid:83914690",
+   "guid": "wikipedia:en:2026-12-29:68c1ce3cd7d7",
+   "html": "At least three people are killed by fallen trees caused by a winter storm in <a href=\"https://en.wikipedia.org/wiki/Rockbridge_County,_Virginia\">Rockbridge County</a>, <a href=\"https://en.wikipedia.org/wiki/Virginia\">Virginia</a>, and <a href=\"https://en.wikipedia.org/wiki/Clarkstown,_New_York\">Clarkstown</a>, <a href=\"https://en.wikipedia.org/wiki/New_York_(state)\">New York</a>, <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a>.",
+   "link": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event",
+   "main_title": "2026–2027 El Niño event",
+   "order": 9,
+   "page": "Portal:Current events/2026 December 29",
+   "page_date": "2026-12-29",
+   "pageid": 83914690,
+   "pos": 6,
+   "pub_date": "2026-12-29T00:00:00Z",
+   "qid": "Q140160497",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/severe-weather-rain-snow-3c6b66334a3cbdc896a82e4e8771250b"
+    }
+   ],
+   "text": "At least three people are killed by fallen trees caused by a winter storm in Rockbridge County, Virginia, and Clarkstown, New York, United States.",
+   "title": "At least three people are killed by fallen trees caused by a winter storm in Rockbridge County, Virginia, and Clarkstown, New York, United States.",
+   "topic_articles": [
+    {
+     "extract": "The 2026–27 North American winter is the winter that is occurring during late 2026 to early 2027 in North America. The winter season began early with a rare September nor'easter that affected the United States East Coast.",
+     "title": "2026–27 North American winter",
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_North_American_winter"
+    }
+   ],
+   "topics": [
+    {
+     "label": "2026–2027 El Niño event",
+     "links": [
+      {
+       "text": "2026–2027 El Niño event",
+       "title": "2026–2027 El Niño event"
+      }
+     ],
+     "title": "2026–2027 El Niño event"
+    },
+    {
+     "label": "2026–27 North American winter",
+     "links": [
+      {
+       "text": "2026–27 North American winter",
+       "title": "2026–27 North American winter"
+      }
+     ],
+     "title": "2026–27 North American winter"
+    }
+   ]
+  },
+  "wikipedia:en:2026-12-29:6eb1612d43c9": {
+   "article_extract": "The Boko Haram insurgency began in July 2009, when the militant Islamist and jihadist rebel group Boko Haram started an armed rebellion against the government of Nigeria. Boko Haram targets both Muslims and Christians.",
+   "article_title": "Boko Haram insurgency",
+   "articles": [
+    "Boko Haram insurgency",
+    "Cameroon",
+    "Ministry of Defense (Cameroon)",
+    "Cameroon Armed Forces",
+    "Boko Haram",
+    "Lake Chad"
+   ],
+   "category": "Armed conflicts and attacks",
+   "date": "2026-12-29",
+   "date_source": "page_date",
+   "first_seen": "2026-12-30T14:29:39Z",
+   "group_key": "pageid:27868253",
+   "guid": "wikipedia:en:2026-12-29:6eb1612d43c9",
+   "html": "The <a href=\"https://en.wikipedia.org/wiki/Cameroon\">Cameroonian</a> <a href=\"https://en.wikipedia.org/wiki/Ministry_of_Defense_(Cameroon)\">defense ministry</a> reports that twelve <a href=\"https://en.wikipedia.org/wiki/Cameroon_Armed_Forces\">soldiers</a> were killed over the weekend in an ambush by <a href=\"https://en.wikipedia.org/wiki/Boko_Haram\">Islamist militants</a> near <a href=\"https://en.wikipedia.org/wiki/Lake_Chad\">Lake Chad</a>.",
+   "link": "https://en.wikipedia.org/wiki/Boko_Haram_insurgency",
+   "main_title": "Boko Haram insurgency",
+   "order": 7,
+   "page": "Portal:Current events/2026 December 29",
+   "page_date": "2026-12-29",
+   "pageid": 27868253,
+   "pos": 4,
+   "pub_date": "2026-12-29T00:00:00Z",
+   "qid": "Q1569328",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/cameroon-attack-militants-deaths-lake-chad-afe0bb42265de002235423e21a7663e7"
+    }
+   ],
+   "text": "The Cameroonian defense ministry reports that twelve soldiers were killed over the weekend in an ambush by Islamist militants near Lake Chad.",
+   "title": "The Cameroonian defense ministry reports that twelve soldiers were killed over the weekend in an ambush by Islamist militants near Lake Chad.",
+   "topics": [
+    {
+     "label": "Boko Haram insurgency",
+     "links": [
+      {
+       "text": "Boko Haram insurgency",
+       "title": "Boko Haram insurgency"
+      }
+     ],
+     "title": "Boko Haram insurgency"
     }
    ]
   },
@@ -60156,11 +60313,11 @@
    "html": "The <a href=\"https://en.wikipedia.org/wiki/Ivory_Coast\">Ivory Coast</a> deploys 750 <a href=\"https://en.wikipedia.org/wiki/Armed_Forces_of_the_Republic_of_Ivory_Coast\">military personnel</a> to <a href=\"https://en.wikipedia.org/wiki/Haiti\">Haiti</a> to join the <a href=\"https://en.wikipedia.org/wiki/United_Nations\">United Nations</a> <a href=\"https://en.wikipedia.org/wiki/Gang_Suppression_Force\">Gang Suppression Force</a>, marking the country's first military deployment outside of <a href=\"https://en.wikipedia.org/wiki/Africa\">Africa</a>.",
    "link": "https://en.wikipedia.org/wiki/Haitian_crisis",
    "main_title": "Haitian crisis",
-   "order": 1,
+   "order": 6,
    "page": "Portal:Current events/2026 December 29",
    "page_date": "2026-12-29",
    "pageid": 59942434,
-   "pos": 1,
+   "pos": 3,
    "pub_date": "2026-12-29T23:44:55Z",
    "qid": "Q61742338",
    "sources": [
@@ -60219,10 +60376,10 @@
    "html": "Four people are killed and twelve others are injured when a bus collides with a truck in <a href=\"https://en.wikipedia.org/wiki/Nadi\">Nadi</a>, <a href=\"https://en.wikipedia.org/wiki/Ba_Province\">Ba Province</a>, <a href=\"https://en.wikipedia.org/wiki/Fiji\">Fiji</a>.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
    "main_title": null,
-   "order": 5,
+   "order": 13,
    "page": "Portal:Current events/2026 December 29",
    "page_date": "2026-12-29",
-   "pos": 5,
+   "pos": 10,
    "pub_date": "2026-12-29T15:10:44Z",
    "sources": [
     {
@@ -60233,6 +60390,55 @@
    "text": "Four people are killed and twelve others are injured when a bus collides with a truck in Nadi, Ba Province, Fiji.",
    "title": "Four people are killed and twelve others are injured when a bus collides with a truck in Nadi, Ba Province, Fiji.",
    "topics": []
+  },
+  "wikipedia:en:2026-12-29:7eb2d88f892c": {
+   "article_extract": "The international adoption of South Korean children started around 1953 as a measure to take care of the large number of multiracial children that became orphaned during and after the Korean War. It quickly evolved to include orphaned Korean children.",
+   "article_title": "International adoption of South Korean children",
+   "articles": [
+    "International adoption of South Korean children",
+    "South Korea",
+    "Ministry of Health and Welfare (South Korea)",
+    "International adoption",
+    "Government of South Korea",
+    "Adoption in South Korea",
+    "Hague Adoption Convention"
+   ],
+   "category": "Politics and elections",
+   "date": "2026-12-29",
+   "date_source": "page_date",
+   "first_seen": "2026-12-30T14:29:39Z",
+   "group_key": "pageid:663088",
+   "guid": "wikipedia:en:2026-12-29:7eb2d88f892c",
+   "html": "The <a href=\"https://en.wikipedia.org/wiki/South_Korea\">South Korean</a> <a href=\"https://en.wikipedia.org/wiki/Ministry_of_Health_and_Welfare_(South_Korea)\">health and welfare ministry</a> projects that the country will end 2026 without approving any <a href=\"https://en.wikipedia.org/wiki/International_adoption\">foreign adoption</a> of South Korean children to nonrelatives, marking the first time in seven decades that the practice has halted, following the <a href=\"https://en.wikipedia.org/wiki/Government_of_South_Korea\">government</a>'s takeover of <a href=\"https://en.wikipedia.org/wiki/Adoption_in_South_Korea\">adoption services</a> from private agencies in July 2025 and its ratification of the <a href=\"https://en.wikipedia.org/wiki/Hague_Adoption_Convention\">Hague Adoption Convention</a>.",
+   "link": "https://en.wikipedia.org/wiki/International_adoption_of_South_Korean_children",
+   "main_title": "International adoption of South Korean children",
+   "order": 17,
+   "page": "Portal:Current events/2026 December 29",
+   "page_date": "2026-12-29",
+   "pageid": 663088,
+   "pos": 14,
+   "pub_date": "2026-12-29T00:00:00Z",
+   "qid": "Q2337912",
+   "sources": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/south-korea-zero-foreign-adoptions-2026-6ea4ff36fab4b5eb8ced24c257332156"
+    }
+   ],
+   "text": "The South Korean health and welfare ministry projects that the country will end 2026 without approving any foreign adoption of South Korean children to nonrelatives, marking the first time in seven decades that the practice has halted, following the government's takeover of adoption services from private agencies in July 2025 and its ratification of the Hague Adoption Convention.",
+   "title": "The South Korean health and welfare ministry projects that the country will end 2026 without approving any foreign adoption of South Korean children to nonrelatives, marking the first time in seven…",
+   "topics": [
+    {
+     "label": "International adoption of South Korean children",
+     "links": [
+      {
+       "text": "International adoption of South Korean children",
+       "title": "International adoption of South Korean children"
+      }
+     ],
+     "title": "International adoption of South Korean children"
+    }
+   ]
   },
   "wikipedia:en:2026-12-29:b269a0c525e9": {
    "article_extract": "The 2026–2027 El Niño is an ongoing El Niño event, with its onset declared on 2 June 2026 by the World Meteorological Organization (WMO). It is the strongest El Niño on record, with it being classified as a \"very strong El Niño\", also known as a Super El Niño.",
@@ -60255,14 +60461,14 @@
    "first_seen": "2026-12-29T23:44:55Z",
    "group_key": "pageid:83914690",
    "guid": "wikipedia:en:2026-12-29:b269a0c525e9",
-   "html": "The <a href=\"https://en.wikipedia.org/wiki/Government_of_Tamil_Nadu\">government</a> of <a href=\"https://en.wikipedia.org/wiki/Tamil_Nadu\">Tamil Nadu</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>, which has a population of 77.6 million people, declares a <a href=\"https://en.wikipedia.org/wiki/State_of_emergency\">state of emergency</a> across <a href=\"https://en.wikipedia.org/wiki/List_of_districts_of_Tamil_Nadu\">all 38 districts</a> due to widespread <a href=\"https://en.wikipedia.org/wiki/Drought\">drought</a>, and allocates <a href=\"https://en.wikipedia.org/wiki/Indian_rupee\">Rs</a> 6,000 <a href=\"https://en.wikipedia.org/wiki/Crore\">crore</a> (<a href=\"https://en.wikipedia.org/wiki/United_States_dollar\">US$</a>640.7 million) for relief efforts.",
+   "html": "The <a href=\"https://en.wikipedia.org/wiki/Government_of_Tamil_Nadu\">government</a> of <a href=\"https://en.wikipedia.org/wiki/Tamil_Nadu\">Tamil Nadu</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a> declares a <a href=\"https://en.wikipedia.org/wiki/State_of_emergency\">state of emergency</a> across <a href=\"https://en.wikipedia.org/wiki/List_of_districts_of_Tamil_Nadu\">all 38 districts</a> due to widespread <a href=\"https://en.wikipedia.org/wiki/Drought\">drought</a>, and allocates <a href=\"https://en.wikipedia.org/wiki/Indian_rupee\">Rs</a> 6,000 <a href=\"https://en.wikipedia.org/wiki/Crore\">crore</a> (<a href=\"https://en.wikipedia.org/wiki/United_States_dollar\">US$</a>640.7 million) for relief efforts.",
    "link": "https://en.wikipedia.org/wiki/2026%E2%80%932027_El_Ni%C3%B1o_event",
    "main_title": "2026–2027 El Niño event",
-   "order": 4,
+   "order": 11,
    "page": "Portal:Current events/2026 December 29",
    "page_date": "2026-12-29",
    "pageid": 83914690,
-   "pos": 4,
+   "pos": 8,
    "pub_date": "2026-12-29T23:44:55Z",
    "qid": "Q140160497",
    "sources": [
@@ -60271,8 +60477,8 @@
      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-drought-all-38-districts-rs-6000-crore-relief-ptag-3070606-2026-12-29"
     }
    ],
-   "text": "The government of Tamil Nadu, India, which has a population of 77.6 million people, declares a state of emergency across all 38 districts due to widespread drought, and allocates Rs 6,000 crore (US$640.7 million) for relief efforts.",
-   "title": "The government of Tamil Nadu, India, which has a population of 77.6 million people, declares a state of emergency across all 38 districts due to widespread drought, and allocates Rs 6,000 crore…",
+   "text": "The government of Tamil Nadu, India declares a state of emergency across all 38 districts due to widespread drought, and allocates Rs 6,000 crore (US$640.7 million) for relief efforts.",
+   "title": "The government of Tamil Nadu, India declares a state of emergency across all 38 districts due to widespread drought, and allocates Rs 6,000 crore (US$640.7 million) for relief efforts.",
    "topics": [
     {
      "label": "2026–2027 El Niño event",
@@ -60286,27 +60492,198 @@
     }
    ]
   },
+  "wikipedia:en:2026-12-29:c99f1bf69aac": {
+   "article_extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+   "article_title": "Middle Eastern crisis (2023–present)",
+   "articles": [
+    "Middle Eastern crisis (2023–present)",
+    "2026 Iran war",
+    "2026 Strait of Hormuz crisis",
+    "Iran–South Korea relations",
+    "Iran",
+    "South Korea",
+    "Republic of Korea Navy",
+    "Strait of Hormuz",
+    "National Assembly (South Korea)",
+    "United States"
+   ],
+   "category": "Armed conflicts and attacks",
+   "date": "2026-12-29",
+   "date_source": "page_date",
+   "first_seen": "2026-12-30T14:29:39Z",
+   "group_key": "pageid:75895273",
+   "guid": "wikipedia:en:2026-12-29:c99f1bf69aac",
+   "html": "<a href=\"https://en.wikipedia.org/wiki/Iran\">Iran</a> warns the <a href=\"https://en.wikipedia.org/wiki/South_Korea\">South Korean</a> <a href=\"https://en.wikipedia.org/wiki/Republic_of_Korea_Navy\">navy</a> that it will be held responsible for the consequences of expanding its naval operations closer to the <a href=\"https://en.wikipedia.org/wiki/Strait_of_Hormuz\">Strait of Hormuz</a>, after the <a href=\"https://en.wikipedia.org/wiki/National_Assembly_(South_Korea)\">Korean parliament</a> approved the move following months of pressure from the <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a>.",
+   "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
+   "main_title": "Middle Eastern crisis (2023–present)",
+   "order": 3,
+   "page": "Portal:Current events/2026 December 29",
+   "page_date": "2026-12-29",
+   "pageid": 75895273,
+   "pos": 0,
+   "pub_date": "2026-12-29T00:00:00Z",
+   "qid": "Q124373310",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/asia-pacific/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-2026-12-29/"
+    }
+   ],
+   "text": "Iran warns the South Korean navy that it will be held responsible for the consequences of expanding its naval operations closer to the Strait of Hormuz, after the Korean parliament approved the move following months of pressure from the United States.",
+   "title": "Iran warns the South Korean navy that it will be held responsible for the consequences of expanding its naval operations closer to the Strait of Hormuz, after the Korean parliament approved the move…",
+   "topic_articles": [
+    {
+     "extract": "Since 28 February 2026, the United States and Israel have been at war with Iran and its regional allies. The war was preceded by the Twelve-Day War in June 2025 and sporadic fighting during the Middle Eastern crisis sparked by the Gaza war, which began in 2023.",
+     "title": "2026 Iran war",
+     "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+    },
+    {
+     "extract": "Shipping traffic through the Strait of Hormuz, a major maritime choke point for world energy trade, has been largely blocked by Iran since 28 February 2026, when the United States and Israel launched an air war against Iran. In retaliation, the Iranian Revolutionary Guard Corps (IRGC) issued warnings forbidding passage through the strait, boarded and attacked merchant ships, and laid sea mines in the strait.",
+     "title": "2026 Strait of Hormuz crisis",
+     "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+    },
+    {
+     "extract": "Iran and South Korea have had diplomatic relations since 1962. Throughout history, the two countries have maintained a normal relationship despite South Korea's close relationship with the United States, and Iran's close relationship with North Korea (making Iran one of the few countries in the world which maintains good relations with both North Korea and South Korea).",
+     "title": "Iran–South Korea relations",
+     "url": "https://en.wikipedia.org/wiki/Iran%E2%80%93South_Korea_relations"
+    }
+   ],
+   "topics": [
+    {
+     "label": "Middle Eastern crisis",
+     "links": [
+      {
+       "text": "Middle Eastern crisis",
+       "title": "Middle Eastern crisis (2023–present)"
+      }
+     ],
+     "title": "Middle Eastern crisis (2023–present)"
+    },
+    {
+     "label": "2026 Iran war",
+     "links": [
+      {
+       "text": "2026 Iran war",
+       "title": "2026 Iran war"
+      }
+     ],
+     "title": "2026 Iran war"
+    },
+    {
+     "label": "2026 Strait of Hormuz crisis, Iran–South Korea relations",
+     "links": [
+      {
+       "text": "2026 Strait of Hormuz crisis",
+       "title": "2026 Strait of Hormuz crisis"
+      },
+      {
+       "text": "Iran–South Korea relations",
+       "title": "Iran–South Korea relations"
+      }
+     ],
+     "title": "2026 Strait of Hormuz crisis"
+    }
+   ]
+  },
+  "wikipedia:en:2026-12-29:d31a471fd69e": {
+   "article_extract": "Operation Southern Spear is a United States military and surveillance campaign launched in 2025 by the administration of US president Donald Trump with the declared aims of \"detecting, disrupting, and degrading transnational criminal and illicit maritime networks\". Some analysts say the operation is a hybridization of the war on terror and the war on drugs.",
+   "article_title": "Operation Southern Spear",
+   "articles": [
+    "Operation Southern Spear",
+    "2026 United States fuel blockade on Cuba",
+    "2026 United States attack on Cuba",
+    "Federal Aviation Administration",
+    "Cuba"
+   ],
+   "category": "Armed conflicts and attacks",
+   "date": "2026-12-29",
+   "date_source": "page_date",
+   "first_seen": "2026-12-30T14:29:39Z",
+   "group_key": "pageid:81593523",
+   "guid": "wikipedia:en:2026-12-29:d31a471fd69e",
+   "html": "The U.S. <a href=\"https://en.wikipedia.org/wiki/Federal_Aviation_Administration\">Federal Aviation Administration</a> scales back its ban on airlines traveling to and from <a href=\"https://en.wikipedia.org/wiki/Cuba\">Cuba</a> following U.S. strikes a day earlier.",
+   "link": "https://en.wikipedia.org/wiki/Operation_Southern_Spear",
+   "main_title": "Operation Southern Spear",
+   "order": 5,
+   "page": "Portal:Current events/2026 December 29",
+   "page_date": "2026-12-29",
+   "pageid": 81593523,
+   "pos": 2,
+   "pub_date": "2026-12-29T00:00:00Z",
+   "qid": "Q136889101",
+   "sources": [
+    {
+     "name": "Miami Herald",
+     "url": "https://www.miamiherald.com/news/business/article318773303.html"
+    }
+   ],
+   "text": "The U.S. Federal Aviation Administration scales back its ban on airlines traveling to and from Cuba following U.S. strikes a day earlier.",
+   "title": "The U.S. Federal Aviation Administration scales back its ban on airlines traveling to and from Cuba following U.S. strikes a day earlier.",
+   "topic_articles": [
+    {
+     "extract": "Since January 2026, the United States has been imposing a fuel blockade on Cuba, causing an ongoing fuel shortage resulting in an economic and humanitarian crisis in the latter. As an island, Cuba heavily depends on importing petroleum to meet its energy needs, particularly from Venezuela and Mexico.",
+     "title": "2026 United States fuel blockade on Cuba",
+     "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"
+    },
+    {
+     "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one-year fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
+     "title": "2026 United States attack on Cuba",
+     "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+    }
+   ],
+   "topics": [
+    {
+     "label": "Operation Southern Spear",
+     "links": [
+      {
+       "text": "Operation Southern Spear",
+       "title": "Operation Southern Spear"
+      }
+     ],
+     "title": "Operation Southern Spear"
+    },
+    {
+     "label": "2026 United States fuel blockade on Cuba",
+     "links": [
+      {
+       "text": "2026 United States fuel blockade on Cuba",
+       "title": "2026 United States fuel blockade on Cuba"
+      }
+     ],
+     "title": "2026 United States fuel blockade on Cuba"
+    },
+    {
+     "label": "2026 United States attack on Cuba",
+     "links": [
+      {
+       "text": "2026 United States attack on Cuba",
+       "title": "2026 United States attack on Cuba"
+      }
+     ],
+     "title": "2026 United States attack on Cuba"
+    }
+   ]
+  },
   "wikipedia:en:2026-12-29:da9912308f8b": {
    "articles": [
     "Iraq",
     "Prime Minister of Iraq",
     "Ali al-Zaidi",
     "Harakat Hezbollah al-Nujaba",
-    "Popular Mobilization Forces",
-    "Iran"
+    "Popular Mobilization Forces"
    ],
    "category": "Politics and elections",
    "date": "2026-12-29",
    "date_source": "page_date",
    "first_seen": "2026-12-29T23:44:55Z",
    "guid": "wikipedia:en:2026-12-29:da9912308f8b",
-   "html": "<a href=\"https://en.wikipedia.org/wiki/Iraq\">Iraqi</a> <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Iraq\">Prime Minister</a> <a href=\"https://en.wikipedia.org/wiki/Ali_al-Zaidi\">Ali al-Zaidi</a> orders formations of the militia <a href=\"https://en.wikipedia.org/wiki/Harakat_Hezbollah_al-Nujaba\">Harakat Hezbollah al-Nujaba</a> to be detached and placed under the command of the <a href=\"https://en.wikipedia.org/wiki/Popular_Mobilization_Forces\">Popular Mobilization Forces</a>, as part of a campaign against <a href=\"https://en.wikipedia.org/wiki/Iran\">Iranian</a>-backed factions.",
+   "html": "<a href=\"https://en.wikipedia.org/wiki/Iraq\">Iraqi</a> <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Iraq\">prime minister</a> <a href=\"https://en.wikipedia.org/wiki/Ali_al-Zaidi\">Ali al-Zaidi</a> orders formations of the militia <a href=\"https://en.wikipedia.org/wiki/Harakat_Hezbollah_al-Nujaba\">Harakat Hezbollah al-Nujaba</a> to be detached and placed under the command of the <a href=\"https://en.wikipedia.org/wiki/Popular_Mobilization_Forces\">Popular Mobilization Forces</a>, as part of a campaign against Iranian-backed factions.",
    "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29",
    "main_title": null,
-   "order": 10,
+   "order": 19,
    "page": "Portal:Current events/2026 December 29",
    "page_date": "2026-12-29",
-   "pos": 10,
+   "pos": 16,
    "pub_date": "2026-12-29T23:44:55Z",
    "sources": [
     {
@@ -60314,8 +60691,8 @@
      "url": "https://www.thenationalnews.com/news/mena/2026/12/29/iraq-pm-orders-pmfs-baghdad-belt-command-and-12th-brigade-to-split-from-iran-backed-nujaba-militia/"
     }
    ],
-   "text": "Iraqi Prime Minister Ali al-Zaidi orders formations of the militia Harakat Hezbollah al-Nujaba to be detached and placed under the command of the Popular Mobilization Forces, as part of a campaign against Iranian-backed factions.",
-   "title": "Iraqi Prime Minister Ali al-Zaidi orders formations of the militia Harakat Hezbollah al-Nujaba to be detached and placed under the command of the Popular Mobilization Forces, as part of a campaign…",
+   "text": "Iraqi prime minister Ali al-Zaidi orders formations of the militia Harakat Hezbollah al-Nujaba to be detached and placed under the command of the Popular Mobilization Forces, as part of a campaign against Iranian-backed factions.",
+   "title": "Iraqi prime minister Ali al-Zaidi orders formations of the militia Harakat Hezbollah al-Nujaba to be detached and placed under the command of the Popular Mobilization Forces, as part of a campaign…",
    "topics": []
   },
   "wikipedia:en:2026-12-29:ec38ff8514ae": {
@@ -60341,11 +60718,11 @@
    "html": "<a href=\"https://en.wikipedia.org/wiki/S%C4%B1la_Usar_%C4%B0ncirli\">Sıla Usar İncirli</a> becomes the <a href=\"https://en.wikipedia.org/wiki/Prime_Minister_of_Northern_Cyprus\">prime minister</a> of <a href=\"https://en.wikipedia.org/wiki/Northern_Cyprus\">Northern Cyprus</a>, leading a <a href=\"https://en.wikipedia.org/wiki/Coalition_government\">coalition</a> comprising the <a href=\"https://en.wikipedia.org/wiki/Republican_Turkish_Party\">Republican Turkish Party</a> and the <a href=\"https://en.wikipedia.org/wiki/Communal_Democracy_Party\">Communal Democracy Party</a>, the territory's first <a href=\"https://en.wikipedia.org/wiki/Politics_of_Northern_Cyprus\">government</a> since 2019 to support the <a href=\"https://en.wikipedia.org/wiki/Reunification_of_Cyprus\">reunification of Cyprus</a>.",
    "link": "https://en.wikipedia.org/wiki/2026_Northern_Cypriot_parliamentary_election",
    "main_title": "2026 Northern Cypriot parliamentary election",
-   "order": 7,
+   "order": 15,
    "page": "Portal:Current events/2026 December 29",
    "page_date": "2026-12-29",
    "pageid": 81902102,
-   "pos": 7,
+   "pos": 12,
    "pub_date": "2026-12-29T23:44:55Z",
    "qid": "Q137703954",
    "sources": [
@@ -60374,33 +60751,39 @@
    ]
   },
   "wikipedia:en:2026-12-29:ef50213ef07a": {
-   "article_extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
-   "article_title": "Yemeni civil war (2014–present)",
+   "article_extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
+   "article_title": "Middle Eastern crisis (2023–present)",
    "articles": [
+    "Middle Eastern crisis (2023–present)",
     "Yemeni civil war (2014–present)",
     "Houthi–Saudi conflict",
     "Houthis",
     "Saudi Arabia",
     "Airstrike",
-    "Mocha, Yemen"
+    "Mocha, Yemen",
+    "Yemen"
    ],
    "category": "Armed conflicts and attacks",
    "date": "2026-12-29",
    "date_source": "page_date",
    "first_seen": "2026-12-29T23:44:55Z",
-   "group_key": "pageid:46215853",
+   "group_key": "pageid:75895273",
    "guid": "wikipedia:en:2026-12-29:ef50213ef07a",
-   "html": "The <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthis</a> update the death toll from the <a href=\"https://en.wikipedia.org/wiki/Saudi_Arabia\">Saudi Arabian</a> <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrike</a> on <a href=\"https://en.wikipedia.org/wiki/Mocha,_Yemen\">Mocha, Yemen</a>, to 37 people killed.",
-   "link": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)",
-   "main_title": "Yemeni civil war (2014–present)",
-   "order": 0,
+   "html": "The <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthis</a> update the death toll from the <a href=\"https://en.wikipedia.org/wiki/Saudi_Arabia\">Saudi Arabian</a> <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrike</a> on <a href=\"https://en.wikipedia.org/wiki/Mocha,_Yemen\">Mocha</a>, <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a>, to 37 people killed.",
+   "link": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)",
+   "main_title": "Middle Eastern crisis (2023–present)",
+   "order": 4,
    "page": "Portal:Current events/2026 December 29",
    "page_date": "2026-12-29",
-   "pageid": 46215853,
-   "pos": 0,
+   "pageid": 75895273,
+   "pos": 1,
    "pub_date": "2026-12-29T23:44:55Z",
-   "qid": "Q19686631",
+   "qid": "Q124373310",
    "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/amp/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+    },
     {
      "name": "Reuters",
      "url": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/"
@@ -60410,6 +60793,11 @@
    "title": "The Houthis update the death toll from the Saudi Arabian airstrike on Mocha, Yemen, to 37 people killed.",
    "topic_articles": [
     {
+     "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
+     "title": "Yemeni civil war (2014–present)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+    },
+    {
      "extract": "The Houthi–Saudi conflict is an ongoing armed conflict involving the Armed Forces of Saudi Arabia and Houthi forces in Yemen and along the Saudi–Yemeni border, including parts of Asir, Jazan, and Najran in Saudi Arabia and Saada, Al-Jawf, and Hajjah in Yemen. The conflict began following the Saudi-led intervention in Yemen in 2015.",
      "title": "Houthi–Saudi conflict",
      "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
@@ -60417,10 +60805,20 @@
    ],
    "topics": [
     {
-     "label": "Yemeni civil war",
+     "label": "Middle Eastern crisis",
      "links": [
       {
-       "text": "Yemeni civil war",
+       "text": "Middle Eastern crisis",
+       "title": "Middle Eastern crisis (2023–present)"
+      }
+     ],
+     "title": "Middle Eastern crisis (2023–present)"
+    },
+    {
+     "label": "Yemeni Civil War",
+     "links": [
+      {
+       "text": "Yemeni Civil War",
        "title": "Yemeni civil war (2014–present)"
       }
      ],
@@ -60437,6 +60835,93 @@
      "title": "Houthi–Saudi conflict"
     }
    ]
+  },
+  "wikipedia:en:2026-12-30:ae0237207f23": {
+   "articles": [
+    "Sheikhupura",
+    "Pakistan"
+   ],
+   "category": "Disasters and accidents",
+   "date": "2026-12-30",
+   "date_source": "page_date",
+   "first_seen": "2026-12-30T14:29:39Z",
+   "guid": "wikipedia:en:2026-12-30:ae0237207f23",
+   "html": "Six people are killed and 14 others are injured after a roof of a building housing factory workers collapsed in <a href=\"https://en.wikipedia.org/wiki/Sheikhupura\">Sheikhupura</a>, <a href=\"https://en.wikipedia.org/wiki/Pakistan\">Pakistan</a>.",
+   "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
+   "main_title": null,
+   "order": 0,
+   "page": "Portal:Current events/2026 December 30",
+   "page_date": "2026-12-30",
+   "pos": 0,
+   "pub_date": "2026-12-30T14:29:39Z",
+   "sources": [
+    {
+     "name": "Dawn",
+     "url": "https://www.dawn.com/news/2054749/death-toll-from-sheikhupura-roof-collapse-rises-to-6"
+    }
+   ],
+   "text": "Six people are killed and 14 others are injured after a roof of a building housing factory workers collapsed in Sheikhupura, Pakistan.",
+   "title": "Six people are killed and 14 others are injured after a roof of a building housing factory workers collapsed in Sheikhupura, Pakistan.",
+   "topics": []
+  },
+  "wikipedia:en:2026-12-30:af51a8110c9e": {
+   "articles": [
+    "Illegal mining",
+    "Coal in Turkey",
+    "Zonguldak",
+    "Turkey"
+   ],
+   "category": "Disasters and accidents",
+   "date": "2026-12-30",
+   "date_source": "page_date",
+   "first_seen": "2026-12-30T14:29:39Z",
+   "guid": "wikipedia:en:2026-12-30:af51a8110c9e",
+   "html": "One person is killed and another is trapped after an <a href=\"https://en.wikipedia.org/wiki/Illegal_mining\">unlicensed</a> <a href=\"https://en.wikipedia.org/wiki/Coal_in_Turkey\">coal mine</a> collapses in <a href=\"https://en.wikipedia.org/wiki/Zonguldak\">Zonguldak</a>, <a href=\"https://en.wikipedia.org/wiki/Turkey\">Turkey</a>.",
+   "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
+   "main_title": null,
+   "order": 1,
+   "page": "Portal:Current events/2026 December 30",
+   "page_date": "2026-12-30",
+   "pos": 1,
+   "pub_date": "2026-12-30T14:29:39Z",
+   "sources": [
+    {
+     "name": "Xinhua",
+     "url": "https://english.news.cn/20261230/9a9c2b5eea1b461a8deb017e27ec7892/c.html"
+    }
+   ],
+   "text": "One person is killed and another is trapped after an unlicensed coal mine collapses in Zonguldak, Turkey.",
+   "title": "One person is killed and another is trapped after an unlicensed coal mine collapses in Zonguldak, Turkey.",
+   "topics": []
+  },
+  "wikipedia:en:2026-12-30:ddcec9966024": {
+   "articles": [
+    "Leverkusen",
+    "North Rhine-Westphalia",
+    "Germany"
+   ],
+   "category": "Law and crime",
+   "date": "2026-12-30",
+   "date_source": "page_date",
+   "first_seen": "2026-12-30T14:29:39Z",
+   "guid": "wikipedia:en:2026-12-30:ddcec9966024",
+   "html": "The bodies of the last people reported missing after a four-story building collapsed two days ago in <a href=\"https://en.wikipedia.org/wiki/Leverkusen\">Leverkusen</a>, <a href=\"https://en.wikipedia.org/wiki/North_Rhine-Westphalia\">North Rhine-Westphalia</a>, <a href=\"https://en.wikipedia.org/wiki/Germany\">Germany</a>, are found under debris, bringing the final death toll to eight. A resident is suspected of causing an explosion before the collapse.",
+   "link": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30",
+   "main_title": null,
+   "order": 2,
+   "page": "Portal:Current events/2026 December 30",
+   "page_date": "2026-12-30",
+   "pos": 2,
+   "pub_date": "2026-12-30T14:29:39Z",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://www.euronews.com/2026/12/30/german-building-collapse-death-toll-rises-to-eight-police-in-leverkusen-say"
+    }
+   ],
+   "text": "The bodies of the last people reported missing after a four-story building collapsed two days ago in Leverkusen, North Rhine-Westphalia, Germany, are found under debris, bringing the final death toll to eight. A resident is suspected of causing an explosion before the collapse.",
+   "title": "The bodies of the last people reported missing after a four-story building collapsed two days ago in Leverkusen, North Rhine-Westphalia, Germany, are found under debris, bringing the final death toll…",
+   "topics": []
   },
   "wikipedia:en:topic:0158d0a788c2": {
    "article_extract": "Sandagiin Byambatsogt (Mongolian: Сандагийн Бямбацогт; born 14 September 1974) is a Mongolian politician and public administration manager who has been the Chairman of the State Great Khural since 2026. He has served as a member of the State Great Khural since 2008, having been elected five times to the parliament.",
@@ -60980,7 +61465,7 @@
    "topics": []
   },
   "wikipedia:en:topic:69829ae0d355": {
-   "article_extract": "Far-right protests and riots have taken place in Israel against the thirty-eighth government of Israel, a minority government which was formed on 10 December 2026 by Prime Minister Gadi Eisenkot after an inconclusive election. The protests have been encouraged by defeated prime minister and opposition leader Benjamin Netanyahu.",
+   "article_extract": "Far-right protests and riots have taken place in Israel against the thirty-eighth government of Israel, a minority government which was formed on 10 December 2026 by Prime Minister Gadi Eisenkot after an inconclusive election. The protests began on 12 December 2026, and have been encouraged by defeated prime minister and opposition leader Benjamin Netanyahu.",
    "article_title": "Protests against the Eisenkot government",
    "articles": [
     "2026 Israeli government formation",
@@ -60998,7 +61483,7 @@
    "kind": "topic",
    "link": "https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government",
    "main_title": "Protests against the Eisenkot government",
-   "order": 136,
+   "order": 124,
    "page": "Portal:Current events",
    "page_date": null,
    "pageid": 85089377,
@@ -61254,7 +61739,7 @@
    "topics": []
   },
   "wikipedia:en:topic:8c318d5782fc": {
-   "article_extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one year-long fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
+   "article_extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one-year fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
    "article_title": "2026 United States attack on Cuba",
    "articles": [
     "2026 United States attack on Cuba",
@@ -61269,7 +61754,7 @@
    "kind": "topic",
    "link": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
    "main_title": "2026 United States attack on Cuba",
-   "order": 133,
+   "order": 121,
    "page": "Portal:Current events",
    "page_date": null,
    "pageid": 85146488,
@@ -61387,7 +61872,7 @@
    "kind": "topic",
    "link": "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection",
    "main_title": "2026 United Nations Secretary-General selection",
-   "order": 134,
+   "order": 122,
    "page": "Portal:Current events",
    "page_date": null,
    "pageid": 78566353,
@@ -61868,7 +62353,7 @@
    "kind": "topic",
    "link": "https://en.wikipedia.org/wiki/Clint_Eastwood",
    "main_title": "Clint Eastwood",
-   "order": 135,
+   "order": 123,
    "page": "Portal:Current events",
    "page_date": null,
    "pageid": 43373,
@@ -61971,5 +62456,5 @@
    "topics": []
   }
  },
- "updated": "2026-12-29T23:44:55Z"
+ "updated": "2026-12-30T14:29:39Z"
 }
