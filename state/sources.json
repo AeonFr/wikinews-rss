@@ -462,6 +462,14 @@
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
+  "https://apnews.com/article/bus-crash-turkey-highway-aa53702c518c654ac41fb3e0f4e53b88": {
+   "checked": "2026-12-31T14:41:31Z",
+   "error": "HTTP 403",
+   "fails": 1,
+   "fallback_checked": "2026-12-31T14:41:31Z",
+   "fallback_error": "iframely origin.http.403",
+   "fallback_fails": 2
+  },
   "https://apnews.com/article/cairo-highway-fire-ring-road-89e4cd3d3d53016c9c35440b57c5ea1e": {
    "apify_checked": "2026-12-12T14:29:27Z",
    "apify_error": "apify no item (SUCCEEDED)",
@@ -484,9 +492,9 @@
    "via": "apify"
   },
   "https://apnews.com/article/cameroon-attack-militants-deaths-lake-chad-afe0bb42265de002235423e21a7663e7": {
-   "checked": "2026-12-30T14:29:39Z",
+   "checked": "2026-12-31T14:41:31Z",
    "error": "HTTP 403",
-   "fails": 1,
+   "fails": 2,
    "fallback_checked": "2026-12-30T14:29:39Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -953,17 +961,17 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/ivory-coast-haiti-gangs-troops-db64904c025e76453ff85682055864d6": {
-   "checked": "2026-12-29T23:44:55Z",
+   "checked": "2026-12-31T14:41:31Z",
    "error": "HTTP 403",
-   "fails": 1,
+   "fails": 2,
    "fallback_checked": "2026-12-29T23:44:55Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
   },
   "https://apnews.com/article/japan-execution-uematsu-65c75528a514399b8cda1f1f2468a556": {
-   "checked": "2026-12-30T14:29:39Z",
+   "checked": "2026-12-31T14:41:31Z",
    "error": "HTTP 403",
-   "fails": 2,
+   "fails": 3,
    "fallback_checked": "2026-12-29T01:58:37Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -1064,9 +1072,9 @@
    "fallback_fails": 2
   },
   "https://apnews.com/article/mongolia-buddhist-tibetan-spiritual-leader-bogd-4fc12cee3e64941ac0de39ee17a47a57": {
-   "checked": "2026-12-29T23:44:55Z",
+   "checked": "2026-12-31T14:41:31Z",
    "error": "HTTP 403",
-   "fails": 1,
+   "fails": 2,
    "fallback_checked": "2026-12-29T23:44:55Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -1533,9 +1541,9 @@
    "via": "apify"
   },
   "https://apnews.com/article/serbia-presidential-election-blast-students-f1614757a0eecef97e35f4d5d737ae8d": {
-   "checked": "2026-12-29T23:44:55Z",
+   "checked": "2026-12-31T14:41:31Z",
    "error": "HTTP 403",
-   "fails": 2,
+   "fails": 3,
    "fallback_checked": "2026-12-28T16:53:40Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -1551,9 +1559,9 @@
    "via": "apify"
   },
   "https://apnews.com/article/severe-weather-rain-snow-3c6b66334a3cbdc896a82e4e8771250b": {
-   "checked": "2026-12-30T14:29:39Z",
+   "checked": "2026-12-31T14:41:31Z",
    "error": "HTTP 403",
-   "fails": 1,
+   "fails": 2,
    "fallback_checked": "2026-12-30T14:29:39Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -1627,9 +1635,9 @@
    "via": "apify"
   },
   "https://apnews.com/article/south-korea-zero-foreign-adoptions-2026-6ea4ff36fab4b5eb8ced24c257332156": {
-   "checked": "2026-12-30T14:29:39Z",
+   "checked": "2026-12-31T14:41:31Z",
    "error": "HTTP 403",
-   "fails": 1,
+   "fails": 2,
    "fallback_checked": "2026-12-30T14:29:39Z",
    "fallback_error": "iframely origin.http.403",
    "fallback_fails": 2
@@ -1738,14 +1746,6 @@
     "title": "US military kills 6 in strike on alleged drug boat in Caribbean Sea"
    },
    "via": "apify"
-  },
-  "https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a": {
-   "checked": "2026-12-30T23:43:40Z",
-   "error": "HTTP 403",
-   "fails": 1,
-   "fallback_checked": "2026-12-30T23:43:40Z",
-   "fallback_error": "iframely origin.http.403",
-   "fallback_fails": 2
   },
   "https://apnews.com/article/turkey-antalya-tornado-workers-killed-65ab84be64dc686752d231fb0b778dac": {
    "checked": "2026-11-23T18:24:10Z",
@@ -1907,6 +1907,15 @@
     "image": "https://media.assettype.com/bdnews24-english/2026-12-27/xof2j6th/rajbari-271226.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=https%3A%2F%2Fmedia.assettype.com%2Fbdnews24-english%2F2026-08-19%2Fv2z58b9u%2Fbdnews24_default_social_strip.jpg&overlay_position=bottom&overlay_width=100",
     "site": "bdnews24.com",
     "title": "Awami League attack in Pangsha kills BNP leader, injures two others"
+   }
+  },
+  "https://bdnews24.com/business/aty6841w1s": {
+   "checked": "2026-12-31T14:41:31Z",
+   "preview": {
+    "description": "Padma Bank will close: Bangladesh Bank",
+    "image": "https://media.assettype.com/bdnews24-english/2026-12-31/jkbfsrrv/padma-bank-120321-21.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=https%3A%2F%2Fmedia.assettype.com%2Fbdnews24-english%2F2026-08-19%2Fv2z58b9u%2Fbdnews24_default_social_strip.jpg&overlay_position=bottom&overlay_width=100",
+    "site": "bdnews24.com",
+    "title": "Padma Bank will close: Bangladesh Bank"
    }
   },
   "https://borneobulletin.com.bn/flash-floods-kill-five-in-syria/": {
@@ -2736,6 +2745,15 @@
     "title": "Colombian media outlet attacked with explosives"
    }
   },
+  "https://gulfnews.com/world/americas/ecuador-military-plane-crashes-near-cuenca-airport-leaving-dead-and-injured-1.500801129": {
+   "checked": "2026-12-31T14:41:31Z",
+   "preview": {
+    "description": "Ecuadorian Air Force plane crashes near Cuenca airport, leaving fatalities and injuries. Investigation underway into the cause of the tragic incident.",
+    "image": "https://media.assettype.com/gulfnews%2F2026-12-31%2F6evv2p97%2FEcuador-flight-2026-12-31-at-8.53.02-AM.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+    "site": "Gulf News: Latest UAE news, Dubai news, Business, travel news, Dubai Gold rate, prayer time, cinema",
+    "title": "Ecuador military plane crashes near Cuenca airport, leaving dead and injured"
+   }
+  },
   "https://gulfnews.com/world/asia/india/india-terrorists-attack-crpf-personnel-in-jk-3-hurt-1.500743618": {
    "checked": "2026-11-19T19:44:35Z",
    "preview": {
@@ -2858,6 +2876,15 @@
     "image": "https://assets.kyivindependent.com/content/images/2026/12/24840_20261216-083838.jpg",
     "site": "The Kyiv Independent",
     "title": "Russian ballistic missile attack kills 7, injures another 20, including 4 children in Kyiv as prisoner exchange underway"
+   }
+  },
+  "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/": {
+   "checked": "2026-12-31T14:41:31Z",
+   "preview": {
+    "description": "Khinshtein also reported damage to five apartment buildings and a private home. Emergency crews continued to clear the rubble, with regional authorities warning that more people could be trapped underneath.",
+    "image": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-30_09-08-48_20261230-220028_20261230-220100-16x9.jpg",
+    "site": "The Kyiv Independent",
+    "title": "Ukrainian attack on Kursk Oblast kills 18, injures 40, Russian official claims"
    }
   },
   "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/": {
@@ -3180,6 +3207,15 @@
     "title": "Owerri aircraft crash: Death toll rises to four, one survives"
    }
   },
+  "https://punchng.com/police-launch-manhunt-for-seyi-vibez-after-three-die-at-lagos-concert/": {
+   "checked": "2026-12-31T14:41:31Z",
+   "preview": {
+    "description": "Lagos police launch a Seyi Vibez manhunt after three died at his Tafawa Balewa Square concert. The organiser, Tobi Muhammed, has been arrested.",
+    "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/30110036/seyi_1798624836.webp",
+    "site": "Punch Newspapers",
+    "title": "Police launch manhunt for Seyi Vibez after three die at Lagos concert"
+   }
+  },
   "https://punchng.com/troops-repel-terrorist-attack-kill-14-in-adamawa/": {
    "checked": "2026-12-23T13:58:54Z",
    "preview": {
@@ -3331,6 +3367,16 @@
    },
    "via": "fallback"
   },
+  "https://sudantribune.com/article/322974": {
+   "checked": "2026-12-31T14:41:31Z",
+   "preview": {
+    "description": "A suspected RSF drone strike hit a hotel in eastern Sudan's Gedaref on Dec. 31, 2026, killing Al Jazeera cameraman Al-Tayeb Hassan and two civilians.",
+    "image": "https://sudantribune.com/wp-content/uploads/2026/12/Hassan-Eltayeb.jpg",
+    "site": "Sudan Tribune",
+    "title": "Al Jazeera cameraman and two civilians killed in Gedaref drone strike"
+   },
+   "via": "fallback"
+  },
   "https://thefinancialexpress.com.bd/national/ex-al-mps-house-looted-set-on-fire-in-feni": {
    "checked": "2026-11-19T19:33:46Z",
    "preview": {
@@ -3393,9 +3439,9 @@
    "via": "fallback"
   },
   "https://theprint.in/india/two-killed-five-injured-as-suv-carrying-tourists-falls-into-gorge-near-mussoorie/3137982/": {
-   "checked": "2026-12-30T14:29:39Z",
+   "checked": "2026-12-31T14:41:31Z",
    "error": "no title",
-   "fails": 2,
+   "fails": 3,
    "fallback_checked": "2026-12-30T14:29:39Z",
    "fallback_error": "iframely no title",
    "fallback_fails": 2
@@ -4170,6 +4216,16 @@
     "image": "https://www.afp.com/sites/default/files/afp-stories/329e95000b26836ff14062713c97fd0a-0-hi.jpg",
     "site": "AFP.com",
     "title": "El Nino rains push Paraguay River to record high as storm deaths mount"
+   },
+   "via": "fallback"
+  },
+  "https://www.afp.com/en/ex-panama-president-hit-10-year-jail-term-money-laundering": {
+   "checked": "2026-12-31T14:41:31Z",
+   "preview": {
+    "description": "Former Panamanian president Ricardo Martinelli was sentenced in absentia to 10 years in prison on Wednesday on a money laundering conviction involving...",
+    "image": "https://www.afp.com/sites/default/files/afp-stories/4542111dd0a179754d976c315a426535-0-hi.jpg",
+    "site": "AFP.com",
+    "title": "Ex-Panama president hit with 10-year jail term for money laundering"
    },
    "via": "fallback"
   },
@@ -5766,6 +5822,15 @@
     "title": "Yemeni government forces advance in Taiz, Lahij: What’s the latest?"
    }
   },
+  "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir": {
+   "checked": "2026-12-31T14:41:31Z",
+   "preview": {
+    "description": "The heaviest snowfall in decades has hit the region, with extreme weather impeding rescue efforts in a remote village.",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-27T122012Z_437352787_RC25GPAHPDX9_RTRMADP_3_INDIA-KASHMIR-SNOWFALL-1798706057.jpg?resize=1920%2C1440",
+    "site": "Al Jazeera",
+    "title": "At least 65 dead as avalanche hits village in Indian-administered Kashmir"
+   }
+  },
   "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest": {
    "checked": "2026-12-05T01:03:21Z",
    "preview": {
@@ -5827,15 +5892,6 @@
     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T055336Z_1849830387_RC2TGPAKIS0D_RTRMADP_3_BANGLADESH-POLITICS-HASINA-1798437750.jpg?resize=1920%2C1440",
     "site": "Al Jazeera",
     "title": "Hasina says ‘not allowed’ to enter Bangladesh, to ‘try again next month’"
-   }
-  },
-  "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages": {
-   "checked": "2026-12-30T23:43:40Z",
-   "preview": {
-    "description": "Local authorities blame Houthis for more than 50 injured in strike on Umm al-Qura neighbourhood of Taiz.",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b355bdd-1798659037.jpg?resize=1920%2C1440",
-    "site": "Al Jazeera",
-    "title": "Houthis bomb Saudi Arabia’s Jazan, dozens wounded in attack on Yemen’s Taiz"
    }
   },
   "https://www.aljazeera.com/sports/2026/11/14/jesus-de-miguel-death-goalkeeper-owono-12-match-ban-collision-tenerife-andorra": {
@@ -10428,9 +10484,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/asia-pacific/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-2026-12-29/": {
-   "checked": "2026-12-30T14:29:39Z",
+   "checked": "2026-12-31T14:41:31Z",
    "error": "disallowed by robots.txt",
-   "fails": 1
+   "fails": 2
   },
   "https://www.reuters.com/world/asia-pacific/tajikistan-becomes-fourth-country-withdraw-icc-since-us-diplomatic-push-2026-11-23/": {
    "checked": "2026-11-26T17:01:50Z",
@@ -10653,9 +10709,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/middle-east/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports-2026-12-27/": {
-   "checked": "2026-12-29T23:44:55Z",
+   "checked": "2026-12-31T14:41:31Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/": {
    "checked": "2026-12-29T23:44:55Z",
@@ -10663,9 +10719,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/": {
-   "checked": "2026-12-30T14:29:39Z",
+   "checked": "2026-12-31T14:41:31Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/middle-east/iran-attacks-shipping-navigation-systems-omans-didamar-island-sources-say-2026-11-11/": {
    "checked": "2026-11-22T10:14:34Z",
@@ -10838,9 +10894,9 @@
    "fails": 3
   },
   "https://www.reuters.com/world/us/six-people-wounded-shooting-sikh-place-worship-california-2026-12-28/": {
-   "checked": "2026-12-30T14:29:39Z",
+   "checked": "2026-12-31T14:41:31Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.reuters.com/world/us/three-children-one-adult-killed-florida-mass-stabbing-2026-12-26/": {
    "checked": "2026-12-29T01:58:37Z",
@@ -11753,6 +11809,15 @@
     "title": "Singapore launches gold storage service for central banks"
    }
   },
+  "https://www.thedailystar.net/business/news/bangladesh-bank-liquidate-padma-bank-4374446": {
+   "checked": "2026-12-31T14:41:31Z",
+   "preview": {
+    "description": "Bangladesh Bank has decided to liquidate crisis-hit Padma Bank.",
+    "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/Padma%20Bank%20logo.jpg",
+    "site": "The Daily Star",
+    "title": "Bangladesh Bank to liquidate Padma Bank"
+   }
+  },
   "https://www.thedailystar.net/news/bangladesh/news/eight-more-die-measles-symptoms-4324846": {
    "checked": "2026-11-19T19:33:46Z",
    "preview": {
@@ -12647,6 +12712,14 @@
     "title": "Plot to assassinate Sheikh Hasina busted; 3 held in West Bengal - The Tribune"
    }
   },
+  "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html": {
+   "checked": "2026-12-31T14:41:31Z",
+   "preview": {
+    "description": "Erzurum-Artvin kara yolunda otobüsün şarampole devrilmesi sonucu meydana gelen kazada 23 kişi hayatını kaybetti. Kazayla ilgili soruşturma kapsamında 5 Cumhuriyet Savcısı ve 2 Cumhuriyet Başsavcı vekili görevlendirildi.",
+    "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/otobus-kaza-2513934.jpg",
+    "title": "Erzurum'da şarampole devrilen otobüsteki 23 kişi öldü"
+   }
+  },
   "https://www.turkishminute.com/2026/12/30/turkish-energy-company-sends-first-floating-power-plant-to-venezuela/": {
    "checked": "2026-12-30T23:43:40Z",
    "preview": {
@@ -12844,9 +12917,9 @@
    }
   },
   "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/cuba-breaks-off-diplomatic-ties-with-the-u-s--4nosE0VapDmhQ2HPNVI9": {
-   "checked": "2026-12-30T14:29:39Z",
+   "checked": "2026-12-31T14:41:31Z",
    "error": "disallowed by robots.txt",
-   "fails": 2
+   "fails": 3
   },
   "https://www.yahoo.com/news/world/articles/brazil-votes-tight-run-off-070332944.html": {
    "checked": "2026-11-21T14:45:33Z",

@@ -631,6 +631,12 @@
    "site": "bdnews24.com",
    "title": "Awami League attack in Pangsha kills BNP leader, injures two others"
   },
+  "https://bdnews24.com/business/aty6841w1s": {
+   "description": "Padma Bank will close: Bangladesh Bank",
+   "image": "https://media.assettype.com/bdnews24-english/2026-12-31/jkbfsrrv/padma-bank-120321-21.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=https%3A%2F%2Fmedia.assettype.com%2Fbdnews24-english%2F2026-08-19%2Fv2z58b9u%2Fbdnews24_default_social_strip.jpg&overlay_position=bottom&overlay_width=100",
+   "site": "bdnews24.com",
+   "title": "Padma Bank will close: Bangladesh Bank"
+  },
   "https://business.inquirer.net/621752/ph-inks-first-latin-american-free-trade-deal-with-chile/": {
    "description": "The Philippines and Chile on Thursday signed its first free trade deal on the sidelines of the Apec summit.",
    "image": "https://business.inquirer.net/files/2026/11/Philippines-Chile-stock-16march2026-2048x1152-1.png",
@@ -1132,6 +1138,12 @@
    "site": "Gulf News: Latest UAE news, Dubai news, Business, travel news, Dubai Gold rate, prayer time, cinema",
    "title": "Colombian media outlet attacked with explosives"
   },
+  "https://gulfnews.com/world/americas/ecuador-military-plane-crashes-near-cuenca-airport-leaving-dead-and-injured-1.500801129": {
+   "description": "Ecuadorian Air Force plane crashes near Cuenca airport, leaving fatalities and injuries. Investigation underway into the cause of the tragic incident.",
+   "image": "https://media.assettype.com/gulfnews%2F2026-12-31%2F6evv2p97%2FEcuador-flight-2026-12-31-at-8.53.02-AM.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "site": "Gulf News: Latest UAE news, Dubai news, Business, travel news, Dubai Gold rate, prayer time, cinema",
+   "title": "Ecuador military plane crashes near Cuenca airport, leaving dead and injured"
+  },
   "https://gulfnews.com/world/asia/india/india-terrorists-attack-crpf-personnel-in-jk-3-hurt-1.500743618": {
    "description": "Three CRPF personnel injured in a terror attack at Akhran, Kulgam, J&K. Search operation underway to track motorcycle-borne assailants.",
    "image": "https://media.assettype.com/gulfnews%2F2026-11-11%2F6sm584df%2F20261111143.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
@@ -1201,6 +1213,12 @@
    "image": "https://assets.kyivindependent.com/content/images/2026/12/24840_20261216-083838.jpg",
    "site": "The Kyiv Independent",
    "title": "Russian ballistic missile attack kills 7, injures another 20, including 4 children in Kyiv as prisoner exchange underway"
+  },
+  "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/": {
+   "description": "Khinshtein also reported damage to five apartment buildings and a private home. Emergency crews continued to clear the rubble, with regional authorities warning that more people could be trapped underneath.",
+   "image": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-30_09-08-48_20261230-220028_20261230-220100-16x9.jpg",
+   "site": "The Kyiv Independent",
+   "title": "Ukrainian attack on Kursk Oblast kills 18, injures 40, Russian official claims"
   },
   "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/": {
    "description": "Kharkiv Mayor Ihor Terekhov said that Russia struck the city's Osnovyanskyi District with a Banderol missile.",
@@ -1396,6 +1414,12 @@
    "site": "Punch Newspapers",
    "title": "Owerri aircraft crash: Death toll rises to four, one survives"
   },
+  "https://punchng.com/police-launch-manhunt-for-seyi-vibez-after-three-die-at-lagos-concert/": {
+   "description": "Lagos police launch a Seyi Vibez manhunt after three died at his Tafawa Balewa Square concert. The organiser, Tobi Muhammed, has been arrested.",
+   "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/30110036/seyi_1798624836.webp",
+   "site": "Punch Newspapers",
+   "title": "Police launch manhunt for Seyi Vibez after three die at Lagos concert"
+  },
   "https://punchng.com/troops-repel-terrorist-attack-kill-14-in-adamawa/": {
    "description": "Operation Hadin Kai troops killed 14 terrorists in a ground and air operation at Zangula-Kilba Junction, Gombi LGA, Adamawa, the military said on Tuesday.",
    "image": "https://cdn.punchng.com/wp-content/uploads/2026/12/22220613/Troops_1797973573-747x630.webp",
@@ -1490,6 +1514,12 @@
    "image": "https://sudantribune.com/wp-content/uploads/2026/11/RSF-fighters-say-they-captured-village-10-Blue-Nile-advancing-toward-Ed-Damazin-on-Nov-30-2026.jpeg",
    "site": "Sudan Tribune",
    "title": "Sudan's army says it destroyed air defence system as RSF claims town near Ed Damazin"
+  },
+  "https://sudantribune.com/article/322974": {
+   "description": "A suspected RSF drone strike hit a hotel in eastern Sudan's Gedaref on Dec. 31, 2026, killing Al Jazeera cameraman Al-Tayeb Hassan and two civilians.",
+   "image": "https://sudantribune.com/wp-content/uploads/2026/12/Hassan-Eltayeb.jpg",
+   "site": "Sudan Tribune",
+   "title": "Al Jazeera cameraman and two civilians killed in Gedaref drone strike"
   },
   "https://thefinancialexpress.com.bd/national/ex-al-mps-house-looted-set-on-fire-in-feni": {
    "description": "Unidentified miscreants looted and set fire to the ancestral residence of former Feni-3 Member of Parliament Haji Rahim Ullah at Sonapur village in Sonagazi upazila of Feni early Thursday. Rahim Ullah’s brother-in-law Rafiqul Islam, who was alone in the house, said 15 to 20 armed miscreants",
@@ -1974,6 +2004,12 @@
    "image": "https://www.afp.com/sites/default/files/afp-stories/329e95000b26836ff14062713c97fd0a-0-hi.jpg",
    "site": "AFP.com",
    "title": "El Nino rains push Paraguay River to record high as storm deaths mount"
+  },
+  "https://www.afp.com/en/ex-panama-president-hit-10-year-jail-term-money-laundering": {
+   "description": "Former Panamanian president Ricardo Martinelli was sentenced in absentia to 10 years in prison on Wednesday on a money laundering conviction involving...",
+   "image": "https://www.afp.com/sites/default/files/afp-stories/4542111dd0a179754d976c315a426535-0-hi.jpg",
+   "site": "AFP.com",
+   "title": "Ex-Panama president hit with 10-year jail term for money laundering"
   },
   "https://www.afp.com/en/five-die-kenya-after-eating-anthrax-infected-hippo-meat": {
    "description": "At least five people have died after eating hippopotamus meat contaminated with anthrax in Kenya's coastal Kilifi county...",
@@ -2928,6 +2964,12 @@
    "site": "Al Jazeera",
    "title": "Yemeni government forces advance in Taiz, Lahij: What’s the latest?"
   },
+  "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir": {
+   "description": "The heaviest snowfall in decades has hit the region, with extreme weather impeding rescue efforts in a remote village.",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-27T122012Z_437352787_RC25GPAHPDX9_RTRMADP_3_INDIA-KASHMIR-SNOWFALL-1798706057.jpg?resize=1920%2C1440",
+   "site": "Al Jazeera",
+   "title": "At least 65 dead as avalanche hits village in Indian-administered Kashmir"
+  },
   "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest": {
    "description": "Separatist violence and rioting flaring in the annexed region after independence rallies confronted by security forces.",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b102e900cde-1796222608.jpg?resize=1920%2C1440",
@@ -2969,12 +3011,6 @@
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-28T055336Z_1849830387_RC2TGPAKIS0D_RTRMADP_3_BANGLADESH-POLITICS-HASINA-1798437750.jpg?resize=1920%2C1440",
    "site": "Al Jazeera",
    "title": "Hasina says ‘not allowed’ to enter Bangladesh, to ‘try again next month’"
-  },
-  "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages": {
-   "description": "Local authorities blame Houthis for more than 50 injured in strike on Umm al-Qura neighbourhood of Taiz.",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b355bdd-1798659037.jpg?resize=1920%2C1440",
-   "site": "Al Jazeera",
-   "title": "Houthis bomb Saudi Arabia’s Jazan, dozens wounded in attack on Yemen’s Taiz"
   },
   "https://www.aljazeera.com/sports/2026/11/14/jesus-de-miguel-death-goalkeeper-owono-12-match-ban-collision-tenerife-andorra": {
    "description": "Owono and De Miguel ⁠collided during a Spanish second-tier match between FC Andorra and ​Tenerife on November 2.",
@@ -6092,6 +6128,12 @@
    "site": "The Daily Star",
    "title": "Singapore launches gold storage service for central banks"
   },
+  "https://www.thedailystar.net/business/news/bangladesh-bank-liquidate-padma-bank-4374446": {
+   "description": "Bangladesh Bank has decided to liquidate crisis-hit Padma Bank.",
+   "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/Padma%20Bank%20logo.jpg",
+   "site": "The Daily Star",
+   "title": "Bangladesh Bank to liquidate Padma Bank"
+  },
   "https://www.thedailystar.net/news/bangladesh/news/eight-more-die-measles-symptoms-4324846": {
    "description": "Eight more patients died with measles-like symptoms in the 24 hours till 8:00am yesterday, bringing the country’s combined tally of confirmed and suspected measles-related deaths to 1,314 this year.",
    "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/measles-final.jpg",
@@ -6683,6 +6725,11 @@
    "image": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTI0MmEzZjMwLTAyN2UtMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=",
    "site": "The Tribune",
    "title": "Plot to assassinate Sheikh Hasina busted; 3 held in West Bengal - The Tribune"
+  },
+  "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html": {
+   "description": "Erzurum-Artvin kara yolunda otobüsün şarampole devrilmesi sonucu meydana gelen kazada 23 kişi hayatını kaybetti. Kazayla ilgili soruşturma kapsamında 5 Cumhuriyet Savcısı ve 2 Cumhuriyet Başsavcı vekili görevlendirildi.",
+   "image": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/otobus-kaza-2513934.jpg",
+   "title": "Erzurum'da şarampole devrilen otobüsteki 23 kişi öldü"
   },
   "https://www.turkishminute.com/2026/12/30/turkish-energy-company-sends-first-floating-power-plant-to-venezuela/": {
    "description": "The first of two floating power plants from the Turkish Karpowership energy company arrived in western Venezuela on Tuesday to help ease daily blackouts, the Venezuelan government announced. The Filiz Sultan, an 80-megawatt barge, entered Lake Maracaibo in the state of Zulia two days after it left the Caribbean island of Curaçao. The barge will start […]",

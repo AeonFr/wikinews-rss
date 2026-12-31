@@ -7,10 +7,205 @@
  "stories": [
   {
    "article": {
-    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
-    "location": "Middle East",
-    "title": "Middle Eastern crisis (2023–present)",
-    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+    "extract": "Since April 2023, there has been a civil war in Sudan between the two main factions of the country's military government. The conflict involves the internationally recognized government of Sudan led by the Sudanese Armed Forces (SAF), under General Abdel Fattah al-Burhan; against the rival Government of Peace and Unity led by the Rapid Support Forces (RSF) paramilitary group, commanded by General Hemedti (Muhammad Hamdan Dagalo Musa).",
+    "location": "Sudan (with spillovers into Libya, Egypt, Ethiopia, Chad, South Sudan and Central African Republic)",
+    "title": "Sudanese civil war (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-31-5211a602c932",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Three civilians, including an <a href=\"https://en.wikipedia.org/wiki/Al_Jazeera\">Al Jazeera</a> cameraman, are killed following an airstrike on a hotel in <a href=\"https://en.wikipedia.org/wiki/Gedaref\">Gedaref</a>, <a href=\"https://en.wikipedia.org/wiki/Sudan\">Sudan</a>.",
+     "id": "2026-12-31-5211a602c932",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_31&action=history",
+      "title": "Portal:Current events/2026 December 31",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+     },
+     "sources": [
+      {
+       "name": "Sudan Tribune",
+       "url": "https://sudantribune.com/article/322974"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Sudanese civil war",
+       "links": [
+        {
+         "label": "Sudanese civil war",
+         "url": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-31-5211a602c932",
+   "image": {
+    "link": "https://sudantribune.com/article/322974",
+    "source": "Sudan Tribune",
+    "url": "https://sudantribune.com/wp-content/uploads/2026/12/Hassan-Eltayeb.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-31T14:41:31Z",
+   "title": "Sudanese civil war: Three civilians, including an Al Jazeera cameraman, are killed following an airstrike on a hotel in Gedaref, Sudan."
+  },
+  {
+   "article": {
+    "extract": "The economy of Bangladesh is a developing, market-oriented economy. In the 2025–26 fiscal year its nominal GDP was estimated at US$501 billion, making it the second-largest economy in South Asia.",
+    "title": "Economy of Bangladesh",
+    "url": "https://en.wikipedia.org/wiki/Economy_of_Bangladesh"
+   },
+   "categories": [
+    "Business and economy"
+   ],
+   "group": "2026-12-31-0292870c3684",
+   "headlines": [
+    {
+     "category": "Business and economy",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Bangladesh_Bank\">Bangladesh Bank</a> announces the <a href=\"https://en.wikipedia.org/wiki/Liquidation\">liquidation</a> of <a href=\"https://en.wikipedia.org/wiki/Padma_Bank\">Padma Bank</a> after roughly 89% of its <a href=\"https://en.wikipedia.org/wiki/Non-performing_loan\">loans defaulted</a>, the first closure of a <a href=\"https://en.wikipedia.org/wiki/Commercial_bank\">commercial bank</a> in the history of <a href=\"https://en.wikipedia.org/wiki/Banking_in_Bangladesh\">banking in Bangladesh</a>.",
+     "id": "2026-12-31-0292870c3684",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_31&action=history",
+      "title": "Portal:Current events/2026 December 31",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+     },
+     "sources": [
+      {
+       "name": "The Daily Star",
+       "url": "https://www.thedailystar.net/business/news/bangladesh-bank-liquidate-padma-bank-4374446"
+      },
+      {
+       "name": "bdnews24",
+       "url": "https://bdnews24.com/business/aty6841w1s"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Economy of Bangladesh",
+       "links": [
+        {
+         "label": "Economy of Bangladesh",
+         "url": "https://en.wikipedia.org/wiki/Economy_of_Bangladesh"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Economy_of_Bangladesh"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-31-0292870c3684",
+   "image": {
+    "link": "https://www.thedailystar.net/business/news/bangladesh-bank-liquidate-padma-bank-4374446",
+    "source": "The Daily Star",
+    "url": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/Padma%20Bank%20logo.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-31T14:41:31Z",
+   "title": "Economy of Bangladesh: Bangladesh Bank announces the liquidation of Padma Bank after roughly 89% of its loans defaulted, the first closure of a commercial bank in the history of banking in Bangladesh."
+  },
+  {
+   "article": {
+    "extract": "On 31 December 2026, a large avalanche struck the Gund Gul Sheikh village in Gurez area of Bandipore district, Jammu and Kashmir, India, killing at least 28 people and burying 63 others.",
+    "location": "Gund Gul Sheikh, Gurez, Bandipore district, Jammu and Kashmir, India",
+    "title": "2026 Gurez avalanche",
+    "url": "https://en.wikipedia.org/wiki/2026_Gurez_avalanche"
+   },
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-31-c0d4e5fcc7bb",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "At least 65 people are killed and dozens are reported missing after an <a href=\"https://en.wikipedia.org/wiki/Avalanche\">avalanche</a> struck yesterday in <a href=\"https://en.wikipedia.org/wiki/Gurez\">Gurez</a>, <a href=\"https://en.wikipedia.org/wiki/Jammu_and_Kashmir_(union_territory)\">Jammu and Kashmir</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>.",
+     "id": "2026-12-31-c0d4e5fcc7bb",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_31&action=history",
+      "title": "Portal:Current events/2026 December 31",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Gurez avalanche",
+       "links": [
+        {
+         "label": "2026 Gurez avalanche",
+         "url": "https://en.wikipedia.org/wiki/2026_Gurez_avalanche"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Gurez_avalanche"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-31-c0d4e5fcc7bb",
+   "image": {
+    "link": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-27T122012Z_437352787_RC25GPAHPDX9_RTRMADP_3_INDIA-KASHMIR-SNOWFALL-1798706057.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-31T14:41:31Z",
+   "title": "2026 Gurez avalanche: At least 65 people are killed and dozens are reported missing after an avalanche struck yesterday in Gurez, Jammu and Kashmir, India."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-31-431291ccc730",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "Twenty-three people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in <a href=\"https://en.wikipedia.org/wiki/Erzurum\">Erzurum</a>, <a href=\"https://en.wikipedia.org/wiki/Erzurum_Province\">Erzurum Province</a>, <a href=\"https://en.wikipedia.org/wiki/Turkey\">Turkey</a>.",
+     "id": "2026-12-31-431291ccc730",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_31&action=history",
+      "title": "Portal:Current events/2026 December 31",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+     },
+     "sources": [
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/bus-crash-turkey-highway-aa53702c518c654ac41fb3e0f4e53b88"
+      },
+      {
+       "name": "TRT Haber",
+       "url": "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-31-431291ccc730",
+   "image": {
+    "link": "https://www.trthaber.com/haber/turkiye/erzurumda-sarampole-devrilen-otobusteki-23-kisi-oldu-968525.html",
+    "source": "TRT Haber",
+    "url": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/otobus-kaza-2513934.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-31T14:41:31Z",
+   "title": "Twenty-three people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in Erzurum, Erzurum Province, Turkey."
+  },
+  {
+   "article": {
+    "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
+    "location": "Yemen and Saudi Arabia",
+    "title": "Yemeni civil war (2014–present)",
+    "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
    },
    "categories": [
     "Armed conflicts and attacks"
@@ -28,25 +223,11 @@
      },
      "sources": [
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages"
-      },
-      {
        "name": "Middle East Monitor",
        "url": "https://www.middleeastmonitor.com/20261230-saudi-led-coalition-intercepts-2-houthi-drones-2-cruise-missiles-targeting-saudi-arabia/"
       }
      ],
      "topics": [
-      {
-       "label": "Middle Eastern crisis",
-       "links": [
-        {
-         "label": "Middle Eastern crisis",
-         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
-      },
       {
        "label": "Yemeni civil war",
        "links": [
@@ -82,17 +263,11 @@
    ],
    "id": "2026-12-30-4c4c7b027c95",
    "image": {
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages",
-    "source": "Al Jazeera",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b355bdd-1798659037.jpg?resize=1920%2C1440"
+    "link": "https://www.middleeastmonitor.com/20261230-saudi-led-coalition-intercepts-2-houthi-drones-2-cruise-missiles-targeting-saudi-arabia/",
+    "source": "Middle East Monitor",
+    "url": "https://www.middleeastmonitor.com/wp-content/uploads/2021/04/GettyImages-1231877358.jpg"
    },
    "more_articles": [
-    {
-     "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
-     "location": "Yemen and Saudi Arabia",
-     "title": "Yemeni civil war (2014–present)",
-     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
-    },
     {
      "extract": "On 3 September 2026, the Iran-backed Houthis (officially known as Ansar Allah) launched an offensive against the Saudi-backed Presidential Leadership Council (PLC), the internationally recognized government of Yemen, amid the ongoing Yemeni civil war. Clashes began in Taiz Governorate, prompting a PLC counter-offensive against the Houthis in the Al-Jawf and Al-Bayda governorates.",
      "location": "Al-Bayda, Al-Hudaydah, Al-Jawf, Dhale, Marib, Taiz, and Lahej Governorates, Yemen",
@@ -111,10 +286,10 @@
   },
   {
    "article": {
-    "extract": "The Middle East is currently experiencing an ongoing series of interrelated wars, conflicts, and heightened instability, triggered by the Hamas led attack against Israel on 7 October 2023. These have primarily consisted of conflicts between Israel and the United States on one side, and Iran and militias that form the Axis of Resistance, which includes such groups as Hamas, Hezbollah, and the Houthis, on the other.",
-    "location": "Middle East",
-    "title": "Middle Eastern crisis (2023–present)",
-    "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
+    "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
+    "location": "Yemen and Saudi Arabia",
+    "title": "Yemeni civil war (2014–present)",
+    "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
    },
    "categories": [
     "Armed conflicts and attacks"
@@ -132,21 +307,11 @@
      },
      "sources": [
       {
-       "name": "AFP via Arab News",
+       "name": "Arab News",
        "url": "https://www.arabnews.com/middle-east/houthi-missile-kills-civilians-in-taiz-as-yemeni-forces-press-offensive-3018278"
       }
      ],
      "topics": [
-      {
-       "label": "Middle Eastern crisis",
-       "links": [
-        {
-         "label": "Middle Eastern crisis",
-         "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/Middle_Eastern_crisis_(2023%E2%80%93present)"
-      },
       {
        "label": "Yemeni civil war",
        "links": [
@@ -182,17 +347,11 @@
    ],
    "id": "2026-12-30-080badbf5f34",
    "image": {
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages",
-    "source": "Al Jazeera",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b355bdd-1798659037.jpg?resize=1920%2C1440"
+    "link": "https://www.middleeastmonitor.com/20261230-saudi-led-coalition-intercepts-2-houthi-drones-2-cruise-missiles-targeting-saudi-arabia/",
+    "source": "Middle East Monitor",
+    "url": "https://www.middleeastmonitor.com/wp-content/uploads/2021/04/GettyImages-1231877358.jpg"
    },
    "more_articles": [
-    {
-     "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
-     "location": "Yemen and Saudi Arabia",
-     "title": "Yemeni civil war (2014–present)",
-     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
-    },
     {
      "extract": "On 3 September 2026, the Iran-backed Houthis (officially known as Ansar Allah) launched an offensive against the Saudi-backed Presidential Leadership Council (PLC), the internationally recognized government of Yemen, amid the ongoing Yemeni civil war. Clashes began in Taiz Governorate, prompting a PLC counter-offensive against the Houthis in the Al-Jawf and Al-Bayda governorates.",
      "location": "Al-Bayda, Al-Hudaydah, Al-Jawf, Dhale, Marib, Taiz, and Lahej Governorates, Yemen",
@@ -208,74 +367,6 @@
    ],
    "pub_date": "2026-12-30T23:43:40Z",
    "title": "Siege of Taiz: Multiple civilians are killed or wounded in Taiz, Yemen, by a ballistic missile fired by the Houthis."
-  },
-  {
-   "article": {
-    "extract": "On 24 February 2022, Russia invaded Ukraine, starting the largest and deadliest war in Europe since World War II, in a major escalation of the existing war between the two countries that began when Russia attacked Ukraine in 2014. The fighting has caused hundreds of thousands of military casualties and tens of thousands of Ukrainian civilian casualties.",
-    "location": "Ukraine, Russia, Black Sea",
-    "title": "Russo-Ukrainian war (2022–present)",
-    "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
-   },
-   "categories": [
-    "Armed conflicts and attacks"
-   ],
-   "group": "2026-12-30-9f63b546e8b0",
-   "headlines": [
-    {
-     "category": "Armed conflicts and attacks",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Kursk_Oblast\">Kursk Oblast</a> <a href=\"https://en.wikipedia.org/wiki/Governor_of_Kursk_Oblast\">governor</a> <a href=\"https://en.wikipedia.org/wiki/Alexander_Khinshtein\">Alexander Khinshtein</a> reports at least ten deaths and over 25 injuries from a <a href=\"https://en.wikipedia.org/wiki/Armed_Forces_of_Ukraine\">Ukrainian</a> strike in <a href=\"https://en.wikipedia.org/wiki/Lgov,_Kursk_Oblast\">Lgov</a>, <a href=\"https://en.wikipedia.org/wiki/Russia\">Russia</a>.",
-     "id": "2026-12-30-9f63b546e8b0",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_30&action=history",
-      "title": "Portal:Current events/2026 December 30",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
-     },
-     "sources": [
-      {
-       "name": "CNN",
-       "url": "https://edition.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk"
-      }
-     ],
-     "topics": [
-      {
-       "label": "Russo-Ukrainian war",
-       "links": [
-        {
-         "label": "Russo-Ukrainian war",
-         "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
-      },
-      {
-       "label": "Attacks in Russia during the Russo-Ukrainian war",
-       "links": [
-        {
-         "label": "Attacks in Russia during the Russo-Ukrainian war",
-         "url": "https://en.wikipedia.org/wiki/Attacks_in_Russia_during_the_Russo-Ukrainian_war_(2022%E2%80%93present)"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/Attacks_in_Russia_during_the_Russo-Ukrainian_war_(2022%E2%80%93present)"
-      }
-     ]
-    }
-   ],
-   "id": "2026-12-30-9f63b546e8b0",
-   "image": {
-    "link": "https://edition.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk",
-    "source": "CNN",
-    "url": "https://media.cnn.com/api/v1/images/stellar/videothumbnails/51716131-34607249-generated-thumbnail.jpg?c=16x9&q=w_800,c_fill"
-   },
-   "more_articles": [
-    {
-     "extract": "There have been attacks in mainland Russia as a result of the Russo-Ukrainian war since its invasion of Ukraine on 24 February 2022. The main targets have been the military, the arms industry and the oil industry.",
-     "location": "Russia",
-     "title": "Attacks in Russia during the Russo-Ukrainian war (2022–present)",
-     "url": "https://en.wikipedia.org/wiki/Attacks_in_Russia_during_the_Russo-Ukrainian_war_(2022%E2%80%93present)"
-    }
-   ],
-   "pub_date": "2026-12-30T23:43:40Z",
-   "title": "Attacks in Russia during the Russo-Ukrainian war: Kursk Oblast governor Alexander Khinshtein reports at least ten deaths and over 25 injuries from a Ukrainian strike in Lgov, Russia."
   },
   {
    "article": {
@@ -453,85 +544,6 @@
   },
   {
    "article": {
-    "extract": "Operation Southern Spear is a United States military and surveillance campaign launched in 2025 by the administration of US president Donald Trump with the declared aims of \"detecting, disrupting, and degrading transnational criminal and illicit maritime networks\". Some analysts say the operation is a hybridization of the war on terror and the war on drugs.",
-    "location": "Caribbean Sea, Pacific Ocean, Venezuela, Ecuador",
-    "title": "Operation Southern Spear",
-    "url": "https://en.wikipedia.org/wiki/Operation_Southern_Spear"
-   },
-   "categories": [
-    "Armed conflicts and attacks"
-   ],
-   "group": "2026-12-30-ccf9e78ca165",
-   "headlines": [
-    {
-     "category": "Armed conflicts and attacks",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Donald_Trump\">Donald Trump</a> has formally notified the <a href=\"https://en.wikipedia.org/wiki/United_States_Congress\">Congress</a> of the <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a> <a href=\"https://en.wikipedia.org/wiki/Federal_government_of_the_United_States\">government</a> of his military action in Cuba, calling airstrikes on a naval shipyard in <a href=\"https://en.wikipedia.org/wiki/Havana\">Havana</a> \"consistent with my responsibility to protect Americans and the United States' interests both at home and abroad and in furtherance of the United States' national security\".",
-     "id": "2026-12-30-ccf9e78ca165",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_30&action=history",
-      "title": "Portal:Current events/2026 December 30",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
-     },
-     "sources": [
-      {
-       "name": "AP",
-       "url": "https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a"
-      }
-     ],
-     "topics": [
-      {
-       "label": "Operation Southern Spear",
-       "links": [
-        {
-         "label": "Operation Southern Spear",
-         "url": "https://en.wikipedia.org/wiki/Operation_Southern_Spear"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/Operation_Southern_Spear"
-      },
-      {
-       "label": "2026 United States fuel blockade on Cuba",
-       "links": [
-        {
-         "label": "2026 United States fuel blockade on Cuba",
-         "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"
-      },
-      {
-       "label": "2026 United States attack on Cuba",
-       "links": [
-        {
-         "label": "2026 United States attack on Cuba",
-         "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
-      }
-     ]
-    }
-   ],
-   "id": "2026-12-30-ccf9e78ca165",
-   "more_articles": [
-    {
-     "extract": "Since January 2026, the United States has been imposing a fuel blockade on Cuba, causing an ongoing fuel shortage resulting in an economic and humanitarian crisis in the latter. As an island, Cuba heavily depends on importing petroleum to meet its energy needs, particularly from Venezuela and Mexico.",
-     "location": "Cuba",
-     "title": "2026 United States fuel blockade on Cuba",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_fuel_blockade_on_Cuba"
-    },
-    {
-     "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one-year fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
-     "location": "Havana Harbor, Havana, Cuba",
-     "title": "2026 United States attack on Cuba",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
-    }
-   ],
-   "pub_date": "2026-12-30T23:43:40Z",
-   "title": "2026 United States attack on Cuba: Donald Trump has formally notified the Congress of the United States government of his military action in Cuba, calling airstrikes on a naval shipyard in Havana \"consistent with my responsibility to…"
-  },
-  {
-   "article": {
     "extract": "Venezuela has experienced a marked deficit in the generation of electrical energy. The immediate cause of the energy crisis was a prolonged drought that caused the water in the reservoir of the Simón Bolívar Hydroelectric Plant to reach very low levels.",
     "title": "Energy crisis in Venezuela",
     "url": "https://en.wikipedia.org/wiki/Energy_crisis_in_Venezuela"
@@ -601,7 +613,7 @@
      "url": "https://en.wikipedia.org/wiki/Turkey%E2%80%93Venezuela_relations"
     },
     {
-     "extract": "An energy collapse in the state of Zulia, Venezuela occurred as a result of the country's ongoing general crisis, and it is the largest of its kind in the history of the state. With previous events in 2015 and 2016, the collapse intensified in 2017, when in September an alleged theft of cables left the city of Maracaibo (considered the second most important municipality in the country) and its surroundings without electricity.",
+     "extract": "Since 2015, the state of Zulia, Venezuela has experienced both periodic and continuous energy failures as part of the country's ongoing general crisis. The current collapse of Zulia’s energy system, which began in 2017, is the largest of its kind in the state’s history.",
      "title": "Zulia energy collapse",
      "url": "https://en.wikipedia.org/wiki/Zulia_energy_collapse"
     }
@@ -845,7 +857,12 @@
    "title": "One person is killed and another is trapped after an unlicensed coal mine collapses in Zonguldak, Turkey."
   },
   {
-   "article": null,
+   "article": {
+    "extract": "On 28 December 2026, a four-story building collapsed after an explosion at around 3:30 CET in Leverkusen, North Rhine-Westphalia, Germany, killing at least eight people, including the suspect's ex-partner. The suspect, a 56-year-old man, was seriously injured in the collapse.",
+    "location": "Leverkusen, North Rhine-Westphalia, Germany",
+    "title": "2026 Leverkusen building collapse",
+    "url": "https://en.wikipedia.org/wiki/2026_Leverkusen_building_collapse"
+   },
    "categories": [
     "Law and crime"
    ],
@@ -866,7 +883,18 @@
        "url": "https://www.euronews.com/2026/12/30/german-building-collapse-death-toll-rises-to-eight-police-in-leverkusen-say"
       }
      ],
-     "topics": []
+     "topics": [
+      {
+       "label": "2026 Leverkusen building collapse",
+       "links": [
+        {
+         "label": "2026 Leverkusen building collapse",
+         "url": "https://en.wikipedia.org/wiki/2026_Leverkusen_building_collapse"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Leverkusen_building_collapse"
+      }
+     ]
     }
    ],
    "id": "2026-12-30-ddcec9966024",
@@ -877,7 +905,195 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-30T14:29:39Z",
-   "title": "The bodies of the last people reported missing after a four-story building collapsed two days ago in Leverkusen, North Rhine-Westphalia, Germany, are found under debris, bringing the final death toll…"
+   "title": "2026 Leverkusen building collapse: The bodies of the last people reported missing after a four-story building collapsed two days ago in Leverkusen, North Rhine-Westphalia, Germany, are found under debris, bringing the final death toll…"
+  },
+  {
+   "article": {
+    "extract": "On 24 February 2022, Russia invaded Ukraine, starting the largest and deadliest war in Europe since World War II, in a major escalation of the existing war between the two countries that began when Russia attacked Ukraine in 2014. The fighting has caused hundreds of thousands of military casualties and tens of thousands of Ukrainian civilian casualties.",
+    "location": "Ukraine, Russia, Black Sea",
+    "title": "Russo-Ukrainian war (2022–present)",
+    "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-30-9f63b546e8b0",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Kursk_Oblast\">Kursk Oblast</a> <a href=\"https://en.wikipedia.org/wiki/Governor_of_Kursk_Oblast\">governor</a> <a href=\"https://en.wikipedia.org/wiki/Alexander_Khinshtein\">Alexander Khinshtein</a> reports at least 18 deaths and over 40 injuries from a <a href=\"https://en.wikipedia.org/wiki/Armed_Forces_of_Ukraine\">Ukrainian</a> strike in <a href=\"https://en.wikipedia.org/wiki/Lgov,_Kursk_Oblast\">Lgov</a>, <a href=\"https://en.wikipedia.org/wiki/Russia\">Russia</a>.",
+     "id": "2026-12-30-bddd849a3b00",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_30&action=history",
+      "title": "Portal:Current events/2026 December 30",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+     },
+     "sources": [
+      {
+       "name": "The Kyiv Independent",
+       "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Russo-Ukrainian war",
+       "links": [
+        {
+         "label": "Russo-Ukrainian war",
+         "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war_(2022%E2%80%93present)"
+      },
+      {
+       "label": "Attacks in Russia during the Russo-Ukrainian war",
+       "links": [
+        {
+         "label": "Attacks in Russia during the Russo-Ukrainian war",
+         "url": "https://en.wikipedia.org/wiki/Attacks_in_Russia_during_the_Russo-Ukrainian_war_(2022%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Attacks_in_Russia_during_the_Russo-Ukrainian_war_(2022%E2%80%93present)"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-30-bddd849a3b00",
+   "image": {
+    "link": "https://edition.cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk",
+    "source": "CNN",
+    "url": "https://media.cnn.com/api/v1/images/stellar/videothumbnails/51716131-34607249-generated-thumbnail.jpg?c=16x9&q=w_800,c_fill"
+   },
+   "more_articles": [
+    {
+     "extract": "There have been attacks in mainland Russia as a result of the Russo-Ukrainian war since its invasion of Ukraine on 24 February 2022. The main targets have been the military, the arms industry and the oil industry.",
+     "location": "Russia",
+     "title": "Attacks in Russia during the Russo-Ukrainian war (2022–present)",
+     "url": "https://en.wikipedia.org/wiki/Attacks_in_Russia_during_the_Russo-Ukrainian_war_(2022%E2%80%93present)"
+    }
+   ],
+   "pub_date": "2026-12-30T00:00:00Z",
+   "title": "Attacks in Russia during the Russo-Ukrainian war: Kursk Oblast governor Alexander Khinshtein reports at least 18 deaths and over 40 injuries from a Ukrainian strike in Lgov, Russia."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-30-3f8adfa0bdfb",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "At least two people are killed and three others are injured when an <a href=\"https://en.wikipedia.org/wiki/Ecuadorian_Air_Force\">Ecuadorian Air Force</a> <a href=\"https://en.wikipedia.org/wiki/Beechcraft_Super_King_Air\">Beechcraft Super King Air</a> overshoots the runway and crashes into a building.",
+     "id": "2026-12-30-3f8adfa0bdfb",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_30&action=history",
+      "title": "Portal:Current events/2026 December 30",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+     },
+     "sources": [
+      {
+       "name": "Gulf News",
+       "url": "https://gulfnews.com/world/americas/ecuador-military-plane-crashes-near-cuenca-airport-leaving-dead-and-injured-1.500801129"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-30-3f8adfa0bdfb",
+   "image": {
+    "link": "https://gulfnews.com/world/americas/ecuador-military-plane-crashes-near-cuenca-airport-leaving-dead-and-injured-1.500801129",
+    "source": "Gulf News",
+    "url": "https://media.assettype.com/gulfnews%2F2026-12-31%2F6evv2p97%2FEcuador-flight-2026-12-31-at-8.53.02-AM.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-30T00:00:00Z",
+   "title": "At least two people are killed and three others are injured when an Ecuadorian Air Force Beechcraft Super King Air overshoots the runway and crashes into a building."
+  },
+  {
+   "article": {
+    "extract": "The Odebrecht case is one of the largest corruption cases documented in recent Latin American history, spanning more than 30 years. It is based on an investigation by the United States Department of Justice, along with 10 Latin American countries, into the Brazilian construction company Odebrecht.",
+    "title": "Odebrecht case",
+    "url": "https://en.wikipedia.org/wiki/Odebrecht_case"
+   },
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-30-912f82bea6dc",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "A <a href=\"https://en.wikipedia.org/wiki/Panama\">Panamanian</a> court sentences former <a href=\"https://en.wikipedia.org/wiki/President_of_Panama\">president</a> <a href=\"https://en.wikipedia.org/wiki/Ricardo_Martinelli\">Ricardo Martinelli</a> <a href=\"https://en.wikipedia.org/wiki/Trial_in_absentia\">in absentia</a> to ten years in <a href=\"https://en.wikipedia.org/wiki/Penal_system_of_Panama\">prison</a> and imposes an <a href=\"https://en.wikipedia.org/wiki/US$\">US$</a>11 million fine for <a href=\"https://en.wikipedia.org/wiki/Money_laundering\">money laundering</a> involving <a href=\"https://en.wikipedia.org/wiki/Brazil\">Brazilian</a> construction company <a href=\"https://en.wikipedia.org/wiki/Odebrecht\">Odebrecht</a>. Martinelli resides in <a href=\"https://en.wikipedia.org/wiki/Colombia\">Colombia</a> under <a href=\"https://en.wikipedia.org/wiki/Political_asylum\">political asylum</a>.",
+     "id": "2026-12-30-912f82bea6dc",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_30&action=history",
+      "title": "Portal:Current events/2026 December 30",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+     },
+     "sources": [
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/ex-panama-president-hit-10-year-jail-term-money-laundering"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Odebrecht case",
+       "links": [
+        {
+         "label": "Odebrecht case",
+         "url": "https://en.wikipedia.org/wiki/Odebrecht_case"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Odebrecht_case"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-30-912f82bea6dc",
+   "image": {
+    "link": "https://www.afp.com/en/ex-panama-president-hit-10-year-jail-term-money-laundering",
+    "source": "AFP",
+    "url": "https://www.afp.com/sites/default/files/afp-stories/4542111dd0a179754d976c315a426535-0-hi.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-30T00:00:00Z",
+   "title": "Odebrecht case: A Panamanian court sentences former president Ricardo Martinelli in absentia to ten years in prison and imposes an US$11 million fine for money laundering involving Brazilian construction company…"
+  },
+  {
+   "article": null,
+   "categories": [
+    "Law and crime"
+   ],
+   "group": "2026-12-30-32e10d236d3b",
+   "headlines": [
+    {
+     "category": "Law and crime",
+     "html": "Three people are killed and five others are injured during unrest at a <a href=\"https://en.wikipedia.org/wiki/Seyi_Vibez\">Seyi Vibez</a> concert in <a href=\"https://en.wikipedia.org/wiki/Lagos\">Lagos</a>, <a href=\"https://en.wikipedia.org/wiki/Nigeria\">Nigeria</a>. Police have launched a manhunt for the singer.",
+     "id": "2026-12-30-32e10d236d3b",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_30&action=history",
+      "title": "Portal:Current events/2026 December 30",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+     },
+     "sources": [
+      {
+       "name": "The Punch",
+       "url": "https://punchng.com/police-launch-manhunt-for-seyi-vibez-after-three-die-at-lagos-concert/"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2026-12-30-32e10d236d3b",
+   "image": {
+    "link": "https://punchng.com/police-launch-manhunt-for-seyi-vibez-after-three-die-at-lagos-concert/",
+    "source": "The Punch",
+    "url": "https://cdn.punchng.com/wp-content/uploads/2026/12/30110036/seyi_1798624836.webp"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-30T00:00:00Z",
+   "title": "Three people are killed and five others are injured during unrest at a Seyi Vibez concert in Lagos, Nigeria."
   },
   {
    "article": {
@@ -1221,7 +1437,7 @@
        "url": "https://www.rfi.fr/en/international-news/20261229-north-cyprus-new-pro-reunification-govt-takes-office"
       },
       {
-       "name": "Al Jazerra",
+       "name": "Al Jazeera",
        "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government"
       }
      ],
@@ -4585,10 +4801,10 @@
   },
   {
    "article": {
-    "extract": "On 26 December 2026, a crowd crush killed 21 people at the Government House in Bauchi State, Nigeria, during the state's annual Christmas homage, at which food and gifts are distributed to Christians. Thousands of people had gathered at the compound, some arriving before dawn, and were waiting for the main gate to open when the crowd surged, forced the gate open and trampled those who fell.",
-    "location": "Bauchi State, Nigeria",
-    "title": "2026 Bauchi crowd crush",
-    "url": "https://en.wikipedia.org/wiki/2026_Bauchi_crowd_crush"
+    "extract": "On 25 and 26 December 2026, during the Christmas and holiday season, a series of crowd crushes occurred in Nigeria, killing at least 52 people and injuring several others. The incidents took place amidst a persistent cost-of-living crisis in the country as candidates in the forthcoming presidential election promising economic changes.",
+    "location": "Calabar, Cross River State; Government House, Bauchi, Bauchi State; Ezzamgbo, Ohaukwu, Ebonyi State",
+    "title": "2026 Christmas and holiday season Nigeria crowd crushes",
+    "url": "https://en.wikipedia.org/wiki/2026_Christmas_and_holiday_season_Nigeria_crowd_crushes"
    },
    "categories": [
     "Disasters and accidents"
@@ -5480,10 +5696,10 @@
   },
   {
    "article": {
-    "extract": "On 25 December 2026, 19 people were killed and 12 others sustained injuries following a crowd crush during a Christmas charity event organized by the City Boy Movement in Calabar, Cross River State, Nigeria.",
-    "location": "Calabar, Nigeria",
-    "title": "2026 Calabar crowd crush",
-    "url": "https://en.wikipedia.org/wiki/2026_Calabar_crowd_crush"
+    "extract": "On 25 and 26 December 2026, during the Christmas and holiday season, a series of crowd crushes occurred in Nigeria, killing at least 52 people and injuring several others. The incidents took place amidst a persistent cost-of-living crisis in the country as candidates in the forthcoming presidential election promising economic changes.",
+    "location": "Calabar, Cross River State; Government House, Bauchi, Bauchi State; Ezzamgbo, Ohaukwu, Ebonyi State",
+    "title": "2026 Christmas and holiday season Nigeria crowd crushes",
+    "url": "https://en.wikipedia.org/wiki/2026_Christmas_and_holiday_season_Nigeria_crowd_crushes"
    },
    "categories": [
     "Disasters and accidents"
@@ -7802,6 +8018,36 @@
   },
   {
    "article": {
+    "extract": "Clinton Eastwood Jr. (May 31, 1930 – December 22, 2026) was an American actor and filmmaker.",
+    "title": "Clint Eastwood",
+    "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-edf2f9a0c519",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "American actor and filmmaker <b><a href=\"https://en.wikipedia.org/wiki/Clint_Eastwood\">Clint Eastwood</a></b> dies at the age of 96.",
+     "id": "topic-edf2f9a0c519",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-edf2f9a0c519",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-23T13:58:54Z",
+   "title": "American actor and filmmaker Clint Eastwood dies at the age of 96."
+  },
+  {
+   "article": {
     "extract": "On December 21, 2026, President Bongbong Marcos nominated Senate president pro tempore Tito Sotto for vice president of the Philippines, following Sara Duterte's removal from office after being convicted by the Senate in an impeachment trial on December 17. The confirmation votes in both chambers were held on December 23, alongside the scheduled ratification of the bicameral conference committee report on the proposed 2027 national budget.",
     "title": "2026 Philippine vice presidential confirmation",
     "url": "https://en.wikipedia.org/wiki/2026_Philippine_vice_presidential_confirmation"
@@ -7844,36 +8090,6 @@
    "more_articles": [],
    "pub_date": "2026-12-23T13:58:54Z",
    "title": "2026 Philippine vice presidential confirmation: The Philippine Congress confirms senator Tito Sotto as vice president, succeeding Sara Duterte who was convicted by impeachment and removed from office."
-  },
-  {
-   "article": {
-    "extract": "Clinton Eastwood Jr. (May 31, 1930 – December 22, 2026) was an American actor and filmmaker.",
-    "title": "Clint Eastwood",
-    "url": "https://en.wikipedia.org/wiki/Clint_Eastwood"
-   },
-   "categories": [
-    "Topics in the news"
-   ],
-   "group": "topic-edf2f9a0c519",
-   "headlines": [
-    {
-     "category": "Topics in the news",
-     "html": "American actor and filmmaker <b><a href=\"https://en.wikipedia.org/wiki/Clint_Eastwood\">Clint Eastwood</a></b> dies at the age of 96.",
-     "id": "topic-edf2f9a0c519",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
-     },
-     "sources": [],
-     "topics": []
-    }
-   ],
-   "id": "topic-edf2f9a0c519",
-   "kind": "topic",
-   "more_articles": [],
-   "pub_date": "2026-12-23T13:58:54Z",
-   "title": "American actor and filmmaker Clint Eastwood dies at the age of 96."
   },
   {
    "article": {
@@ -62323,5 +62539,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-30T23:43:40Z"
+ "updated": "2026-12-31T14:41:31Z"
 }
