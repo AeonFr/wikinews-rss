@@ -7,6 +7,140 @@
  "stories": [
   {
    "article": {
+    "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
+    "location": "Yemen and Saudi Arabia",
+    "title": "Yemeni civil war (2014–present)",
+    "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-31-3055e305f3d6",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Saudi-led_intervention_in_the_Yemeni_civil_war\">Saudi-led coalition</a> and <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a>'s <a href=\"https://en.wikipedia.org/wiki/Presidential_Leadership_Council\">internationally-recognized government</a> announce that the <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthis</a> have started laying <a href=\"https://en.wikipedia.org/wiki/Naval_mines\">naval mines</a> in the southern <a href=\"https://en.wikipedia.org/wiki/Red_Sea\">Red Sea</a>, and that the coalition's <a href=\"https://en.wikipedia.org/wiki/Royal_Saudi_Navy\">naval forces</a> disarmed 26 mines along international shipping routes, while the <a href=\"https://en.wikipedia.org/wiki/Yemeni_Navy\">Yemeni Navy</a> found four mines washed ashore in the <a href=\"https://en.wikipedia.org/wiki/Midi_district\">Midi district</a>.",
+     "id": "2026-12-31-3055e305f3d6",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_31&action=history",
+      "title": "Portal:Current events/2026 December 31",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+     },
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-yemens-houthis-have-begun-laying-naval-mines-southern-2026-12-31/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Yemeni civil war",
+       "links": [
+        {
+         "label": "Yemeni civil war",
+         "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+      },
+      {
+       "label": "Red Sea crisis, Houthi–Saudi conflict",
+       "links": [
+        {
+         "label": "Red Sea crisis",
+         "url": "https://en.wikipedia.org/wiki/Red_Sea_crisis"
+        },
+        {
+         "label": "Houthi–Saudi conflict",
+         "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Red_Sea_crisis"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-31-3055e305f3d6",
+   "more_articles": [
+    {
+     "extract": "The Red Sea crisis is an ongoing armed conflict and maritime crisis instigated by the Houthis, an armed group in Yemen fighting a civil war against the country's internationally recognized government. The Houthis began launching missiles and armed drones at Israel in response to the Gaza war, and have seized or attacked dozens of merchant and naval vessels travelling through the Red Sea which they claimed are linked to Israel.",
+     "location": "Red Sea, Gulf of Aden (esp. Bab-el-Mandeb), Arabian Sea, Mediterranean Sea, Israel, Saudi Arabia, Egypt, and Yemen",
+     "title": "Red Sea crisis",
+     "url": "https://en.wikipedia.org/wiki/Red_Sea_crisis"
+    },
+    {
+     "extract": "The Houthi–Saudi conflict is an ongoing armed conflict involving the Armed Forces of Saudi Arabia and Houthi forces in Yemen and along the Saudi–Yemeni border, including parts of Asir, Jazan, and Najran in Saudi Arabia and Saada, Al-Jawf, and Hajjah in Yemen. The conflict began following the Saudi-led intervention in Yemen in 2015.",
+     "location": "Yemen and Saudi Arabia",
+     "title": "Houthi–Saudi conflict",
+     "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_conflict"
+    }
+   ],
+   "pub_date": "2026-12-31T23:41:43Z",
+   "title": "Red Sea crisis, Houthi–Saudi conflict: The Saudi-led coalition and Yemen's internationally-recognized government announce that the Houthis have started laying naval mines in the southern Red Sea, and that the coalition's naval forces…"
+  },
+  {
+   "article": {
+    "extract": "From 21 to 24 December 2026, torrential rains caused devastating flooding in Kinshasa, the capital of the Democratic Republic of the Congo. The floods killed 123 people and left 8 others missing.",
+    "location": "Democratic Republic of the Congo",
+    "title": "2026 Kinshasa floods",
+    "url": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-866d75c8c0fe",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "<b><a href=\"https://en.wikipedia.org/wiki/2026_Kinshasa_floods\">Flooding</a></b> in <a href=\"https://en.wikipedia.org/wiki/Kinshasa\">Kinshasa</a>, Democratic Republic of the Congo, leaves 123 people dead.",
+     "id": "topic-866d75c8c0fe",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-866d75c8c0fe",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-31T23:41:43Z",
+   "title": "Flooding in Kinshasa, Democratic Republic of the Congo, leaves 123 people dead."
+  },
+  {
+   "article": {
+    "extract": "A United Nations secretary-general selection is currently being held to choose the next secretary-general of the United Nations. The current secretary-general, António Guterres of Portugal, will complete his second five-year term on 31 December 2026.",
+    "title": "2026–27 United Nations Secretary-General selection",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Nations_Secretary-General_selection"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-c4c6a5c2b3cd",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Catherine_Pollard\">Catherine Pollard</a> of Guyana <b><a href=\"https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Nations_Secretary-General_selection\">is appointed</a></b> as caretaker <a href=\"https://en.wikipedia.org/wiki/Secretary-General_of_the_United_Nations\">secretary-general of the United Nations</a> amid a stalemate in the <a href=\"https://en.wikipedia.org/wiki/United_Nations_Security_Council\">Security Council</a>.",
+     "id": "topic-c4c6a5c2b3cd",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-c4c6a5c2b3cd",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-31T23:41:43Z",
+   "title": "Catherine Pollard of Guyana is appointed as caretaker secretary-general of the United Nations amid a stalemate in the Security Council."
+  },
+  {
+   "article": {
     "extract": "Since April 2023, there has been a civil war in Sudan between the two main factions of the country's military government. The conflict involves the internationally recognized government of Sudan led by the Sudanese Armed Forces (SAF), under General Abdel Fattah al-Burhan; against the rival Government of Peace and Unity led by the Rapid Support Forces (RSF) paramilitary group, commanded by General Hemedti (Muhammad Hamdan Dagalo Musa).",
     "location": "Sudan (with spillovers into Libya, Egypt, Ethiopia, Chad, South Sudan and Central African Republic)",
     "title": "Sudanese civil war (2023–present)",
@@ -69,7 +203,7 @@
    "headlines": [
     {
      "category": "Business and economy",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Bangladesh_Bank\">Bangladesh Bank</a> announces the <a href=\"https://en.wikipedia.org/wiki/Liquidation\">liquidation</a> of <a href=\"https://en.wikipedia.org/wiki/Padma_Bank\">Padma Bank</a> after roughly 89% of its <a href=\"https://en.wikipedia.org/wiki/Non-performing_loan\">loans defaulted</a>, the first closure of a <a href=\"https://en.wikipedia.org/wiki/Commercial_bank\">commercial bank</a> in the history of <a href=\"https://en.wikipedia.org/wiki/Banking_in_Bangladesh\">banking in Bangladesh</a>.",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Bangladesh_Bank\">Bangladesh Bank</a> announces the <a href=\"https://en.wikipedia.org/wiki/Liquidation\">liquidation</a> of <a href=\"https://en.wikipedia.org/wiki/Padma_Bank\">Padma Bank</a> after roughly 89% of its <a href=\"https://en.wikipedia.org/wiki/Non-performing_loan\">loans defaulted</a>, the first closure of a <a href=\"https://en.wikipedia.org/wiki/Commercial_bank\">commercial bank</a> in <a href=\"https://en.wikipedia.org/wiki/Bangladesh\">the country</a>.",
      "id": "2026-12-31-0292870c3684",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_31&action=history",
@@ -108,11 +242,11 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-31T14:41:31Z",
-   "title": "Economy of Bangladesh: Bangladesh Bank announces the liquidation of Padma Bank after roughly 89% of its loans defaulted, the first closure of a commercial bank in the history of banking in Bangladesh."
+   "title": "Economy of Bangladesh: Bangladesh Bank announces the liquidation of Padma Bank after roughly 89% of its loans defaulted, the first closure of a commercial bank in the country."
   },
   {
    "article": {
-    "extract": "On 31 December 2026, a large avalanche struck the Gund Gul Sheikh village in Gurez area of Bandipore district, Jammu and Kashmir, India, killing at least 28 people and burying 63 others.",
+    "extract": "In late December 2026, a large avalanche struck the Gund Gul Sheikh village in Gurez area of Bandipore district, Jammu and Kashmir, India, killing at least 65 people.",
     "location": "Gund Gul Sheikh, Gurez, Bandipore district, Jammu and Kashmir, India",
     "title": "2026 Gurez avalanche",
     "url": "https://en.wikipedia.org/wiki/2026_Gurez_avalanche"
@@ -124,7 +258,7 @@
    "headlines": [
     {
      "category": "Disasters and accidents",
-     "html": "At least 65 people are killed and dozens are reported missing after an <a href=\"https://en.wikipedia.org/wiki/Avalanche\">avalanche</a> struck yesterday in <a href=\"https://en.wikipedia.org/wiki/Gurez\">Gurez</a>, <a href=\"https://en.wikipedia.org/wiki/Jammu_and_Kashmir_(union_territory)\">Jammu and Kashmir</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>.",
+     "html": "At least 65 people are killed and dozens are reported missing after an <a href=\"https://en.wikipedia.org/wiki/Avalanche\">avalanche</a> struck in the past days in <a href=\"https://en.wikipedia.org/wiki/Gurez\">Gurez</a>, <a href=\"https://en.wikipedia.org/wiki/Jammu_and_Kashmir_(union_territory)\">Jammu and Kashmir</a>, <a href=\"https://en.wikipedia.org/wiki/India\">India</a>.",
      "id": "2026-12-31-c0d4e5fcc7bb",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_31&action=history",
@@ -135,6 +269,10 @@
       {
        "name": "Al Jazeera",
        "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
+      },
+      {
+       "name": "DW",
+       "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748"
       }
      ],
      "topics": [
@@ -159,7 +297,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-31T14:41:31Z",
-   "title": "2026 Gurez avalanche: At least 65 people are killed and dozens are reported missing after an avalanche struck yesterday in Gurez, Jammu and Kashmir, India."
+   "title": "2026 Gurez avalanche: At least 65 people are killed and dozens are reported missing after an avalanche struck in the past days in Gurez, Jammu and Kashmir, India."
   },
   {
    "article": null,
@@ -170,7 +308,7 @@
    "headlines": [
     {
      "category": "Disasters and accidents",
-     "html": "Twenty-three people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in <a href=\"https://en.wikipedia.org/wiki/Erzurum\">Erzurum</a>, <a href=\"https://en.wikipedia.org/wiki/Erzurum_Province\">Erzurum Province</a>, <a href=\"https://en.wikipedia.org/wiki/Turkey\">Turkey</a>.",
+     "html": "23 people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in <a href=\"https://en.wikipedia.org/wiki/Erzurum\">Erzurum</a>, <a href=\"https://en.wikipedia.org/wiki/Erzurum_Province\">Erzurum Province</a>, <a href=\"https://en.wikipedia.org/wiki/Turkey\">Turkey</a>.",
      "id": "2026-12-31-431291ccc730",
      "page": {
       "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_31&action=history",
@@ -198,7 +336,7 @@
    },
    "more_articles": [],
    "pub_date": "2026-12-31T14:41:31Z",
-   "title": "Twenty-three people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in Erzurum, Erzurum Province, Turkey."
+   "title": "23 people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in Erzurum, Erzurum Province, Turkey."
   },
   {
    "article": {
@@ -789,6 +927,7 @@
    "kind": "topic",
    "more_articles": [],
    "pub_date": "2026-12-30T23:43:40Z",
+   "retired": true,
    "title": "Flooding in Kinshasa, Democratic Republic of the Congo, leaves 115 people dead."
   },
   {
@@ -858,7 +997,7 @@
   },
   {
    "article": {
-    "extract": "On 28 December 2026, a four-story building collapsed after an explosion at around 3:30 CET in Leverkusen, North Rhine-Westphalia, Germany, killing at least eight people, including the suspect's ex-partner. The suspect, a 56-year-old man, was seriously injured in the collapse.",
+    "extract": "On 28 December 2026, a four-story building collapsed after an explosion in Leverkusen, North Rhine-Westphalia, Germany, killing at least eight people, including the suspect's ex-partner. The suspect, a 56-year-old man, was seriously injured in the collapse.",
     "location": "Leverkusen, North Rhine-Westphalia, Germany",
     "title": "2026 Leverkusen building collapse",
     "url": "https://en.wikipedia.org/wiki/2026_Leverkusen_building_collapse"
@@ -906,6 +1045,107 @@
    "more_articles": [],
    "pub_date": "2026-12-30T14:29:39Z",
    "title": "2026 Leverkusen building collapse: The bodies of the last people reported missing after a four-story building collapsed two days ago in Leverkusen, North Rhine-Westphalia, Germany, are found under debris, bringing the final death toll…"
+  },
+  {
+   "article": {
+    "extract": "Since April 2023, there has been a civil war in Sudan between the two main factions of the country's military government. The conflict involves the internationally recognized government of Sudan led by the Sudanese Armed Forces (SAF), under General Abdel Fattah al-Burhan; against the rival Government of Peace and Unity led by the Rapid Support Forces (RSF) paramilitary group, commanded by General Hemedti (Muhammad Hamdan Dagalo Musa).",
+    "location": "Sudan (with spillovers into Libya, Egypt, Ethiopia, Chad, South Sudan and Central African Republic)",
+    "title": "Sudanese civil war (2023–present)",
+    "url": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-30-59872d1699af",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "A <i><a href=\"https://en.wikipedia.org/wiki/Wall_Street_Journal\">Wall Street Journal</a></i> report confirms that Ukraine sent 300 soldiers to Sudan to support the <a href=\"https://en.wikipedia.org/wiki/Rapid_Support_Forces\">Rapid Support Forces</a> during the <a href=\"https://en.wikipedia.org/wiki/Siege_of_El_Fasher\">siege of El Fasher</a>.",
+     "id": "2026-12-30-59872d1699af",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_30&action=history",
+      "title": "Portal:Current events/2026 December 30",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+     },
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479"
+      },
+      {
+       "name": "Middle East Eye",
+       "url": "https://www.middleeasteye.net/news/ukraine-helped-genocidal-sudanese-paramilitary-group-capture-el-fasher-report-reveals"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Sudanese civil war",
+       "links": [
+        {
+         "label": "Sudanese civil war",
+         "url": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Sudanese_civil_war_(2023%E2%80%93present)"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-30-59872d1699af",
+   "image": {
+    "link": "https://www.middleeasteye.net/news/ukraine-helped-genocidal-sudanese-paramilitary-group-capture-el-fasher-report-reveals",
+    "source": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/sites/default/files/images-story/AFP__20260211__974K39E__v1__HighRes__SudanConflictDisplacedFire.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-30T00:00:00Z",
+   "title": "Sudanese civil war: A Wall Street Journal report confirms that Ukraine sent 300 soldiers to Sudan to support the Rapid Support Forces during the siege of El Fasher."
+  },
+  {
+   "article": {
+    "extract": "From 21 to 24 December 2026, torrential rains caused devastating flooding in Kinshasa, the capital of the Democratic Republic of the Congo. The floods killed 123 people and left 8 others missing.",
+    "location": "Democratic Republic of the Congo",
+    "title": "2026 Kinshasa floods",
+    "url": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods"
+   },
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2026-12-30-0d6a2efe3dbc",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "The death toll from the floods rises to 123, with eight people still missing.",
+     "id": "2026-12-30-0d6a2efe3dbc",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_30&action=history",
+      "title": "Portal:Current events/2026 December 30",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+     },
+     "sources": [
+      {
+       "name": "Radio Okapi in French",
+       "url": "https://www.radiookapi.net/2026/12/31/actualite/societe/inondations-kinshasa-le-bilan-salourdit-123-morts"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Kinshasa floods",
+       "links": [
+        {
+         "label": "2026 Kinshasa floods",
+         "url": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Kinshasa_floods"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-30-0d6a2efe3dbc",
+   "more_articles": [],
+   "pub_date": "2026-12-30T00:00:00Z",
+   "title": "2026 Kinshasa floods: The death toll from the floods rises to 123, with eight people still missing."
   },
   {
    "article": {
@@ -1627,6 +1867,37 @@
   },
   {
    "article": {
+    "extract": "A United Nations secretary-general selection is currently being held to choose the next secretary-general of the United Nations. The current secretary-general, António Guterres of Portugal, will complete his second five-year term on 31 December 2026.",
+    "title": "2026–27 United Nations Secretary-General selection",
+    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Nations_Secretary-General_selection"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-b1526a43316d",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Catherine_Pollard\">Catherine Pollard</a> of Guyana <b><a href=\"https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection\">is appointed</a></b> as caretaker <a href=\"https://en.wikipedia.org/wiki/Secretary-General_of_the_United_Nations\">secretary-general of the United Nations</a> following a stalemate in the <a href=\"https://en.wikipedia.org/wiki/United_Nations_Security_Council\">Security Council</a>.",
+     "id": "topic-b1526a43316d",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-b1526a43316d",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-29T01:58:37Z",
+   "retired": true,
+   "title": "Catherine Pollard of Guyana is appointed as caretaker secretary-general of the United Nations following a stalemate in the Security Council."
+  },
+  {
+   "article": {
     "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one-year fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
     "location": "Havana Harbor, Havana, Cuba",
     "title": "2026 United States attack on Cuba",
@@ -1655,36 +1926,6 @@
    "more_articles": [],
    "pub_date": "2026-12-29T01:58:37Z",
    "title": "The United States launches airstrikes against targets in Havana, Cuba."
-  },
-  {
-   "article": {
-    "extract": "A United Nations secretary-general selection is currently being held to choose the next secretary-general of the United Nations. The current secretary-general, António Guterres of Portugal, will complete his second five-year term on 31 December 2026.",
-    "title": "2026–27 United Nations Secretary-General selection",
-    "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Nations_Secretary-General_selection"
-   },
-   "categories": [
-    "Topics in the news"
-   ],
-   "group": "topic-b1526a43316d",
-   "headlines": [
-    {
-     "category": "Topics in the news",
-     "html": "<a href=\"https://en.wikipedia.org/wiki/Catherine_Pollard\">Catherine Pollard</a> of Guyana <b><a href=\"https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection\">is appointed</a></b> as caretaker <a href=\"https://en.wikipedia.org/wiki/Secretary-General_of_the_United_Nations\">secretary-general of the United Nations</a> following a stalemate in the <a href=\"https://en.wikipedia.org/wiki/United_Nations_Security_Council\">Security Council</a>.",
-     "id": "topic-b1526a43316d",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
-     },
-     "sources": [],
-     "topics": []
-    }
-   ],
-   "id": "topic-b1526a43316d",
-   "kind": "topic",
-   "more_articles": [],
-   "pub_date": "2026-12-29T01:58:37Z",
-   "title": "Catherine Pollard of Guyana is appointed as caretaker secretary-general of the United Nations following a stalemate in the Security Council."
   },
   {
    "article": {
@@ -62539,5 +62780,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2026-12-31T14:41:31Z"
+ "updated": "2026-12-31T23:41:43Z"
 }

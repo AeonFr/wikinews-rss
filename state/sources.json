@@ -7367,6 +7367,15 @@
     "title": "Russia set to return to international ice hockey following CAS ruling"
    }
   },
+  "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748": {
+   "checked": "2026-12-31T23:41:43Z",
+   "preview": {
+    "description": "More than 60 people are feared dead after an avalanche buried a village in Kashmir's Gurez valley. Heavy snowfall has disrupted rescue operations and stranded people across the Himalayan region.",
+    "image": "https://static.dw.com/image/80324238_6.jpg",
+    "site": "dw.com",
+    "title": "India news: More than 60 feared dead after avalanche buries village in Kashmir"
+   }
+  },
   "https://www.dw.com/en/italy-students-and-workers-rally-over-living-costs/a-79807668": {
    "checked": "2026-11-21T14:45:33Z",
    "preview": {
@@ -9213,6 +9222,15 @@
     "title": "Strikes on Sanaa, Taiz intensify, causing dozens of casualties"
    }
   },
+  "https://www.middleeasteye.net/news/ukraine-helped-genocidal-sudanese-paramilitary-group-capture-el-fasher-report-reveals": {
+   "checked": "2026-12-31T23:41:43Z",
+   "preview": {
+    "description": "Kyiv sent 300 military intelligence personnel to support RSF, after Russia switched allegiance to the Sudanese government",
+    "image": "https://www.middleeasteye.net/sites/default/files/images-story/AFP__20260211__974K39E__v1__HighRes__SudanConflictDisplacedFire.jpg",
+    "site": "Middle East Eye",
+    "title": "Sudan: Ukraine helped genocidal paramilitaries capture el-Fasher, report reveals"
+   }
+  },
   "https://www.middleeastmonitor.com/20261119-houthi-attack-damages-tower-in-riyadhs-financial-district-saudi-civil-defense/": {
    "checked": "2026-11-20T15:34:54Z",
    "preview": {
@@ -9835,6 +9853,14 @@
     "site": "Radio Okapi",
     "title": "Kinshasa : 20 morts, dont 8 enfants, après des éboulements de terre à Mont-Ngafula"
    }
+  },
+  "https://www.radiookapi.net/2026/12/31/actualite/societe/inondations-kinshasa-le-bilan-salourdit-123-morts": {
+   "checked": "2026-12-31T23:41:43Z",
+   "error": "HTTP 502",
+   "fails": 1,
+   "fallback_checked": "2026-12-31T23:41:43Z",
+   "fallback_error": "iframely TimeoutError",
+   "fallback_fails": 1
   },
   "https://www.radiotamazuj.org/en/news/article/farmer-herder-clashes-leave-5-dead-6-injured-in-east-darfur": {
    "checked": "2026-11-25T02:34:34Z",
@@ -10777,6 +10803,11 @@
    "checked": "2026-11-28T16:37:09Z",
    "error": "disallowed by robots.txt",
    "fails": 3
+  },
+  "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-yemens-houthis-have-begun-laying-naval-mines-southern-2026-12-31/": {
+   "checked": "2026-12-31T23:41:43Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
   },
   "https://www.reuters.com/world/middle-east/several-syrian-officers-killed-military-exercise-saudi-arabia-syria-says-2026-12-03/": {
    "checked": "2026-12-06T15:46:45Z",
@@ -12920,6 +12951,11 @@
    "checked": "2026-12-31T14:41:31Z",
    "error": "disallowed by robots.txt",
    "fails": 3
+  },
+  "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479": {
+   "checked": "2026-12-31T23:41:43Z",
+   "error": "disallowed by robots.txt",
+   "fails": 1
   },
   "https://www.yahoo.com/news/world/articles/brazil-votes-tight-run-off-070332944.html": {
    "checked": "2026-11-21T14:45:33Z",
