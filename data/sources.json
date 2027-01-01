@@ -1095,6 +1095,10 @@
    "description": "Urgent: Russia, Ukraine carry out prisoner swap-",
    "title": "Urgent: Russia, Ukraine carry out prisoner swap"
   },
+  "https://english.news.cn/20270101/5cdaf8a9052344479228abf8d9b49d16/c.html": {
+   "description": "Clashes in Beirut leave dozens injured as Hezbollah supporters block roads-",
+   "title": "Clashes in Beirut leave dozens injured as Hezbollah supporters block roads"
+  },
   "https://english.news.cn/africa/20261113/75a689cf03b845409fd909fec59f84ba/c.html": {
    "description": "At least 6 killed as building under construction collapses in Nairobi-",
    "title": "At least 6 killed as building under construction collapses in Nairobi"
@@ -1113,6 +1117,12 @@
    "image": "https://s.yimg.com/lo/mysterio/api/55e39b3ad0b2fe169a98068108446152e4a220b6b4f3464dcf90fd0ee0087be5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fdeutsche_welle_articles_es_448%2Fb123cb69eeaf1a20c5adff2001920e6e.jpg",
    "site": "Yahoo Noticias",
    "title": "Ataque explosivo contra edificio de Caracol Radio y Librería Nacional en Colombia"
+  },
+  "https://g1.globo.com/ba/bahia/noticia/2027/01/01/desabamento-morte-feridos-durante-festa-de-reveillon-em-salvador.ghtml": {
+   "description": "A Defesa Civil de Salvador investiga se sobrecarga causou o desabamento no Blue Praia Bar, que resultou em uma morte e dez feridos durante a festa de Réveillon.",
+   "image": "https://s2-g1.glbimg.com/H5Ik4Q1r89O6PstL-BhKoi6wMTY=/1280x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/u/R/dBisHpSk2TX3nrp2Kv6Q/whatsapp-image-2027-01-01-at-00.56.50.jpeg",
+   "site": "G1",
+   "title": "Desabamento em festa de Réveillon mata médica e deixa 12 pessoas feridas em Salvador"
   },
   "https://globalnation.inquirer.net/345789/this-time-shabu-cargo-from-laos-reaches-ph-before-seizure": {
    "description": "A 200-kilogram shipment of crystal meth or ‘’shabu” with an estimated street value of P1.36 billion was intercepted at MICP.",
@@ -1166,6 +1176,12 @@
    "description": "Presidenciais2026: Joana Rosa reconhece derrota eleitoral e reafirma compromisso com a democracia e política",
    "image": "https://painel.inforpress.cv/uploads/Resultados_Joana_Rosa_768cdec3a4.jpg",
    "title": "Inforpress - Política"
+  },
+  "https://iol.co.za/news/crime-and-courts/12-killed-in-limpopo-crash-days-after-16-die-on-same-road/": {
+   "description": "Twelve people have died and several others have been injured in a crash on Limpopo’s R36, days after 16 died on the same road.",
+   "image": "https://iol-prod.appspot.com/image/f5538c9e6fabe8d7068dcb2a677a75e3e7953d08/1000/jpeg",
+   "site": "IOL",
+   "title": "12 killed in Limpopo crash days after 16 die on same road"
   },
   "https://japantoday.com/category/business/saudi-arabia-agrees-to-triple-crude-stored-in-japan-amid-mideast-tensions": {
    "description": "Saudi Arabia has agreed to triple the amount of crude oil stored in Japan to a maximum of 24 million barrels under Japan's joint stockpiling system with oil-producing countries, the Japanese trade ministry said. The two countries have been discussing cooperation on oil stockpiling and energy supply chains under an…",
@@ -2239,6 +2255,12 @@
    "site": "AFP.com",
    "title": "Six soldiers killed in drone attack in Colombia: army"
   },
+  "https://www.afp.com/en/somalia-expresses-grave-concern-over-us-remittances-ban": {
+   "description": "Somalia's government expressed its \"grave concern\" Thursday after US President Donald Trump signed an order banning cash remittances...",
+   "image": "https://www.afp.com/sites/default/files/afp-stories/7c9fc076306151211a170c6515b94b49-0-hi.jpg",
+   "site": "AFP.com",
+   "title": "Somalia expresses 'grave concern' over US remittances ban"
+  },
   "https://www.afp.com/en/south-korea-education-chief-resigns-amid-ai-cheating-scandal": {
    "description": "South Korea's education minister resigned Sunday over an AI-assisted cheating scandal that erupted ahead of the country's key college...",
    "image": "https://www.afp.com/sites/default/files/afp-stories/413ac0913e83f22c8d72f8a93f3e8312-0-hi.jpg",
@@ -2262,6 +2284,12 @@
    "image": "https://www.afp.com/sites/default/files/afp-stories/79a2ee6081d84f81c4445128e0e00f86-0-hi.jpg",
    "site": "AFP.com",
    "title": "Thousands protest Canada PM's controversial major projects bill"
+  },
+  "https://www.afp.com/en/trump-removes-south-africa-rwanda-africa-trade-deal": {
+   "description": "US President Donald Trump made good Wednesday on a pledge to remove South Africa and Rwanda from a major Africa-US trade preference...",
+   "image": "https://www.afp.com/sites/default/files/afp-stories/7dd5eec8c536dbfa64620d7dda56c8f7-0-hi.jpg",
+   "site": "AFP.com",
+   "title": "Trump removes South Africa, Rwanda from Africa trade deal"
   },
   "https://www.afp.com/en/un-backed-court-rejects-argentine-bid-halt-falklands-oil-project": {
    "description": "Argentina vowed on Saturday to continue efforts to halt a British-Israeli oil project off the disputed Falkland Islands, after a UN-backed international court rejected its...",
@@ -2292,6 +2320,12 @@
    "image": "https://www.afp.com/sites/default/files/afp-stories/964e7cc5bb322ac4e9d69b65293e6f25-0-hi.jpg",
    "site": "AFP.com",
    "title": "US says China trade truce extended until July 10"
+  },
+  "https://www.afp.com/en/us-says-tariffs-canadian-vehicles-and-auto-parts-rise-35": {
+   "description": "US President Donald Trump on Thursday ordered that tariffs on vehicles and auto parts imported from Canada be raised from 25 percent to 35 percent, marking a new escalation in...",
+   "image": "https://www.afp.com/sites/default/files/afp-stories/0fb7d5305d1142305a65fec64015cf97-0-hi.jpg",
+   "site": "AFP.com",
+   "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35%"
   },
   "https://www.afp.com/en/us-sets-four-more-world-short-course-records-dazzling-night-beijing": {
    "description": "The United States set four world records to dominate the last night of the short-course world swimming championships in Beijing on Sunday, with Australia's Lani Pallister and French...",
@@ -4765,6 +4799,12 @@
    "site": "France 24",
    "title": "Kyrgyzstan moves to tighten laws as surrogacy scandal grips country"
   },
+  "https://www.france24.com/en/live-news/20261231-cuba-releases-dissident-detained-after-us-airstrike": {
+   "description": "Cuban authorities released a prominent dissident who was detained this week shortly after a US airstrike on Havana's port, his opposition group said Thursday, as citizens prepared nervously for New Year's…",
+   "image": "https://s.france24.com/media/display/363898fe-052e-11f2-a2eb-59ec80bf33d0/w:1280/p:16x9/fe85a5ade223bb0bd31c9404c0be9c825f2355f1.jpg",
+   "site": "France 24",
+   "title": "Cuba releases dissident detained after US airstrike"
+  },
   "https://www.france24.com/en/middle-east/20261026-iran-talks-mecca-pact-nations-war": {
    "description": "Senior officials from Saudi Arabia, Turkey and Pakistan held talks in Iran on Monday aimed at preventing renewed fighting in the Middle East, with Tehran describing discussions as “very good”. The diplomatic…",
    "image": "https://s.france24.com/media/display/484996fa-cd8f-11f1-8da3-4da0d2c6855d/w:1280/p:16x9/2f310afab0f2ee355e67e96c836f9f342820c590.jpg",
@@ -4854,6 +4894,12 @@
    "image": "https://static.independent.co.uk/2026/11/04/10/2026-11-04T061255Z_1827002731_RC2TGOA4X8AF_RTRMADP_3_BANGLADESH-GARMENTS.JPG?trim=1,0,1,0&width=1200&height=800&crop=1200:800",
    "site": "The Independent",
    "title": "Garment worker, 21, filming Bangladesh’s labour protests dies after assault"
+  },
+  "https://www.independent.co.uk/news/uk/home-news/slough-thames-valley-cctv-press-association-dave-clark-b3110948.html": {
+   "description": "The incident occurred in Slough just after midnight on New Year’s Day.",
+   "image": "https://static.independent.co.uk/2027/01/01/12/57cbd3305ea8dbf5affe80d2617851bbY29udGVudHNlYXJjaGFwaSwxNzk4ODkzMDE2-2.86975653.jpg?width=1200&height=800&crop=1200:800",
+   "site": "The Independent",
+   "title": "Pair arrested on suspicion of murder after man dies in triple stabbing"
   },
   "https://www.independent.co.uk/news/world/africa/zambia-border-botswana-migrants-deaths-b3103203.html": {
    "description": "Authorities believe the people drowned during an attempt to illegally cross the border",
@@ -5703,6 +5749,12 @@
    "site": "RNZ",
    "title": "Indian police arrest two more over fatal coal mine blast"
   },
+  "https://www.rnz.co.nz/news/world/3397366/law-creating-smoke-free-generation-enters-force-in-uk": {
+   "description": "A new law enters into force Friday (local time) across the UK aiming to create a new generation of young adults who will never be legally allowed to buy cigarettes.",
+   "image": "https://media.rnztools.nz/rnz/image/upload/s--M0U68RRu--/t_tohu-badge-facebook/f_auto/q_auto/4JK0GHC_lilartsy_whrscqDO0O4_unsplash_jpg",
+   "site": "RNZ",
+   "title": "Law creating 'smoke-free generation' enters force in UK"
+  },
   "https://www.rte.ie/news/2026/1110/1598675-walliams-named-in-failed-injunction/": {
    "description": "Multiple women have accused British comedian and author David Walliams of sexual misconduct, including when they were teenagers.",
    "image": "https://www.rte.ie/images/0023a70b-1600.jpg",
@@ -5839,6 +5891,12 @@
    "image": "https://cassette.sphdigital.com.sg/image/straitstimes/9f5004a494b37570053ea0925f7a0889e030d7e24e6272530cd91f4b5b88a1c0?t=og",
    "site": "The Straits Times",
    "title": "Thailand sets noise, water use limits for data centres"
+  },
+  "https://www.straitstimes.com/asia/smooth-start-to-malaysia-digital-arrival-card-rollout-for-singaporeans-but-enforcement-unclear": {
+   "description": "Malaysia Digital Arrival Card roll-out for Singaporeans begins smoothly, but enforcement at Johor Bahru checkpoints remains unclear. Read more at straitstimes.com.",
+   "image": "https://cassette.sphdigital.com.sg/image/straitstimes/b4e9f871029cff447fef1e6f78442e301f17f1295bdfb0a32daf75f38cfa7f5e?t=og",
+   "site": "The Straits Times",
+   "title": "MDAC roll-out for S'poreans: Smooth start but enforcement unclear"
   },
   "https://www.straitstimes.com/singapore/driver-of-bus-involved-in-multiple-accidents-secured-by-police-on-bke-no-evidence-of-terror-act": {
    "description": "Police stop bus on BKE after multiple accidents; driver injured and roads closed, with police advising motorists to avoid the area. Read more at straitstimes.com.",
@@ -6055,6 +6113,12 @@
    "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/18/screenshot_2026-11-18_105553_0.png",
    "site": "The Business Standard",
    "title": "Police, garment workers clash in Kafrul over alleged harassment of female workers"
+  },
+  "https://www.tbsnews.net/bangladesh/police-service-association-condemns-kakrail-attack-claims-41-personnel-were-injured": {
+   "description": "According to the statement, police officers, including senior officials, were performing their duties with patience, restraint and professionalism amid a tense situation to protect lives and property and prevent major acts of sabotage.",
+   "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/10/27/bpsa.jpg",
+   "site": "The Business Standard",
+   "title": "Police Service Association condemns Kakrail attack, claims 41 personnel were injured"
   },
   "https://www.tbsnews.net/bangladesh/three-women-injured-two-mohila-dal-factions-clash-victory-day-event-barishal-1635371": {
    "description": "supporters of the two leaders got involved in a clash at the parade venue, leaving three women leaders injured.",
@@ -6517,6 +6581,12 @@
    "image": "https://i.guim.co.uk/img/media/b55fec81ae2bf88c8955a2ff3b28498fec9a4d3c/1_19_2343_1875/master/2343.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=41b2989ad9aa839453ab7c988ae7d4d4",
    "site": "the Guardian",
    "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah"
+  },
+  "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill": {
+   "description": "Lawmakers and automotive firms had sounded ​alarm over national security and job concerns",
+   "image": "https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=874f968e12832ddccd2ae5f274da3932",
+   "site": "the Guardian",
+   "title": "Trump signs bill banning Chinese car sales in US until at least 2042"
   },
   "https://www.theguardian.com/world/2026/nov/10/us-officials-russia-ukraine-war-abu-dhabi-talks": {
    "description": "First substantive peace talks since February include US proposal for ‘long-term security architecture’ between Moscow and Europe",
