@@ -7,6 +7,643 @@
  "stories": [
   {
    "article": {
+    "extract": "Since 28 February 2026, the United States and Israel have been at war with Iran and its regional allies. The war was preceded by the Twelve-Day War in June 2025 and sporadic fighting during the Middle Eastern crisis sparked by the Gaza war, which began in 2023.",
+    "location": "West Asia",
+    "map": {
+     "height": 295,
+     "url": "https://maps.wikimedia.org/img/osm-intl,3,30,47,295x295.png?lang=en&domain=en.wikipedia.org&title=2026_Iran_war&groups=_44adc35176c326053c7025a4520ec1d824a75f51&parser=legacy",
+     "url2x": "https://maps.wikimedia.org/img/osm-intl,3,30,47,295x295@2x.png?lang=en&domain=en.wikipedia.org&title=2026_Iran_war&groups=_44adc35176c326053c7025a4520ec1d824a75f51&parser=legacy",
+     "width": 295
+    },
+    "title": "2026 Iran war",
+    "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2027-01-01-201b1453caeb",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Israeli sources confirm that the country's air force struck Mashhad in an attempt to assassinate Iranian <a href=\"https://en.wikipedia.org/wiki/Supreme_Leader_of_Iran\">Supreme Leader</a> <a href=\"https://en.wikipedia.org/wiki/Mojtaba_Khamenei\">Mojtaba Khamenei</a>.",
+     "id": "2027-01-01-9cd1922b34ab",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2027_January_1&action=history",
+      "title": "Portal:Current events/2027 January 1",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+     },
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/israel-tried-assassinate-iran-supreme-leader-mojtaba-khamenei-axios-reports-2027-01-01/"
+      },
+      {
+       "name": "The Times of Israel",
+       "url": "https://www.timesofisrael.com/liveblog_entry/israel-tried-to-assassinate-irans-supreme-leader-mojtaba-khamenei/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Iran War",
+       "links": [
+        {
+         "label": "2026 Iran War",
+         "url": "https://en.wikipedia.org/wiki/2026_Iran_War"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Iran_War"
+      }
+     ]
+    },
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/United_States\">United States</a> <a href=\"https://en.wikipedia.org/wiki/United_States_Armed_Forces\">military</a> and <a href=\"https://en.wikipedia.org/wiki/Israel\">Israeli</a> <a href=\"https://en.wikipedia.org/wiki/Israeli_Air_Force\">Air Force</a> launch renewed attacks upon multiple targets in <a href=\"https://en.wikipedia.org/wiki/Tehran\">Tehran</a>. Explosions are also reported in other <a href=\"https://en.wikipedia.org/wiki/Iran\">Iranian</a> cities, including <a href=\"https://en.wikipedia.org/wiki/Isfahan\">Isfahan</a>, <a href=\"https://en.wikipedia.org/wiki/Mashhad\">Mashhad</a>, and <a href=\"https://en.wikipedia.org/wiki/Qazvin\">Qazvin</a>.",
+     "id": "2027-01-01-201b1453caeb",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2027_January_1&action=history",
+      "title": "Portal:Current events/2027 January 1",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+      },
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/iran-us-strikes-explosions-3bc20ac4ffa4604c708d16c3c0dfce1a"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Iran War",
+       "links": [
+        {
+         "label": "2026 Iran War",
+         "url": "https://en.wikipedia.org/wiki/2026_Iran_War"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Iran_War"
+      }
+     ]
+    }
+   ],
+   "id": "2027-01-01-201b1453caeb",
+   "image": {
+    "link": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
+    "source": "Axios",
+    "url": "https://images.axios.com/oGJU9YTSnAxJccPlrthZnjIpFe4=/2027/01/01/1798844619697.jpeg"
+   },
+   "more_articles": [],
+   "pub_date": "2027-01-01T23:49:36Z",
+   "title": "2026 Iran War: Israeli sources confirm that the country's air force struck Mashhad in an attempt to assassinate Iranian Supreme Leader Mojtaba Khamenei. / The United States military and Israeli Air Force launch renewed attacks upon multiple targets in Tehran."
+  },
+  {
+   "article": {
+    "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
+    "location": "Yemen and Saudi Arabia",
+    "title": "Yemeni civil war (2014–present)",
+    "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2027-01-01-04e15fbcd472",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Yemeni_Air_Force\">Yemeni Air Force</a> launches five <a href=\"https://en.wikipedia.org/wiki/Airstrike\">airstrikes</a> on <a href=\"https://en.wikipedia.org/wiki/Houthis\">Houthis</a> in <a href=\"https://en.wikipedia.org/wiki/Taiz_Governorate\">Taiz Governorate</a>, <a href=\"https://en.wikipedia.org/wiki/Yemen\">Yemen</a>.",
+     "id": "2027-01-01-04e15fbcd472",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2027_January_1&action=history",
+      "title": "Portal:Current events/2027 January 1",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera English",
+       "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5296343"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Yemeni civil war",
+       "links": [
+        {
+         "label": "Yemeni civil war",
+         "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+      },
+      {
+       "label": "2026–2027 Yemen offensives",
+       "links": [
+        {
+         "label": "2026–2027 Yemen offensives",
+         "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_Yemen_offensives"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_Yemen_offensives"
+      }
+     ]
+    }
+   ],
+   "id": "2027-01-01-04e15fbcd472",
+   "image": {
+    "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5296343",
+    "source": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b17e8cd6ff7-1796729037_6446f7-1796734327.jpg?resize=1200%2C630&quality=80"
+   },
+   "more_articles": [
+    {
+     "extract": "On 3 September 2026, the Iran-backed Houthis (officially known as Ansar Allah) launched an offensive against the Saudi-backed Presidential Leadership Council (PLC), the internationally recognized government of Yemen, amid the ongoing Yemeni civil war. Clashes began in Taiz Governorate, prompting a PLC counter-offensive against the Houthis in the Al-Jawf and Al-Bayda governorates.",
+     "location": "Al-Bayda, Al-Hudaydah, Al-Jawf, Dhale, Marib, Taiz, and Lahej Governorates, Yemen",
+     "title": "2026–2027 Yemen offensives",
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_Yemen_offensives"
+    }
+   ],
+   "pub_date": "2027-01-01T23:49:36Z",
+   "title": "2026–2027 Yemen offensives: The Yemeni Air Force launches five airstrikes on Houthis in Taiz Governorate, Yemen."
+  },
+  {
+   "article": {
+    "extract": "The Gaza war is an armed conflict in the Gaza Strip and Israel, fought as part of the unresolved Israeli–Palestinian and Gaza–Israel conflicts. The war began on 7 October 2023, when Palestinian militant group Hamas led an attack on Israel, in which 1,195 Israelis and foreign nationals were killed and 251 were taken hostage.",
+    "location": "Gaza Strip and Israel",
+    "title": "Gaza war",
+    "url": "https://en.wikipedia.org/wiki/Gaza_war"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2027-01-01-a7d8aa378d77",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Israel_Defense_Forces\">Israel Defense Forces</a> says that they have killed five <a href=\"https://en.wikipedia.org/wiki/Hamas\">Hamas</a> and <a href=\"https://en.wikipedia.org/wiki/Palestinian_Islamic_Jihad\">Palestinian Islamic Jihad</a> militants in its recent attacks, including a Hamas sniper who took part in the <a href=\"https://en.wikipedia.org/wiki/October_7_attacks\">October 7 attacks</a>.",
+     "id": "2027-01-01-f2693f7182ac",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2027_January_1&action=history",
+      "title": "Portal:Current events/2027 January 1",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+     },
+     "sources": [
+      {
+       "name": "The Jerusalem Post",
+       "url": "https://www.jpost.com/israel-news/defense-news/article-920058"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Gaza war",
+       "links": [
+        {
+         "label": "Gaza war",
+         "url": "https://en.wikipedia.org/wiki/Gaza_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Gaza_war"
+      },
+      {
+       "label": "Israeli bombing of the Gaza Strip",
+       "links": [
+        {
+         "label": "Israeli bombing of the Gaza Strip",
+         "url": "https://en.wikipedia.org/wiki/Israeli_bombing_of_the_Gaza_Strip"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Israeli_bombing_of_the_Gaza_Strip"
+      }
+     ]
+    },
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Israel launches airstrikes and artillery attacks across the <a href=\"https://en.wikipedia.org/wiki/Gaza_Strip\">Gaza Strip</a> in <a href=\"https://en.wikipedia.org/wiki/Palestine\">Palestine</a>, killing at least 20 <a href=\"https://en.wikipedia.org/wiki/Palestinians\">Palestinians</a>, including two children and a <a href=\"https://en.wikipedia.org/wiki/Killing_of_health_workers_in_the_Gaza_war\">paramedic</a>.",
+     "id": "2027-01-01-a7d8aa378d77",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2027_January_1&action=history",
+      "title": "Portal:Current events/2027 January 1",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera English",
+       "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5297143"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.com/news/articles/cmzxx0gyj8k0o"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Gaza war",
+       "links": [
+        {
+         "label": "Gaza war",
+         "url": "https://en.wikipedia.org/wiki/Gaza_war"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Gaza_war"
+      },
+      {
+       "label": "Israeli bombing of the Gaza Strip",
+       "links": [
+        {
+         "label": "Israeli bombing of the Gaza Strip",
+         "url": "https://en.wikipedia.org/wiki/Israeli_bombing_of_the_Gaza_Strip"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Israeli_bombing_of_the_Gaza_Strip"
+      }
+     ]
+    }
+   ],
+   "id": "2027-01-01-a7d8aa378d77",
+   "image": {
+    "link": "https://www.jpost.com/israel-news/defense-news/article-920058",
+    "source": "The Jerusalem Post",
+    "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/753297"
+   },
+   "more_articles": [
+    {
+     "extract": "The Israeli Air Force has conducted numerous concerted aerial bombardment campaigns on the Gaza Strip during the Gaza war. Since the de jure enactment of a ceasefire deal in October 2025, strikes – although less frequently – have continued, in violation of the deal.",
+     "location": "31°27′00″N 34°24′00″E﻿ / ﻿31.45000°N 34.40000°E; Gaza Strip, Palestine",
+     "title": "Israeli bombing of the Gaza Strip",
+     "url": "https://en.wikipedia.org/wiki/Israeli_bombing_of_the_Gaza_Strip"
+    }
+   ],
+   "pub_date": "2027-01-01T23:49:36Z",
+   "title": "Israeli bombing of the Gaza Strip: The Israel Defense Forces says that they have killed five Hamas and Palestinian Islamic Jihad militants in its recent attacks, including a Hamas sniper who took part in the October 7 attacks. / Israel launches airstrikes and artillery attacks across the Gaza Strip in Palestine, killing at least 20 Palestinians, including two children and a paramedic."
+  },
+  {
+   "article": {
+    "extract": "The Colombian conflict (Spanish: Conflicto armado interno de Colombia, lit. 'Colombian internal armed conflict') began on May 27, 1964, and is a low-intensity asymmetric war between the government of Colombia, paramilitary groups, crime syndicates, and far-left guerrilla groups engaged in armed factional hostilities to increase their influence in Colombian territory. Some of the most important international contributors to the Colombian conflict include multinational corporations, the United States, Cuba, and the drug trafficking industry.",
+    "location": "Colombia and Venezuela with spillovers into Peru, Brazil, Panama, Ecuador and Paraguay",
+    "title": "Colombian conflict",
+    "url": "https://en.wikipedia.org/wiki/Colombian_conflict"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2027-01-01-7c8e8b100c92",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "The Colombian military bombs what <a href=\"https://en.wikipedia.org/wiki/President_of_Colombia\">President</a> <a href=\"https://en.wikipedia.org/wiki/Abelardo_de_la_Espriella\">Abelardo de la Espriella</a> calls \"high-value strategic narco-terrorist targets\" in the country, killing or wounding at least 29 people.",
+     "id": "2027-01-01-1d41d5d439ca",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2027_January_1&action=history",
+      "title": "Portal:Current events/2027 January 1",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+     },
+     "sources": [
+      {
+       "name": "CNN",
+       "url": "https://www.cnn.com/2027/01/01/americas/colombia-strike-armed-group-latam-intl?utm_source=cnn_Breaking_News&utm_medium=email"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Colombian conflict",
+       "links": [
+        {
+         "label": "Colombian conflict",
+         "url": "https://en.wikipedia.org/wiki/Colombian_conflict"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Colombian_conflict"
+      }
+     ]
+    },
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "Colombian authorities blame the <a href=\"https://en.wikipedia.org/wiki/National_Liberation_Army_(Colombia)\">National Liberation Army</a> for the explosion, saying the truck was laden with explosives.",
+     "id": "2027-01-01-091eb5ea1eda",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2027_January_1&action=history",
+      "title": "Portal:Current events/2027 January 1",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+     },
+     "sources": [
+      {
+       "name": "Jamaica Observer",
+       "url": "https://www.jamaicaobserver.com/2027/01/01/two-civilians-killed-truck-bombing-colombia/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Colombian conflict",
+       "links": [
+        {
+         "label": "Colombian conflict",
+         "url": "https://en.wikipedia.org/wiki/Colombian_conflict"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Colombian_conflict"
+      }
+     ]
+    },
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "A truck explodes outside a military base in <a href=\"https://en.wikipedia.org/wiki/Pamplona,_Norte_de_Santander\">Pamplona</a>, <a href=\"https://en.wikipedia.org/wiki/Colombia\">Colombia</a>, killing two people and wounding 10 more.",
+     "id": "2027-01-01-7c8e8b100c92",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2027_January_1&action=history",
+      "title": "Portal:Current events/2027 January 1",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+     },
+     "sources": [
+      {
+       "name": "The Punch",
+       "url": "https://punchng.com/bomb-attack-kills-two-injures-six-in-colombia/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Colombian conflict",
+       "links": [
+        {
+         "label": "Colombian conflict",
+         "url": "https://en.wikipedia.org/wiki/Colombian_conflict"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Colombian_conflict"
+      }
+     ]
+    }
+   ],
+   "id": "2027-01-01-7c8e8b100c92",
+   "image": {
+    "link": "https://www.cnn.com/2027/01/01/americas/colombia-strike-armed-group-latam-intl?utm_source=cnn_Breaking_News&utm_medium=email",
+    "source": "CNN",
+    "url": "https://media.cnn.com/api/v1/images/stellar/prod/2026-12-04t192853z-712101981-rc241paekmd0-rtrmadp-3-colombia-military.jpg?c=16x9&q=w_800,c_fill"
+   },
+   "more_articles": [],
+   "pub_date": "2027-01-01T23:49:36Z",
+   "title": "Colombian conflict: The Colombian military bombs what President Abelardo de la Espriella calls \"high-value strategic narco-terrorist targets\" in the country, killing or wounding at least 29 people. / Colombian authorities blame the National Liberation Army for the explosion, saying the truck was laden with explosives. / A truck explodes outside a military base in Pamplona, Colombia, killing two people and wounding 10 more."
+  },
+  {
+   "article": {
+    "extract": "When a work's copyright expires, it enters the public domain. The following is a list of creators whose works entered the public domain in 2027.",
+    "title": "2027 in public domain",
+    "url": "https://en.wikipedia.org/wiki/2027_in_public_domain"
+   },
+   "categories": [
+    "Arts and culture"
+   ],
+   "group": "2027-01-01-b75b95a76a55",
+   "headlines": [
+    {
+     "category": "Arts and culture",
+     "html": "<a href=\"https://en.wikipedia.org/wiki/Public_Domain_Day\">Public Domain Day</a> occurs in international <a href=\"https://en.wikipedia.org/wiki/Copyright\">copyright</a> law. Works newly entering the <a href=\"https://en.wikipedia.org/wiki/Public_domain\">public domain</a> include the 1931 <a href=\"https://en.wikipedia.org/wiki/Cinema_of_the_United_States\">American films</a> <i><a href=\"https://en.wikipedia.org/wiki/Frankenstein_(1931_film)\">Frankenstein</a></i> and <i><a href=\"https://en.wikipedia.org/wiki/Dracula_(1931_English-language_film)\">Dracula</a></i>, the first named appearance of the <a href=\"https://en.wikipedia.org/wiki/The_Walt_Disney_Company\">Disney</a> character <a href=\"https://en.wikipedia.org/wiki/Pluto_(Disney)\">Pluto</a>, and the first appearance of the <a href=\"https://en.wikipedia.org/wiki/French_literature\">French children's book</a> character <a href=\"https://en.wikipedia.org/wiki/Babar_the_Elephant\">Babar the Elephant</a>.",
+     "id": "2027-01-01-b75b95a76a55",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2027_January_1&action=history",
+      "title": "Portal:Current events/2027 January 1",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+     },
+     "sources": [
+      {
+       "name": "Smithsonian",
+       "url": "https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/"
+      },
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2027 in public domain",
+       "links": [
+        {
+         "label": "2027 in public domain",
+         "url": "https://en.wikipedia.org/wiki/2027_in_public_domain"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2027_in_public_domain"
+      }
+     ]
+    }
+   ],
+   "id": "2027-01-01-b75b95a76a55",
+   "image": {
+    "link": "https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/",
+    "source": "Smithsonian",
+    "url": "https://th-thumbnailer.cdn-si-edu.com/poKrk_RgrkJ7c54tb-enirUv5fE=/fit-in/1600x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/6f/f4/6ff4102e-59f1-4150-a211-208f5cb0dece/smithmag-publicdomain-2026.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2027-01-01T23:49:36Z",
+   "title": "2027 in public domain: Public Domain Day occurs in international copyright law."
+  },
+  {
+   "article": {
+    "extract": "Chinese real estate developer Evergrande Group entered into crisis in August 2020 with the introduction of the three red lines policy by Xi Jinping, the general secretary of the Chinese Communist Party, which restricted financial institutions from providing new financing to real estate companies with high debt and high turnover. Evergrande was unable to obtain sufficient funds from financial institutions to repay its debts due to the simultaneous violation of the three red lines.",
+    "title": "Collapse of Evergrande Group",
+    "url": "https://en.wikipedia.org/wiki/Collapse_of_Evergrande_Group"
+   },
+   "categories": [
+    "Business and economy"
+   ],
+   "group": "2027-01-01-53b5538ded5a",
+   "headlines": [
+    {
+     "category": "Business and economy",
+     "html": "An <a href=\"https://en.wikipedia.org/wiki/Intermediate_people%27s_court\">intermediate people's court</a> in <a href=\"https://en.wikipedia.org/wiki/Guangzhou\">Guangzhou</a>, <a href=\"https://en.wikipedia.org/wiki/China\">China</a>, declares Hengda Real Estate Group, <a href=\"https://en.wikipedia.org/wiki/Evergrande_Group\">Evergrande Group</a>'s principal <a href=\"https://en.wikipedia.org/wiki/Property_development\">property development</a> subsidiary, <a href=\"https://en.wikipedia.org/wiki/Bankruptcy_in_China\">bankrupt</a> after determining that the company cannot repay its debts and lacks sufficient assets to cover its <a href=\"https://en.wikipedia.org/wiki/Liabilities\">liabilities</a>.",
+     "id": "2027-01-01-53b5538ded5a",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2027_January_1&action=history",
+      "title": "Portal:Current events/2027 January 1",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+     },
+     "sources": [
+      {
+       "name": "Agence France-Presse",
+       "url": "https://www.afp.com/en/china-court-declares-main-evergrande-property-unit-bankrupt"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Collapse of Evergrande Group",
+       "links": [
+        {
+         "label": "Collapse of Evergrande Group",
+         "url": "https://en.wikipedia.org/wiki/Collapse_of_Evergrande_Group"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Collapse_of_Evergrande_Group"
+      }
+     ]
+    }
+   ],
+   "id": "2027-01-01-53b5538ded5a",
+   "image": {
+    "link": "https://www.afp.com/en/china-court-declares-main-evergrande-property-unit-bankrupt",
+    "source": "Agence France-Presse",
+    "url": "https://www.afp.com/sites/default/files/afp-stories/159ec2ae1b5145ff3484004f56a7235a-0-hi.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2027-01-01T23:49:36Z",
+   "title": "Collapse of Evergrande Group: An intermediate people's court in Guangzhou, China, declares Hengda Real Estate Group, Evergrande Group's principal property development subsidiary, bankrupt after determining that the company cannot…"
+  },
+  {
+   "article": {
+    "extract": "The 2027 Rose Bowl is a college football bowl game that is scheduled to be played on January 2, 2027, at the Rose Bowl stadium in Pasadena, California, operated by the Pasadena Tournament of Roses Association. The 113th annual Rose Bowl will be one of the 2026–27 College Football Playoff quarterfinal games, with the winner advancing to the semifinals.",
+    "location": "Pasadena, California",
+    "title": "2027 Rose Bowl",
+    "url": "https://en.wikipedia.org/wiki/2027_Rose_Bowl"
+   },
+   "categories": [
+    "Sports"
+   ],
+   "group": "2027-01-01-807b1049c1c8",
+   "headlines": [
+    {
+     "category": "Sports",
+     "html": "In <a href=\"https://en.wikipedia.org/wiki/American_football\">American</a> <a href=\"https://en.wikipedia.org/wiki/College_football\">college football</a>, organizers for the <a href=\"https://en.wikipedia.org/wiki/Rose_Bowl_Game\">Rose Bowl Game</a> postpone the matchup, traditionally played on <a href=\"https://en.wikipedia.org/wiki/New_Year%27s_Day\">New Year's Day</a>, to January 2, due to severe weather. It is the first time the game has been postponed in its 125-year history.",
+     "id": "2027-01-01-807b1049c1c8",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2027_January_1&action=history",
+      "title": "Portal:Current events/2027 January 1",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+     },
+     "sources": [
+      {
+       "name": "CNN",
+       "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino?t=1798830587859&post-id=cmydclxad00013b6ttz7qs8hi&utm_source=cnn_Breaking_News&utm_medium=email"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2027 Rose Bowl",
+       "links": [
+        {
+         "label": "2027 Rose Bowl",
+         "url": "https://en.wikipedia.org/wiki/2027_Rose_Bowl"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2027_Rose_Bowl"
+      }
+     ]
+    }
+   ],
+   "id": "2027-01-01-807b1049c1c8",
+   "image": {
+    "link": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino?t=1798830587859&post-id=cmydclxad00013b6ttz7qs8hi&utm_source=cnn_Breaking_News&utm_medium=email",
+    "source": "CNN",
+    "url": "https://media.cnn.com/api/v1/images/stellar/prod/c-gettyimages-2311784922.jpg?c=16x9&q=w_800,c_fill"
+   },
+   "more_articles": [],
+   "pub_date": "2027-01-01T23:49:36Z",
+   "title": "2027 Rose Bowl: In American college football, organizers for the Rose Bowl Game postpone the matchup, traditionally played on New Year's Day, to January 2, due to severe weather."
+  },
+  {
+   "article": null,
+   "categories": [
+    "Disasters and accidents"
+   ],
+   "group": "2027-01-01-417e6f9b2507",
+   "headlines": [
+    {
+     "category": "Disasters and accidents",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/FAA\">FAA</a> issues a ground stop at Fort Lauderdale-Hollywood International Airport after a <a href=\"https://en.wikipedia.org/wiki/Jetblue\">Jetblue</a> flight lands with nose gear up and slid partially off the runway.",
+     "id": "2027-01-01-417e6f9b2507",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2027_January_1&action=history",
+      "title": "Portal:Current events/2027 January 1",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+     },
+     "sources": [
+      {
+       "name": "New York Times",
+       "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html"
+      }
+     ],
+     "topics": []
+    }
+   ],
+   "id": "2027-01-01-417e6f9b2507",
+   "image": {
+    "link": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+    "source": "New York Times",
+    "url": "https://static01.nyt.com/images/2027/01/01/multimedia/01xp-jet-blue/01xp-jet-blue-videoSixteenByNineJumbo1600.jpg"
+   },
+   "more_articles": [],
+   "pub_date": "2027-01-01T23:49:36Z",
+   "title": "The FAA issues a ground stop at Fort Lauderdale-Hollywood International Airport after a Jetblue flight lands with nose gear up and slid partially off the runway."
+  },
+  {
+   "article": {
+    "extract": "The Tobacco and Vapes Act 2026 (c. 18) is an act of the Parliament of the United Kingdom to promote public health by reducing tobacco use in the United Kingdom.",
+    "title": "Tobacco and Vapes Act 2026",
+    "url": "https://en.wikipedia.org/wiki/Tobacco_and_Vapes_Act_2026"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-03aca731895e",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "In the United Kingdom, <b><a href=\"https://en.wikipedia.org/wiki/Tobacco_and_Vapes_Act_2026\">a law comes into force</a></b> prohibiting anyone born after 2008 from ever legally buying tobacco.",
+     "id": "topic-03aca731895e",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-03aca731895e",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2027-01-01T23:49:36Z",
+   "title": "In the United Kingdom, a law comes into force prohibiting anyone born after 2008 from ever legally buying tobacco."
+  },
+  {
+   "article": {
+    "extract": "On the morning of 27 December 2026, a large avalanche struck the Gund Gul Sheikh village in Gurez area of Bandipore district in Indian-administered Jammu and Kashmir, killing at least 72 people.",
+    "location": "Gund Gul Sheikh, Gurez, Bandipore district, Jammu and Kashmir, India",
+    "title": "2026 Gurez avalanche",
+    "url": "https://en.wikipedia.org/wiki/2026_Gurez_avalanche"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-99a702f2d2ab",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "<b><a href=\"https://en.wikipedia.org/wiki/2026_Gurez_avalanche\">An avalanche</a></b> buries several villages in <a href=\"https://en.wikipedia.org/wiki/Gurez\">Gurez</a>, Indian-administered Kashmir, killing at least 72 people.",
+     "id": "topic-99a702f2d2ab",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-99a702f2d2ab",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2027-01-01T23:49:36Z",
+   "title": "An avalanche buries several villages in Gurez, Indian-administered Kashmir, killing at least 72 people."
+  },
+  {
+   "article": {
     "extract": "Smoking in the United Kingdom involves the consumption of combustible cigarettes and other forms of tobacco in the United Kingdom, as well as the history of the tobacco industry, together with government regulation and medical issues. Smoking is legally permitted, with certain conditions set from laws enacted separately in England, Wales, Scotland and Northern Ireland.",
     "title": "Smoking in the United Kingdom",
     "url": "https://en.wikipedia.org/wiki/Smoking_in_the_United_Kingdom"
@@ -27,8 +664,8 @@
      },
      "sources": [
       {
-       "name": "AFP via Radio New Zealand",
-       "url": "https://www.rnz.co.nz/news/world/3397366/law-creating-smoke-free-generation-enters-force-in-uk"
+       "name": "Agence France-Presse",
+       "url": "https://www.afp.com/en/law-creating-smoke-free-generation-enters-force-uk"
       }
      ],
      "topics": [
@@ -47,9 +684,9 @@
    ],
    "id": "2027-01-01-ee9bc2aad4ad",
    "image": {
-    "link": "https://www.rnz.co.nz/news/world/3397366/law-creating-smoke-free-generation-enters-force-in-uk",
-    "source": "AFP via Radio New Zealand",
-    "url": "https://media.rnztools.nz/rnz/image/upload/s--M0U68RRu--/t_tohu-badge-facebook/f_auto/q_auto/4JK0GHC_lilartsy_whrscqDO0O4_unsplash_jpg"
+    "link": "https://www.afp.com/en/law-creating-smoke-free-generation-enters-force-uk",
+    "source": "Agence France-Presse",
+    "url": "https://www.afp.com/sites/default/files/afp-stories/23de0b32004aec7024e866ea02af2f34-0-hi.jpg"
    },
    "more_articles": [],
    "pub_date": "2027-01-01T15:06:03Z",
@@ -106,39 +743,36 @@
    "title": "Malaysia–Singapore relations: The exemption of Singaporean citizens from the Malaysia Digital Arrival Card ends, requiring them to fill out an online form before crossing the Malaysia–Singapore border."
   },
   {
-   "article": null,
+   "article": {
+    "extract": "On 26 December 2026, a crowd crush occurred at the entrance to the Ngoa-Ekélé Military Stadium in the Ngoa-Ekélé district of Yaoundé, Cameroon, during the opening acts for a concert by French rapper Tiakola. Tiakola did not take the stage.",
+    "location": "Yaoundé, Cameroon",
+    "title": "2026 Yaoundé crowd crush",
+    "url": "https://en.wikipedia.org/wiki/2026_Yaound%C3%A9_crowd_crush"
+   },
    "categories": [
-    "Law and crime"
+    "Topics in the news"
    ],
-   "group": "2027-01-01-4cffb61cf339",
+   "group": "topic-1daa321db09b",
    "headlines": [
     {
-     "category": "Law and crime",
-     "html": "One person is killed and two others are injured in a <a href=\"https://en.wikipedia.org/wiki/Stabbing\">stabbing</a> attack in <a href=\"https://en.wikipedia.org/wiki/Slough\">Slough</a>, <a href=\"https://en.wikipedia.org/wiki/Berkshire\">Berkshire</a>, <a href=\"https://en.wikipedia.org/wiki/England\">England</a>. Two men are arrested in connection.",
-     "id": "2027-01-01-4cffb61cf339",
+     "category": "Topics in the news",
+     "html": "<b><a href=\"https://en.wikipedia.org/wiki/2026_Yaound%C3%A9_crowd_crush\">A crowd crush</a></b> at a concert in <a href=\"https://en.wikipedia.org/wiki/Yaound%C3%A9\">Yaoundé</a>, Cameroon, leaves 21 people dead.",
+     "id": "topic-1daa321db09b",
      "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2027_January_1&action=history",
-      "title": "Portal:Current events/2027 January 1",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
      },
-     "sources": [
-      {
-       "name": "The Independent",
-       "url": "https://www.independent.co.uk/news/uk/home-news/slough-thames-valley-cctv-press-association-dave-clark-b3110948.html"
-      }
-     ],
+     "sources": [],
      "topics": []
     }
    ],
-   "id": "2027-01-01-4cffb61cf339",
-   "image": {
-    "link": "https://www.independent.co.uk/news/uk/home-news/slough-thames-valley-cctv-press-association-dave-clark-b3110948.html",
-    "source": "The Independent",
-    "url": "https://static.independent.co.uk/2027/01/01/12/57cbd3305ea8dbf5affe80d2617851bbY29udGVudHNlYXJjaGFwaSwxNzk4ODkzMDE2-2.86975653.jpg?width=1200&height=800&crop=1200:800"
-   },
+   "id": "topic-1daa321db09b",
+   "kind": "topic",
    "more_articles": [],
    "pub_date": "2027-01-01T15:06:03Z",
-   "title": "One person is killed and two others are injured in a stabbing attack in Slough, Berkshire, England."
+   "retired": true,
+   "title": "A crowd crush at a concert in Yaoundé, Cameroon, leaves 21 people dead."
   },
   {
    "article": {
@@ -170,37 +804,6 @@
    "more_articles": [],
    "pub_date": "2027-01-01T15:06:03Z",
    "title": "At least 52 people are killed in a series of Christmas holiday crowd crushes across Nigeria."
-  },
-  {
-   "article": {
-    "extract": "On 26 December 2026, a crowd crush occurred at the entrance to the Ngoa-Ekélé Military Stadium in the Ngoa-Ekélé district of Yaoundé, Cameroon, during the opening acts for a concert by French rapper Tiakola. Tiakola did not take the stage.",
-    "location": "Yaoundé, Cameroon",
-    "title": "2026 Yaoundé crowd crush",
-    "url": "https://en.wikipedia.org/wiki/2026_Yaound%C3%A9_crowd_crush"
-   },
-   "categories": [
-    "Topics in the news"
-   ],
-   "group": "topic-1daa321db09b",
-   "headlines": [
-    {
-     "category": "Topics in the news",
-     "html": "<b><a href=\"https://en.wikipedia.org/wiki/2026_Yaound%C3%A9_crowd_crush\">A crowd crush</a></b> at a concert in <a href=\"https://en.wikipedia.org/wiki/Yaound%C3%A9\">Yaoundé</a>, Cameroon, leaves 21 people dead.",
-     "id": "topic-1daa321db09b",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
-     },
-     "sources": [],
-     "topics": []
-    }
-   ],
-   "id": "topic-1daa321db09b",
-   "kind": "topic",
-   "more_articles": [],
-   "pub_date": "2027-01-01T15:06:03Z",
-   "title": "A crowd crush at a concert in Yaoundé, Cameroon, leaves 21 people dead."
   },
   {
    "article": {
@@ -258,6 +861,11 @@
     }
    ],
    "id": "2026-12-31-3055e305f3d6",
+   "image": {
+    "link": "https://english.alarabiya.net/News/middle-east/2027/01/01/yemen-says-houthis-shelled-mosque-in-taiz-killing-and-wounding-dozens",
+    "source": "Al Arabiya",
+    "url": "https://vid.alarabiya.net/images/2027/01/01/823444f6-6b3d-42cb-ae05-dfb96c1c13f5/823444f6-6b3d-42cb-ae05-dfb96c1c13f5_16x9_600x338.JPG"
+   },
    "more_articles": [
     {
      "extract": "The Red Sea crisis is an ongoing armed conflict and maritime crisis instigated by the Houthis, an armed group in Yemen fighting a civil war against the country's internationally recognized government. The Houthis began launching missiles and armed drones at Israel in response to the Gaza war, and have seized or attacked dozens of merchant and naval vessels travelling through the Red Sea which they claimed are linked to Israel.",
@@ -304,6 +912,7 @@
    "kind": "topic",
    "more_articles": [],
    "pub_date": "2026-12-31T23:41:43Z",
+   "retired": true,
    "title": "Flooding in Kinshasa, Democratic Republic of the Congo, leaves 123 people dead."
   },
   {
@@ -444,7 +1053,7 @@
   },
   {
    "article": {
-    "extract": "On the morning of 27 December 2026, a large avalanche struck the Gund Gul Sheikh village in Gurez area of Bandipore district in Indian-administered Jammu and Kashmir, killing at least 36 people.",
+    "extract": "On the morning of 27 December 2026, a large avalanche struck the Gund Gul Sheikh village in Gurez area of Bandipore district in Indian-administered Jammu and Kashmir, killing at least 72 people.",
     "location": "Gund Gul Sheikh, Gurez, Bandipore district, Jammu and Kashmir, India",
     "title": "2026 Gurez avalanche",
     "url": "https://en.wikipedia.org/wiki/2026_Gurez_avalanche"
@@ -535,6 +1144,84 @@
    "more_articles": [],
    "pub_date": "2026-12-31T14:41:31Z",
    "title": "Twenty-three people are killed and 25 others are injured when a tour bus crashes and plunges down a cliff in Erzurum, Erzurum Province, Turkey."
+  },
+  {
+   "article": {
+    "extract": "The Yemeni civil war (Arabic: الحرب الأهلية اليمنية, romanized: al-ḥarb al-ʾahlīyah al-yamanīyah) is an ongoing multilateral civil war that began in late 2014 mainly between the Rashad al-Alimi-led Presidential Leadership Council (PLC) and recognized internationally and by the United Nations as the official government of Yemen against the Mahdi al-Mashat-led Houthi Supreme Political Council (SPC), a rival government that claims to be the legitimate government. The PLC is supported by the international community and its allies, while the SPC is backed by Iran.",
+    "location": "Yemen and Saudi Arabia",
+    "title": "Yemeni civil war (2014–present)",
+    "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+   },
+   "categories": [
+    "Armed conflicts and attacks"
+   ],
+   "group": "2026-12-31-3055e305f3d6",
+   "headlines": [
+    {
+     "category": "Armed conflicts and attacks",
+     "html": "A number of people are killed or wounded by the Houthi shelling of a <a href=\"https://en.wikipedia.org/wiki/Mosque\">mosque</a> in <a href=\"https://en.wikipedia.org/wiki/Taiz\">Taiz</a>, Yemen.",
+     "id": "2026-12-31-910de544ede5",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_31&action=history",
+      "title": "Portal:Current events/2026 December 31",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+     },
+     "sources": [
+      {
+       "name": "Al Arabiya",
+       "url": "https://english.alarabiya.net/News/middle-east/2027/01/01/yemen-says-houthis-shelled-mosque-in-taiz-killing-and-wounding-dozens"
+      }
+     ],
+     "topics": [
+      {
+       "label": "Yemeni civil war",
+       "links": [
+        {
+         "label": "Yemeni civil war",
+         "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014%E2%80%93present)"
+      },
+      {
+       "label": "2026 Yemen offensives, Siege of Taiz",
+       "links": [
+        {
+         "label": "2026 Yemen offensives",
+         "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+        },
+        {
+         "label": "Siege of Taiz",
+         "url": "https://en.wikipedia.org/wiki/Siege_of_Taiz"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-31-910de544ede5",
+   "image": {
+    "link": "https://english.alarabiya.net/News/middle-east/2027/01/01/yemen-says-houthis-shelled-mosque-in-taiz-killing-and-wounding-dozens",
+    "source": "Al Arabiya",
+    "url": "https://vid.alarabiya.net/images/2027/01/01/823444f6-6b3d-42cb-ae05-dfb96c1c13f5/823444f6-6b3d-42cb-ae05-dfb96c1c13f5_16x9_600x338.JPG"
+   },
+   "more_articles": [
+    {
+     "extract": "On 3 September 2026, the Iran-backed Houthis (officially known as Ansar Allah) launched an offensive against the Saudi-backed Presidential Leadership Council (PLC), the internationally recognized government of Yemen, amid the ongoing Yemeni civil war. Clashes began in Taiz Governorate, prompting a PLC counter-offensive against the Houthis in the Al-Jawf and Al-Bayda governorates.",
+     "location": "Al-Bayda, Al-Hudaydah, Al-Jawf, Dhale, Marib, Taiz, and Lahej Governorates, Yemen",
+     "title": "2026–2027 Yemen offensives",
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_Yemen_offensives"
+    },
+    {
+     "extract": "The Siege of Taiz is an ongoing military confrontation between opposing Yemeni forces in the city of Taiz for control of the city and surrounding area. The battle began one month after the start of the Yemeni Civil War.",
+     "location": "Taiz Governorate, Yemen13°35′N 44°01′E﻿ / ﻿13.58°N 44.02°E",
+     "title": "Siege of Taiz",
+     "url": "https://en.wikipedia.org/wiki/Siege_of_Taiz"
+    }
+   ],
+   "pub_date": "2026-12-31T00:00:00Z",
+   "title": "2026 Yemen offensives, Siege of Taiz: A number of people are killed or wounded by the Houthi shelling of a mosque in Taiz, Yemen."
   },
   {
    "article": {
@@ -1810,6 +2497,11 @@
     }
    ],
    "id": "2026-12-30-0d6a2efe3dbc",
+   "image": {
+    "link": "https://www.radiookapi.net/2026/12/31/actualite/societe/inondations-kinshasa-le-bilan-salourdit-123-morts",
+    "source": "Radio Okapi in French",
+    "url": "https://photos.radiookapi.net/picture/20261226063010003273_WhatsApp_Image_2026-12-24_at_16.37.24.jpeg"
+   },
    "more_articles": [],
    "pub_date": "2026-12-30T00:00:00Z",
    "title": "2026 Kinshasa floods: The death toll from the floods rises to 123, with eight people still missing."
@@ -2534,37 +3226,6 @@
   },
   {
    "article": {
-    "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one-year fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
-    "location": "Havana Harbor, Havana, Cuba",
-    "title": "2026 United States attack on Cuba",
-    "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
-   },
-   "categories": [
-    "Topics in the news"
-   ],
-   "group": "topic-8c318d5782fc",
-   "headlines": [
-    {
-     "category": "Topics in the news",
-     "html": "The United States <b><a href=\"https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba\">launches airstrikes</a></b> against targets in <a href=\"https://en.wikipedia.org/wiki/Havana\">Havana</a>, Cuba.",
-     "id": "topic-8c318d5782fc",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
-     },
-     "sources": [],
-     "topics": []
-    }
-   ],
-   "id": "topic-8c318d5782fc",
-   "kind": "topic",
-   "more_articles": [],
-   "pub_date": "2026-12-29T01:58:37Z",
-   "title": "The United States launches airstrikes against targets in Havana, Cuba."
-  },
-  {
-   "article": {
     "extract": "A United Nations secretary-general selection is currently being held to choose the next secretary-general of the United Nations. The current secretary-general, António Guterres of Portugal, will complete his second five-year term on 31 December 2026.",
     "title": "2026–27 United Nations Secretary-General selection",
     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_United_Nations_Secretary-General_selection"
@@ -2593,6 +3254,37 @@
    "pub_date": "2026-12-29T01:58:37Z",
    "retired": true,
    "title": "Catherine Pollard of Guyana is appointed as caretaker secretary-general of the United Nations following a stalemate in the Security Council."
+  },
+  {
+   "article": {
+    "extract": "On December 28, 2026, the United States launched airstrikes on Havana Harbor in Cuba. The attack followed an almost one-year fuel blockade on Cuba that caused a widespread economic and humanitarian crisis on the island.",
+    "location": "Havana Harbor, Havana, Cuba",
+    "title": "2026 United States attack on Cuba",
+    "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-8c318d5782fc",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "The United States <b><a href=\"https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba\">launches airstrikes</a></b> against targets in <a href=\"https://en.wikipedia.org/wiki/Havana\">Havana</a>, Cuba.",
+     "id": "topic-8c318d5782fc",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-8c318d5782fc",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-29T01:58:37Z",
+   "title": "The United States launches airstrikes against targets in Havana, Cuba."
   },
   {
    "article": {
@@ -2647,14 +3339,14 @@
        "links": [
         {
          "label": "2026 Strait of Hormuz crisis",
-         "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+         "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_Strait_of_Hormuz_crisis"
         },
         {
          "label": "Iran–South Korea relations",
          "url": "https://en.wikipedia.org/wiki/Iran%E2%80%93South_Korea_relations"
         }
        ],
-       "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+       "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_Strait_of_Hormuz_crisis"
       }
      ]
     }
@@ -2680,6 +3372,13 @@
     },
     {
      "extract": "Shipping traffic through the Strait of Hormuz, a major maritime choke point for world energy trade, has been largely blocked by Iran since 28 February 2026, when the United States and Israel launched an air war against Iran. In retaliation, the Iranian Revolutionary Guard Corps (IRGC) issued warnings forbidding passage through the strait, boarded and attacked merchant ships, and laid sea mines in the strait.",
+     "location": "Strait of Hormuz, Persian Gulf, and Gulf of Oman",
+     "map": {
+      "height": 200,
+      "url": "https://maps.wikimedia.org/img/osm-intl,4,a,a,270x200.png?lang=en&domain=en.wikipedia.org&title=2026%E2%80%932027_Strait_of_Hormuz_crisis&groups=_3ed655aebf55abe78c1e3c910798f17cc89c3330&parser=legacy",
+      "url2x": "https://maps.wikimedia.org/img/osm-intl,4,a,a,270x200@2x.png?lang=en&domain=en.wikipedia.org&title=2026%E2%80%932027_Strait_of_Hormuz_crisis&groups=_3ed655aebf55abe78c1e3c910798f17cc89c3330&parser=legacy",
+      "width": 270
+     },
      "title": "2026–2027 Strait of Hormuz crisis",
      "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_Strait_of_Hormuz_crisis"
     },
@@ -2762,6 +3461,7 @@
    "more_articles": [
     {
      "extract": "Since January 2026, the United States has been imposing a fuel blockade on Cuba, causing an ongoing fuel shortage resulting in an economic and humanitarian crisis in the latter. As an island, Cuba heavily depends on importing petroleum to meet its energy needs, particularly from Venezuela and Mexico.",
+     "location": "Cuba",
      "title": "2026–2027 United States fuel blockade on Cuba",
      "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_United_States_fuel_blockade_on_Cuba"
     },
@@ -3995,6 +4695,7 @@
    "more_articles": [
     {
      "extract": "Since January 2026, the United States has been imposing a fuel blockade on Cuba, causing an ongoing fuel shortage resulting in an economic and humanitarian crisis in the latter. As an island, Cuba heavily depends on importing petroleum to meet its energy needs, particularly from Venezuela and Mexico.",
+     "location": "Cuba",
      "title": "2026–2027 United States fuel blockade on Cuba",
      "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_United_States_fuel_blockade_on_Cuba"
     },
@@ -5921,6 +6622,38 @@
   },
   {
    "article": {
+    "extract": "Far-right protests and riots have taken place in Israel against the thirty-eighth government of Israel, a minority government which was formed on 10 December 2026 by Prime Minister Gadi Eisenkot after an inconclusive election. The protests began on 12 December 2026, and have been encouraged by defeated prime minister and opposition leader Benjamin Netanyahu.",
+    "location": "Israel",
+    "title": "Protests against the Eisenkot government",
+    "url": "https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government"
+   },
+   "categories": [
+    "Topics in the news"
+   ],
+   "group": "topic-69829ae0d355",
+   "headlines": [
+    {
+     "category": "Topics in the news",
+     "html": "Following <a href=\"https://en.wikipedia.org/wiki/2026_Israeli_government_formation\">the formation</a> of <a href=\"https://en.wikipedia.org/wiki/Thirty-eighth_government_of_Israel\">Israel's 38th government</a>, <b><a href=\"https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government\">far-right protests</a></b> backed by <a href=\"https://en.wikipedia.org/wiki/Benjamin_Netanyahu\">Benjamin Netanyahu</a> erupt in opposition to newly elected prime minister <a href=\"https://en.wikipedia.org/wiki/Gadi_Eisenkot\">Gadi Eisenkot</a>.",
+     "id": "topic-69829ae0d355",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
+      "title": "Portal:Current events",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
+     },
+     "sources": [],
+     "topics": []
+    }
+   ],
+   "id": "topic-69829ae0d355",
+   "kind": "topic",
+   "more_articles": [],
+   "pub_date": "2026-12-26T13:23:00Z",
+   "retired": true,
+   "title": "Following the formation of Israel's 38th government, far-right protests backed by Benjamin Netanyahu erupt in opposition to newly elected prime minister Gadi Eisenkot."
+  },
+  {
+   "article": {
     "extract": "The Pakistani Constitution limits Censorship in Pakistan, but allows \"reasonable restrictions in the interests of the sovereignty and integrity of Pakistan or public order or morality\". Press freedom in Pakistan is limited by official censorship that restricts critical reporting and by the high level of violence against journalists.",
     "title": "Censorship in Pakistan",
     "url": "https://en.wikipedia.org/wiki/Censorship_in_Pakistan"
@@ -5972,38 +6705,6 @@
    "more_articles": [],
    "pub_date": "2026-12-26T13:23:00Z",
    "title": "Censorship in Pakistan: Pakistani security personnel closes an Al Jazeera office in Islamabad following the government's order two days prior to ban its operations in the country amid a dispute over its coverage of an…"
-  },
-  {
-   "article": {
-    "extract": "Far-right protests and riots have taken place in Israel against the thirty-eighth government of Israel, a minority government which was formed on 10 December 2026 by Prime Minister Gadi Eisenkot after an inconclusive election. The protests began on 12 December 2026, and have been encouraged by defeated prime minister and opposition leader Benjamin Netanyahu.",
-    "location": "Israel",
-    "title": "Protests against the Eisenkot government",
-    "url": "https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government"
-   },
-   "categories": [
-    "Topics in the news"
-   ],
-   "group": "topic-69829ae0d355",
-   "headlines": [
-    {
-     "category": "Topics in the news",
-     "html": "Following <a href=\"https://en.wikipedia.org/wiki/2026_Israeli_government_formation\">the formation</a> of <a href=\"https://en.wikipedia.org/wiki/Thirty-eighth_government_of_Israel\">Israel's 38th government</a>, <b><a href=\"https://en.wikipedia.org/wiki/Protests_against_the_Eisenkot_government\">far-right protests</a></b> backed by <a href=\"https://en.wikipedia.org/wiki/Benjamin_Netanyahu\">Benjamin Netanyahu</a> erupt in opposition to newly elected prime minister <a href=\"https://en.wikipedia.org/wiki/Gadi_Eisenkot\">Gadi Eisenkot</a>.",
-     "id": "topic-69829ae0d355",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events&action=history",
-      "title": "Portal:Current events",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events"
-     },
-     "sources": [],
-     "topics": []
-    }
-   ],
-   "id": "topic-69829ae0d355",
-   "kind": "topic",
-   "more_articles": [],
-   "pub_date": "2026-12-26T13:23:00Z",
-   "retired": true,
-   "title": "Following the formation of Israel's 38th government, far-right protests backed by Benjamin Netanyahu erupt in opposition to newly elected prime minister Gadi Eisenkot."
   },
   {
    "article": {
@@ -6285,6 +6986,7 @@
   {
    "article": {
     "extract": "Since January 2026, the United States has been imposing a fuel blockade on Cuba, causing an ongoing fuel shortage resulting in an economic and humanitarian crisis in the latter. As an island, Cuba heavily depends on importing petroleum to meet its energy needs, particularly from Venezuela and Mexico.",
+    "location": "Cuba",
     "title": "2026–2027 United States fuel blockade on Cuba",
     "url": "https://en.wikipedia.org/wiki/2026%E2%80%932027_United_States_fuel_blockade_on_Cuba"
    },
@@ -6383,57 +7085,6 @@
    "title": "2026 Lebanese protests: Over 30 flights are canceled at Beirut–Rafic Hariri International Airport as Hezbollah supporters stage their longest sit-in and block roads with rubble from South Beirut caused by Israeli airstrikes."
   },
   {
-   "article": {
-    "extract": "The 2026 Ebola epidemic is an outbreak of the Ebola virus disease (EVD) mainly in the eastern Democratic Republic of the Congo (DRC) and neighbouring countries. Initial cases were reported on 14 May 2026 in the Ituri Province.",
-    "location": "Democratic Republic of the Congo, Uganda, France, Kenya, and Nigeria",
-    "title": "2026 Ebola epidemic",
-    "url": "https://en.wikipedia.org/wiki/2026_Ebola_epidemic"
-   },
-   "categories": [
-    "Disasters and accidents"
-   ],
-   "group": "2026-12-26-8a9af6c5c2dd",
-   "headlines": [
-    {
-     "category": "Disasters and accidents",
-     "html": "The <a href=\"https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo\">Democratic Republic of the Congo</a>'s <a href=\"https://en.wikipedia.org/wiki/Ministry_of_Public_Health_(Democratic_Republic_of_the_Congo)\">health ministry</a> reports that the death toll from <a href=\"https://en.wikipedia.org/wiki/Ebola\">Ebola</a> has surpassed 7,000 people, with 7,021 deaths among the 13,946 confirmed cases.",
-     "id": "2026-12-26-8a9af6c5c2dd",
-     "page": {
-      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_26&action=history",
-      "title": "Portal:Current events/2026 December 26",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
-     },
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
-      }
-     ],
-     "topics": [
-      {
-       "label": "2026 Ebola epidemic",
-       "links": [
-        {
-         "label": "2026 Ebola epidemic",
-         "url": "https://en.wikipedia.org/wiki/2026_Ebola_epidemic"
-        }
-       ],
-       "url": "https://en.wikipedia.org/wiki/2026_Ebola_epidemic"
-      }
-     ]
-    }
-   ],
-   "id": "2026-12-26-8a9af6c5c2dd",
-   "image": {
-    "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo",
-    "source": "Al Jazeera",
-    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2fa231-1798283825.jpg?resize=1920%2C1440"
-   },
-   "more_articles": [],
-   "pub_date": "2026-12-26T00:00:00Z",
-   "title": "2026 Ebola epidemic: The Democratic Republic of the Congo's health ministry reports that the death toll from Ebola has surpassed 7,000 people, with 7,021 deaths among the 13,946 confirmed cases."
-  },
-  {
    "article": null,
    "categories": [
     "Disasters and accidents"
@@ -6471,6 +7122,57 @@
    "more_articles": [],
    "pub_date": "2026-12-26T00:00:00Z",
    "title": "Seven people are killed in an avalanche and by a falling boulder in Jammu and Kashmir, India."
+  },
+  {
+   "article": {
+    "extract": "The 2026 Ebola epidemic is an outbreak of the Ebola virus disease (EVD) mainly in the eastern Democratic Republic of the Congo (DRC) and neighbouring countries. Initial cases were reported on 14 May 2026 in the Ituri Province.",
+    "location": "Democratic Republic of the Congo, Uganda, France, Kenya, and Nigeria",
+    "title": "2026 Ebola epidemic",
+    "url": "https://en.wikipedia.org/wiki/2026_Ebola_epidemic"
+   },
+   "categories": [
+    "Health and environment"
+   ],
+   "group": "2026-12-26-8a9af6c5c2dd",
+   "headlines": [
+    {
+     "category": "Health and environment",
+     "html": "The <a href=\"https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo\">Democratic Republic of the Congo</a>'s <a href=\"https://en.wikipedia.org/wiki/Ministry_of_Public_Health_(Democratic_Republic_of_the_Congo)\">health ministry</a> reports that the death toll from <a href=\"https://en.wikipedia.org/wiki/Ebola\">Ebola</a> has surpassed 7,000 people, with 7,021 deaths among the 13,946 confirmed cases.",
+     "id": "2026-12-26-8a9af6c5c2dd",
+     "page": {
+      "history_url": "https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_December_26&action=history",
+      "title": "Portal:Current events/2026 December 26",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
+      }
+     ],
+     "topics": [
+      {
+       "label": "2026 Ebola epidemic",
+       "links": [
+        {
+         "label": "2026 Ebola epidemic",
+         "url": "https://en.wikipedia.org/wiki/2026_Ebola_epidemic"
+        }
+       ],
+       "url": "https://en.wikipedia.org/wiki/2026_Ebola_epidemic"
+      }
+     ]
+    }
+   ],
+   "id": "2026-12-26-8a9af6c5c2dd",
+   "image": {
+    "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo",
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2fa231-1798283825.jpg?resize=1920%2C1440"
+   },
+   "more_articles": [],
+   "pub_date": "2026-12-26T00:00:00Z",
+   "title": "2026 Ebola epidemic: The Democratic Republic of the Congo's health ministry reports that the death toll from Ebola has surpassed 7,000 people, with 7,021 deaths among the 13,946 confirmed cases."
   },
   {
    "article": {
@@ -63466,5 +64168,5 @@
    "title": "2026 U.S. Open Cup final: In association football, St. Louis City SC defeats Columbus Crew in a penalty shoot-out to win the U.S. Open Cup, earning the club its first trophy since beginning play in 2023."
   }
  ],
- "updated": "2027-01-01T15:06:03Z"
+ "updated": "2027-01-01T23:49:36Z"
 }
